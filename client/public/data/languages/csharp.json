@@ -1,0 +1,42 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "csharp",
+    "name": "C#",
+    "docs_url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
+    "docs_home": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
+    "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 1
+  },
+  "results": [
+    {
+      "id": "legacy-csharp-1",
+      "technology_id": "csharp",
+      "title": "Console.WriteLine",
+      "syntax": "Console.WriteLine(\"Hello, World!\");",
+      "description": "Writes the specified data to standard output.",
+      "example": "Console.WriteLine(name);",
+      "output": "Hello, World!",
+      "returns": "void",
+      "difficulty": "beginner",
+      "doc_url": "https://learn.microsoft.com/en-us/dotnet/api/system.console.writeline",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "console.writeline console.writeline(\"hello, world!\"); writes the specified data to standard output. console.writeline(name); console display io output print write console display log output print stdout write",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "console",
+        "display",
+        "io",
+        "output",
+        "print",
+        "write"
+      ]
+    }
+  ]
+}

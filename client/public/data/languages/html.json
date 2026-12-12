@@ -1,0 +1,15 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "html",
+    "name": "HTML",
+    "docs_url": "https://html.spec.whatwg.org/multipage/",
+    "docs_home": "https://html.spec.whatwg.org/",
+    "scope_note": "WHATWG HTML Living Standard; continuously updated, not a frozen edition.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 0
+  },
+  "results": []
+}

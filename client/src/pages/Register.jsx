@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, Navigate } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 import LoadingOverlay from '../components/LoadingOverlay';
 
 export default function Register() {
@@ -25,23 +25,28 @@ export default function Register() {
         const cleanEmail = email.trim().toLowerCase();
 
         if (!cleanUsername) {
+            setPassword('');
             setError('Username is required.');
             return;
         }
         if (!cleanEmail) {
+            setPassword('');
             setError('Email is required.');
             return;
         }
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(cleanEmail)) {
+            setPassword('');
             setError('Please enter a valid email address.');
             return;
         }
         if (!password) {
+            setPassword('');
             setError('Password is required.');
             return;
         }
         if (password.length < 8) {
+            setPassword('');
             setError('Password must be at least 8 characters long.');
             return;
         }
@@ -59,10 +64,12 @@ export default function Register() {
             if (res.ok && data.success) {
                 navigate('/verify_otp');
             } else {
+                setPassword('');
                 setError(data.error || 'Registration failed.');
             }
         } catch (err) {
             console.error('Registration error:', err);
+            setPassword('');
             setError('Unable to connect to the server. Please try again.');
         } finally {
             setLoading(false);

@@ -253,8 +253,8 @@ export default function Admin() {
     const [actionLoading, setActionLoading] = useState({});
     const [feedback, setFeedback] = useState({ text: '', type: '' });
 
-    const fetchPending = (filter = statusFilter, showLoading = true) => {
-        if (showLoading) setLoading(true);
+    const fetchPending = (filter = statusFilter) => {
+        setLoading(true);
         Promise.all([
             fetch(`/api/admin/pending?status=${encodeURIComponent(filter)}`, { credentials: 'include' }).then((r) => r.json()),
             fetch('/api/languages', { credentials: 'include' }).then((r) => r.json())
@@ -271,7 +271,27 @@ export default function Admin() {
     };
 
     useEffect(() => {
-        fetchPending('pending', false);
+        let isMounted = true;
+
+        Promise.all([
+            fetch('/api/admin/pending?status=pending', { credentials: 'include' }).then((r) => r.json()),
+            fetch('/api/languages', { credentials: 'include' }).then((r) => r.json())
+        ])
+            .then(([pendingData, langData]) => {
+                if (!isMounted) return;
+                setPending(pendingData.pending || []);
+                setLanguages(langData.languages || []);
+                setLoading(false);
+            })
+            .catch((err) => {
+                if (!isMounted) return;
+                console.error(err);
+                setLoading(false);
+            });
+
+        return () => {
+            isMounted = false;
+        };
     }, []);
 
     const handleFilterChange = (newStatus) => {

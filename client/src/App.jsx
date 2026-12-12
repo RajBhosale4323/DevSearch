@@ -1,6 +1,7 @@
 import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider, useAuth } from './context/AuthContext';
+import { AuthProvider } from './context/AuthContext';
+import { useAuth } from './context/useAuth';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ProtectedRoute from './components/ProtectedRoute';
@@ -11,6 +12,7 @@ import VerifyOtp from './pages/VerifyOtp';
 import Languages from './pages/Languages';
 import LanguageSearch from './pages/LanguageSearch';
 import Profile from './pages/Profile';
+import Settings from './pages/Settings';
 import Admin from './pages/Admin';
 import AddSyntax from './pages/AddSyntax';
 import NotFound from './pages/NotFound';
@@ -56,6 +58,15 @@ export default function App() {
                                 element={
                                     <ProtectedRoute>
                                         <Profile />
+                                    </ProtectedRoute>
+                                }
+                            />
+
+                            <Route
+                                path="/settings"
+                                element={
+                                    <ProtectedRoute>
+                                        <Settings />
                                     </ProtectedRoute>
                                 }
                             />

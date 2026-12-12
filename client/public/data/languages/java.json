@@ -1,0 +1,42 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "java",
+    "name": "Java",
+    "docs_url": "https://docs.oracle.com/javase/specs/",
+    "docs_home": "https://docs.oracle.com/en/java/",
+    "scope_note": "Java Language Specification and JVM Specification; APIs are a separate scope.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 1
+  },
+  "results": [
+    {
+      "id": "legacy-java-1",
+      "technology_id": "java",
+      "title": "System.out.println",
+      "syntax": "System.out.println(\"Hello, World!\");",
+      "description": "Prints text to standard output.",
+      "example": "System.out.println(val);",
+      "output": "Hello, World!",
+      "returns": "void",
+      "difficulty": "beginner",
+      "doc_url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/io/PrintStream.html",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "system.out.println system.out.println(\"hello, world!\"); prints text to standard output. system.out.println(val); console display io output print write console display log output print stdout write",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "console",
+        "display",
+        "io",
+        "output",
+        "print",
+        "write"
+      ]
+    }
+  ]
+}

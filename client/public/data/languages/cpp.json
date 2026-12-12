@@ -1,0 +1,69 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "cpp",
+    "name": "C++",
+    "docs_url": "https://www.open-std.org/jtc1/sc22/wg21/",
+    "docs_home": "https://isocpp.org/",
+    "scope_note": "WG21 standards/project index; live working drafts are not finalized ISO editions.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [
+      "c++"
+    ],
+    "count": 2
+  },
+  "results": [
+    {
+      "id": "legacy-cpp-1",
+      "technology_id": "cpp",
+      "title": "std::cout",
+      "syntax": "std::cout << \"Hello, World!\" << std::endl;",
+      "description": "Prints formatted output to standard output stream.",
+      "example": "std::cout << \"Value: \" << x << std::endl;",
+      "output": "Hello, World!",
+      "returns": "void",
+      "difficulty": "beginner",
+      "doc_url": "https://en.cppreference.com/w/cpp/io/cout",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "std::cout std::cout << \"hello, world!\" << std::endl; prints formatted output to standard output stream. std::cout << \"value: \" << x << std::endl; console display io output print stream write console display log output print stdout write",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "console",
+        "display",
+        "io",
+        "output",
+        "print",
+        "stream",
+        "write"
+      ]
+    },
+    {
+      "id": "legacy-cpp-2",
+      "technology_id": "cpp",
+      "title": "std::vector",
+      "syntax": "std::vector<T> vec;",
+      "description": "Dynamic contiguous array container that can resize automatically.",
+      "example": "std::vector<int> numbers = {1, 2, 3};\nnumbers.push_back(4);",
+      "output": "None",
+      "returns": "std::vector",
+      "difficulty": "intermediate",
+      "doc_url": "https://en.cppreference.com/w/cpp/container/vector",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "std::vector std::vector<t> vec; dynamic contiguous array container that can resize automatically. std::vector<int> numbers = {1, 2, 3};\nnumbers.push_back(4); array container stl vector collection list sequence vector",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "array",
+        "container",
+        "stl",
+        "vector"
+      ]
+    }
+  ]
+}

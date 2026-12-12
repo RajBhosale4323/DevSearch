@@ -1,83 +1,96 @@
 # DevSearch ⚡
 
-DevSearch is an interactive code syntax reference, parameter guide, and documentation search engine ported to **React (Vite)**, **Express.js (Node.js)**, **Supabase**, and **Bootstrap 5** paired with a custom handwritten student notebook aesthetic. It allows developers and students to securely authenticate, select across 14 programming languages, and instantly search or browse through structured syntax references with live code snippets, outputs/returns, and official documentation links.
+DevSearch is a programming-language reference and syntax search app with a notebook-inspired interface. The latest snapshot serves versioned static reference data from the Vite client and uses an Express API with Supabase for authentication, user data, and syntax-submission workflows.
 
----
+## Current features
 
-## Architecture & Features
+- React + Vite single-page client with React Router and responsive notebook styling.
+- Searchable language directory and language references loaded from `client/public/data/` JSON files; the browser does not need the Express service to fetch reference entries.
+- Search across syntax titles, statements, descriptions, examples, and tags, plus difficulty/tag filters, copy buttons, and official-documentation links.
+- Language launch animation preferences, including reduced-motion handling.
+- Express authentication endpoints, registration OTP flow, profile/settings pages, user syntax submissions, and admin review routes.
+- Supabase-backed account/content access and Nodemailer OTP delivery, configured via environment variables.
 
-- **Frontend (`client/`)**: Built with **React 18 + Vite**, using React Router for seamless single-page navigation (`react-router-dom`), custom notebook aesthetic (`style.css`), Devicon, and FontAwesome icons.
-- **Backend (`server/`)**: Built with **Express.js**, session management via `express-session`, password verification supporting Werkzeug `scrypt` and `bcrypt`, Nodemailer for OTP email dispatch, and in-memory TTL caching for fast Supabase querying.
-- **Flask Backup**: Saved to `/home/raj/Desktop/DevSearch_flask_backup` (contains the original Flask application files, templates, and requirements).
+The static index currently contains 19 languages. Dataset counts and coverage vary by language; imported legacy entries are explicitly not an exhaustive or newly version-verified reference. See the metadata in `client/public/data/index.json` and each language JSON file.
 
-### Core Features
-- **User Authentication**: Secure session registration and login with cookie session tracking (`/login`, `/register`, `/logout`).
-- **OTP Email Verification**: 6-digit numeric OTP code sent to user email upon registration.
-- **14 Programming Languages**: Python, JavaScript, SQL (SQLite), C++, Go, Java, C#, C, TypeScript, Rust, Ruby, PHP, Swift, and Kotlin with live syntax counts.
-- **Dynamic Instant Search**: Real-time client-side filtering as you type across titles, syntax statements, descriptions, and tags.
-- **Difficulty Filter Pills**: Single-click filtering by difficulty level (`All`, `Beginner`, `Intermediate`, `Advanced`).
-- **Interactive Tag Navigation**: Click any `#tag` badge to filter related syntax entries instantly.
-- **1-Click Code Copy**: Clipboard copy button on every syntax definition and code example with animated feedback (`✓ Copied!`).
-- **RESTful API**: Dedicated `/api/languages/:language` and `/api/:language/search` endpoints supporting `q`, `difficulty`, and `tag` queries.
-- **Keyboard Shortcuts**: Quick search focus via `/` or `Ctrl+K`, instant clear with `Esc`.
-- **Notebook UI Aesthetic**: Warm paper background, ruled lines, binder-hole accents, JetBrains Mono code blocks, and high-contrast typography.
-
----
-
-## Project Structure
+## Project layout
 
 ```text
 DevSearch/
-├── client/                 # React (Vite) Frontend
-│   ├── src/
-│   │   ├── components/     # Navbar, Footer, ProtectedRoute
-│   │   ├── context/        # AuthContext (session state)
-│   │   ├── pages/          # Login, Register, VerifyOtp, Languages, LanguageSearch, Profile, Admin, AddSyntax, NotFound
-│   │   ├── style.css       # Notebook aesthetic & responsive styling
-│   │   ├── App.jsx         # Routing & layout
-│   │   └── main.jsx        # Entrypoint
-│   ├── index.html
-│   └── vite.config.js      # Proxy configuration to Express backend
-├── server/                 # Express.js Backend
-│   ├── utils/
-│   │   ├── auth.js         # Werkzeug scrypt & bcrypt password hashing/checking
-│   │   ├── email.js        # Nodemailer SMTP OTP dispatch
-│   │   └── supabase.js     # Supabase REST client with exact count & filtering
-│   ├── server.js           # API routes, sessions, caching, & static serving
-│   └── package.json
-├── package.json            # Root workspace scripts
-└── .env                    # Environment configuration
+├── client/                 # React/Vite app and public static reference JSON
+│   ├── public/data/        # index.json and one JSON file per language
+│   └── src/                # routes, auth context, pages, components, styles
+├── data/
+│   ├── build_static_reference.py  # regenerate SQLite + public JSON from preserved export
+│   └── reference.sqlite    # editable/imported reference source database
+├── server/                 # Express API, auth, Supabase and email helpers
+├── api/                    # Vercel API entry point (when configured)
+├── vercel.json
+└── package.json            # root development/build/start scripts
 ```
 
----
+## Local setup
 
-## How to Run
+Requirements: Node.js/npm compatible with the versions declared in the package manifests, plus Python 3 for regenerating the reference dataset.
 
-### Development Mode (Concurrent React + Express)
+1. Install dependencies from the repository root:
 
-Run both the Express backend (port 5000) and the React Vite dev server (port 5173) with hot reloading:
+   ```bash
+   npm install
+   ```
 
-```bash
-npm run dev
-```
+   The root install script also installs the client and server dependencies.
 
-Open your browser at:
-```text
-http://localhost:5173
-```
+2. Configure a local `.env` file (never commit it). The current server reads these variable names where needed:
 
-*(Requests to `/api` from Vite are automatically proxied to the Express backend at `http://localhost:5000`)*
+   - `AUTH_SUPABASE_URL`, `AUTH_SUPABASE_KEY`
+   - `CONTENT_SUPABASE_URL`, `CONTENT_SUPABASE_KEY`
+   - `SECRET_KEY`
+   - `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`
+   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM`
+   - `ALLOWED_ORIGIN` (comma-separated allowed production frontend origins)
+   - `PORT` (optional; defaults to `5000`)
 
-### Production Mode
+   Keep credentials in your local environment or deployment secret manager. Do not paste them into source files, logs, or issues. Email and Supabase-backed account/admin features require valid configuration; the static public reference files can be served without account credentials.
 
-Build the React frontend and serve everything through Express on port 5000:
+3. Start the client and API together:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open **http://localhost:5173** on this computer. Vite serves the client and proxies `/api` requests to the Express server at port `5000`. Stop the development server with `Ctrl+C`.
+
+## Build and production-style local run
 
 ```bash
 npm run build
 npm start
 ```
 
-Open your browser at:
-```text
-http://localhost:5000
+The Express server serves the built client from `client/dist` on port `5000` (or the configured `PORT`). Open **http://localhost:5000**. Production mode requires `SECRET_KEY` and valid service configuration for the features that use those services.
+
+## Reference-data generation
+
+The generated static files are checked in so local browsing/builds do not require a database export. To regenerate them from the preserved export:
+
+```bash
+python3 data/build_static_reference.py
 ```
+
+The script writes `data/reference.sqlite`, `client/public/data/index.json`, and `client/public/data/languages/*.json`. Review the generated diff and provenance before accepting regenerated data.
+
+## Tests and validation
+
+The client includes a Node test for the language-launch settings helper:
+
+```bash
+node --test client/src/pages/languageLaunchSettings.test.js
+npm run build
+```
+
+The server package currently has no declared test script. Do not use real SMTP or production credentials in tests.
+
+## Deployment note
+
+`vercel.json` contains Vercel build and rewrite configuration, but the complete deployment topology and production auth/session behavior have not been validated by this README. Treat deployment as a separate verification and approval step; do not assume the local setup proves production readiness.

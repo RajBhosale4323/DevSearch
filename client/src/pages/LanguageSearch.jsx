@@ -1,19 +1,32 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 
-// In-memory cache surviving SPA navigation across languages (2-hour TTL)
+// In-memory cache survives SPA navigation; index version invalidates stale entries.
 const syntaxMemoryCache = new Map();
-const CACHE_TTL_MS = 2 * 60 * 60 * 1000; // 2 hours
 
 export default function LanguageSearch() {
     const { language } = useParams();
     const { setCurrentLanguage } = useAuth();
 
-    const [langName, setLangName] = useState('');
-    const [entries, setEntries] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState('');
+    const langKey = (language || '').toLowerCase();
+    const [loadedRecord, setLoadedRecord] = useState(null);
+    const [loadState, setLoadState] = useState({ language: null, loading: false, error: '' });
+    let cachedRecord = syntaxMemoryCache.get(langKey);
+    if (!cachedRecord) {
+        try {
+            cachedRecord = JSON.parse(localStorage.getItem(`syntax_cache_${langKey}`) || 'null');
+            if (cachedRecord?.payload) syntaxMemoryCache.set(langKey, cachedRecord);
+        } catch {
+            cachedRecord = null;
+        }
+    }
+    const record = loadedRecord?.language === language ? loadedRecord.record : cachedRecord;
+    const langName = record?.payload?.langName || '';
+    const entries = record?.payload?.entries || [];
+    const languageMeta = record?.payload?.languageMeta || null;
+    const loading = !record && !(loadState.language === language && loadState.error);
+    const error = loadState.language === language ? loadState.error : '';
 
     const [searchQuery, setSearchQuery] = useState('');
     const [difficulty, setDifficulty] = useState('all');
@@ -22,84 +35,57 @@ export default function LanguageSearch() {
 
     const searchInputRef = useRef(null);
 
-    const fetchLanguageData = async () => {
-        const langKey = (language || '').toLowerCase();
-        const now = Date.now();
-
-        // 1. Check in-memory Map cache (0ms instant switch)
-        if (syntaxMemoryCache.has(langKey)) {
-            const cached = syntaxMemoryCache.get(langKey);
-            if (now - cached.timestamp < CACHE_TTL_MS) {
-                setLangName(cached.langName);
-                setEntries(cached.entries);
-                setLoading(false);
-                setError('');
-                return;
-            }
-        }
-
-        // 2. Check sessionStorage (survives page refresh within 2 hours)
-        try {
-            const stored = sessionStorage.getItem(`syntax_cache_${langKey}`);
-            if (stored) {
-                const parsed = JSON.parse(stored);
-                if (now - parsed.timestamp < CACHE_TTL_MS) {
-                    syntaxMemoryCache.set(langKey, parsed);
-                    setLangName(parsed.langName);
-                    setEntries(parsed.entries);
-                    setLoading(false);
-                    setError('');
-                    return;
-                }
-            }
-        } catch {
-            // ignore storage access errors
-        }
-
-        // 3. Network fetch
-        setLoading(true);
-        setError('');
-        try {
-            const res = await fetch(`/api/languages/${language}`, {
-                credentials: 'include'
-            });
-            if (res.ok) {
-                const data = await res.json();
-                const resolvedName = data.lang_name || language;
-                const resolvedEntries = data.results || [];
-                setLangName(resolvedName);
-                setEntries(resolvedEntries);
-
-                const cachePayload = {
-                    langName: resolvedName,
-                    entries: resolvedEntries,
-                    timestamp: Date.now()
-                };
-                syntaxMemoryCache.set(langKey, cachePayload);
-                try {
-                    sessionStorage.setItem(`syntax_cache_${langKey}`, JSON.stringify(cachePayload));
-                } catch {
-                    // ignore storage quota errors
-                }
-            } else if (res.status === 404) {
-                setError(`Language '${language}' not found.`);
-            } else {
-                setError('Failed to load syntax references.');
-            }
-        } catch (err) {
-            console.error('Fetch error:', err);
-            setError('Failed to connect to the server.');
-        } finally {
-            setLoading(false);
-        }
-    };
-
     useEffect(() => {
-        if (language) {
-            setCurrentLanguage(language);
+        let isMounted = true;
+        if (language) setCurrentLanguage(language);
+
+        const loadReference = (version) => {
+            fetch(`/data/languages/${encodeURIComponent(langKey)}.json`)
+                .then((res) => {
+                    if (res.status === 404) throw new Error(`Language '${language}' not found.`);
+                    if (!res.ok) throw new Error('Failed to load the static language reference.');
+                    return res.json();
+                })
+                .then((data) => {
+                    if (!data.language || !Array.isArray(data.results)) throw new Error('The static language reference has an invalid format.');
+                    const record = { payload: { langName: data.language.name, entries: data.results, languageMeta: data.language }, cachedAt: Date.now(), version };
+                    syntaxMemoryCache.set(langKey, record);
+                    try { localStorage.setItem(`syntax_cache_${langKey}`, JSON.stringify(record)); } catch {}
+                    if (isMounted) {
+                        setLoadedRecord({ language, record });
+                        setLoadState({ language, loading: false, error: '' });
+                    }
+                })
+                .catch((err) => { if (isMounted) setLoadState({ language, loading: false, error: err.message || 'Failed to load syntax references.' }); });
+        };
+
+        const cached = syntaxMemoryCache.get(langKey) || (() => {
+            try {
+                const stored = localStorage.getItem(`syntax_cache_${langKey}`);
+                return stored ? JSON.parse(stored) : null;
+            } catch {
+                return null;
+            }
+        })();
+        if (cached?.payload) {
+            syntaxMemoryCache.set(langKey, cached);
+            fetch('/data/index.json').then((res) => res.ok ? res.json() : null).then((index) => {
+                const current = index?.version;
+                if (isMounted && current && cached.version !== current) loadReference(current);
+            }).catch(() => {});
+            return () => { isMounted = false; };
         }
-        fetchLanguageData();
-    }, [language]);
+        if (cached) syntaxMemoryCache.delete(langKey);
+
+        fetch('/data/index.json')
+            .then((res) => res.ok ? res.json() : null)
+            .then((index) => loadReference(index?.version))
+            .catch((err) => {
+                if (isMounted) setLoadState({ language, loading: false, error: err.message || 'Failed to load syntax references.' });
+            });
+
+        return () => { isMounted = false; };
+    }, [language, langKey, setCurrentLanguage]);
 
     // Keyboard shortcuts: / or Ctrl+K to focus search input, Escape to clear
     useEffect(() => {
@@ -137,6 +123,16 @@ export default function LanguageSearch() {
 
     // Filter logic
     const q = searchQuery.trim().toLowerCase();
+    const searchScore = (item) => {
+        if (!q) return 0;
+        const title = (item.title || '').toLowerCase();
+        const tags = (item.tags || []).map((tag) => tag.toLowerCase());
+        const text = (item.search_text || '').toLowerCase();
+        return q.split(/\s+/).filter(Boolean).reduce((score, token) => score
+            + (title === token ? 20 : title.startsWith(token) ? 10 : title.includes(token) ? 5 : 0)
+            + (tags.includes(token) ? 12 : tags.some((tag) => tag.includes(token)) ? 4 : 0)
+            + (text.includes(token) ? 1 : 0), 0);
+    };
     const filteredEntries = entries.filter((item) => {
         // Difficulty filter
         if (difficulty !== 'all') {
@@ -161,13 +157,17 @@ export default function LanguageSearch() {
             const inExample = (item.example || '').toLowerCase().includes(q);
             const inTags = (item.tags || []).some((t) => t.toLowerCase().includes(q));
 
-            if (!inTitle && !inSyntax && !inDesc && !inExample && !inTags) {
+            const searchable = item.search_text || `${item.title || ''} ${item.syntax || ''} ${item.description || ''} ${item.example || ''} ${(item.tags || []).join(' ')}`.toLowerCase();
+            const tokens = q.split(/\s+/).filter(Boolean);
+            const allTokensMatch = tokens.length > 0 && tokens.every((token) => searchable.includes(token));
+
+            if (!inTitle && !inSyntax && !inDesc && !inExample && !inTags && !allTokensMatch) {
                 return false;
             }
         }
 
         return true;
-    });
+    }).sort((a, b) => searchScore(b) - searchScore(a));
 
     if (loading) {
         return (
@@ -210,6 +210,12 @@ export default function LanguageSearch() {
                     Instant search across syntax, descriptions, live examples, returns, and tags
                 </p>
             </div>
+            {languageMeta?.coverage_status !== 'complete' && (
+                <div className="alert alert-warning py-2 small mb-0" role="status">
+                    Coverage is partial; this is not a complete language/API specification.{' '}
+                    {languageMeta?.docs_url && <a href={languageMeta.docs_url} target="_blank" rel="noopener noreferrer">Check the official reference</a>}.
+                </div>
+            )}
 
             {/* Search Form */}
             <div className="row justify-content-center">
@@ -436,8 +442,20 @@ export default function LanguageSearch() {
                     );
                 })}
 
-                {/* No matching results state */}
-                {filteredEntries.length === 0 && (
+                {entries.length === 0 ? (
+                    <div className="card p-5 text-center shadow-sm">
+                        <p className="h5 text-dark mb-2">Reference data is not populated yet</p>
+                        <p className="text-secondary small mb-3">
+                            This dataset does not yet contain verified syntax entries for {langName}; it is not an exhaustive reference.
+                        </p>
+                        {languageMeta?.scope_note && <p className="text-secondary small">{languageMeta.scope_note}</p>}
+                        {languageMeta?.docs_url && (
+                            <a href={languageMeta.docs_url} target="_blank" rel="noopener noreferrer" className="btn btn-outline-success btn-sm align-self-center">
+                                Open official documentation ↗
+                            </a>
+                        )}
+                    </div>
+                ) : filteredEntries.length === 0 ? (
                     <div className="card p-5 text-center shadow-sm">
                         <p className="h5 text-dark mb-2">No matching syntax entries</p>
                         <p className="text-secondary small mb-3">
@@ -453,7 +471,7 @@ export default function LanguageSearch() {
                             </button>
                         </div>
                     </div>
-                )}
+                ) : null}
             </div>
         </div>
     );

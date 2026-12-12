@@ -10,6 +10,7 @@ const cookieSession = require('cookie-session');
 const cors = require('cors');
 const cookieParser = require('cookie-parser');
 const morgan = require('morgan');
+const rateLimit = require('express-rate-limit');
 
 const {
     supabaseContentGet,
@@ -29,8 +30,8 @@ const app = express();
 app.set('trust proxy', 1);
 const PORT = process.env.PORT || 5000;
 const SECRET_KEY = process.env.SECRET_KEY;
-if (!SECRET_KEY) {
-    console.warn('WARNING: SECRET_KEY is missing from environment variables!');
+if (process.env.NODE_ENV === 'production' && !SECRET_KEY) {
+    throw new Error('SECRET_KEY is required in production.');
 }
 
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME;
@@ -43,6 +44,15 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser());
 
+// Security headers middleware
+app.use((req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('X-XSS-Protection', '1; mode=block');
+    next();
+});
+
 // CORS configuration for React dev server
 const allowedOrigins = [
     'http://localhost:5173',
@@ -53,8 +63,11 @@ const allowedOrigins = [
 
 app.use(cors({
     origin: function (origin, callback) {
-        if (!origin || allowedOrigins.includes(origin)) {
+        if (!origin || allowedOrigins.includes(origin)
+            || (process.env.ALLOWED_ORIGIN && process.env.ALLOWED_ORIGIN.split(',').map(s => s.trim()).includes(origin))) {
             callback(null, true);
+        } else if (process.env.NODE_ENV === 'production') {
+            callback(null, false);
         } else {
             callback(null, true); // Allow during development
         }
@@ -122,6 +135,31 @@ function requireAdmin(req, res, next) {
     next();
 }
 
+// Auth rate limiters
+const authLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 20,
+    standardHeaders: 'draft-8',
+    legacyHeaders: false,
+    message: { error: 'Too many login or registration attempts. Please try again after 15 minutes.' }
+});
+
+const otpVerifyLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 10,
+    standardHeaders: 'draft-8',
+    legacyHeaders: false,
+    message: { error: 'Too many verification attempts. Please try again after 15 minutes.' }
+});
+
+const otpResendLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    limit: 5,
+    standardHeaders: 'draft-8',
+    legacyHeaders: false,
+    message: { error: 'Too many resend attempts. Please try again after 15 minutes.' }
+});
+
 // --- AUTH ROUTES ---
 
 // Current auth status
@@ -143,7 +181,7 @@ app.get('/api/auth/me', (req, res) => {
 });
 
 // Login
-app.post('/api/auth/login', async (req, res) => {
+app.post('/api/auth/login', authLimiter, async (req, res) => {
     const { username = '', password = '' } = req.body;
     const cleanIdentifier = username.trim();
 
@@ -152,6 +190,9 @@ app.post('/api/auth/login', async (req, res) => {
     }
     if (!password) {
         return res.status(400).json({ error: 'Please provide password.' });
+    }
+    if (password.length > 128) {
+        return res.status(400).json({ error: 'Password cannot exceed 128 characters.' });
     }
 
     // Check for Admin (matches ADMIN_USERNAME or configured admin email)
@@ -194,7 +235,7 @@ app.post('/api/auth/login', async (req, res) => {
 });
 
 // Register
-app.post('/api/auth/register', async (req, res) => {
+app.post('/api/auth/register', authLimiter, async (req, res) => {
     const { username = '', email = '', password = '' } = req.body;
     const cleanUsername = username.trim();
     const cleanEmail = email.trim().toLowerCase();
@@ -215,6 +256,13 @@ app.post('/api/auth/register', async (req, res) => {
     if (password.length < 8) {
         return res.status(400).json({ error: 'Password must be at least 8 characters long.' });
     }
+    if (password.length > 128) {
+        return res.status(400).json({ error: 'Password cannot exceed 128 characters.' });
+    }
+
+    if (cleanUsername.toLowerCase() === (ADMIN_USERNAME || '').toLowerCase() || (ADMIN_EMAIL && cleanEmail === ADMIN_EMAIL.toLowerCase())) {
+        return res.status(400).json({ error: 'This username or email is reserved.' });
+    }
 
     const existingUser = await getUser(cleanUsername);
     const existingEmail = await getEmail(cleanEmail);
@@ -234,7 +282,9 @@ app.post('/api/auth/register', async (req, res) => {
         username: cleanUsername,
         email: cleanEmail,
         password_hash: hashPassword(password),
-        otp
+        otp,
+        expiresAt: Date.now() + 10 * 60 * 1000,
+        attempts: 0
     };
 
     // Send OTP email (awaited so serverless execution context does not freeze before delivery)
@@ -251,14 +301,16 @@ app.post('/api/auth/register', async (req, res) => {
 });
 
 // Resend OTP
-app.post('/api/auth/resend_otp', async (req, res) => {
+app.post('/api/auth/resend_otp', otpResendLimiter, async (req, res) => {
     if (!req.session || !req.session.temp_user) {
         return res.status(400).json({ error: 'No pending registration session found. Please register again.' });
     }
 
     const tempUser = req.session.temp_user;
     const newOtp = Math.floor(100000 + Math.random() * 900000).toString();
-    req.session.temp_user.otp = newOtp;
+    tempUser.otp = newOtp;
+    tempUser.expiresAt = Date.now() + 10 * 60 * 1000;
+    tempUser.attempts = 0;
 
     try {
         await sendEmailAsync(tempUser.email, 'DevSearch Verification Code', `Your new verification code is: ${newOtp}`);
@@ -273,7 +325,7 @@ app.post('/api/auth/resend_otp', async (req, res) => {
 });
 
 // Verify OTP
-app.post('/api/auth/verify_otp', async (req, res) => {
+app.post('/api/auth/verify_otp', otpVerifyLimiter, async (req, res) => {
     if (!req.session || !req.session.temp_user) {
         return res.status(400).json({ error: 'No pending registration session found. Please register again.' });
     }
@@ -281,21 +333,31 @@ app.post('/api/auth/verify_otp', async (req, res) => {
     const { otp } = req.body;
     const tempUser = req.session.temp_user;
 
-    if (otp && otp.trim() === tempUser.otp) {
-        const created = await createUser(tempUser.username, tempUser.email, tempUser.password_hash);
-        if (created) {
-            req.session.user = tempUser.username;
-            delete req.session.temp_user;
-            return res.json({
-                success: true,
-                user: req.session.user
-            });
-        } else {
-            return res.status(500).json({ error: 'Registration failed during user creation in database.' });
-        }
+    if (tempUser.expiresAt && Date.now() > tempUser.expiresAt) {
+        req.session.temp_user = null;
+        return res.status(400).json({ error: 'Verification code has expired. Please register again.' });
     }
 
-    return res.status(400).json({ error: 'Invalid verification code.' });
+    if (!otp || otp.trim() !== tempUser.otp) {
+        tempUser.attempts = (tempUser.attempts || 0) + 1;
+        if (tempUser.attempts >= 5) {
+            req.session.temp_user = null;
+            return res.status(400).json({ error: 'Too many failed verification attempts. Please register again.' });
+        }
+        return res.status(400).json({ error: `Invalid verification code. ${5 - tempUser.attempts} attempts remaining.` });
+    }
+
+    const created = await createUser(tempUser.username, tempUser.email, tempUser.password_hash);
+    if (created) {
+        req.session.user = tempUser.username;
+        delete req.session.temp_user;
+        return res.json({
+            success: true,
+            user: req.session.user
+        });
+    } else {
+        return res.status(500).json({ error: 'Registration failed during user creation in database.' });
+    }
 });
 
 // Logout
@@ -531,6 +593,7 @@ app.post('/api/admin/review', requireAuth, requireAdmin, async (req, res) => {
 
         if (action === 'approve') {
             const finalLanguage = (req.body.language || entry.language || '').toLowerCase().trim();
+            if (finalLanguage && !/^[a-z0-9+#_.-]+$/i.test(finalLanguage)) return res.status(400).json({ error: 'Invalid language identifier.' });
             const tableName = `${finalLanguage.replace(/-/g, '_').replace(/\+/g, 'pp')}_syntax`;
 
             // Calculate next safe ID in case Postgres auto-increment sequence is un-synced

@@ -1,0 +1,42 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "rust",
+    "name": "Rust",
+    "docs_url": "https://doc.rust-lang.org/reference/",
+    "docs_home": "https://doc.rust-lang.org/reference/",
+    "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 1
+  },
+  "results": [
+    {
+      "id": "legacy-rust-1",
+      "technology_id": "rust",
+      "title": "println! macro",
+      "syntax": "println!(\"Hello, World!\");",
+      "description": "Prints text to the console with a newline in Rust.",
+      "example": "println!(\"Score: {}\", score);",
+      "output": "Score: 100",
+      "returns": "()",
+      "difficulty": "beginner",
+      "doc_url": "https://doc.rust-lang.org/std/macro.println.html",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "println! macro println!(\"hello, world!\"); prints text to the console with a newline in rust. println!(\"score: {}\", score); console display io output print write console display log output print stdout write",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "console",
+        "display",
+        "io",
+        "output",
+        "print",
+        "write"
+      ]
+    }
+  ]
+}

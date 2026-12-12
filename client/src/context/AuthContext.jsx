@@ -1,6 +1,5 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
-
-const AuthContext = createContext(null);
+import React, { useState, useEffect } from 'react';
+import { AuthContext } from './useAuth';
 
 export function AuthProvider({ children }) {
     const [user, setUser] = useState(null);
@@ -37,7 +36,47 @@ export function AuthProvider({ children }) {
     };
 
     useEffect(() => {
-        checkAuth();
+        let isMounted = true;
+
+        const initAuth = async () => {
+            try {
+                const res = await fetch('/api/auth/me', {
+                    credentials: 'include'
+                });
+                if (!isMounted) return;
+                if (res.ok) {
+                    const data = await res.json();
+                    if (!isMounted) return;
+                    if (data.authenticated) {
+                        setUser(data.user);
+                        setIsAdmin(data.isAdmin || false);
+                        setCurrentLanguage(data.currentLanguage || null);
+                    } else {
+                        setUser(null);
+                        setIsAdmin(false);
+                    }
+                } else {
+                    setUser(null);
+                    setIsAdmin(false);
+                }
+            } catch (err) {
+                if (isMounted) {
+                    console.error('Failed to check auth state:', err);
+                    setUser(null);
+                    setIsAdmin(false);
+                }
+            } finally {
+                if (isMounted) {
+                    setLoading(false);
+                }
+            }
+        };
+
+        initAuth();
+
+        return () => {
+            isMounted = false;
+        };
     }, []);
 
     const login = (username, isUserAdmin) => {
@@ -74,8 +113,4 @@ export function AuthProvider({ children }) {
             {children}
         </AuthContext.Provider>
     );
-}
-
-export function useAuth() {
-    return useContext(AuthContext);
 }
