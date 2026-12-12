@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, Navigate } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 import LoadingOverlay from '../components/LoadingOverlay';
 
 export default function Login() {
@@ -21,10 +21,12 @@ export default function Login() {
         setError('');
 
         if (!username.trim()) {
+            setPassword('');
             setError('Please provide username.');
             return;
         }
         if (!password) {
+            setPassword('');
             setError('Please provide password.');
             return;
         }
@@ -47,10 +49,12 @@ export default function Login() {
                     navigate('/languages');
                 }
             } else {
+                setPassword('');
                 setError(data.error || 'Invalid username or password.');
             }
         } catch (err) {
             console.error('Login error:', err);
+            setPassword('');
             setError('Unable to connect to the server. Please try again.');
         } finally {
             setLoading(false);

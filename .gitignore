@@ -227,3 +227,5 @@ client/dist/
 .DS_Store
 
 .vercel
+
+.hermes/

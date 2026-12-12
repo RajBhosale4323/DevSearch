@@ -1,0 +1,17 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "react",
+    "name": "React.js",
+    "docs_url": "https://react.dev/reference/react",
+    "docs_home": "https://react.dev/",
+    "scope_note": "React reference index; distinguish stable, legacy, and experimental APIs.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [
+      "react.js"
+    ],
+    "count": 0
+  },
+  "results": []
+}

@@ -1,38 +1,76 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
+import { DEFAULT_LAUNCH_SPEED, getLaunchDuration, LAUNCH_EXIT_DURATION, readLaunchSpeed, shouldSkipLaunchAnimation } from './languageLaunchSettings.js';
+
+const LANGUAGE_CACHE_KEY = 'devsearch_languages_v1';
+const isValidLanguageList = (value) => Array.isArray(value) && value.every(
+    (language) => language && typeof language.id === 'string' && typeof language.name === 'string'
+);
+const appendNewLanguages = (existing, incoming) => {
+    const knownIds = new Set(existing.map((language) => language.id));
+    return [...existing, ...incoming.filter((language) => !knownIds.has(language.id) && knownIds.add(language.id))];
+};
 
 export default function Languages() {
-    const [languages, setLanguages] = useState([]);
+    const [languages, setLanguages] = useState(() => {
+        try {
+            const cached = JSON.parse(localStorage.getItem(LANGUAGE_CACHE_KEY) || 'null');
+            return cached?.schema === 1 && isValidLanguageList(cached.languages) ? cached.languages : [];
+        } catch {
+            return [];
+        }
+    });
     const [filterQuery, setFilterQuery] = useState('');
-    const [loading, setLoading] = useState(true);
+    const [loading, setLoading] = useState(() => {
+        try {
+            const cached = JSON.parse(localStorage.getItem(LANGUAGE_CACHE_KEY) || 'null');
+            return !(cached?.schema === 1 && isValidLanguageList(cached.languages));
+        } catch {
+            return true;
+        }
+    });
     const [error, setError] = useState('');
+    const [launchingLanguage, setLaunchingLanguage] = useState(null);
+    const [launchExpanded, setLaunchExpanded] = useState(false);
+    const [launchExiting, setLaunchExiting] = useState(false);
+    const [launchDuration, setLaunchDuration] = useState(DEFAULT_LAUNCH_SPEED);
+    const launchTimerRef = useRef(null);
+    const launchFrameRef = useRef(null);
+    const launchingRef = useRef(false);
 
     const searchInputRef = useRef(null);
     const { setCurrentLanguage } = useAuth();
     const navigate = useNavigate();
 
     useEffect(() => {
-        const fetchLanguages = async () => {
-            try {
-                const res = await fetch('/api/languages', {
-                    credentials: 'include'
-                });
-                if (res.ok) {
-                    const data = await res.json();
-                    setLanguages(data.languages || []);
-                } else {
-                    setError('Failed to load programming languages.');
+        let isMounted = true;
+        fetch('/data/index.json')
+            .then((res) => {
+                if (!res.ok) throw new Error('Failed to load programming languages.');
+                return res.json();
+            })
+            .then((data) => {
+                if (!data || typeof data.version !== 'string' || !isValidLanguageList(data.languages)) {
+                    throw new Error('The static language index has an invalid format.');
                 }
-            } catch (err) {
-                console.error('Error fetching languages:', err);
-                setError('Failed to load programming languages.');
-            } finally {
-                setLoading(false);
-            }
-        };
-
-        fetchLanguages();
+                if (!isMounted) return;
+                setLanguages((current) => {
+                    const merged = appendNewLanguages(current, data.languages);
+                    try {
+                        localStorage.setItem(LANGUAGE_CACHE_KEY, JSON.stringify({ schema: 1, version: data.version, languages: merged }));
+                    } catch { /* Storage can be unavailable or full; keep the in-memory list. */ }
+                    return merged;
+                });
+            })
+            .catch((err) => {
+                console.error('Error fetching static language index:', err);
+                if (isMounted) setError(err.message || 'Failed to load programming languages.');
+            })
+            .finally(() => {
+                if (isMounted) setLoading(false);
+            });
+        return () => { isMounted = false; };
     }, []);
 
     // Keyboard shortcuts: / or Ctrl+K to focus search, Escape to clear
@@ -51,9 +89,30 @@ export default function Languages() {
         return () => window.removeEventListener('keydown', handleKeyDown);
     }, []);
 
+    useEffect(() => () => {
+        window.clearTimeout(launchTimerRef.current);
+        window.cancelAnimationFrame(launchFrameRef.current);
+    }, []);
+
     const handleLanguageClick = (lang) => {
+        if (launchingRef.current) return;
         setCurrentLanguage(lang.id);
-        navigate(`/${lang.id}`);
+        let reducedMotion = false;
+        try { reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { /* Fall through to the configured animation. */ }
+        const speed = readLaunchSpeed();
+        const duration = getLaunchDuration(speed);
+        if (shouldSkipLaunchAnimation(speed, reducedMotion)) {
+            navigate(`/${lang.id}`);
+            return;
+        }
+        launchingRef.current = true;
+        setLaunchingLanguage(lang);
+        launchFrameRef.current = window.requestAnimationFrame(() => setLaunchExpanded(true));
+        setLaunchDuration(duration);
+        launchTimerRef.current = window.setTimeout(() => {
+            setLaunchExiting(true);
+            launchTimerRef.current = window.setTimeout(() => navigate(`/${lang.id}`), LAUNCH_EXIT_DURATION);
+        }, duration);
     };
 
     const query = filterQuery.trim().toLowerCase();
@@ -75,7 +134,7 @@ export default function Languages() {
         );
     }
 
-    if (error) {
+    if (error && languages.length === 0) {
         return (
             <div className="alert alert-danger my-5 text-center" role="alert">
                 {error}
@@ -132,10 +191,13 @@ export default function Languages() {
                 <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4" id="languages-grid">
                     {filteredLanguages.map((lang) => (
                         <div key={lang.id} className="col lang-col">
-                            <div
+                            <button
+                                type="button"
                                 onClick={() => handleLanguageClick(lang)}
-                                className="card lang-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-center text-decoration-none cursor-pointer"
-                                style={{ cursor: 'pointer' }}
+                                className={`card lang-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-center text-decoration-none${launchingLanguage?.id === lang.id ? ' lang-card-launching' : ''}`}
+                                style={{ cursor: launchingLanguage ? 'wait' : 'pointer' }}
+                                disabled={Boolean(launchingLanguage)}
+                                aria-label={`Open ${lang.name} reference`}
                             >
                                 <span
                                     className="display-4 mb-3"
@@ -153,10 +215,17 @@ export default function Languages() {
                                         </span>
                                     )}
                                 </div>
-                            </div>
+                            </button>
                         </div>
                     ))}
                 </div>
+                {launchingLanguage && (
+                    <div className={`language-launch-overlay${launchExpanded ? ' is-expanded' : ''}${launchExiting ? ' is-exiting' : ''}`} style={{ '--launch-duration': `${launchDuration}ms` }} aria-hidden="true">
+                        <span className="language-launch-glow" />
+                        <span className="display-1 language-launch-icon">💻</span>
+                        <span className="h2 fw-bold mt-3">Opening {launchingLanguage.name}…</span>
+                    </div>
+                )}
 
                 {/* No matching language state */}
                 {filteredLanguages.length === 0 && (

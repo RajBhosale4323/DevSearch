@@ -1,0 +1,18 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "expressjs",
+    "name": "Express.js",
+    "docs_url": "https://expressjs.com/en/5x/api.html",
+    "docs_home": "https://expressjs.com/en/",
+    "scope_note": "Express 5 API reference. Verify the API page and release target before adding records.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [
+      "express",
+      "express.js"
+    ],
+    "count": 0
+  },
+  "results": []
+}

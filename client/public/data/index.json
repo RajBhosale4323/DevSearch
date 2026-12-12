@@ -1,0 +1,230 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "generated_at": "2026-12-05T07:54:24+00:00",
+  "languages": [
+    {
+      "id": "python",
+      "name": "Python",
+      "docs_url": "https://docs.python.org/3/reference/",
+      "docs_home": "https://docs.python.org/3/",
+      "scope_note": "Reference manual: lexical analysis, data model, expressions, statements, imports, and execution model.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [
+        "py"
+      ],
+      "count": 1299
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "docs_url": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "docs_home": "https://www.open-std.org/jtc1/sc22/wg14/",
+      "scope_note": "WG14 identifies C23 as current; public drafts must be labeled drafts, not normative ISO text.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "docs_url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
+      "docs_home": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "docs_url": "https://www.open-std.org/jtc1/sc22/wg21/",
+      "docs_home": "https://isocpp.org/",
+      "scope_note": "WG21 standards/project index; live working drafts are not finalized ISO editions.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [
+        "c++"
+      ],
+      "count": 2
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "docs_url": "https://www.w3.org/TR/CSS/",
+      "docs_home": "https://www.w3.org/Style/CSS/",
+      "scope_note": "W3C CSS Snapshot is an overview of separately versioned modules, not one CSS release.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 0
+    },
+    {
+      "id": "expressjs",
+      "name": "Express.js",
+      "docs_url": "https://expressjs.com/en/5x/api.html",
+      "docs_home": "https://expressjs.com/en/",
+      "scope_note": "Express 5 API reference. Verify the API page and release target before adding records.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [
+        "express",
+        "express.js"
+      ],
+      "count": 0
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "docs_url": "https://go.dev/ref/spec",
+      "docs_home": "https://go.dev/ref/spec",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 2
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "docs_url": "https://html.spec.whatwg.org/multipage/",
+      "docs_home": "https://html.spec.whatwg.org/",
+      "scope_note": "WHATWG HTML Living Standard; continuously updated, not a frozen edition.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 0
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "docs_url": "https://docs.oracle.com/javase/specs/",
+      "docs_home": "https://docs.oracle.com/en/java/",
+      "scope_note": "Java Language Specification and JVM Specification; APIs are a separate scope.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "docs_url": "https://tc39.es/ecma262/",
+      "docs_home": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference",
+      "scope_note": "ECMAScript language specification; runtime APIs are documented separately.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [
+        "js"
+      ],
+      "count": 17
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "docs_url": "https://kotlinlang.org/docs/",
+      "docs_home": "https://kotlinlang.org/docs/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "docs_url": "https://nodejs.org/docs/latest/api/",
+      "docs_home": "https://nodejs.org/docs/latest/api/",
+      "scope_note": "Node.js runtime APIs; this is not the ECMAScript language grammar.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [
+        "node",
+        "node.js"
+      ],
+      "count": 0
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "docs_url": "https://www.php.net/manual/en/",
+      "docs_home": "https://www.php.net/manual/en/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "react",
+      "name": "React.js",
+      "docs_url": "https://react.dev/reference/react",
+      "docs_home": "https://react.dev/",
+      "scope_note": "React reference index; distinguish stable, legacy, and experimental APIs.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [
+        "react.js"
+      ],
+      "count": 0
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "docs_url": "https://docs.ruby-lang.org/en/",
+      "docs_home": "https://docs.ruby-lang.org/en/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "docs_url": "https://doc.rust-lang.org/reference/",
+      "docs_home": "https://doc.rust-lang.org/reference/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "sql",
+      "name": "SQL (SQLite)",
+      "docs_url": "https://www.sqlite.org/lang.html",
+      "docs_home": "https://www.sqlite.org/lang.html",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 8
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "docs_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+      "docs_home": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "docs_url": "https://www.typescriptlang.org/docs/",
+      "docs_home": "https://www.typescriptlang.org/docs/",
+      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+      "coverage_status": "incomplete",
+      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "aliases": [],
+      "count": 1
+    }
+  ],
+  "notice": "Imported reference entries are a legacy seed, not exhaustive syntax coverage."
+}

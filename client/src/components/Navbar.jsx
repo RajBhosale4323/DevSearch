@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 
 export default function Navbar() {
     const { user, isAdmin, currentLanguage, logout } = useAuth();
@@ -24,6 +24,8 @@ export default function Navbar() {
                             <Link to="/profile" className="text-decoration-none text-white-50 small">
                                 👤 <strong className="text-white">{user}</strong>
                             </Link>
+
+                            <Link to="/settings" className="btn btn-outline-light btn-sm" aria-label="Settings">Settings</Link>
 
                             {isAdmin && (
                                 <Link to="/admin" className="btn btn-outline-warning btn-sm">

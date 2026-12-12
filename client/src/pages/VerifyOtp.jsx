@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/useAuth';
 import LoadingOverlay from '../components/LoadingOverlay';
 
 export default function VerifyOtp() {
@@ -80,10 +80,12 @@ export default function VerifyOtp() {
                 login(data.user, false);
                 navigate('/languages');
             } else {
+                setOtp(['', '', '', '', '', '']);
                 setError(data.error || 'Invalid verification code.');
             }
         } catch (err) {
             console.error('OTP error:', err);
+            setOtp(['', '', '', '', '', '']);
             setError('Verification failed. Please try again.');
         } finally {
             setLoading(false);
@@ -124,6 +126,7 @@ export default function VerifyOtp() {
         e.preventDefault();
         const fullOtp = otp.join('');
         if (fullOtp.length < 6) {
+            setOtp(['', '', '', '', '', '']);
             setError('Please enter all 6 digits.');
             return;
         }

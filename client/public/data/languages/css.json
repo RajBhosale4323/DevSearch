@@ -1,0 +1,15 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "css",
+    "name": "CSS",
+    "docs_url": "https://www.w3.org/TR/CSS/",
+    "docs_home": "https://www.w3.org/Style/CSS/",
+    "scope_note": "W3C CSS Snapshot is an overview of separately versioned modules, not one CSS release.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 0
+  },
+  "results": []
+}

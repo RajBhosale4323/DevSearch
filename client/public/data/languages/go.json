@@ -1,0 +1,65 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "go",
+    "name": "Go",
+    "docs_url": "https://go.dev/ref/spec",
+    "docs_home": "https://go.dev/ref/spec",
+    "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 2
+  },
+  "results": [
+    {
+      "id": "legacy-go-1",
+      "technology_id": "go",
+      "title": "fmt.Println",
+      "syntax": "fmt.Println(a ...interface{}) (n int, err error)",
+      "description": "Formats using default formats and writes to standard output.",
+      "example": "fmt.Println(\"Hello, Go!\")",
+      "output": "Hello, Go!",
+      "returns": "(int, error)",
+      "difficulty": "beginner",
+      "doc_url": "https://pkg.go.dev/fmt#Println",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "fmt.println fmt.println(a ...interface{}) (n int, err error) formats using default formats and writes to standard output. fmt.println(\"hello, go!\") console display io output print write console display log output print stdout write",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "console",
+        "display",
+        "io",
+        "output",
+        "print",
+        "write"
+      ]
+    },
+    {
+      "id": "legacy-go-2",
+      "technology_id": "go",
+      "title": "Goroutine (go keyword)",
+      "syntax": "go functionName(parameters)",
+      "description": "Starts a lightweight thread managed by the Go runtime.",
+      "example": "go processData(ch)",
+      "output": "None",
+      "returns": "void",
+      "difficulty": "intermediate",
+      "doc_url": "https://golang.org/doc/effective_go#goroutines",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "goroutine (go keyword) go functionname(parameters) starts a lightweight thread managed by the go runtime. go processdata(ch) async concurrency goroutine asynchronous await concurrency promise",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "async",
+        "concurrency",
+        "goroutine"
+      ]
+    }
+  ]
+}

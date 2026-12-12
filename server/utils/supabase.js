@@ -141,10 +141,11 @@ async function supabaseContentGetCount(table) {
 
 async function getUser(username) {
     if (!AUTH_URL || !AUTH_KEY || !username) return null;
-    const cleanUsername = username.trim();
+    const clean = username.trim();
+    const sanitized = clean.replace(/[%_]/g, '\\$&');
     try {
         const res = await fetch(
-            `${AUTH_URL}/rest/v1/users?username=ilike.${encodeURIComponent(cleanUsername)}&select=*`,
+            `${AUTH_URL}/rest/v1/users?username=ilike.${encodeURIComponent(sanitized)}&select=*`,
             {
                 headers: supabaseAuthHeaders(),
                 signal: AbortSignal.timeout(10000)
@@ -162,10 +163,11 @@ async function getUser(username) {
 
 async function getEmail(email) {
     if (!AUTH_URL || !AUTH_KEY || !email) return null;
-    const cleanEmail = email.trim().toLowerCase();
+    const clean = email.trim().toLowerCase();
+    const sanitized = clean.replace(/[%_]/g, '\\$&');
     try {
         const res = await fetch(
-            `${AUTH_URL}/rest/v1/users?email=ilike.${encodeURIComponent(cleanEmail)}&select=*`,
+            `${AUTH_URL}/rest/v1/users?email=ilike.${encodeURIComponent(sanitized)}&select=*`,
             {
                 headers: supabaseAuthHeaders(),
                 signal: AbortSignal.timeout(10000)

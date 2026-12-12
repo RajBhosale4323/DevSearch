@@ -1,0 +1,43 @@
+{
+  "version": "2c1015f5d0d4381b",
+  "language": {
+    "id": "c",
+    "name": "C",
+    "docs_url": "https://www.open-std.org/jtc1/sc22/wg14/",
+    "docs_home": "https://www.open-std.org/jtc1/sc22/wg14/",
+    "scope_note": "WG14 identifies C23 as current; public drafts must be labeled drafts, not normative ISO text.",
+    "coverage_status": "incomplete",
+    "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+    "aliases": [],
+    "count": 1
+  },
+  "results": [
+    {
+      "id": "legacy-c-1",
+      "technology_id": "c",
+      "title": "printf",
+      "syntax": "printf(\"Hello, World!\\n\");",
+      "description": "Sends formatted output to stdout.",
+      "example": "printf(\"Value: %d\", x);",
+      "output": "Value: 10",
+      "returns": "int",
+      "difficulty": "beginner",
+      "doc_url": "https://en.cppreference.com/w/c/io/fprintf",
+      "version_compatibility": "Imported as existing content; compatibility/version not revalidated.",
+      "search_text": "printf printf(\"hello, world!\\n\"); sends formatted output to stdout. printf(\"value: %d\", x); console display io output print stdio write console display log output print stdout write",
+      "source_kind": "legacy-supabase-export",
+      "parameters": [],
+      "alternatives": [],
+      "related_syntax": [],
+      "tags": [
+        "console",
+        "display",
+        "io",
+        "output",
+        "print",
+        "stdio",
+        "write"
+      ]
+    }
+  ]
+}
