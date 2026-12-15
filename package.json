@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
     "build": "npm run build --prefix client",
-    "start": "npm start --prefix server",
+    "start": "npm run dev --prefix server",
     "server": "npm run dev --prefix server",
     "client": "npm run dev --prefix client",
     "postinstall": "npm install --prefix client && npm install --prefix server"
