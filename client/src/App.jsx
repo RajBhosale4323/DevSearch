@@ -13,8 +13,7 @@ import Languages from './pages/Languages';
 import LanguageSearch from './pages/LanguageSearch';
 import Profile from './pages/Profile';
 import Settings from './pages/Settings';
-import Admin from './pages/Admin';
-import AddSyntax from './pages/AddSyntax';
+import MLTools from './pages/MLTools';
 import NotFound from './pages/NotFound';
 
 function RootRedirect() {
@@ -72,19 +71,10 @@ export default function App() {
                             />
 
                             <Route
-                                path="/admin"
-                                element={
-                                    <ProtectedRoute adminOnly>
-                                        <Admin />
-                                    </ProtectedRoute>
-                                }
-                            />
-
-                            <Route
-                                path="/add_syntax"
+                                path="/tools"
                                 element={
                                     <ProtectedRoute>
-                                        <AddSyntax />
+                                        <MLTools />
                                     </ProtectedRoute>
                                 }
                             />

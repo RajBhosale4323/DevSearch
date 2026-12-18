@@ -2,7 +2,7 @@ const crypto = require('crypto');
 const bcrypt = require('bcryptjs');
 
 /**
- * Verify a password against Werkzeug scrypt, bcrypt, or plain hash
+ * Verify a password against Werkzeug scrypt or bcrypt
  * Werkzeug scrypt format: scrypt:32768:8:1$salt$digest
  */
 function verifyPassword(password, storedHash) {
@@ -11,7 +11,7 @@ function verifyPassword(password, storedHash) {
     try {
         if (storedHash.startsWith('scrypt:')) {
             const parts = storedHash.split('$');
-            if (parts.length !== 3) return false;
+            if (parts.length !== 3 || !/^[a-f0-9]{128}$/i.test(parts[2])) return false;
             
             const [method, salt, hash] = parts;
             const [_, N, r, p] = method.split(':').map(Number);
@@ -31,8 +31,7 @@ function verifyPassword(password, storedHash) {
             return bcrypt.compareSync(password, storedHash);
         }
 
-        // Generic fallback or direct match (if ever unhashed)
-        return password === storedHash;
+        return false;
     } catch (err) {
         console.error('Password verification error:', err);
         return false;

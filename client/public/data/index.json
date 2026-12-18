@@ -1,230 +1,866 @@
 {
-  "version": "2c1015f5d0d4381b",
-  "generated_at": "2026-12-05T07:54:24+00:00",
+  "version": "c26ca8a37dc05cb21ace",
   "languages": [
     {
       "id": "python",
       "name": "Python",
-      "docs_url": "https://docs.python.org/3/reference/",
-      "docs_home": "https://docs.python.org/3/",
-      "scope_note": "Reference manual: lexical analysis, data model, expressions, statements, imports, and execution model.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "docs_url": "https://docs.python.org/3.15/reference/",
+      "docs_home": "https://docs.python.org/3.15/",
+      "scope_note": "Python 3.15.3 Language Reference, formal grammar, built-in functions/types/methods, exceptions, and operators. Standard-library module APIs and third-party packages are excluded.",
+      "coverage_status": "versioned-official-reference-index",
+      "source_snapshot": "python-docs-3.15.3-sha256:f203b8824bacc351b579",
       "aliases": [
         "py"
       ],
-      "count": 1299
+      "count": 1004,
+      "coverage_note": "Language reference, grammar, operators and built-ins. Not the entire standard library.",
+      "version_label": "3.15.3",
+      "tag_count": 952,
+      "sha256": "4f26fb5b7ea02c3b3c3cb240c383f5bb308d0d5e2651137a3ce9a091b7ff4f72"
+    },
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "docs_url": "https://numpy.org/doc/stable/user/quickstart.html",
+      "scope_note": "Python library for fast, multidimensional numerical arrays.",
+      "coverage_status": "inventory",
+      "coverage_note": "2535 API symbols plus curated lessons. 7 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "arrays",
+        "np",
+        "numerical-python"
+      ],
+      "count": 2555,
+      "version_label": "2.5.5",
+      "inventory_sha256": "d16572c0fac3f941a5eb831f393a18418e90429a7f9e439976f2f01a6b3ee877",
+      "inventory_url": "https://numpy.org/doc/2.5/objects.inv",
+      "api_symbols": 2535,
+      "unresolved_signatures": 7,
+      "tag_count": 6262,
+      "sha256": "edcaff0d5adff72b579b343ef5e953d4088856f21cde85ec6e44820336977a95"
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "docs_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+      "scope_note": "Python tools for labeled tabular data using Series and DataFrame objects.",
+      "coverage_status": "inventory",
+      "coverage_note": "1795 API symbols plus curated lessons. 114 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "dataframes",
+        "pd",
+        "tabular-data"
+      ],
+      "count": 1828,
+      "version_label": "3.1.2",
+      "inventory_sha256": "2df2f1c6e698abe5c2535e3aee2cef891b89257214fdc660264c586b4f580a8a",
+      "inventory_url": "https://pandas.pydata.org/docs/objects.inv",
+      "api_symbols": 1795,
+      "unresolved_signatures": 114,
+      "tag_count": 4447,
+      "sha256": "b91f7a48e867487f2735ec82a93b3b5720c24d06a9fa7a14e217499eefbfaab6"
+    },
+    {
+      "id": "web-scraping",
+      "name": "Web scraping",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
+      "scope_note": "A safe, step-by-step way to fetch and parse public pages you are authorized to access. Prefer an official API; respect terms, robots guidance and reasonable pacing. Never bypass login, CAPTCHA, rate limits or access controls.",
+      "coverage_status": "inventory",
+      "coverage_note": "447 API symbols plus curated lessons. 2 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "beautiful soup",
+        "beautifulsoup",
+        "bs4",
+        "requests",
+        "scraping"
+      ],
+      "count": 458,
+      "version_label": "2.34.2 + Beautiful Soup 4.15.0",
+      "inventory_sha256": "95ae5afbb0b4966478327f206b6290b5df3d5fe3c67364cd488874498ce60ed4",
+      "inventory_url": "https://requests.readthedocs.io/en/latest/objects.inv",
+      "api_symbols": 447,
+      "unresolved_signatures": 2,
+      "tag_count": 717,
+      "sha256": "9daf3301db55c8b1a61bddc0b500a23547a67327311e56a078713e12d0ee5ad0"
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "docs_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
+      "scope_note": "Python plotting library for charts, figures, axes, labels and saved images.",
+      "coverage_status": "inventory",
+      "coverage_note": "7162 API symbols plus curated lessons. 286 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "plotting",
+        "plt",
+        "pyplot",
+        "visualization"
+      ],
+      "count": 7167,
+      "version_label": "3.11.2",
+      "inventory_sha256": "1f9b5ee2fcdc39a726003084cdda9f10c7c54c47e01a4ad2ffa57502dec79b82",
+      "inventory_url": "https://matplotlib.org/stable/objects.inv",
+      "api_symbols": 7162,
+      "unresolved_signatures": 286,
+      "tag_count": 9369,
+      "sha256": "b400a656cb2c855028714ad8dbde9a35cacb64a085bebac2cd428d950f4423e4"
+    },
+    {
+      "id": "seaborn",
+      "name": "Seaborn",
+      "docs_url": "https://seaborn.pydata.org/tutorial.html",
+      "scope_note": "High-level statistical plotting built on Matplotlib and designed to work naturally with pandas data.",
+      "coverage_status": "inventory",
+      "coverage_note": "197 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "sns",
+        "statistical-graphics",
+        "visualization"
+      ],
+      "count": 201,
+      "version_label": "0.13.2",
+      "inventory_sha256": "f7166637d1435a8be200795917d8b091addf5672fce334667311174e6e2948e3",
+      "inventory_url": "https://seaborn.pydata.org/objects.inv",
+      "api_symbols": 197,
+      "unresolved_signatures": 0,
+      "tag_count": 546,
+      "sha256": "41069011f02226db976c70effe793e414a1187044a98b227be2fd0b2a1956c35"
     },
     {
       "id": "c",
       "name": "C",
-      "docs_url": "https://www.open-std.org/jtc1/sc22/wg14/",
-      "docs_home": "https://www.open-std.org/jtc1/sc22/wg14/",
-      "scope_note": "WG14 identifies C23 as current; public drafts must be labeled drafts, not normative ISO text.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "version": "C23 draft N3096",
+      "docs_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf",
+      "docs_home": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf",
+      "scope_note": "C C23 draft N3096: WG14 N3096, Annex A (PDF pages 475–489). Named grammar rules only. PDF line wraps and optional subscripts are normalized. Not the published ISO text. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "c-sha256:9ccc3852c73f4388b111",
       "aliases": [],
-      "count": 1
-    },
-    {
-      "id": "csharp",
-      "name": "C#",
-      "docs_url": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
-      "docs_home": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 1
+      "count": 201,
+      "version_label": "C23 draft N3096",
+      "tag_count": 338,
+      "sha256": "162e6bee67a69e1f19e87054c8358245b8a06beca628889b2a435d1d6979bd5f"
     },
     {
       "id": "cpp",
       "name": "C++",
-      "docs_url": "https://www.open-std.org/jtc1/sc22/wg21/",
-      "docs_home": "https://isocpp.org/",
-      "scope_note": "WG21 standards/project index; live working drafts are not finalized ISO editions.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "version": "working draft 52a6c452fec2",
+      "docs_url": "https://eel.is/c++draft/gram",
+      "docs_home": "https://eel.is/c++draft/gram",
+      "scope_note": "C++ working draft 52a6c452fec2: WG21 working draft, Annex A (eel.is rendering). Named grammar rules only. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "cpp-sha256:a55fb458434f0f611cb3",
       "aliases": [
-        "c++"
+        "c++",
+        "cxx"
       ],
-      "count": 2
+      "count": 412,
+      "version_label": "working draft 52a6c452fec2",
+      "tag_count": 648,
+      "sha256": "1547315fc1ae35d4c97e2bbfd951fa0a50fe4a81e9fbc29fc2667efb9ef5feca"
     },
     {
-      "id": "css",
-      "name": "CSS",
-      "docs_url": "https://www.w3.org/TR/CSS/",
-      "docs_home": "https://www.w3.org/Style/CSS/",
-      "scope_note": "W3C CSS Snapshot is an overview of separately versioned modules, not one CSS release.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 0
-    },
-    {
-      "id": "expressjs",
-      "name": "Express.js",
-      "docs_url": "https://expressjs.com/en/5x/api.html",
-      "docs_home": "https://expressjs.com/en/",
-      "scope_note": "Express 5 API reference. Verify the API page and release target before adding records.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "id": "csharp",
+      "name": "C#",
+      "version": "8.0 draft-v8",
+      "docs_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md",
+      "docs_home": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md",
+      "scope_note": "C# 8.0 draft-v8: dotnet/csharpstandard Annex A ANTLR blocks. Named grammar rules only. Includes lexer fragments and unsafe productions; later feature proposals are not included. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "csharp-sha256:8f5b934fbd64513668fb",
       "aliases": [
-        "express",
-        "express.js"
+        "c#",
+        "cs",
+        "dotnet"
       ],
-      "count": 0
-    },
-    {
-      "id": "go",
-      "name": "Go",
-      "docs_url": "https://go.dev/ref/spec",
-      "docs_home": "https://go.dev/ref/spec",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 2
-    },
-    {
-      "id": "html",
-      "name": "HTML",
-      "docs_url": "https://html.spec.whatwg.org/multipage/",
-      "docs_home": "https://html.spec.whatwg.org/",
-      "scope_note": "WHATWG HTML Living Standard; continuously updated, not a frozen edition.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 0
+      "count": 514,
+      "version_label": "8.0 draft-v8",
+      "tag_count": 769,
+      "sha256": "06db653492bb49fe37b2c49b72c5d9ec52d761c2f036b3c88f061da5d47e1c63"
     },
     {
       "id": "java",
       "name": "Java",
-      "docs_url": "https://docs.oracle.com/javase/specs/",
-      "docs_home": "https://docs.oracle.com/en/java/",
-      "scope_note": "Java Language Specification and JVM Specification; APIs are a separate scope.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "version": "SE 25",
+      "docs_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html",
+      "docs_home": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html",
+      "scope_note": "Java SE 25: Oracle JLS chapters 3 and 19. Named grammar rules only. Excludes preview specifications and semantic constraints from other chapters. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "java-sha256:83cd2d5ec3c1e7999bcb",
       "aliases": [],
-      "count": 1
+      "count": 326,
+      "version_label": "SE 25",
+      "tag_count": 514,
+      "sha256": "d01f39d98271e291693690ea1948d80afb30f25b7d7010481be1f8ae9fa9e16b"
     },
     {
-      "id": "javascript",
-      "name": "JavaScript",
-      "docs_url": "https://tc39.es/ecma262/",
-      "docs_home": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference",
-      "scope_note": "ECMAScript language specification; runtime APIs are documented separately.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "id": "go",
+      "name": "Go",
+      "version": "1.27",
+      "docs_url": "https://go.dev/ref/spec",
+      "docs_home": "https://go.dev/ref/spec",
+      "scope_note": "Go 1.27: Go specification, EBNF blocks. Named grammar rules only. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "go-sha256:033915979b97b80a5db0",
       "aliases": [
-        "js"
+        "golang"
       ],
-      "count": 17
-    },
-    {
-      "id": "kotlin",
-      "name": "Kotlin",
-      "docs_url": "https://kotlinlang.org/docs/",
-      "docs_home": "https://kotlinlang.org/docs/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 1
-    },
-    {
-      "id": "nodejs",
-      "name": "Node.js",
-      "docs_url": "https://nodejs.org/docs/latest/api/",
-      "docs_home": "https://nodejs.org/docs/latest/api/",
-      "scope_note": "Node.js runtime APIs; this is not the ECMAScript language grammar.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [
-        "node",
-        "node.js"
-      ],
-      "count": 0
-    },
-    {
-      "id": "php",
-      "name": "PHP",
-      "docs_url": "https://www.php.net/manual/en/",
-      "docs_home": "https://www.php.net/manual/en/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 1
-    },
-    {
-      "id": "react",
-      "name": "React.js",
-      "docs_url": "https://react.dev/reference/react",
-      "docs_home": "https://react.dev/",
-      "scope_note": "React reference index; distinguish stable, legacy, and experimental APIs.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [
-        "react.js"
-      ],
-      "count": 0
-    },
-    {
-      "id": "ruby",
-      "name": "Ruby",
-      "docs_url": "https://docs.ruby-lang.org/en/",
-      "docs_home": "https://docs.ruby-lang.org/en/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 1
+      "count": 166,
+      "version_label": "1.27",
+      "tag_count": 268,
+      "sha256": "3009b27e3ee421590680c4327eac5e6b6ba0232468187127febaa541d5f4ce17"
     },
     {
       "id": "rust",
       "name": "Rust",
-      "docs_url": "https://doc.rust-lang.org/reference/",
-      "docs_home": "https://doc.rust-lang.org/reference/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 1
+      "version": "1.95.0",
+      "docs_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html",
+      "docs_home": "https://doc.rust-lang.org/1.95.0/reference/grammar.html",
+      "scope_note": "Rust 1.95.0: Rust Reference grammar summary. Named grammar rules only. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "rust-sha256:92770e0fae9ebcd97f31",
+      "aliases": [
+        "rs"
+      ],
+      "count": 343,
+      "version_label": "1.95.0",
+      "tag_count": 556,
+      "sha256": "6a87b1b6dfd6e82bddbf0861192913d360bfea1cbb106fea02ed47eac34f3f51"
     },
     {
-      "id": "sql",
-      "name": "SQL (SQLite)",
-      "docs_url": "https://www.sqlite.org/lang.html",
-      "docs_home": "https://www.sqlite.org/lang.html",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 8
+      "id": "kotlin",
+      "name": "Kotlin",
+      "version": "1.9-rfc+0.1",
+      "docs_url": "https://kotlinlang.org/spec/syntax-and-grammar.html",
+      "docs_home": "https://kotlinlang.org/spec/syntax-and-grammar.html",
+      "scope_note": "Kotlin 1.9-rfc+0.1: Kotlin language specification, Syntax and grammar. Named grammar rules only. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "kotlin-sha256:d4963229210c8a29b02d",
+      "aliases": [
+        "kt"
+      ],
+      "count": 353,
+      "version_label": "1.9-rfc+0.1",
+      "tag_count": 483,
+      "sha256": "e714cc745c721d127bf763652250df856a15cadeb8e133cea88bc5e6d8fd96d7"
     },
     {
       "id": "swift",
       "name": "Swift",
-      "docs_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
-      "docs_home": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
+      "version": "6.4 beta",
+      "docs_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/",
+      "docs_home": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/",
+      "scope_note": "Swift 6.4 beta: The Swift Programming Language, Summary of the Grammar. Named grammar rules only. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "swift-sha256:1833c6cb8d443a006ef3",
       "aliases": [],
-      "count": 1
+      "count": 399,
+      "version_label": "6.4 beta",
+      "tag_count": 601,
+      "sha256": "0065ece4a68935417d2e90698b71fcaf8edfe9a04a63326165a3698627a26e31"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "version": "8.5.0",
+      "docs_url": "https://github.com/php/php-src/blob/php-8.5.0/Zend/zend_language_parser.y",
+      "docs_home": "https://github.com/php/php-src/blob/php-8.5.0/Zend/zend_language_parser.y",
+      "scope_note": "PHP 8.5.0: PHP Group, Zend parser grammar. Named grammar rules only. Implementation rules include parser helpers; actions, precedence declarations and scanner excluded. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "php-sha256:c95ac39ea544ac9723ce",
+      "aliases": [],
+      "count": 177,
+      "version_label": "8.5.0",
+      "tag_count": 284,
+      "sha256": "930342244d595728d1cc8fd2533a3f65a19ed5f6962bb9b1a3a8a8869342d796"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "version": "3.4.0",
+      "docs_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y",
+      "docs_home": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y",
+      "scope_note": "Ruby 3.4.0: Ruby project, parse.y including %rule helpers. Named grammar rules only. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "ruby-sha256:680a8a9c23a4fd5137b9",
+      "aliases": [
+        "rb"
+      ],
+      "count": 237,
+      "version_label": "3.4.0",
+      "tag_count": 361,
+      "sha256": "8e90a2c1578807ad4698ebd08530809ae8fee521f182cc140abbc769e213ff78"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "docs_url": "https://tc39.es/ecma262/2025/",
+      "docs_home": "https://tc39.es/ecma262/2025/",
+      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; browser and Intl APIs excluded.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "ECMAScript 2025",
+      "source_snapshot": "javascript-sha256:c73de057954ccacfa56d",
+      "aliases": [
+        "ecmascript",
+        "es2025",
+        "js"
+      ],
+      "count": 2755,
+      "version_label": "ECMAScript 2025",
+      "tag_count": 2443,
+      "sha256": "4382e4fd7d2d1e7e181a89e582148c0aad3cd496d51d39d670a054a1def75ffe"
     },
     {
       "id": "typescript",
       "name": "TypeScript",
-      "docs_url": "https://www.typescriptlang.org/docs/",
-      "docs_home": "https://www.typescriptlang.org/docs/",
-      "scope_note": "Retained from the legacy inventory; coverage is incomplete.",
-      "coverage_status": "incomplete",
-      "source_snapshot": "source-export-sha256:2c1015f5d0d4381b0bca6fe309633c149c9f4ab101a9b411a9b097975e03dfb3",
-      "aliases": [],
-      "count": 1
+      "docs_url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "docs_home": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "scope_note": "Microsoft TypeScript 6.0.3 compiler SyntaxKind enum plus the rolling Handbook core, reference, modules and 6.0 release notes. Handbook snapshot is not release-pinned. Includes internal tokens; excludes lib declarations, TSConfig catalog, other releases and integration guides.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "6.0.3",
+      "source_snapshot": "typescript-sha256:6099b0f8333ea4bf7394",
+      "aliases": [
+        "ts"
+      ],
+      "count": 1000,
+      "version_label": "6.0.3",
+      "tag_count": 651,
+      "sha256": "605f244e7ee5052f5c334096482292e70a9757f840f1b7bbc81004a4c9703df2"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "docs_url": "https://html.spec.whatwg.org/multipage/indices.html",
+      "docs_home": "https://html.spec.whatwg.org/multipage/indices.html",
+      "scope_note": "WHATWG HTML index: conforming elements, attributes by target, handler attributes and events. Excludes obsolete markup, DOM interface members, HTTP and MIME inventories.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "Living Standard 18 December 2026",
+      "source_snapshot": "html-sha256:e2590d095c15a23bbf48",
+      "aliases": [
+        "html5"
+      ],
+      "count": 554,
+      "version_label": "Living Standard 18 December 2026",
+      "tag_count": 367,
+      "sha256": "dc6998698f83342855e7768ee3aaa78cdf85fb16aec08b6d3780c7d8efc7db1d"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "docs_url": "https://www.w3.org/Style/CSS/",
+      "docs_home": "https://www.w3.org/Style/CSS/",
+      "scope_note": "W3C WebRef CSS 8.8.4 properties, selectors, at-rules, descriptors, functions and types. Includes drafts and aliases. No browser support matrix or separate extension records.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "@webref/css 8.8.4",
+      "source_snapshot": "css-sha256:7105614cea88812c3f1f",
+      "aliases": [
+        "css3"
+      ],
+      "count": 1876,
+      "version_label": "@webref/css 8.8.4",
+      "tag_count": 237,
+      "sha256": "657a0080cd103eeddb5f6293060572305a26b3bed1c4a7ee169d702a549195b2"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "docs_url": "https://react.dev/reference/react",
+      "docs_home": "https://react.dev/reference/react",
+      "scope_note": "React 19.3 reference navigation, including React DOM, compiler, lint rules, server components and legacy APIs. Rolling documentation includes Canary and experimental topics. Excludes Learn, blogs, and unlinked pages.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "19.3",
+      "source_snapshot": "react-sha256:eb2159cd4b0b0f79b6ee",
+      "aliases": [
+        "jsx",
+        "react.js",
+        "reactjs"
+      ],
+      "count": 1687,
+      "version_label": "19.3",
+      "tag_count": 214,
+      "sha256": "0f4db86d543ebba223d9613fb665430641191545ba427fb85f62ab5fdb94cda3"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "docs_url": "https://nodejs.org/docs/v26.12.1/api/all.html",
+      "docs_home": "https://nodejs.org/docs/v26.12.1/api/all.html",
+      "scope_note": "Node.js v26.12.1 API documentation, every permalink heading in all.html. Includes deprecated and experimental sections. Not all inline members, flags in tables, or npm packages are indexed separately.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "26.12.1",
+      "source_snapshot": "nodejs-sha256:b77832af04015e6d6494",
+      "aliases": [
+        "node",
+        "node.js"
+      ],
+      "count": 5436,
+      "version_label": "26.12.1",
+      "tag_count": 316,
+      "sha256": "1f5bf527bc25401acf4a55fadf0153581046fb37523b633468b7ff05cefb3f33"
+    },
+    {
+      "id": "expressjs",
+      "name": "Express.js",
+      "docs_url": "https://expressjs.com/en/5x/api/",
+      "docs_home": "https://expressjs.com/en/5x/api/",
+      "scope_note": "Express 5.x API: Express, Application, Request, Response and Router reference pages and anchored sections. Major-version documentation, not a patch release. Excludes guides and external middleware. Argument lists do not encode optionality.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "5.x",
+      "source_snapshot": "expressjs-sha256:2e15d43077fb5d7a3353",
+      "aliases": [
+        "express",
+        "express.js"
+      ],
+      "count": 124,
+      "version_label": "5.x",
+      "tag_count": 16,
+      "sha256": "5bd1830c8b4f4156abb9c300035e412f4bb0e1d25c29711a08fac01c2721503f"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "docs_url": "https://www.postgresql.org/docs/18/sql-commands.html",
+      "docs_home": "https://www.postgresql.org/docs/18/sql-commands.html",
+      "scope_note": "PostgreSQL 18 SQL command synopses, chapters 4–9 section indexes, data type summary, and function/operator table signatures. PostgreSQL dialect, not ISO SQL or other vendors. Prose-only overloads, extensions and procedural languages are not enumerated.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "PostgreSQL 18",
+      "source_snapshot": "sql-sha256:7fd349c7a14de7be380a",
+      "aliases": [
+        "postgres",
+        "postgresql"
+      ],
+      "count": 1616,
+      "version_label": "PostgreSQL 18",
+      "tag_count": 101,
+      "sha256": "01dcce04775cd4ef2d623bbd33b70f75034d0beef431ee90054246607dc47930"
     }
   ],
-  "notice": "Imported reference entries are a legacy seed, not exhaustive syntax coverage."
+  "topics": [
+    {
+      "id": "numpy",
+      "name": "NumPy",
+      "docs_url": "https://numpy.org/doc/stable/user/quickstart.html",
+      "scope_note": "Python library for fast, multidimensional numerical arrays.",
+      "coverage_status": "inventory",
+      "coverage_note": "2535 API symbols plus curated lessons. 7 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "arrays",
+        "np",
+        "numerical-python"
+      ],
+      "count": 2555,
+      "version_label": "2.5.5",
+      "inventory_sha256": "d16572c0fac3f941a5eb831f393a18418e90429a7f9e439976f2f01a6b3ee877",
+      "inventory_url": "https://numpy.org/doc/2.5/objects.inv",
+      "api_symbols": 2535,
+      "unresolved_signatures": 7,
+      "tag_count": 6262,
+      "sha256": "edcaff0d5adff72b579b343ef5e953d4088856f21cde85ec6e44820336977a95"
+    },
+    {
+      "id": "pandas",
+      "name": "pandas",
+      "docs_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
+      "scope_note": "Python tools for labeled tabular data using Series and DataFrame objects.",
+      "coverage_status": "inventory",
+      "coverage_note": "1795 API symbols plus curated lessons. 114 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "dataframes",
+        "pd",
+        "tabular-data"
+      ],
+      "count": 1828,
+      "version_label": "3.1.2",
+      "inventory_sha256": "2df2f1c6e698abe5c2535e3aee2cef891b89257214fdc660264c586b4f580a8a",
+      "inventory_url": "https://pandas.pydata.org/docs/objects.inv",
+      "api_symbols": 1795,
+      "unresolved_signatures": 114,
+      "tag_count": 4447,
+      "sha256": "b91f7a48e867487f2735ec82a93b3b5720c24d06a9fa7a14e217499eefbfaab6"
+    },
+    {
+      "id": "web-scraping",
+      "name": "Web scraping",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
+      "scope_note": "A safe, step-by-step way to fetch and parse public pages you are authorized to access. Prefer an official API; respect terms, robots guidance and reasonable pacing. Never bypass login, CAPTCHA, rate limits or access controls.",
+      "coverage_status": "inventory",
+      "coverage_note": "447 API symbols plus curated lessons. 2 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "beautiful soup",
+        "beautifulsoup",
+        "bs4",
+        "requests",
+        "scraping"
+      ],
+      "count": 458,
+      "version_label": "2.34.2 + Beautiful Soup 4.15.0",
+      "inventory_sha256": "95ae5afbb0b4966478327f206b6290b5df3d5fe3c67364cd488874498ce60ed4",
+      "inventory_url": "https://requests.readthedocs.io/en/latest/objects.inv",
+      "api_symbols": 447,
+      "unresolved_signatures": 2,
+      "tag_count": 717,
+      "sha256": "9daf3301db55c8b1a61bddc0b500a23547a67327311e56a078713e12d0ee5ad0"
+    },
+    {
+      "id": "matplotlib",
+      "name": "Matplotlib",
+      "docs_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
+      "scope_note": "Python plotting library for charts, figures, axes, labels and saved images.",
+      "coverage_status": "inventory",
+      "coverage_note": "7162 API symbols plus curated lessons. 286 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "plotting",
+        "plt",
+        "pyplot",
+        "visualization"
+      ],
+      "count": 7167,
+      "version_label": "3.11.2",
+      "inventory_sha256": "1f9b5ee2fcdc39a726003084cdda9f10c7c54c47e01a4ad2ffa57502dec79b82",
+      "inventory_url": "https://matplotlib.org/stable/objects.inv",
+      "api_symbols": 7162,
+      "unresolved_signatures": 286,
+      "tag_count": 9369,
+      "sha256": "b400a656cb2c855028714ad8dbde9a35cacb64a085bebac2cd428d950f4423e4"
+    },
+    {
+      "id": "seaborn",
+      "name": "Seaborn",
+      "docs_url": "https://seaborn.pydata.org/tutorial.html",
+      "scope_note": "High-level statistical plotting built on Matplotlib and designed to work naturally with pandas data.",
+      "coverage_status": "inventory",
+      "coverage_note": "197 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
+      "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+      "aliases": [
+        "sns",
+        "statistical-graphics",
+        "visualization"
+      ],
+      "count": 201,
+      "version_label": "0.13.2",
+      "inventory_sha256": "f7166637d1435a8be200795917d8b091addf5672fce334667311174e6e2948e3",
+      "inventory_url": "https://seaborn.pydata.org/objects.inv",
+      "api_symbols": 197,
+      "unresolved_signatures": 0,
+      "tag_count": 546,
+      "sha256": "41069011f02226db976c70effe793e414a1187044a98b227be2fd0b2a1956c35"
+    },
+    {
+      "id": "c",
+      "name": "C",
+      "version": "C23 draft N3096",
+      "docs_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf",
+      "docs_home": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf",
+      "scope_note": "C C23 draft N3096: WG14 N3096, Annex A (PDF pages 475–489). Named grammar rules only. PDF line wraps and optional subscripts are normalized. Not the published ISO text. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "c-sha256:9ccc3852c73f4388b111",
+      "aliases": [],
+      "count": 201,
+      "version_label": "C23 draft N3096",
+      "tag_count": 338,
+      "sha256": "162e6bee67a69e1f19e87054c8358245b8a06beca628889b2a435d1d6979bd5f"
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "version": "working draft 52a6c452fec2",
+      "docs_url": "https://eel.is/c++draft/gram",
+      "docs_home": "https://eel.is/c++draft/gram",
+      "scope_note": "C++ working draft 52a6c452fec2: WG21 working draft, Annex A (eel.is rendering). Named grammar rules only. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "cpp-sha256:a55fb458434f0f611cb3",
+      "aliases": [
+        "c++",
+        "cxx"
+      ],
+      "count": 412,
+      "version_label": "working draft 52a6c452fec2",
+      "tag_count": 648,
+      "sha256": "1547315fc1ae35d4c97e2bbfd951fa0a50fe4a81e9fbc29fc2667efb9ef5feca"
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "version": "8.0 draft-v8",
+      "docs_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md",
+      "docs_home": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md",
+      "scope_note": "C# 8.0 draft-v8: dotnet/csharpstandard Annex A ANTLR blocks. Named grammar rules only. Includes lexer fragments and unsafe productions; later feature proposals are not included. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "csharp-sha256:8f5b934fbd64513668fb",
+      "aliases": [
+        "c#",
+        "cs",
+        "dotnet"
+      ],
+      "count": 514,
+      "version_label": "8.0 draft-v8",
+      "tag_count": 769,
+      "sha256": "06db653492bb49fe37b2c49b72c5d9ec52d761c2f036b3c88f061da5d47e1c63"
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "version": "SE 25",
+      "docs_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html",
+      "docs_home": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html",
+      "scope_note": "Java SE 25: Oracle JLS chapters 3 and 19. Named grammar rules only. Excludes preview specifications and semantic constraints from other chapters. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "java-sha256:83cd2d5ec3c1e7999bcb",
+      "aliases": [],
+      "count": 326,
+      "version_label": "SE 25",
+      "tag_count": 514,
+      "sha256": "d01f39d98271e291693690ea1948d80afb30f25b7d7010481be1f8ae9fa9e16b"
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "version": "1.27",
+      "docs_url": "https://go.dev/ref/spec",
+      "docs_home": "https://go.dev/ref/spec",
+      "scope_note": "Go 1.27: Go specification, EBNF blocks. Named grammar rules only. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "go-sha256:033915979b97b80a5db0",
+      "aliases": [
+        "golang"
+      ],
+      "count": 166,
+      "version_label": "1.27",
+      "tag_count": 268,
+      "sha256": "3009b27e3ee421590680c4327eac5e6b6ba0232468187127febaa541d5f4ce17"
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "version": "1.95.0",
+      "docs_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html",
+      "docs_home": "https://doc.rust-lang.org/1.95.0/reference/grammar.html",
+      "scope_note": "Rust 1.95.0: Rust Reference grammar summary. Named grammar rules only. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "rust-sha256:92770e0fae9ebcd97f31",
+      "aliases": [
+        "rs"
+      ],
+      "count": 343,
+      "version_label": "1.95.0",
+      "tag_count": 556,
+      "sha256": "6a87b1b6dfd6e82bddbf0861192913d360bfea1cbb106fea02ed47eac34f3f51"
+    },
+    {
+      "id": "kotlin",
+      "name": "Kotlin",
+      "version": "1.9-rfc+0.1",
+      "docs_url": "https://kotlinlang.org/spec/syntax-and-grammar.html",
+      "docs_home": "https://kotlinlang.org/spec/syntax-and-grammar.html",
+      "scope_note": "Kotlin 1.9-rfc+0.1: Kotlin language specification, Syntax and grammar. Named grammar rules only. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "kotlin-sha256:d4963229210c8a29b02d",
+      "aliases": [
+        "kt"
+      ],
+      "count": 353,
+      "version_label": "1.9-rfc+0.1",
+      "tag_count": 483,
+      "sha256": "e714cc745c721d127bf763652250df856a15cadeb8e133cea88bc5e6d8fd96d7"
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "version": "6.4 beta",
+      "docs_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/",
+      "docs_home": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/",
+      "scope_note": "Swift 6.4 beta: The Swift Programming Language, Summary of the Grammar. Named grammar rules only. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "swift-sha256:1833c6cb8d443a006ef3",
+      "aliases": [],
+      "count": 399,
+      "version_label": "6.4 beta",
+      "tag_count": 601,
+      "sha256": "0065ece4a68935417d2e90698b71fcaf8edfe9a04a63326165a3698627a26e31"
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "version": "8.5.0",
+      "docs_url": "https://github.com/php/php-src/blob/php-8.5.0/Zend/zend_language_parser.y",
+      "docs_home": "https://github.com/php/php-src/blob/php-8.5.0/Zend/zend_language_parser.y",
+      "scope_note": "PHP 8.5.0: PHP Group, Zend parser grammar. Named grammar rules only. Implementation rules include parser helpers; actions, precedence declarations and scanner excluded. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "php-sha256:c95ac39ea544ac9723ce",
+      "aliases": [],
+      "count": 177,
+      "version_label": "8.5.0",
+      "tag_count": 284,
+      "sha256": "930342244d595728d1cc8fd2533a3f65a19ed5f6962bb9b1a3a8a8869342d796"
+    },
+    {
+      "id": "ruby",
+      "name": "Ruby",
+      "version": "3.4.0",
+      "docs_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y",
+      "docs_home": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y",
+      "scope_note": "Ruby 3.4.0: Ruby project, parse.y including %rule helpers. Named grammar rules only. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion. Examples are selective; library APIs excluded.",
+      "coverage_status": "partial-grammar-index",
+      "source_snapshot": "ruby-sha256:680a8a9c23a4fd5137b9",
+      "aliases": [
+        "rb"
+      ],
+      "count": 237,
+      "version_label": "3.4.0",
+      "tag_count": 361,
+      "sha256": "8e90a2c1578807ad4698ebd08530809ae8fee521f182cc140abbc769e213ff78"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "docs_url": "https://tc39.es/ecma262/2025/",
+      "docs_home": "https://tc39.es/ecma262/2025/",
+      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; browser and Intl APIs excluded.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "ECMAScript 2025",
+      "source_snapshot": "javascript-sha256:c73de057954ccacfa56d",
+      "aliases": [
+        "ecmascript",
+        "es2025",
+        "js"
+      ],
+      "count": 2755,
+      "version_label": "ECMAScript 2025",
+      "tag_count": 2443,
+      "sha256": "4382e4fd7d2d1e7e181a89e582148c0aad3cd496d51d39d670a054a1def75ffe"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "docs_url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "docs_home": "https://www.typescriptlang.org/docs/handbook/intro.html",
+      "scope_note": "Microsoft TypeScript 6.0.3 compiler SyntaxKind enum plus the rolling Handbook core, reference, modules and 6.0 release notes. Handbook snapshot is not release-pinned. Includes internal tokens; excludes lib declarations, TSConfig catalog, other releases and integration guides.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "6.0.3",
+      "source_snapshot": "typescript-sha256:6099b0f8333ea4bf7394",
+      "aliases": [
+        "ts"
+      ],
+      "count": 1000,
+      "version_label": "6.0.3",
+      "tag_count": 651,
+      "sha256": "605f244e7ee5052f5c334096482292e70a9757f840f1b7bbc81004a4c9703df2"
+    },
+    {
+      "id": "html",
+      "name": "HTML",
+      "docs_url": "https://html.spec.whatwg.org/multipage/indices.html",
+      "docs_home": "https://html.spec.whatwg.org/multipage/indices.html",
+      "scope_note": "WHATWG HTML index: conforming elements, attributes by target, handler attributes and events. Excludes obsolete markup, DOM interface members, HTTP and MIME inventories.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "Living Standard 18 December 2026",
+      "source_snapshot": "html-sha256:e2590d095c15a23bbf48",
+      "aliases": [
+        "html5"
+      ],
+      "count": 554,
+      "version_label": "Living Standard 18 December 2026",
+      "tag_count": 367,
+      "sha256": "dc6998698f83342855e7768ee3aaa78cdf85fb16aec08b6d3780c7d8efc7db1d"
+    },
+    {
+      "id": "css",
+      "name": "CSS",
+      "docs_url": "https://www.w3.org/Style/CSS/",
+      "docs_home": "https://www.w3.org/Style/CSS/",
+      "scope_note": "W3C WebRef CSS 8.8.4 properties, selectors, at-rules, descriptors, functions and types. Includes drafts and aliases. No browser support matrix or separate extension records.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "@webref/css 8.8.4",
+      "source_snapshot": "css-sha256:7105614cea88812c3f1f",
+      "aliases": [
+        "css3"
+      ],
+      "count": 1876,
+      "version_label": "@webref/css 8.8.4",
+      "tag_count": 237,
+      "sha256": "657a0080cd103eeddb5f6293060572305a26b3bed1c4a7ee169d702a549195b2"
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "docs_url": "https://react.dev/reference/react",
+      "docs_home": "https://react.dev/reference/react",
+      "scope_note": "React 19.3 reference navigation, including React DOM, compiler, lint rules, server components and legacy APIs. Rolling documentation includes Canary and experimental topics. Excludes Learn, blogs, and unlinked pages.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "19.3",
+      "source_snapshot": "react-sha256:eb2159cd4b0b0f79b6ee",
+      "aliases": [
+        "jsx",
+        "react.js",
+        "reactjs"
+      ],
+      "count": 1687,
+      "version_label": "19.3",
+      "tag_count": 214,
+      "sha256": "0f4db86d543ebba223d9613fb665430641191545ba427fb85f62ab5fdb94cda3"
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "docs_url": "https://nodejs.org/docs/v26.12.1/api/all.html",
+      "docs_home": "https://nodejs.org/docs/v26.12.1/api/all.html",
+      "scope_note": "Node.js v26.12.1 API documentation, every permalink heading in all.html. Includes deprecated and experimental sections. Not all inline members, flags in tables, or npm packages are indexed separately.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "26.12.1",
+      "source_snapshot": "nodejs-sha256:b77832af04015e6d6494",
+      "aliases": [
+        "node",
+        "node.js"
+      ],
+      "count": 5436,
+      "version_label": "26.12.1",
+      "tag_count": 316,
+      "sha256": "1f5bf527bc25401acf4a55fadf0153581046fb37523b633468b7ff05cefb3f33"
+    },
+    {
+      "id": "expressjs",
+      "name": "Express.js",
+      "docs_url": "https://expressjs.com/en/5x/api/",
+      "docs_home": "https://expressjs.com/en/5x/api/",
+      "scope_note": "Express 5.x API: Express, Application, Request, Response and Router reference pages and anchored sections. Major-version documentation, not a patch release. Excludes guides and external middleware. Argument lists do not encode optionality.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "5.x",
+      "source_snapshot": "expressjs-sha256:2e15d43077fb5d7a3353",
+      "aliases": [
+        "express",
+        "express.js"
+      ],
+      "count": 124,
+      "version_label": "5.x",
+      "tag_count": 16,
+      "sha256": "5bd1830c8b4f4156abb9c300035e412f4bb0e1d25c29711a08fac01c2721503f"
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "docs_url": "https://www.postgresql.org/docs/18/sql-commands.html",
+      "docs_home": "https://www.postgresql.org/docs/18/sql-commands.html",
+      "scope_note": "PostgreSQL 18 SQL command synopses, chapters 4–9 section indexes, data type summary, and function/operator table signatures. PostgreSQL dialect, not ISO SQL or other vendors. Prose-only overloads, extensions and procedural languages are not enumerated.",
+      "coverage_status": "versioned-official-reference-index",
+      "version": "PostgreSQL 18",
+      "source_snapshot": "sql-sha256:7fd349c7a14de7be380a",
+      "aliases": [
+        "postgres",
+        "postgresql"
+      ],
+      "count": 1616,
+      "version_label": "PostgreSQL 18",
+      "tag_count": 101,
+      "sha256": "01dcce04775cd4ef2d623bbd33b70f75034d0beef431ee90054246607dc47930"
+    }
+  ]
 }

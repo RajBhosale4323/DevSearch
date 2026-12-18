@@ -1,9 +1,12 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useMemo, useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 
-// In-memory cache survives SPA navigation; index version invalidates stale entries.
-const syntaxMemoryCache = new Map();
+import { prepare, search } from './referenceSearch';
+
+const PAGE_SIZE = 30;
+const EMPTY = [];
+const safeLink = url => typeof url === 'string' && url.startsWith('https://');
 
 export default function LanguageSearch() {
     const { language } = useParams();
@@ -12,79 +15,44 @@ export default function LanguageSearch() {
     const langKey = (language || '').toLowerCase();
     const [loadedRecord, setLoadedRecord] = useState(null);
     const [loadState, setLoadState] = useState({ language: null, loading: false, error: '' });
-    let cachedRecord = syntaxMemoryCache.get(langKey);
-    if (!cachedRecord) {
-        try {
-            cachedRecord = JSON.parse(localStorage.getItem(`syntax_cache_${langKey}`) || 'null');
-            if (cachedRecord?.payload) syntaxMemoryCache.set(langKey, cachedRecord);
-        } catch {
-            cachedRecord = null;
-        }
-    }
-    const record = loadedRecord?.language === language ? loadedRecord.record : cachedRecord;
+    const record = loadedRecord?.language === language ? loadedRecord.record : null;
     const langName = record?.payload?.langName || '';
-    const entries = record?.payload?.entries || [];
+    const entries = record?.payload?.entries || EMPTY;
     const languageMeta = record?.payload?.languageMeta || null;
     const loading = !record && !(loadState.language === language && loadState.error);
     const error = loadState.language === language ? loadState.error : '';
 
     const [searchQuery, setSearchQuery] = useState('');
     const [difficulty, setDifficulty] = useState('all');
-    const [activeTag, setActiveTag] = useState('');
+    const [tagText, setActiveTag] = useState('');
+    const [pythonSyntaxOnly, setPythonSyntaxOnly] = useState(false);
     const [copiedMap, setCopiedMap] = useState({});
 
     const searchInputRef = useRef(null);
 
     useEffect(() => {
-        let isMounted = true;
-        if (language) setCurrentLanguage(language);
-
-        const loadReference = (version) => {
-            fetch(`/data/languages/${encodeURIComponent(langKey)}.json`)
-                .then((res) => {
-                    if (res.status === 404) throw new Error(`Language '${language}' not found.`);
-                    if (!res.ok) throw new Error('Failed to load the static language reference.');
-                    return res.json();
-                })
-                .then((data) => {
-                    if (!data.language || !Array.isArray(data.results)) throw new Error('The static language reference has an invalid format.');
-                    const record = { payload: { langName: data.language.name, entries: data.results, languageMeta: data.language }, cachedAt: Date.now(), version };
-                    syntaxMemoryCache.set(langKey, record);
-                    try { localStorage.setItem(`syntax_cache_${langKey}`, JSON.stringify(record)); } catch {}
-                    if (isMounted) {
-                        setLoadedRecord({ language, record });
-                        setLoadState({ language, loading: false, error: '' });
-                    }
-                })
-                .catch((err) => { if (isMounted) setLoadState({ language, loading: false, error: err.message || 'Failed to load syntax references.' }); });
-        };
-
-        const cached = syntaxMemoryCache.get(langKey) || (() => {
-            try {
-                const stored = localStorage.getItem(`syntax_cache_${langKey}`);
-                return stored ? JSON.parse(stored) : null;
-            } catch {
-                return null;
-            }
-        })();
-        if (cached?.payload) {
-            syntaxMemoryCache.set(langKey, cached);
-            fetch('/data/index.json').then((res) => res.ok ? res.json() : null).then((index) => {
-                const current = index?.version;
-                if (isMounted && current && cached.version !== current) loadReference(current);
-            }).catch(() => {});
-            return () => { isMounted = false; };
+        const controller = new AbortController();
+        const { signal } = controller;
+        async function load() {
+            const indexResponse = await fetch('/data/index.json', { signal });
+            if (!indexResponse.ok) throw new Error('Could not load topic index.');
+            const index = await indexResponse.json();
+            const meta = index.languages.find(row => row.id === langKey);
+            if (!meta) throw new Error('Topic not found.');
+            const response = await fetch(`/data/languages/${encodeURIComponent(langKey)}.json?v=${encodeURIComponent(index.version)}`, { signal });
+            if (!response.ok) throw new Error('Could not load reference.');
+            const data = await response.json();
+            if (data.language?.id !== langKey || !Array.isArray(data.results)) throw new Error('Invalid topic data.');
+            if (signal.aborted) return;
+            setCurrentLanguage(langKey);
+            const payload = { langName: meta.name, entries: data.results, languageMeta: meta };
+            setLoadedRecord({ language, record: { payload } });
+            setLoadState({ language, error: '' });
         }
-        if (cached) syntaxMemoryCache.delete(langKey);
-
-        fetch('/data/index.json')
-            .then((res) => res.ok ? res.json() : null)
-            .then((index) => loadReference(index?.version))
-            .catch((err) => {
-                if (isMounted) setLoadState({ language, loading: false, error: err.message || 'Failed to load syntax references.' });
-            });
-
-        return () => { isMounted = false; };
+        load().catch(err => {
+            if (!signal.aborted) setLoadState({ language, error: err.message });
+        });
+        return () => controller.abort();
     }, [language, langKey, setCurrentLanguage]);
 
     // Keyboard shortcuts: / or Ctrl+K to focus search input, Escape to clear
@@ -118,56 +86,20 @@ export default function LanguageSearch() {
         setSearchQuery('');
         setDifficulty('all');
         setActiveTag('');
+        setPythonSyntaxOnly(false);
         searchInputRef.current?.focus();
     };
 
-    // Filter logic
-    const q = searchQuery.trim().toLowerCase();
-    const searchScore = (item) => {
-        if (!q) return 0;
-        const title = (item.title || '').toLowerCase();
-        const tags = (item.tags || []).map((tag) => tag.toLowerCase());
-        const text = (item.search_text || '').toLowerCase();
-        return q.split(/\s+/).filter(Boolean).reduce((score, token) => score
-            + (title === token ? 20 : title.startsWith(token) ? 10 : title.includes(token) ? 5 : 0)
-            + (tags.includes(token) ? 12 : tags.some((tag) => tag.includes(token)) ? 4 : 0)
-            + (text.includes(token) ? 1 : 0), 0);
-    };
-    const filteredEntries = entries.filter((item) => {
-        // Difficulty filter
-        if (difficulty !== 'all') {
-            if ((item.difficulty || '').toLowerCase() !== difficulty.toLowerCase()) {
-                return false;
-            }
-        }
-
-        // Tag filter
-        if (activeTag) {
-            const itemTags = (item.tags || []).map((t) => t.toLowerCase());
-            if (!itemTags.includes(activeTag.toLowerCase())) {
-                return false;
-            }
-        }
-
-        // Query filter
-        if (q) {
-            const inTitle = (item.title || '').toLowerCase().includes(q);
-            const inSyntax = (item.syntax || '').toLowerCase().includes(q);
-            const inDesc = (item.description || '').toLowerCase().includes(q);
-            const inExample = (item.example || '').toLowerCase().includes(q);
-            const inTags = (item.tags || []).some((t) => t.toLowerCase().includes(q));
-
-            const searchable = item.search_text || `${item.title || ''} ${item.syntax || ''} ${item.description || ''} ${item.example || ''} ${(item.tags || []).join(' ')}`.toLowerCase();
-            const tokens = q.split(/\s+/).filter(Boolean);
-            const allTokensMatch = tokens.length > 0 && tokens.every((token) => searchable.includes(token));
-
-            if (!inTitle && !inSyntax && !inDesc && !inExample && !inTags && !allTokensMatch) {
-                return false;
-            }
-        }
-
-        return true;
-    }).sort((a, b) => searchScore(b) - searchScore(a));
+    const rows = useMemo(() => prepare(entries), [entries]);
+    const tags = useMemo(() => [...new Set(rows.flatMap(row => row.tags))].sort(), [rows]);
+    const activeTag = tags.includes(tagText.toLowerCase()) ? tagText.toLowerCase() : '';
+    const filteredEntries = useMemo(() => search(rows, searchQuery, difficulty, activeTag,
+        pythonSyntaxOnly && langKey === 'python'), [rows, searchQuery, difficulty, activeTag, pythonSyntaxOnly, langKey]);
+    const [page, setPage] = useState({});
+    const limit = page.results === filteredEntries ? page.limit : PAGE_SIZE;
+    const pythonSyntaxCount = entries.filter((item) =>
+        ['grammar_production', 'operator_reference'].includes(item.record_type)
+    ).length;
 
     if (loading) {
         return (
@@ -175,7 +107,7 @@ export default function LanguageSearch() {
                 <div className="spinner-border text-success" role="status">
                     <span className="visually-hidden">Loading syntax references...</span>
                 </div>
-                <p className="text-secondary mt-3">Loading {language} documentation...</p>
+                <p className="text-secondary mt-3">Loading {langName || language} reference...</p>
             </div>
         );
     }
@@ -190,7 +122,7 @@ export default function LanguageSearch() {
                         <p className="text-secondary mb-4">{error}</p>
                         <div>
                             <Link to="/languages" className="btn btn-success px-4 py-2">
-                                &larr; Return to Languages
+                                &larr; Return to Topics
                             </Link>
                         </div>
                     </div>
@@ -204,19 +136,15 @@ export default function LanguageSearch() {
             {/* Header */}
             <div className="text-center">
                 <h1 className="h3 fw-bold text-dark mb-1">
-                    🔍 {langName} Syntax & Reference
+                    🔍 {langName} Learning Reference
                 </h1>
                 <p className="text-secondary small mb-3">
-                    Instant search across syntax, descriptions, live examples, returns, and tags
+                    Search syntax, examples, outputs and tags in this topic
                 </p>
             </div>
-            {languageMeta?.coverage_status !== 'complete' && (
-                <div className="alert alert-warning py-2 small mb-0" role="status">
-                    Coverage is partial; this is not a complete language/API specification.{' '}
-                    {languageMeta?.docs_url && <a href={languageMeta.docs_url} target="_blank" rel="noopener noreferrer">Check the official reference</a>}.
-                </div>
-            )}
-
+            <div className="alert alert-info py-2 small mb-0" role="status">
+                <strong>{languageMeta?.version_label}</strong> · {languageMeta?.coverage_note || languageMeta?.scope_note}
+            </div>
             {/* Search Form */}
             <div className="row justify-content-center">
                 <div className="col-lg-10">
@@ -229,7 +157,7 @@ export default function LanguageSearch() {
                                     type="text"
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
-                                    placeholder="Search syntax, functions, methods, tags (e.g. print, filter, SELECT)..."
+                                    placeholder="Search syntax, concepts, examples, or tags (e.g. comprehension, broadcasting, pivot)..."
                                     autoComplete="off"
                                     className="form-control border-start-0 py-2"
                                 />
@@ -249,6 +177,21 @@ export default function LanguageSearch() {
                             </div>
                         </div>
                     </div>
+
+                    {languageMeta?.id === 'python' && (
+                        <div className="d-flex flex-wrap align-items-center gap-2 mt-3" role="group" aria-label="Python reference sections">
+                            <span className="small text-secondary fw-bold">Browse:</span>
+                            <button
+                                type="button"
+                                className={`btn btn-sm ${pythonSyntaxOnly ? 'btn-success active text-white' : 'btn-outline-success'}`}
+                                aria-pressed={pythonSyntaxOnly}
+                                onClick={() => setPythonSyntaxOnly((active) => !active)}
+                            >
+                                {pythonSyntaxOnly ? 'Showing' : 'Show'} all Python syntax ({pythonSyntaxCount})
+                            </button>
+                            <small className="text-secondary">Formal grammar rules and operator forms</small>
+                        </div>
+                    )}
 
                     {/* Dynamic Difficulty Filter Pills */}
                     <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3 pt-2 border-top border-secondary border-opacity-10">
@@ -285,12 +228,18 @@ export default function LanguageSearch() {
                         </div>
                         <div className="small text-secondary">
                             <span>
-                                Showing <strong className="text-dark">{filteredEntries.length}</strong> of {entries.length} entries
+                                Matched <strong className="text-dark">{filteredEntries.length}</strong> of {entries.length} entries
                             </span>
                         </div>
                     </div>
 
-                    {/* Active Tag Badge Filter */}
+                    <label className="mt-2 small text-secondary">
+                        Search by tag ({tags.length})
+                        <input key={langKey} className="form-control form-control-sm" list="topic-tags"
+                            placeholder="Choose a tag" value={tagText} onChange={event => setActiveTag(event.target.value)}
+                            onKeyDown={event => { if (event.key === 'Enter' && !activeTag) { setSearchQuery(tagText); setActiveTag(''); } }} />
+                        <datalist id="topic-tags">{tags.filter(tag => tag.includes(tagText.toLowerCase())).slice(0, 100).map(tag => <option key={tag} value={tag} />)}</datalist>
+                    </label>
                     {activeTag && (
                         <div className="mt-2">
                             <span className="small text-muted me-1">Filtered by tag:</span>
@@ -313,7 +262,7 @@ export default function LanguageSearch() {
 
             {/* Search Results / Cheatsheet Cards */}
             <div className="d-flex flex-column gap-4" id="cards-container">
-                {filteredEntries.map((item, index) => {
+                {filteredEntries.slice(0, limit).map((item, index) => {
                     const syntaxCopyKey = `syntax-${item.id}`;
                     const exampleCopyKey = `example-${item.id}`;
 
@@ -344,15 +293,25 @@ export default function LanguageSearch() {
                                     {item.description && (
                                         <p className="text-secondary small m-0">{item.description}</p>
                                     )}
+                                    {item.dialect && <span className="badge bg-info-subtle text-dark mt-2">Dialect: {item.dialect}</span>}
+                                    {item.record_type && <span className="badge bg-light text-secondary mt-2 ms-1">{item.record_type}</span>}
+                                    {item.version_notes?.length > 0 && (
+                                        <div
+                                            className={`alert ${item.version_notes.some((note) => /deprecated|planned to raise an error/i.test(note)) ? 'alert-warning' : 'alert-info'} py-2 small mt-2 mb-0`}
+                                            role="note"
+                                        >
+                                            <strong>Version note:</strong> {item.version_notes.join(' ')}
+                                        </div>
+                                    )}
                                 </div>
-                                {item.doc_link && (
+                                {safeLink(item.doc_link || item.docs_url) && (
                                     <a
-                                        href={item.doc_link}
+                                        href={item.doc_link || item.docs_url}
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="btn btn-outline-secondary btn-sm shrink-0"
                                     >
-                                        Docs ↗
+                                        Optional source ↗
                                     </a>
                                 )}
                             </div>
@@ -420,6 +379,10 @@ export default function LanguageSearch() {
                                 </div>
                             )}
 
+                            {item.practice_prompt && (
+                                <p className="small text-secondary mb-2"><strong>Try it:</strong> {item.practice_prompt}</p>
+                            )}
+
                             {/* Tags */}
                             {item.tags && item.tags.length > 0 && (
                                 <div className="d-flex flex-wrap gap-1 pt-2 border-top border-secondary border-opacity-10 align-items-center">
@@ -442,14 +405,20 @@ export default function LanguageSearch() {
                     );
                 })}
 
+                {filteredEntries.length > limit && (
+                    <button type="button" className="btn btn-outline-success" onClick={() => setPage({ results: filteredEntries, limit: limit + PAGE_SIZE })}>
+                        Show more ({filteredEntries.length - limit} remaining)
+                    </button>
+                )}
                 {entries.length === 0 ? (
                     <div className="card p-5 text-center shadow-sm">
                         <p className="h5 text-dark mb-2">Reference data is not populated yet</p>
                         <p className="text-secondary small mb-3">
                             This dataset does not yet contain verified syntax entries for {langName}; it is not an exhaustive reference.
                         </p>
-                        {languageMeta?.scope_note && <p className="text-secondary small">{languageMeta.scope_note}</p>}
-                        {languageMeta?.docs_url && (
+                    {languageMeta?.scope_note && <p className="text-secondary small">{languageMeta.scope_note}</p>}
+                    {languageMeta?.id === 'web-scraping' && <p className="text-secondary small">Only access pages you are authorized to read. Respect site terms and robots guidance; do not bypass authentication, CAPTCHAs, rate limits or other access controls.</p>}
+                        {safeLink(languageMeta?.docs_url) && (
                             <a href={languageMeta.docs_url} target="_blank" rel="noopener noreferrer" className="btn btn-outline-success btn-sm align-self-center">
                                 Open official documentation ↗
                             </a>

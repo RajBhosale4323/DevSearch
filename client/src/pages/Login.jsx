@@ -43,11 +43,7 @@ export default function Login() {
             const data = await res.json();
             if (res.ok && data.success) {
                 login(data.user, data.isAdmin);
-                if (data.isAdmin) {
-                    navigate('/admin');
-                } else {
-                    navigate('/languages');
-                }
+                navigate('/languages');
             } else {
                 setPassword('');
                 setError(data.error || 'Invalid username or password.');

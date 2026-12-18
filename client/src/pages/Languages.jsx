@@ -3,20 +3,16 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import { DEFAULT_LAUNCH_SPEED, getLaunchDuration, LAUNCH_EXIT_DURATION, readLaunchSpeed, shouldSkipLaunchAnimation } from './languageLaunchSettings.js';
 
-const LANGUAGE_CACHE_KEY = 'devsearch_languages_v1';
+const LANGUAGE_CACHE_KEY = 'devsearch_languages_v2';
 const isValidLanguageList = (value) => Array.isArray(value) && value.every(
     (language) => language && typeof language.id === 'string' && typeof language.name === 'string'
 );
-const appendNewLanguages = (existing, incoming) => {
-    const knownIds = new Set(existing.map((language) => language.id));
-    return [...existing, ...incoming.filter((language) => !knownIds.has(language.id) && knownIds.add(language.id))];
-};
 
 export default function Languages() {
     const [languages, setLanguages] = useState(() => {
         try {
             const cached = JSON.parse(localStorage.getItem(LANGUAGE_CACHE_KEY) || 'null');
-            return cached?.schema === 1 && isValidLanguageList(cached.languages) ? cached.languages : [];
+            return cached?.schema === 2 && isValidLanguageList(cached.languages) ? cached.languages : [];
         } catch {
             return [];
         }
@@ -25,7 +21,7 @@ export default function Languages() {
     const [loading, setLoading] = useState(() => {
         try {
             const cached = JSON.parse(localStorage.getItem(LANGUAGE_CACHE_KEY) || 'null');
-            return !(cached?.schema === 1 && isValidLanguageList(cached.languages));
+            return !(cached?.schema === 2 && isValidLanguageList(cached.languages));
         } catch {
             return true;
         }
@@ -47,7 +43,7 @@ export default function Languages() {
         let isMounted = true;
         fetch('/data/index.json')
             .then((res) => {
-                if (!res.ok) throw new Error('Failed to load programming languages.');
+                if (!res.ok) throw new Error('Failed to load topics.');
                 return res.json();
             })
             .then((data) => {
@@ -55,17 +51,14 @@ export default function Languages() {
                     throw new Error('The static language index has an invalid format.');
                 }
                 if (!isMounted) return;
-                setLanguages((current) => {
-                    const merged = appendNewLanguages(current, data.languages);
-                    try {
-                        localStorage.setItem(LANGUAGE_CACHE_KEY, JSON.stringify({ schema: 1, version: data.version, languages: merged }));
-                    } catch { /* Storage can be unavailable or full; keep the in-memory list. */ }
-                    return merged;
-                });
+                setLanguages(data.languages);
+                try {
+                    localStorage.setItem(LANGUAGE_CACHE_KEY, JSON.stringify({ schema: 2, version: data.version, languages: data.languages }));
+                } catch { /* Storage can be unavailable or full; keep the in-memory list. */ }
             })
             .catch((err) => {
                 console.error('Error fetching static language index:', err);
-                if (isMounted) setError(err.message || 'Failed to load programming languages.');
+                if (isMounted) setError(err.message || 'Failed to load topics.');
             })
             .finally(() => {
                 if (isMounted) setLoading(false);
@@ -120,16 +113,18 @@ export default function Languages() {
         if (!query) return true;
         const name = (lang.name || '').toLowerCase();
         const id = (lang.id || '').toLowerCase();
-        return name.includes(query) || id.includes(query);
+        const aliases = (lang.aliases || []).join(' ').toLowerCase();
+        const scope = (lang.scope_note || '').toLowerCase();
+        return name.includes(query) || id.includes(query) || aliases.includes(query) || scope.includes(query);
     });
 
     if (loading) {
         return (
             <div className="text-center my-5 py-5">
                 <div className="spinner-border text-success" role="status">
-                    <span className="visually-hidden">Loading languages...</span>
+                    <span className="visually-hidden">Loading topics...</span>
                 </div>
-                <p className="text-secondary mt-3">Loading programming languages...</p>
+                <p className="text-secondary mt-3">Loading topics...</p>
             </div>
         );
     }
@@ -145,9 +140,9 @@ export default function Languages() {
     return (
         <div className="row justify-content-center my-4">
             <div className="col-lg-11 text-center">
-                <h1 className="display-5 fw-bold text-dark mb-2">Select a Programming Language</h1>
+                <h1 className="display-5 fw-bold text-dark mb-2">Select a Topic</h1>
                 <p className="text-secondary fs-6 mb-4">
-                    Explore instant documentation, syntax references, and live code examples.
+                    Search a language, library or workflow. Open a topic for syntax, tags and examples.
                 </p>
 
                 {/* Live Language Filter Bar */}
@@ -159,7 +154,7 @@ export default function Languages() {
                                 ref={searchInputRef}
                                 type="text"
                                 className="form-control border-start-0 border-end-0 py-2"
-                                placeholder="Filter languages (e.g. Python, SQL, Rust, C++)..."
+                                placeholder="Filter topics (e.g. JS, SQL, arrays)..."
                                 value={filterQuery}
                                 onChange={(e) => setFilterQuery(e.target.value)}
                                 autoComplete="off"
@@ -180,7 +175,7 @@ export default function Languages() {
                         </div>
                         <div className="d-flex justify-content-between align-items-center mt-2 px-1">
                             <small className="text-secondary">
-                                Showing {filteredLanguages.length} of {languages.length} languages
+                                Showing {filteredLanguages.length} of {languages.length} topics
                             </small>
                             <small className="text-muted fst-italic">Instant search (/ or Ctrl+K)</small>
                         </div>
@@ -199,15 +194,13 @@ export default function Languages() {
                                 disabled={Boolean(launchingLanguage)}
                                 aria-label={`Open ${lang.name} reference`}
                             >
-                                <span
-                                    className="display-4 mb-3"
-                                    dangerouslySetInnerHTML={{ __html: lang.icon || '💻' }}
-                                />
+                                <span className="h3 font-monospace text-success mb-3">{lang.name.slice(0, 3)}</span>
                                 <h3 className="h5 fw-bold text-dark mb-1">{lang.name}</h3>
                                 <div className="mt-2">
+                                    <div className="small text-secondary mb-2">{lang.version_label}</div>
                                     {lang.count !== undefined && lang.count > 0 ? (
                                         <span className="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 px-2 py-1">
-                                            {lang.count} syntax items &rarr;
+                                            {lang.count} reference cards &rarr;
                                         </span>
                                     ) : (
                                         <span className="badge bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 px-2 py-1">
@@ -230,8 +223,8 @@ export default function Languages() {
                 {/* No matching language state */}
                 {filteredLanguages.length === 0 && (
                     <div className="card p-5 text-center my-4 shadow-sm">
-                        <p className="h5 text-dark mb-2">No programming languages found</p>
-                        <p className="text-secondary small mb-3">No indexed languages match your filter.</p>
+                        <p className="h5 text-dark mb-2">No topics found</p>
+                        <p className="text-secondary small mb-3">No indexed topics match your filter.</p>
                         <div>
                             <button
                                 type="button"
