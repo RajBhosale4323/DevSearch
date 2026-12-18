@@ -26,6 +26,10 @@ global.fetch = async (url, options) => {
     const { origin, pathname, searchParams } = new URL(url);
     calls.push({ origin, pathname, options });
     if (options.method === 'POST') return new Response(null, { status: 201 });
+    // The account table has no created_at column. Reject unsupported projections.
+    if (searchParams.get('select') !== 'username,email,password_hash') {
+        return new Response(null, { status: 400 });
+    }
     const identifier = searchParams.get('username') || searchParams.get('email');
     if (identifier === 'ilike.offline') return new Response(null, { status: 503 });
     const found = ['ilike.alice', 'ilike.alice@example.invalid'].includes(identifier.toLowerCase());

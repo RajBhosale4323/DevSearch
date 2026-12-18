@@ -17,7 +17,7 @@ async function findAccount(field, value) {
     const filter = clean.replace(/[\\%_*]/g, '\\$&');
     const query = new URLSearchParams({
         [field]: `ilike.${filter}`,
-        select: 'username,email,password_hash,created_at',
+        select: 'username,email,password_hash',
         limit: '1'
     });
     const response = await fetch(`${usersUrl}?${query}`, {
