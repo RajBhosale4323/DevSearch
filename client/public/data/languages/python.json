@@ -98,7 +98,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ArithmeticError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ArithmeticError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python arithmetic error",
+        "python math exception"
+      ]
     },
     {
       "id": "python-built-in-exception-assertionerror",
@@ -134,7 +138,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#AssertionError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'AssertionError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python assertion error",
+        "raise assertionerror"
+      ]
     },
     {
       "id": "python-built-in-exception-attributeerror",
@@ -170,7 +178,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#AttributeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'AttributeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python attribute error",
+        "python attributeerror exception"
+      ]
     },
     {
       "id": "python-built-in-exception-baseexception",
@@ -206,7 +218,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#BaseException",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'BaseException'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python baseexception",
+        "python exception hierarchy"
+      ]
     },
     {
       "id": "python-built-in-exception-baseexceptiongroup",
@@ -245,7 +261,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#BaseExceptionGroup",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'BaseExceptionGroup'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python exception group",
+        "python baseexceptiongroup"
+      ]
     },
     {
       "id": "python-built-in-exception-blockingioerror",
@@ -281,7 +301,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#BlockingIOError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'BlockingIOError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python blockingioerror",
+        "python io exception"
+      ]
     },
     {
       "id": "python-built-in-exception-brokenpipeerror",
@@ -317,7 +341,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#BrokenPipeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'BrokenPipeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python brokenpipeerror",
+        "python socket error"
+      ]
     },
     {
       "id": "python-built-in-exception-buffererror",
@@ -353,7 +381,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#BufferError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'BufferError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python buffererror",
+        "python memory error"
+      ]
     },
     {
       "id": "python-built-in-exception-byteswarning",
@@ -389,7 +421,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#BytesWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'BytesWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python byteswarning",
+        "python bytes warning"
+      ]
     },
     {
       "id": "python-built-in-exception-childprocesserror",
@@ -425,7 +461,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ChildProcessError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ChildProcessError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python childprocesserror",
+        "python subprocess error"
+      ]
     },
     {
       "id": "python-built-in-exception-connectionabortederror",
@@ -461,7 +501,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ConnectionAbortedError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ConnectionAbortedError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python connectionabortederror",
+        "python socket error"
+      ]
     },
     {
       "id": "python-built-in-exception-connectionerror",
@@ -497,7 +541,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ConnectionError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ConnectionError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python connectionerror",
+        "python socket error"
+      ]
     },
     {
       "id": "python-built-in-exception-connectionrefusederror",
@@ -533,7 +581,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ConnectionRefusedError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ConnectionRefusedError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python connectionrefusederror",
+        "python socket error"
+      ]
     },
     {
       "id": "python-built-in-exception-connectionreseterror",
@@ -569,7 +621,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ConnectionResetError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ConnectionResetError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python connectionreseterror exception",
+        "python socket connection reset"
+      ]
     },
     {
       "id": "python-built-in-exception-deprecationwarning",
@@ -605,7 +661,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#DeprecationWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'DeprecationWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python deprecationwarning exception",
+        "python warning deprecation"
+      ]
     },
     {
       "id": "python-built-in-exception-encodingwarning",
@@ -644,7 +704,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#EncodingWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'EncodingWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python encodingwarning exception",
+        "python encoding warning"
+      ]
     },
     {
       "id": "python-built-in-exception-environmenterror",
@@ -680,7 +744,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#EnvironmentError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'EnvironmentError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python environmenterror exception",
+        "python environment error"
+      ]
     },
     {
       "id": "python-built-in-exception-eoferror",
@@ -716,7 +784,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#EOFError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'EOFError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python eoferror exception",
+        "python end of file error"
+      ]
     },
     {
       "id": "python-built-in-exception-exception",
@@ -751,7 +823,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#Exception",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'Exception'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python exception base class",
+        "python exception type"
+      ]
     },
     {
       "id": "python-built-in-exception-exceptiongroup",
@@ -790,7 +866,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ExceptionGroup",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ExceptionGroup'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python exceptiongroup",
+        "python exception group"
+      ]
     },
     {
       "id": "python-built-in-exception-fileexistserror",
@@ -826,7 +906,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#FileExistsError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'FileExistsError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python fileexistserror exception",
+        "python file exists error"
+      ]
     },
     {
       "id": "python-built-in-exception-filenotfounderror",
@@ -862,7 +946,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#FileNotFoundError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'FileNotFoundError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python filenotfounderror exception",
+        "python file not found"
+      ]
     },
     {
       "id": "python-built-in-exception-floatingpointerror",
@@ -898,7 +986,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#FloatingPointError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'FloatingPointError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python floatingpointerror exception",
+        "python float error"
+      ]
     },
     {
       "id": "python-built-in-exception-futurewarning",
@@ -934,7 +1026,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#FutureWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'FutureWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python futurewarning exception",
+        "python future warning"
+      ]
     },
     {
       "id": "python-built-in-exception-generatorexit",
@@ -970,7 +1066,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#GeneratorExit",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'GeneratorExit'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python generatorexit exception",
+        "python generator exit"
+      ]
     },
     {
       "id": "python-built-in-exception-importcycleerror",
@@ -1009,7 +1109,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ImportCycleError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ImportCycleError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python import cycle",
+        "python circular import error"
+      ]
     },
     {
       "id": "python-built-in-exception-importerror",
@@ -1045,7 +1149,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ImportError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ImportError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python import error",
+        "python module import failure"
+      ]
     },
     {
       "id": "python-built-in-exception-importwarning",
@@ -1081,7 +1189,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ImportWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ImportWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python import warning",
+        "python import issue"
+      ]
     },
     {
       "id": "python-built-in-exception-indentationerror",
@@ -1117,7 +1229,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#IndentationError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'IndentationError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python indentation error",
+        "python syntax error"
+      ]
     },
     {
       "id": "python-built-in-exception-indexerror",
@@ -1153,7 +1269,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#IndexError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'IndexError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python index error",
+        "python list index"
+      ]
     },
     {
       "id": "python-built-in-exception-interruptederror",
@@ -1192,7 +1312,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#InterruptedError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'InterruptedError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python interrupted error",
+        "python signal interrupt"
+      ]
     },
     {
       "id": "python-built-in-exception-ioerror",
@@ -1228,7 +1352,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#IOError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'IOError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python io error",
+        "python file error"
+      ]
     },
     {
       "id": "python-built-in-exception-isadirectoryerror",
@@ -1264,7 +1392,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#IsADirectoryError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'IsADirectoryError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python isadirectory error",
+        "python file error"
+      ]
     },
     {
       "id": "python-built-in-exception-keyboardinterrupt",
@@ -1300,7 +1432,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#KeyboardInterrupt",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'KeyboardInterrupt'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python keyboard interrupt",
+        "python stop script"
+      ]
     },
     {
       "id": "python-built-in-exception-keyerror",
@@ -1336,7 +1472,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#KeyError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'KeyError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python key error",
+        "python dict key"
+      ]
     },
     {
       "id": "python-built-in-exception-lookuperror",
@@ -1372,7 +1512,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#LookupError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'LookupError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python lookup error",
+        "python error"
+      ]
     },
     {
       "id": "python-built-in-exception-memoryerror",
@@ -1408,7 +1552,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#MemoryError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'MemoryError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python memory error",
+        "out of memory exception"
+      ]
     },
     {
       "id": "python-built-in-exception-modulenotfounderror",
@@ -1447,7 +1595,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ModuleNotFoundError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ModuleNotFoundError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python module not found",
+        "python import error"
+      ]
     },
     {
       "id": "python-built-in-exception-nameerror",
@@ -1483,7 +1635,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#NameError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'NameError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python name error",
+        "python variable not defined"
+      ]
     },
     {
       "id": "python-built-in-exception-notadirectoryerror",
@@ -1519,7 +1675,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#NotADirectoryError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'NotADirectoryError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python not a directory error"
+      ]
     },
     {
       "id": "python-built-in-exception-notimplementederror",
@@ -1555,7 +1714,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#NotImplementedError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'NotImplementedError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python not implemented error"
+      ]
     },
     {
       "id": "python-built-in-exception-oserror",
@@ -1593,7 +1755,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#OSError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'OSError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python os error"
+      ]
     },
     {
       "id": "python-built-in-exception-overflowerror",
@@ -1629,7 +1794,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#OverflowError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'OverflowError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python overflow error"
+      ]
     },
     {
       "id": "python-built-in-exception-pendingdeprecationwarning",
@@ -1665,7 +1833,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#PendingDeprecationWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'PendingDeprecationWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python pending deprecation warning"
+      ]
     },
     {
       "id": "python-built-in-exception-permissionerror",
@@ -1704,7 +1875,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#PermissionError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'PermissionError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python permission error"
+      ]
     },
     {
       "id": "python-built-in-exception-processlookuperror",
@@ -1740,7 +1914,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ProcessLookupError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ProcessLookupError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python process lookup error"
+      ]
     },
     {
       "id": "python-built-in-exception-pythonfinalizationerror",
@@ -1782,7 +1959,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#PythonFinalizationError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'PythonFinalizationError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python finalization error"
+      ]
     },
     {
       "id": "python-built-in-exception-recursionerror",
@@ -1821,7 +2001,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#RecursionError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'RecursionError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python recursion error"
+      ]
     },
     {
       "id": "python-built-in-exception-referenceerror",
@@ -1857,7 +2040,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ReferenceError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ReferenceError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python referenceerror",
+        "handle referenceerror"
+      ]
     },
     {
       "id": "python-built-in-exception-resourcewarning",
@@ -1896,7 +2083,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ResourceWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ResourceWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python resourcewarning",
+        "handle resourcewarning"
+      ]
     },
     {
       "id": "python-built-in-exception-runtimeerror",
@@ -1932,7 +2123,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#RuntimeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'RuntimeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python runtimeerror",
+        "handle runtimeerror"
+      ]
     },
     {
       "id": "python-built-in-exception-runtimewarning",
@@ -1968,7 +2163,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#RuntimeWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'RuntimeWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python runtimewarning",
+        "handle runtimewarning"
+      ]
     },
     {
       "id": "python-built-in-exception-stopasynciteration",
@@ -2007,7 +2206,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#StopAsyncIteration",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'StopAsyncIteration'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python stopasynciteration",
+        "handle stopasynciteration"
+      ]
     },
     {
       "id": "python-built-in-exception-stopiteration",
@@ -2043,7 +2246,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#StopIteration",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'StopIteration'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python stopiteration",
+        "handle stopiteration"
+      ]
     },
     {
       "id": "python-built-in-exception-syntaxerror",
@@ -2082,7 +2289,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#SyntaxError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'SyntaxError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python syntaxerror",
+        "handle syntaxerror"
+      ]
     },
     {
       "id": "python-built-in-exception-syntaxwarning",
@@ -2118,7 +2329,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#SyntaxWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'SyntaxWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python syntaxwarning",
+        "handle syntaxwarning"
+      ]
     },
     {
       "id": "python-built-in-exception-systemerror",
@@ -2154,7 +2369,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#SystemError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'SystemError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python systemerror",
+        "handle systemerror"
+      ]
     },
     {
       "id": "python-built-in-exception-systemexit",
@@ -2190,7 +2409,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#SystemExit",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'SystemExit'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python systemexit",
+        "handle systemexit"
+      ]
     },
     {
       "id": "python-built-in-exception-taberror",
@@ -2226,7 +2449,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#TabError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'TabError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python taberror",
+        "handle taberror"
+      ]
     },
     {
       "id": "python-built-in-exception-timeouterror",
@@ -2262,7 +2489,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#TimeoutError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'TimeoutError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python timeouterror",
+        "handle timeouterror"
+      ]
     },
     {
       "id": "python-built-in-exception-typeerror",
@@ -2298,7 +2529,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#TypeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'TypeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python typeerror",
+        "python type error exception"
+      ]
     },
     {
       "id": "python-built-in-exception-unboundlocalerror",
@@ -2334,7 +2569,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UnboundLocalError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UnboundLocalError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python unboundlocalerror",
+        "python local variable error"
+      ]
     },
     {
       "id": "python-built-in-exception-unicodedecodeerror",
@@ -2370,7 +2609,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UnicodeDecodeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UnicodeDecodeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python unicodedecodeerror",
+        "python decode error"
+      ]
     },
     {
       "id": "python-built-in-exception-unicodeencodeerror",
@@ -2406,7 +2649,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UnicodeEncodeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UnicodeEncodeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python unicodeencodeerror",
+        "python encode error"
+      ]
     },
     {
       "id": "python-built-in-exception-unicodeerror",
@@ -2442,7 +2689,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UnicodeError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UnicodeError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python unicodeerror",
+        "python unicode exception"
+      ]
     },
     {
       "id": "python-built-in-exception-unicodetranslateerror",
@@ -2478,7 +2729,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UnicodeTranslateError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UnicodeTranslateError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python unicodetranslateerror",
+        "python translate error"
+      ]
     },
     {
       "id": "python-built-in-exception-unicodewarning",
@@ -2514,7 +2769,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UnicodeWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UnicodeWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python unicodewarning",
+        "python unicode warning"
+      ]
     },
     {
       "id": "python-built-in-exception-userwarning",
@@ -2550,7 +2809,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#UserWarning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'UserWarning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python userwarning",
+        "python custom warning"
+      ]
     },
     {
       "id": "python-built-in-exception-valueerror",
@@ -2586,7 +2849,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ValueError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ValueError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python valueerror",
+        "python value error"
+      ]
     },
     {
       "id": "python-built-in-exception-warning",
@@ -2622,7 +2889,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#Warning",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'Warning'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python warning",
+        "python warning class"
+      ]
     },
     {
       "id": "python-built-in-exception-windowserror",
@@ -2658,7 +2929,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#WindowsError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'WindowsError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python windowserror",
+        "python windows error"
+      ]
     },
     {
       "id": "python-built-in-exception-zerodivisionerror",
@@ -2694,7 +2969,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/exceptions.html#ZeroDivisionError",
       "provenance": "Indexed from the Python 3.15.3 Built-in exceptions and members entry 'ZeroDivisionError'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python zerodivisionerror",
+        "python divide by zero"
+      ]
     },
     {
       "id": "python-built-in-function-import",
@@ -2740,7 +3019,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#import__",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'import__'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python import function",
+        "python dynamic import"
+      ]
     },
     {
       "id": "python-built-in-function-abs",
@@ -2779,7 +3062,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#abs",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'abs'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python abs",
+        "python absolute value"
+      ]
     },
     {
       "id": "python-built-in-function-aiter",
@@ -2821,7 +3108,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#aiter",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'aiter'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python aiter",
+        "python async iterator"
+      ]
     },
     {
       "id": "python-built-in-function-all",
@@ -2860,7 +3151,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#all",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'all'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python all",
+        "python all iterable"
+      ]
     },
     {
       "id": "python-built-in-function-anext",
@@ -2902,7 +3197,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#anext",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'anext'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python anext",
+        "python async next"
+      ]
     },
     {
       "id": "python-built-in-function-any",
@@ -2941,7 +3240,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#any",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'any'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python any",
+        "python any iterable"
+      ]
     },
     {
       "id": "python-built-in-function-ascii",
@@ -2980,7 +3283,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#ascii",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'ascii'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python ascii",
+        "python ascii string"
+      ]
     },
     {
       "id": "python-built-in-function-bin",
@@ -3019,7 +3326,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#bin",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'bin'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bin",
+        "python binary conversion"
+      ]
     },
     {
       "id": "python-built-in-function-breakpoint",
@@ -3061,7 +3372,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#breakpoint",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'breakpoint'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python breakpoint",
+        "python debug breakpoint"
+      ]
     },
     {
       "id": "python-built-in-function-callable",
@@ -3103,7 +3418,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#callable",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'callable'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python callable",
+        "python check callable"
+      ]
     },
     {
       "id": "python-built-in-function-chr",
@@ -3142,7 +3461,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#chr",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'chr'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python chr",
+        "python character code"
+      ]
     },
     {
       "id": "python-built-in-function-classmethod",
@@ -3185,7 +3508,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#classmethod",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'classmethod'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python class method",
+        "define classmethod decorator"
+      ]
     },
     {
       "id": "python-built-in-function-compile",
@@ -3237,7 +3564,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#compile",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'compile'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python compile code",
+        "python compile string to code"
+      ]
     },
     {
       "id": "python-built-in-function-delattr",
@@ -3277,7 +3608,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#delattr",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'delattr'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python delattr",
+        "python delete object attribute"
+      ]
     },
     {
       "id": "python-built-in-function-dir",
@@ -3313,7 +3648,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#dir",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'dir'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python dir",
+        "python list object attributes"
+      ]
     },
     {
       "id": "python-built-in-function-divmod",
@@ -3353,7 +3692,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#divmod",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'divmod'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python divmod",
+        "python quotient and remainder"
+      ]
     },
     {
       "id": "python-built-in-function-enumerate",
@@ -3392,7 +3735,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#enumerate",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'enumerate'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python enumerate",
+        "python loop with index"
+      ]
     },
     {
       "id": "python-built-in-function-eval",
@@ -3433,7 +3780,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#eval",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'eval'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python eval",
+        "python evaluate string"
+      ]
     },
     {
       "id": "python-built-in-function-exec",
@@ -3481,7 +3832,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#exec",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'exec'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python exec",
+        "python execute code"
+      ]
     },
     {
       "id": "python-built-in-function-filter",
@@ -3521,7 +3876,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#filter",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'filter'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python filter",
+        "python filter iterable"
+      ]
     },
     {
       "id": "python-built-in-function-format",
@@ -3566,7 +3925,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#format",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'format'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python format",
+        "python format string"
+      ]
     },
     {
       "id": "python-built-in-function-getattr",
@@ -3606,7 +3969,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#getattr",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'getattr'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python getattr",
+        "python get object attribute"
+      ]
     },
     {
       "id": "python-built-in-function-globals",
@@ -3642,7 +4009,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#globals",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'globals'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python globals",
+        "python global variables"
+      ]
     },
     {
       "id": "python-built-in-function-hasattr",
@@ -3682,7 +4053,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#hasattr",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'hasattr'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python hasattr function",
+        "python check attribute exists"
+      ]
     },
     {
       "id": "python-built-in-function-hash",
@@ -3721,7 +4096,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#hash",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'hash'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python hash function",
+        "python object hash"
+      ]
     },
     {
       "id": "python-built-in-function-help",
@@ -3760,7 +4139,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#help",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'help'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python help function",
+        "python interactive help"
+      ]
     },
     {
       "id": "python-built-in-function-hex",
@@ -3799,7 +4182,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#hex",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'hex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python hex function",
+        "python integer to hex"
+      ]
     },
     {
       "id": "python-built-in-function-id",
@@ -3838,7 +4225,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#id",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'id'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python id function",
+        "python object identity"
+      ]
     },
     {
       "id": "python-built-in-function-input",
@@ -3874,7 +4265,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#input",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'input'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python input function",
+        "python user input"
+      ]
     },
     {
       "id": "python-built-in-function-isinstance",
@@ -3917,7 +4312,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#isinstance",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'isinstance'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python isinstance",
+        "python type check"
+      ]
     },
     {
       "id": "python-built-in-function-issubclass",
@@ -3960,7 +4359,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#issubclass",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'issubclass'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python issubclass",
+        "python inheritance check"
+      ]
     },
     {
       "id": "python-built-in-function-iter",
@@ -3999,7 +4402,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#iter",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'iter'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python iter function",
+        "python iterator"
+      ]
     },
     {
       "id": "python-built-in-function-len",
@@ -4038,7 +4445,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#len",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'len'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python len function",
+        "python length"
+      ]
     },
     {
       "id": "python-built-in-function-locals",
@@ -4078,7 +4489,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#locals",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'locals'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python locals function",
+        "python local variables"
+      ]
     },
     {
       "id": "python-built-in-function-map",
@@ -4123,7 +4538,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#map",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'map'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python map function",
+        "python map"
+      ]
     },
     {
       "id": "python-built-in-function-max",
@@ -4168,7 +4587,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#max",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'max'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python max function"
+      ]
     },
     {
       "id": "python-built-in-function-min",
@@ -4213,7 +4635,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#min",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'min'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python min function"
+      ]
     },
     {
       "id": "python-built-in-function-next",
@@ -4252,7 +4677,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#next",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'next'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python next iterator"
+      ]
     },
     {
       "id": "python-built-in-function-oct",
@@ -4291,7 +4719,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#oct",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'oct'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python octal conversion"
+      ]
     },
     {
       "id": "python-built-in-function-open",
@@ -4344,7 +4775,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#open",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'open'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python open file"
+      ]
     },
     {
       "id": "python-built-in-function-ord",
@@ -4383,7 +4817,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#ord",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'ord'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python ord character"
+      ]
     },
     {
       "id": "python-built-in-function-pow",
@@ -4426,7 +4863,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#pow",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'pow'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python power function"
+      ]
     },
     {
       "id": "python-built-in-function-print",
@@ -4471,7 +4911,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#print",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'print'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python print function"
+      ]
     },
     {
       "id": "python-built-in-function-property-name",
@@ -4510,7 +4953,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#property.__name__",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'property.__name__'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python property name"
+      ]
     },
     {
       "id": "python-built-in-function-property-deleter",
@@ -4546,7 +4992,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#property.deleter",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'property.deleter'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python property deleter"
+      ]
     },
     {
       "id": "python-built-in-function-property-getter",
@@ -4582,7 +5031,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#property.getter",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'property.getter'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python property getter"
+      ]
     },
     {
       "id": "python-built-in-function-property-setter",
@@ -4618,7 +5070,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#property.setter",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'property.setter'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python property setter"
+      ]
     },
     {
       "id": "python-built-in-function-repr",
@@ -4657,7 +5112,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#repr",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'repr'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python repr function",
+        "object representation"
+      ]
     },
     {
       "id": "python-built-in-function-reversed",
@@ -4696,7 +5155,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#reversed",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'reversed'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python reversed iterator"
+      ]
     },
     {
       "id": "python-built-in-function-round",
@@ -4735,7 +5197,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#round",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'round'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python round function"
+      ]
     },
     {
       "id": "python-built-in-function-sentinel-module",
@@ -4771,7 +5236,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#sentinel.__module__",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'sentinel.__module__'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python module name"
+      ]
     },
     {
       "id": "python-built-in-function-sentinel-name",
@@ -4807,7 +5275,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#sentinel.__name__",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'sentinel.__name__'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python name attribute"
+      ]
     },
     {
       "id": "python-built-in-function-setattr",
@@ -4848,7 +5319,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#setattr",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'setattr'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python setattr function"
+      ]
     },
     {
       "id": "python-built-in-function-slice-start",
@@ -4884,7 +5358,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#slice.start",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'slice.start'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python slice start"
+      ]
     },
     {
       "id": "python-built-in-function-slice-step",
@@ -4920,7 +5397,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#slice.step",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'slice.step'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python slice step"
+      ]
     },
     {
       "id": "python-built-in-function-slice-stop",
@@ -4956,7 +5436,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#slice.stop",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'slice.stop'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python slice stop"
+      ]
     },
     {
       "id": "python-built-in-function-sorted",
@@ -4998,7 +5481,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#sorted",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'sorted'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python sorted function"
+      ]
     },
     {
       "id": "python-built-in-function-staticmethod",
@@ -5037,7 +5523,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#staticmethod",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'staticmethod'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python staticmethod decorator"
+      ]
     },
     {
       "id": "python-built-in-function-sum",
@@ -5082,7 +5571,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#sum",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'sum'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python sum function"
+      ]
     },
     {
       "id": "python-built-in-function-vars",
@@ -5121,7 +5613,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#vars",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'vars'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python vars function"
+      ]
     },
     {
       "id": "python-built-in-function-zip",
@@ -5163,7 +5658,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#zip",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'zip'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python zip function"
+      ]
     },
     {
       "id": "python-built-in-type-bool",
@@ -5205,7 +5703,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#bool",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'bool'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bool type"
+      ]
     },
     {
       "id": "python-built-in-type-bytearray",
@@ -5243,7 +5744,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray type"
+      ]
     },
     {
       "id": "python-built-in-type-bytes",
@@ -5281,7 +5785,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes type"
+      ]
     },
     {
       "id": "python-built-in-type-complex",
@@ -5326,7 +5833,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#complex",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'complex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python complex number"
+      ]
     },
     {
       "id": "python-built-in-type-dict",
@@ -5367,7 +5877,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#dict",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'dict'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python dict type"
+      ]
     },
     {
       "id": "python-built-in-type-float",
@@ -5411,7 +5924,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#float",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'float'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python float type"
+      ]
     },
     {
       "id": "python-built-in-type-frozendict",
@@ -5449,7 +5965,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#frozendict",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'frozendict'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python frozendict"
+      ]
     },
     {
       "id": "python-built-in-type-frozenset",
@@ -5488,7 +6007,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#frozenset",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'frozenset'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python frozenset"
+      ]
     },
     {
       "id": "python-built-in-type-int",
@@ -5535,7 +6057,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#int",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'int'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python int type"
+      ]
     },
     {
       "id": "python-built-in-type-list",
@@ -5574,7 +6099,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#list",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'list'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python list type"
+      ]
     },
     {
       "id": "python-built-in-type-memoryview",
@@ -5619,7 +6147,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#memoryview",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'memoryview'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python memoryview",
+        "python memory buffer view"
+      ]
     },
     {
       "id": "python-built-in-type-object",
@@ -5655,7 +6187,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#object",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'object'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python object class",
+        "python base object"
+      ]
     },
     {
       "id": "python-built-in-type-property",
@@ -5696,7 +6232,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#property",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'property'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python property decorator",
+        "python getter setter property"
+      ]
     },
     {
       "id": "python-built-in-type-range",
@@ -5735,7 +6275,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#range",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'range'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python range function",
+        "python range object"
+      ]
     },
     {
       "id": "python-built-in-type-sentinel",
@@ -5776,7 +6320,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#sentinel",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'sentinel'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python sentinel object",
+        "python sentinel pattern"
+      ]
     },
     {
       "id": "python-built-in-type-set",
@@ -5815,7 +6363,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#set",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'set'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python set",
+        "python set collection"
+      ]
     },
     {
       "id": "python-built-in-type-slice",
@@ -5854,7 +6406,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#slice",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'slice'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python slice object",
+        "python slice syntax"
+      ]
     },
     {
       "id": "python-built-in-type-str",
@@ -5894,7 +6450,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#str",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'str'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python string class",
+        "python str type"
+      ]
     },
     {
       "id": "python-built-in-type-super",
@@ -5933,7 +6493,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#super",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'super'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python super",
+        "python super class"
+      ]
     },
     {
       "id": "python-built-in-type-tuple",
@@ -5972,7 +6536,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#tuple",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'tuple'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python tuple",
+        "python tuple type"
+      ]
     },
     {
       "id": "python-built-in-type-type",
@@ -6015,7 +6583,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/functions.html#type",
       "provenance": "Indexed from the Python 3.15.3 Built-in functions and constructors entry 'type'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python type class",
+        "python type object"
+      ]
     },
     {
       "id": "python-built-in-type-member-agen-anext",
@@ -6052,7 +6624,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#agen.__anext__",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'agen.__anext__'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python agen anext",
+        "python async generator"
+      ]
     },
     {
       "id": "python-built-in-type-member-agen-aclose",
@@ -6089,7 +6665,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#agen.aclose",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'agen.aclose'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python async close generator",
+        "agen aclose"
+      ]
     },
     {
       "id": "python-built-in-type-member-agen-asend",
@@ -6128,7 +6708,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#agen.asend",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'agen.asend'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python async send",
+        "agen asend"
+      ]
     },
     {
       "id": "python-built-in-type-member-agen-athrow",
@@ -6170,7 +6754,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#agen.athrow",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'agen.athrow'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python async throw",
+        "agen athrow"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-capitalize",
@@ -6207,7 +6795,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.capitalize",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.capitalize'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray capitalize",
+        "capitalize bytearray"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-center",
@@ -6248,7 +6840,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.center",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.center'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray center",
+        "center bytearray"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-count",
@@ -6290,7 +6886,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.count",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.count'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray count",
+        "count bytearray elements"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-decode",
@@ -6334,7 +6934,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.decode",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.decode'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray decode",
+        "decode bytearray"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-endswith",
@@ -6373,7 +6977,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.endswith",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.endswith'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray endswith",
+        "bytearray endswith"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-expandtabs",
@@ -6412,7 +7020,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.expandtabs",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.expandtabs'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray expandtabs",
+        "bytearray expand tabs"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-find",
@@ -6454,7 +7066,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.find",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.find'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray find",
+        "bytearray find"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-fromhex",
@@ -6498,7 +7114,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.fromhex",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.fromhex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray fromhex",
+        "bytearray from hex"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-hex",
@@ -6543,7 +7163,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.hex",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.hex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray hex",
+        "bytearray to hex"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-index",
@@ -6585,7 +7209,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.index",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.index'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray index position",
+        "find byte in bytearray"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-isalnum",
@@ -6622,7 +7250,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.isalnum",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.isalnum'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray isalnum",
+        "check if bytearray alphanumeric"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-isalpha",
@@ -6659,7 +7291,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.isalpha",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.isalpha'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray isalpha",
+        "check if bytearray alphabetic"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-isascii",
@@ -6699,7 +7335,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.isascii",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.isascii'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray isascii",
+        "check if bytearray ascii"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-isdigit",
@@ -6736,7 +7376,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.isdigit",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.isdigit'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray isdigit",
+        "check if bytearray digits"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-islower",
@@ -6773,7 +7417,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.islower",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.islower'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray islower",
+        "check if bytearray lowercase"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-isspace",
@@ -6810,7 +7458,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.isspace",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.isspace'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray isspace",
+        "check if bytearray whitespace"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-istitle",
@@ -6847,7 +7499,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.istitle",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.istitle'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray istitle",
+        "check if bytearray titlecase"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-isupper",
@@ -6884,7 +7540,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.isupper",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.isupper'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray isupper",
+        "check if bytearray uppercase"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-join",
@@ -6924,7 +7584,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.join",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.join'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray join",
+        "join bytearray elements"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-ljust",
@@ -6965,7 +7629,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.ljust",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.ljust'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray ljust",
+        "left justify bytearray"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-lower",
@@ -7002,7 +7670,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.lower",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.lower'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray lower",
+        "convert bytearray to lowercase"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-lstrip",
@@ -7042,7 +7714,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.lstrip",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.lstrip'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "bytearray lstrip",
+        "strip bytes from left"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-maketrans",
@@ -7086,7 +7762,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.maketrans",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.maketrans'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray maketrans"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-partition",
@@ -7126,7 +7805,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.partition",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.partition'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray partition"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-removeprefix",
@@ -7169,7 +7851,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.removeprefix",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.removeprefix'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray removeprefix"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-removesuffix",
@@ -7212,7 +7897,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.removesuffix",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.removesuffix'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray removesuffix"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-replace",
@@ -7257,7 +7945,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.replace",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.replace'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray replace"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-resize",
@@ -7300,7 +7991,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.resize",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.resize'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray resize"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-rfind",
@@ -7342,7 +8036,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.rfind",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.rfind'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray rfind"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-rindex",
@@ -7384,7 +8081,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.rindex",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.rindex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray rindex"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-rjust",
@@ -7425,7 +8125,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.rjust",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.rjust'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray rjust"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-rpartition",
@@ -7465,7 +8168,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.rpartition",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.rpartition'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray rpartition"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-rsplit",
@@ -7505,7 +8211,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.rsplit",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.rsplit'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray rsplit"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-rstrip",
@@ -7545,7 +8254,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.rstrip",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.rstrip'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray rstrip"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-split",
@@ -7585,7 +8297,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.split",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.split'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray split"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-splitlines",
@@ -7624,7 +8339,10 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.splitlines",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.splitlines'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray splitlines"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-startswith",
@@ -7663,7 +8381,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.startswith",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.startswith'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray startswith",
+        "python check bytearray prefix"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-strip",
@@ -7703,7 +8425,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.strip",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.strip'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray strip",
+        "python strip bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-swapcase",
@@ -7740,7 +8466,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.swapcase",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.swapcase'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray swapcase",
+        "python swapcase bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-take-bytes",
@@ -7783,7 +8513,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.take_bytes",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.take_bytes'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray take bytes",
+        "python read bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-title",
@@ -7820,7 +8554,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.title",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.title'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray title",
+        "python title case bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-translate",
@@ -7864,7 +8602,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.translate",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.translate'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray translate",
+        "python translate bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-upper",
@@ -7901,7 +8643,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.upper",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.upper'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray upper",
+        "python uppercase bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytearray-zfill",
@@ -7941,7 +8687,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytearray.zfill",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytearray.zfill'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytearray zfill",
+        "python pad bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-capitalize",
@@ -7978,7 +8728,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.capitalize",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.capitalize'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes capitalize",
+        "python capitalize bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-center",
@@ -8019,7 +8773,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.center",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.center'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes center",
+        "python center bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-count",
@@ -8058,7 +8816,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.count",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.count'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes count",
+        "python count bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-decode",
@@ -8098,7 +8860,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.decode",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.decode'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes decode",
+        "python decode bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-endswith",
@@ -8137,7 +8903,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.endswith",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.endswith'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes endswith",
+        "python check bytes suffix"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-expandtabs",
@@ -8176,7 +8946,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.expandtabs",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.expandtabs'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes expandtabs",
+        "python expand tabs"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-find",
@@ -8215,7 +8989,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.find",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.find'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes find",
+        "find substring in bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-fromhex",
@@ -8259,7 +9037,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.fromhex",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.fromhex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes fromhex",
+        "create bytes from hex"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-hex",
@@ -8304,7 +9086,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.hex",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.hex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes hex",
+        "convert bytes to hex"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-index",
@@ -8343,7 +9129,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.index",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.index'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes index",
+        "find index in bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-isalnum",
@@ -8380,7 +9170,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.isalnum",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.isalnum'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes isalnum",
+        "check alphanumeric bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-isalpha",
@@ -8417,7 +9211,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.isalpha",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.isalpha'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes isalpha",
+        "check alphabetic bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-isascii",
@@ -8454,7 +9252,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.isascii",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.isascii'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes isascii",
+        "check ascii bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-isdigit",
@@ -8491,7 +9293,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.isdigit",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.isdigit'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes isdigit",
+        "check digit bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-islower",
@@ -8528,7 +9334,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.islower",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.islower'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes islower",
+        "check lowercase bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-isspace",
@@ -8565,7 +9375,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.isspace",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.isspace'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes isspace",
+        "check whitespace bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-istitle",
@@ -8602,7 +9416,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.istitle",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.istitle'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes istitle",
+        "check titlecase bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-isupper",
@@ -8639,7 +9457,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.isupper",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.isupper'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes isupper",
+        "check uppercase bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-join",
@@ -8679,7 +9501,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.join",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.join'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes join",
+        "join bytes sequence"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-ljust",
@@ -8720,7 +9546,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.ljust",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.ljust'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes ljust",
+        "left justify bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-lower",
@@ -8757,7 +9587,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.lower",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.lower'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes lowercase",
+        "convert bytes to lowercase"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-lstrip",
@@ -8797,7 +9631,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.lstrip",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.lstrip'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes lstrip",
+        "remove leading bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-maketrans",
@@ -8838,7 +9676,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.maketrans",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.maketrans'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes maketrans",
+        "create bytes translation table"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-partition",
@@ -8878,7 +9720,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.partition",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.partition'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes partition",
+        "split bytes by separator"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-removeprefix",
@@ -8918,7 +9764,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.removeprefix",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.removeprefix'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes removeprefix",
+        "remove prefix from bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-removesuffix",
@@ -8958,7 +9808,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.removesuffix",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.removesuffix'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes removesuffix",
+        "remove suffix from bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-replace",
@@ -9000,7 +9854,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.replace",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.replace'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes replace",
+        "replace bytes content"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-rfind",
@@ -9039,7 +9897,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.rfind",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.rfind'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes rfind",
+        "find last byte index"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-rindex",
@@ -9078,7 +9940,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.rindex",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.rindex'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes rindex",
+        "find last byte index"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-rjust",
@@ -9119,7 +9985,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.rjust",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.rjust'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes rjust",
+        "right justify bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-rpartition",
@@ -9159,7 +10029,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.rpartition",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.rpartition'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes rpartition",
+        "partition bytes from right"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-rsplit",
@@ -9199,7 +10073,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.rsplit",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.rsplit'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes rsplit",
+        "split bytes from right"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-rstrip",
@@ -9239,7 +10117,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.rstrip",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.rstrip'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes rstrip",
+        "remove trailing bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-split",
@@ -9279,7 +10161,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.split",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.split'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes split",
+        "split bytes"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-splitlines",
@@ -9318,7 +10204,11 @@
       "removed_in": null,
       "source_url": "https://docs.python.org/3.15/builtins/stdtypes.html#bytes.splitlines",
       "provenance": "Indexed from the Python 3.15.3 Built-in types, methods, and protocols entry 'bytes.splitlines'.",
-      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date."
+      "limitations": "Versioned documentation entry; version metadata does not infer the feature's original introduction date.",
+      "search_phrases": [
+        "python bytes splitlines",
+        "split bytes by lines"
+      ]
     },
     {
       "id": "python-built-in-type-member-bytes-startswith",

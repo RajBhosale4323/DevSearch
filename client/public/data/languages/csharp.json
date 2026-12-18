@@ -65,7 +65,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L18",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: ASTERISK.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp asterisk token",
+        "csharp multiplication operator"
+      ]
     },
     {
       "id": "csharp-grammar-available-identifier-731e87f0",
@@ -105,7 +109,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L125",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Available_Identifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp identifier grammar",
+        "csharp available identifier"
+      ]
     },
     {
       "id": "csharp-grammar-basic-identifier-6100a76f",
@@ -145,7 +153,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L136",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Basic_Identifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp identifier grammar",
+        "csharp basic identifier"
+      ]
     },
     {
       "id": "csharp-grammar-binary-digit-dd75c97c",
@@ -185,7 +197,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L284",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Binary_Digit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp binary digit",
+        "csharp literal grammar"
+      ]
     },
     {
       "id": "csharp-grammar-binary-integer-literal-4ae0f293",
@@ -226,7 +242,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L276",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Binary_Integer_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp binary literal",
+        "csharp 0b literal"
+      ]
     },
     {
       "id": "csharp-grammar-character-1405a63e",
@@ -264,7 +284,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L314",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp character",
+        "csharp char literal"
+      ]
     },
     {
       "id": "csharp-grammar-character-literal-c01b9855",
@@ -304,7 +328,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L310",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Character_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp character literal",
+        "csharp char"
+      ]
     },
     {
       "id": "csharp-grammar-close-brace-escape-sequence-ed7119e6",
@@ -346,7 +374,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L969",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Close_Brace_Escape_Sequence.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp brace escape",
+        "csharp string interpolation"
+      ]
     },
     {
       "id": "csharp-grammar-combining-character-6e2f1533",
@@ -386,7 +418,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L166",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Combining_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp combining character",
+        "csharp unicode"
+      ]
     },
     {
       "id": "csharp-grammar-comment-44f5e3fb",
@@ -424,7 +460,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L48",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Comment.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp comment",
+        "csharp code comments"
+      ]
     },
     {
       "id": "csharp-grammar-connecting-character-8ae39ffe",
@@ -464,7 +504,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L180",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Connecting_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp connecting character",
+        "csharp unicode"
+      ]
     },
     {
       "id": "csharp-grammar-default-89dbf710",
@@ -502,7 +546,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L14",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: DEFAULT.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp default",
+        "csharp default keyword"
+      ]
     },
     {
       "id": "csharp-grammar-decimal-digit-74e59e6a",
@@ -542,7 +590,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L255",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Decimal_Digit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp decimal digit",
+        "csharp numeric literal"
+      ]
     },
     {
       "id": "csharp-grammar-decimal-digit-character-9bc31583",
@@ -583,7 +635,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L173",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Decimal_Digit_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp decimal digit character",
+        "csharp unicode digit"
+      ]
     },
     {
       "id": "csharp-grammar-decimal-integer-literal-391aef1f",
@@ -624,7 +680,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L247",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Decimal_Integer_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp decimal integer literal",
+        "csharp integer literal format"
+      ]
     },
     {
       "id": "csharp-grammar-decorated-binary-digit-c7af94de",
@@ -665,7 +725,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L280",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Decorated_Binary_Digit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp binary digit",
+        "csharp binary literal"
+      ]
     },
     {
       "id": "csharp-grammar-decorated-decimal-digit-edaa529a",
@@ -706,7 +770,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L251",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Decorated_Decimal_Digit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp decorated decimal digit",
+        "csharp digit separator"
+      ]
     },
     {
       "id": "csharp-grammar-decorated-hex-digit-d63cf129",
@@ -747,7 +815,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L268",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Decorated_Hex_Digit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp decorated hex digit",
+        "csharp hex literal"
+      ]
     },
     {
       "id": "csharp-grammar-delimited-comment-c79386ea",
@@ -787,7 +859,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L70",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Delimited_Comment.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delimited comment",
+        "csharp block comment"
+      ]
     },
     {
       "id": "csharp-grammar-delimited-comment-section-e85a5c85",
@@ -828,7 +904,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L74",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Delimited_Comment_Section.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delimited comment section",
+        "csharp comment block"
+      ]
     },
     {
       "id": "csharp-grammar-escaped-identifier-e088f42d",
@@ -868,7 +948,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L130",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Escaped_Identifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp escaped identifier",
+        "csharp at identifier"
+      ]
     },
     {
       "id": "csharp-grammar-exponent-part-c53f244f",
@@ -908,7 +992,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L297",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Exponent_Part.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp exponent part",
+        "csharp float exponent"
+      ]
     },
     {
       "id": "csharp-grammar-false-4e523a5a",
@@ -946,7 +1034,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L17",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: FALSE.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp false keyword",
+        "csharp boolean false"
+      ]
     },
     {
       "id": "csharp-grammar-formatting-character-3027bb7b",
@@ -986,7 +1078,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L187",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Formatting_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp formatting character",
+        "csharp unicode formatting"
+      ]
     },
     {
       "id": "csharp-grammar-hex-digit-19396664",
@@ -1026,7 +1122,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L272",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Hex_Digit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp hex digit",
+        "hexadecimal character"
+      ]
     },
     {
       "id": "csharp-grammar-hexadecimal-escape-sequence-0321f009",
@@ -1067,7 +1167,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L331",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Hexadecimal_Escape_Sequence.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp hex escape",
+        "csharp hex string sequence"
+      ]
     },
     {
       "id": "csharp-grammar-hexadecimal-integer-literal-9b6a2332",
@@ -1108,7 +1212,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L264",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Hexadecimal_Integer_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp hex integer",
+        "csharp hex literal"
+      ]
     },
     {
       "id": "csharp-grammar-identifier-part-character-d3bed11e",
@@ -1149,7 +1257,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L151",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Identifier_Part_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp identifier part",
+        "csharp identifier character"
+      ]
     },
     {
       "id": "csharp-grammar-identifier-start-character-c73ed8d1",
@@ -1190,7 +1302,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L140",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Identifier_Start_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp identifier start",
+        "csharp identifier character"
+      ]
     },
     {
       "id": "csharp-grammar-input-character-cbb95c23",
@@ -1230,7 +1346,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L57",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Input_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp input character",
+        "csharp character set"
+      ]
     },
     {
       "id": "csharp-grammar-integer-literal-7cac0804",
@@ -1270,7 +1390,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L241",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Integer_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp integer literal",
+        "csharp numeric literal"
+      ]
     },
     {
       "id": "csharp-grammar-integer-type-suffix-ea768b0c",
@@ -1311,7 +1435,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L259",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Integer_Type_Suffix.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp integer suffix",
+        "csharp numeric suffix"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-regular-string-character-61d6a756",
@@ -1353,7 +1481,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L914",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Regular_String_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated string",
+        "csharp string interpolation"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-regular-string-element-f7dd2b0c",
@@ -1395,7 +1527,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L905",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Regular_String_Element.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated string",
+        "csharp string element"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-regular-string-end-8419186a",
@@ -1437,7 +1573,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L901",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Regular_String_End.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated string",
+        "csharp string end"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-regular-string-mid-f95a8166",
@@ -1479,7 +1619,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L893",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Regular_String_Mid.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated string",
+        "csharp string mid"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-regular-string-start-d15138cb",
@@ -1521,7 +1665,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L887",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Regular_String_Start.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated string start"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-verbatim-string-character-8d4f2211",
@@ -1563,7 +1710,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L959",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Verbatim_String_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated verbatim string"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-verbatim-string-element-9b7c37fd",
@@ -1605,7 +1755,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L952",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Verbatim_String_Element.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated verbatim string element"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-verbatim-string-end-37386495",
@@ -1647,7 +1800,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L948",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Verbatim_String_End.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated verbatim string end"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-verbatim-string-mid-5d29f7c0",
@@ -1689,7 +1845,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L940",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Verbatim_String_Mid.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated verbatim string mid"
+      ]
     },
     {
       "id": "csharp-grammar-interpolated-verbatim-string-start-b73ced7b",
@@ -1731,7 +1890,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L933",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Interpolated_Verbatim_String_Start.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated verbatim string start"
+      ]
     },
     {
       "id": "csharp-grammar-letter-character-043b0307",
@@ -1771,7 +1933,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L159",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Letter_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp letter character"
+      ]
     },
     {
       "id": "csharp-grammar-null-fb329000",
@@ -1809,7 +1974,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L15",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: NULL.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp null literal"
+      ]
     },
     {
       "id": "csharp-grammar-new-line-f98c8b63",
@@ -1849,7 +2017,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L42",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: New_Line.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp new line"
+      ]
     },
     {
       "id": "csharp-grammar-new-line-character-e6fb1274",
@@ -1890,7 +2061,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L62",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: New_Line_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp new line character"
+      ]
     },
     {
       "id": "csharp-grammar-not-slash-or-asterisk-4a5c7db4",
@@ -1932,7 +2106,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L79",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Not_Slash_Or_Asterisk.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp not slash or asterisk"
+      ]
     },
     {
       "id": "csharp-grammar-open-brace-escape-sequence-8af771e2",
@@ -1974,7 +2151,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L965",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Open_Brace_Escape_Sequence.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp open brace escape"
+      ]
     },
     {
       "id": "csharp-grammar-pp-and-expression-3512de5f",
@@ -2015,7 +2195,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L444",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_And_Expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp and expression",
+        "csharp preprocessor and"
+      ]
     },
     {
       "id": "csharp-grammar-pp-compilation-unit-name-1f9182d8",
@@ -2057,7 +2241,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L532",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Compilation_Unit_Name.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp compilation unit name",
+        "csharp preprocessor filename"
+      ]
     },
     {
       "id": "csharp-grammar-pp-compilation-unit-name-character-f48f02c8",
@@ -2100,7 +2288,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L536",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Compilation_Unit_Name_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp filename character",
+        "csharp preprocessor name character"
+      ]
     },
     {
       "id": "csharp-grammar-pp-conditional-6bf0491f",
@@ -2140,7 +2332,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L473",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Conditional.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp conditional",
+        "csharp preprocessor conditional"
+      ]
     },
     {
       "id": "csharp-grammar-pp-conditional-symbol-00dc6e3e",
@@ -2181,7 +2377,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L430",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Conditional_Symbol.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp conditional symbol",
+        "csharp preprocessor symbol"
+      ]
     },
     {
       "id": "csharp-grammar-pp-declaration-6439c814",
@@ -2221,7 +2421,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L467",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp declaration",
+        "csharp preprocessor define"
+      ]
     },
     {
       "id": "csharp-grammar-pp-diagnostic-076416bd",
@@ -2261,7 +2465,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L497",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Diagnostic.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp diagnostic",
+        "csharp preprocessor error warning"
+      ]
     },
     {
       "id": "csharp-grammar-pp-directive-dd5cb4c9",
@@ -2301,7 +2509,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L397",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Directive.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp directive",
+        "csharp preprocessor directive"
+      ]
     },
     {
       "id": "csharp-grammar-pp-elif-section-16aa566f",
@@ -2342,7 +2554,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L484",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Elif_Section.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp elif",
+        "csharp preprocessor elif"
+      ]
     },
     {
       "id": "csharp-grammar-pp-else-section-73cfb1b6",
@@ -2383,7 +2599,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L488",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Else_Section.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp else",
+        "csharp preprocessor else"
+      ]
     },
     {
       "id": "csharp-grammar-pp-end-region-b1c81358",
@@ -2424,7 +2644,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L516",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_End_Region.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pp endregion",
+        "csharp preprocessor endregion"
+      ]
     },
     {
       "id": "csharp-grammar-pp-endif-277111cd",
@@ -2464,7 +2688,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L492",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Endif.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp endif directive",
+        "preprocessor endif"
+      ]
     },
     {
       "id": "csharp-grammar-pp-equality-expression-7e7ab6b3",
@@ -2505,7 +2733,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L449",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Equality_Expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp equality expression",
+        "csharp preprocessor equality"
+      ]
     },
     {
       "id": "csharp-grammar-pp-expression-e0275789",
@@ -2545,7 +2777,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L436",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp preprocessor expression",
+        "csharp pp expression"
+      ]
     },
     {
       "id": "csharp-grammar-pp-if-section-069354d9",
@@ -2586,7 +2822,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L480",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_If_Section.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp if section",
+        "csharp preprocessor if"
+      ]
     },
     {
       "id": "csharp-grammar-pp-kind-5107e24c",
@@ -2626,7 +2866,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L401",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Kind.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp preprocessor kind",
+        "csharp pp directive type"
+      ]
     },
     {
       "id": "csharp-grammar-pp-line-0c610e96",
@@ -2666,7 +2910,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L521",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Line.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp line directive",
+        "csharp preprocessor line"
+      ]
     },
     {
       "id": "csharp-grammar-pp-line-indicator-23351c68",
@@ -2707,7 +2955,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L525",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Line_Indicator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp line indicator",
+        "csharp line directive"
+      ]
     },
     {
       "id": "csharp-grammar-pp-message-91f8b089",
@@ -2747,7 +2999,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L502",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Message.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp preprocessor message",
+        "csharp pp message"
+      ]
     },
     {
       "id": "csharp-grammar-pp-new-line-54a53d39",
@@ -2788,7 +3044,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L425",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_New_Line.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp preprocessor newline",
+        "csharp pp newline"
+      ]
     },
     {
       "id": "csharp-grammar-pp-nullable-50bba700",
@@ -2828,7 +3088,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L542",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Nullable.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp nullable directive",
+        "csharp nullable context"
+      ]
     },
     {
       "id": "csharp-grammar-pp-nullable-action-71231582",
@@ -2869,7 +3133,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L546",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Nullable_Action.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp nullable action",
+        "csharp nullable setting"
+      ]
     },
     {
       "id": "csharp-grammar-pp-nullable-target-2b3206e5",
@@ -2910,7 +3178,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L551",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Nullable_Target.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp nullable target"
+      ]
     },
     {
       "id": "csharp-grammar-pp-or-expression-de06d461",
@@ -2951,7 +3222,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L440",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Or_Expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp or expression",
+        "csharp logical or syntax"
+      ]
     },
     {
       "id": "csharp-grammar-pp-pragma-780db784",
@@ -2991,7 +3266,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L557",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Pragma.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pragma",
+        "csharp pragma directive"
+      ]
     },
     {
       "id": "csharp-grammar-pp-pragma-text-4515dc63",
@@ -3032,7 +3311,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L561",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Pragma_Text.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp pragma text",
+        "csharp pragma arguments"
+      ]
     },
     {
       "id": "csharp-grammar-pp-primary-expression-9d78ad07",
@@ -3073,7 +3356,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L459",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Primary_Expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp primary expression",
+        "csharp preprocessor expression"
+      ]
     },
     {
       "id": "csharp-grammar-pp-region-f0ac6198",
@@ -3113,7 +3400,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L507",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Region.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp region",
+        "csharp region directive"
+      ]
     },
     {
       "id": "csharp-grammar-pp-start-a31d5966",
@@ -3153,7 +3444,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L412",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Start.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp preprocessor start",
+        "csharp preprocessor directive"
+      ]
     },
     {
       "id": "csharp-grammar-pp-start-region-3b4de656",
@@ -3194,7 +3489,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L512",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Start_Region.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp region directive",
+        "csharp start region"
+      ]
     },
     {
       "id": "csharp-grammar-pp-unary-expression-c35e5632",
@@ -3235,7 +3534,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L454",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Unary_Expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp unary expression",
+        "csharp preprocessor unary"
+      ]
     },
     {
       "id": "csharp-grammar-pp-whitespace-914c1536",
@@ -3275,7 +3578,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L417",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: PP_Whitespace.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp whitespace",
+        "csharp preprocessor whitespace"
+      ]
     },
     {
       "id": "csharp-grammar-quote-escape-sequence-f262b56f",
@@ -3316,7 +3623,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L370",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Quote_Escape_Sequence.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp quote escape",
+        "csharp string quote"
+      ]
     },
     {
       "id": "csharp-grammar-real-literal-6f76ff68",
@@ -3356,7 +3667,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L289",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Real_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp real literal",
+        "csharp float literal"
+      ]
     },
     {
       "id": "csharp-grammar-real-type-suffix-0af9e1a3",
@@ -3397,7 +3712,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L305",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Real_Type_Suffix.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp real type suffix",
+        "csharp float type"
+      ]
     },
     {
       "id": "csharp-grammar-regular-interpolation-format-c3a9b3b1",
@@ -3438,7 +3757,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L897",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Regular_Interpolation_Format.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp interpolated string format",
+        "c# string interpolation syntax"
+      ]
     },
     {
       "id": "csharp-grammar-regular-string-literal-9a36e559",
@@ -3479,7 +3802,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L341",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Regular_String_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp regular string",
+        "c# string literal"
+      ]
     },
     {
       "id": "csharp-grammar-regular-string-literal-character-5ef6b456",
@@ -3521,7 +3848,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L345",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Regular_String_Literal_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp string character",
+        "c# string literal character"
+      ]
     },
     {
       "id": "csharp-grammar-slash-2f4f1005",
@@ -3559,7 +3890,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L19",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: SLASH.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp slash",
+        "c# slash operator"
+      ]
     },
     {
       "id": "csharp-grammar-sign-0c9618e9",
@@ -3597,7 +3932,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L301",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Sign.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp sign",
+        "c# sign operator"
+      ]
     },
     {
       "id": "csharp-grammar-simple-escape-sequence-67cd9d2e",
@@ -3638,7 +3977,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L326",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Simple_Escape_Sequence.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp escape sequence",
+        "c# string escape"
+      ]
     },
     {
       "id": "csharp-grammar-simple-identifier-3deaeb00",
@@ -3678,7 +4021,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L120",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Simple_Identifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp simple identifier",
+        "c# identifier"
+      ]
     },
     {
       "id": "csharp-grammar-single-character-ddd4c0e2",
@@ -3718,7 +4065,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L321",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Single_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp single character",
+        "c# character literal"
+      ]
     },
     {
       "id": "csharp-grammar-single-line-comment-ed8c0fe6",
@@ -3759,7 +4110,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L53",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Single_Line_Comment.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp single line comment",
+        "c# comment syntax"
+      ]
     },
     {
       "id": "csharp-grammar-single-regular-string-literal-character-c96568d2",
@@ -3802,7 +4157,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L352",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Single_Regular_String_Literal_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp string character",
+        "c# string character"
+      ]
     },
     {
       "id": "csharp-grammar-single-verbatim-string-literal-character-b6e4d339",
@@ -3845,7 +4204,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L366",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Single_Verbatim_String_Literal_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp verbatim string",
+        "c# verbatim string"
+      ]
     },
     {
       "id": "csharp-grammar-string-literal-95403367",
@@ -3885,7 +4248,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L336",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: String_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp string literal",
+        "c# string literal"
+      ]
     },
     {
       "id": "csharp-grammar-true-dfe88090",
@@ -3923,7 +4290,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L16",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: TRUE.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp true literal",
+        "csharp boolean true"
+      ]
     },
     {
       "id": "csharp-grammar-underscore-character-03f7007a",
@@ -3963,7 +4334,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L145",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Underscore_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp underscore character",
+        "csharp identifier underscore"
+      ]
     },
     {
       "id": "csharp-grammar-unicode-escape-sequence-1cd4d5f9",
@@ -4004,7 +4379,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L103",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Unicode_Escape_Sequence.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp unicode escape",
+        "csharp unicode sequence"
+      ]
     },
     {
       "id": "csharp-grammar-verbatim-interpolation-format-bc8398b3",
@@ -4045,7 +4424,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L944",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Verbatim_Interpolation_Format.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp verbatim interpolation",
+        "csharp interpolated string"
+      ]
     },
     {
       "id": "csharp-grammar-verbatim-string-literal-9bf01b93",
@@ -4086,7 +4469,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L357",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Verbatim_String_Literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp verbatim string",
+        "csharp string literal"
+      ]
     },
     {
       "id": "csharp-grammar-verbatim-string-literal-character-39c46ad5",
@@ -4128,7 +4515,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L361",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Verbatim_String_Literal_Character.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp verbatim string character",
+        "csharp string character"
+      ]
     },
     {
       "id": "csharp-grammar-whitespace-ca82e2b9",
@@ -4166,7 +4557,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L84",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: Whitespace.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp whitespace",
+        "csharp whitespace character"
+      ]
     },
     {
       "id": "csharp-grammar-abridged-deconstructor-2caf63ff",
@@ -4206,7 +4601,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1565",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: abridged_deconstructor.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp abridged deconstructor",
+        "csharp deconstruction"
+      ]
     },
     {
       "id": "csharp-grammar-abridged-deconstructor-element-cf11b85a",
@@ -4247,7 +4646,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1573",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: abridged_deconstructor_element.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp abridged deconstructor element",
+        "csharp deconstruction"
+      ]
     },
     {
       "id": "csharp-grammar-abridged-deconstructor-elements-892bc2ec",
@@ -4288,7 +4691,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1569",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: abridged_deconstructor_elements.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp abridged deconstructor elements",
+        "csharp deconstruction"
+      ]
     },
     {
       "id": "csharp-grammar-accessor-body-8174e4a8",
@@ -4328,7 +4735,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2352",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: accessor_body.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp accessor body",
+        "csharp property accessor"
+      ]
     },
     {
       "id": "csharp-grammar-accessor-declarations-d84ae509",
@@ -4368,7 +4779,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2328",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: accessor_declarations.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp accessor declarations",
+        "csharp property accessor"
+      ]
     },
     {
       "id": "csharp-grammar-accessor-modifier-869aa841",
@@ -4408,7 +4823,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2341",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: accessor_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp accessor modifier"
+      ]
     },
     {
       "id": "csharp-grammar-add-accessor-declaration-c226fd15",
@@ -4449,7 +4867,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2396",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: add_accessor_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp add accessor"
+      ]
     },
     {
       "id": "csharp-grammar-additive-expression-d62178fe",
@@ -4489,7 +4910,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1318",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: additive_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp additive expression"
+      ]
     },
     {
       "id": "csharp-grammar-addressof-expression-9bda90fd",
@@ -4529,7 +4953,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2837",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: addressof_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp address of operator"
+      ]
     },
     {
       "id": "csharp-grammar-and-expression-48bc508a",
@@ -4569,7 +4996,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1350",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: and_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp and expression"
+      ]
     },
     {
       "id": "csharp-grammar-anonymous-function-body-171d9d7c",
@@ -4610,7 +5040,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1453",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: anonymous_function_body.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous function body"
+      ]
     },
     {
       "id": "csharp-grammar-anonymous-function-parameter-modifier-3aa6468b",
@@ -4652,7 +5085,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1433",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: anonymous_function_parameter_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous function modifier"
+      ]
     },
     {
       "id": "csharp-grammar-anonymous-function-signature-04809471",
@@ -4693,7 +5129,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1415",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: anonymous_function_signature.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous function signature"
+      ]
     },
     {
       "id": "csharp-grammar-anonymous-method-expression-a4dc227d",
@@ -4734,7 +5173,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1411",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: anonymous_method_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous method"
+      ]
     },
     {
       "id": "csharp-grammar-anonymous-object-creation-expression-292c90a2",
@@ -4776,7 +5218,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1127",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: anonymous_object_creation_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous object"
+      ]
     },
     {
       "id": "csharp-grammar-anonymous-object-initializer-c3426653",
@@ -4817,7 +5262,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1131",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: anonymous_object_initializer.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous object initializer"
+      ]
     },
     {
       "id": "csharp-grammar-argument-b74f83c9",
@@ -4855,7 +5303,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L815",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: argument.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp method arguments",
+        "argument syntax"
+      ]
     },
     {
       "id": "csharp-grammar-argument-list-6e54bdfd",
@@ -4895,7 +5347,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L811",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: argument_list.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp argument list"
+      ]
     },
     {
       "id": "csharp-grammar-argument-name-460074fd",
@@ -4935,7 +5390,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L819",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: argument_name.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp named argument"
+      ]
     },
     {
       "id": "csharp-grammar-argument-value-e476f985",
@@ -4975,7 +5433,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L823",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: argument_value.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp argument value"
+      ]
     },
     {
       "id": "csharp-grammar-array-creation-expression-51747bc4",
@@ -5016,7 +5477,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1149",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: array_creation_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp array creation"
+      ]
     },
     {
       "id": "csharp-grammar-array-initializer-71b27f49",
@@ -5056,7 +5520,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2601",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: array_initializer.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp array initializer"
+      ]
     },
     {
       "id": "csharp-grammar-array-type-5f7a8ab9",
@@ -5096,7 +5563,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L616",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: array_type.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp array type"
+      ]
     },
     {
       "id": "csharp-grammar-assignment-ce7a7c10",
@@ -5134,7 +5604,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1535",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: assignment.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp assignment"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-a92bfd02",
@@ -5172,7 +5645,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2767",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-argument-expression-fc982b8f",
@@ -5213,7 +5689,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2797",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_argument_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute argument"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-arguments-845c4418",
@@ -5253,7 +5732,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2775",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_arguments.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute arguments"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-list-e8a27524",
@@ -5293,7 +5775,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2763",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_list.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute list"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-name-ae551cad",
@@ -5333,7 +5818,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2771",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_name.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute name"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-section-f0aadadd",
@@ -5373,7 +5861,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2750",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_section.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute section"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-target-898fe142",
@@ -5413,7 +5904,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2758",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_target.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute target"
+      ]
     },
     {
       "id": "csharp-grammar-attribute-target-specifier-145ce96e",
@@ -5454,7 +5948,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2754",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attribute_target_specifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attribute target specifier"
+      ]
     },
     {
       "id": "csharp-grammar-attributes-f1b4db36",
@@ -5492,7 +5989,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2746",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: attributes.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp attributes syntax"
+      ]
     },
     {
       "id": "csharp-grammar-await-expression-2872d573",
@@ -5532,7 +6032,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1282",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: await_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp await expression"
+      ]
     },
     {
       "id": "csharp-grammar-base-access-255badce",
@@ -5572,7 +6075,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1058",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: base_access.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp base access"
+      ]
     },
     {
       "id": "csharp-grammar-binary-operator-declarator-56cfcf37",
@@ -5613,7 +6119,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2470",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: binary_operator_declarator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp binary operator"
+      ]
     },
     {
       "id": "csharp-grammar-block-496aca80",
@@ -5651,7 +6160,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1640",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: block.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp block statement"
+      ]
     },
     {
       "id": "csharp-grammar-boolean-expression-03ef935d",
@@ -5691,7 +6203,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1611",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: boolean_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp boolean expression"
+      ]
     },
     {
       "id": "csharp-grammar-boolean-literal-89f5ac9e",
@@ -5731,7 +6246,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L235",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: boolean_literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp boolean literal"
+      ]
     },
     {
       "id": "csharp-grammar-break-statement-350f639d",
@@ -5771,7 +6289,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1885",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: break_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp break statement"
+      ]
     },
     {
       "id": "csharp-grammar-buffer-element-type-dc992040",
@@ -5812,7 +6333,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2873",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: buffer_element_type.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp buffer element type"
+      ]
     },
     {
       "id": "csharp-grammar-case-guard-082e9156",
@@ -5852,7 +6376,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1817",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: case_guard.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp case guard",
+        "csharp switch case when"
+      ]
     },
     {
       "id": "csharp-grammar-cast-expression-41391da4",
@@ -5892,7 +6420,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1277",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: cast_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp cast expression",
+        "csharp type casting"
+      ]
     },
     {
       "id": "csharp-grammar-catch-clauses-40d5d29f",
@@ -5932,7 +6464,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1919",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: catch_clauses.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp catch clauses",
+        "csharp exception handling"
+      ]
     },
     {
       "id": "csharp-grammar-checked-expression-30eba914",
@@ -5972,7 +6508,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1194",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: checked_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp checked expression",
+        "csharp overflow checking"
+      ]
     },
     {
       "id": "csharp-grammar-checked-statement-bdb3a62e",
@@ -6012,7 +6552,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1946",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: checked_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp checked statement",
+        "csharp checked block"
+      ]
     },
     {
       "id": "csharp-grammar-class-base-7120a60f",
@@ -6052,7 +6596,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2082",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: class_base.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp class base",
+        "csharp inheritance syntax"
+      ]
     },
     {
       "id": "csharp-grammar-class-body-6798fb2a",
@@ -6092,7 +6640,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2125",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: class_body.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp class body",
+        "csharp class members"
+      ]
     },
     {
       "id": "csharp-grammar-class-declaration-5bf700c7",
@@ -6132,7 +6684,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2053",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: class_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp class declaration",
+        "csharp class definition"
+      ]
     },
     {
       "id": "csharp-grammar-class-member-declaration-18186880",
@@ -6173,7 +6729,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2130",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: class_member_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp class member declaration",
+        "csharp class members"
+      ]
     },
     {
       "id": "csharp-grammar-class-modifier-3591a04a",
@@ -6213,7 +6773,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2060",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: class_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp class modifier",
+        "csharp class access"
+      ]
     },
     {
       "id": "csharp-grammar-class-type-5176dd9c",
@@ -6253,7 +6817,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L606",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: class_type.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp class type",
+        "csharp class reference"
+      ]
     },
     {
       "id": "csharp-grammar-collection-initializer-9bafa257",
@@ -6293,7 +6861,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1108",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: collection_initializer.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp collection initializer",
+        "csharp collection syntax"
+      ]
     },
     {
       "id": "csharp-grammar-comma-f36a4e58",
@@ -6331,7 +6903,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1183",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: comma.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp comma syntax",
+        "csharp comma token"
+      ]
     },
     {
       "id": "csharp-grammar-compilation-unit-f04e8c0e",
@@ -6371,7 +6947,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1986",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: compilation_unit.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp compilation unit",
+        "csharp file structure"
+      ]
     },
     {
       "id": "csharp-grammar-compound-assignment-3067c45e",
@@ -6411,7 +6991,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1584",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: compound_assignment.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp compound assignment",
+        "csharp shorthand assignment"
+      ]
     },
     {
       "id": "csharp-grammar-compound-assignment-operator-6adf5983",
@@ -6452,7 +7036,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1588",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: compound_assignment_operator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp compound assignment operator",
+        "csharp assignment operators"
+      ]
     },
     {
       "id": "csharp-grammar-conditional-and-expression-916e23fc",
@@ -6493,7 +7081,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1366",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: conditional_and_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp conditional and",
+        "csharp logical and"
+      ]
     },
     {
       "id": "csharp-grammar-conditional-expression-d7862cf4",
@@ -6533,7 +7125,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1399",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: conditional_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp conditional expression",
+        "csharp ternary operator"
+      ]
     },
     {
       "id": "csharp-grammar-conditional-or-expression-e65b35e7",
@@ -6574,7 +7170,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1371",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: conditional_or_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp conditional or",
+        "csharp logical or"
+      ]
     },
     {
       "id": "csharp-grammar-constant-declaration-67e99abf",
@@ -6614,7 +7214,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2145",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constant_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constant declaration",
+        "csharp const"
+      ]
     },
     {
       "id": "csharp-grammar-constant-declarator-1736f25e",
@@ -6654,7 +7258,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1725",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constant_declarator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constant declarator",
+        "csharp const declaration"
+      ]
     },
     {
       "id": "csharp-grammar-constant-declarators-4d48bf35",
@@ -6694,7 +7302,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1721",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constant_declarators.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constant declarators",
+        "csharp multiple constants"
+      ]
     },
     {
       "id": "csharp-grammar-constant-expression-17624ffb",
@@ -6734,7 +7346,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1606",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constant_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constant expression",
+        "csharp const expression"
+      ]
     },
     {
       "id": "csharp-grammar-constant-modifier-6d0af6dd",
@@ -6774,7 +7390,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2149",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constant_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constant modifier",
+        "csharp const modifiers"
+      ]
     },
     {
       "id": "csharp-grammar-constant-pattern-2c25fcec",
@@ -6814,7 +7434,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L750",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constant_pattern.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constant pattern",
+        "csharp pattern matching constant"
+      ]
     },
     {
       "id": "csharp-grammar-constructor-body-0bc6ec48",
@@ -6854,7 +7478,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2514",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constructor_body.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constructor body",
+        "csharp constructor implementation"
+      ]
     },
     {
       "id": "csharp-grammar-constructor-constraint-2c917c39",
@@ -6894,7 +7522,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2120",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constructor_constraint.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constructor constraint",
+        "csharp new constraint"
+      ]
     },
     {
       "id": "csharp-grammar-constructor-declaration-4133cc83",
@@ -6934,7 +7566,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2492",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constructor_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constructor declaration",
+        "csharp define constructor"
+      ]
     },
     {
       "id": "csharp-grammar-constructor-declarator-54eeeee1",
@@ -6974,7 +7610,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2505",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constructor_declarator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constructor declarator",
+        "csharp constructor signature"
+      ]
     },
     {
       "id": "csharp-grammar-constructor-initializer-bad553e1",
@@ -7014,7 +7654,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2509",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constructor_initializer.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constructor initializer",
+        "csharp base constructor call"
+      ]
     },
     {
       "id": "csharp-grammar-constructor-modifier-08e2fb66",
@@ -7054,7 +7698,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2496",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: constructor_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp constructor modifier",
+        "csharp constructor access"
+      ]
     },
     {
       "id": "csharp-grammar-contextual-keyword-592766c2",
@@ -7094,7 +7742,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L215",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: contextual_keyword.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp contextual keyword",
+        "csharp contextual keywords"
+      ]
     },
     {
       "id": "csharp-grammar-continue-statement-212244da",
@@ -7134,7 +7786,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1890",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: continue_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp continue",
+        "csharp continue statement"
+      ]
     },
     {
       "id": "csharp-grammar-conversion-operator-declarator-035a8d5a",
@@ -7175,7 +7831,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2480",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: conversion_operator_declarator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp conversion operator",
+        "csharp implicit explicit operator"
+      ]
     },
     {
       "id": "csharp-grammar-declaration-expression-01449bcd",
@@ -7215,7 +7875,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1389",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: declaration_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp declaration expression",
+        "csharp local variable declaration"
+      ]
     },
     {
       "id": "csharp-grammar-declaration-pattern-73d025be",
@@ -7255,7 +7919,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L755",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: declaration_pattern.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp declaration pattern",
+        "csharp pattern matching declaration"
+      ]
     },
     {
       "id": "csharp-grammar-declaration-statement-b460bc15",
@@ -7295,7 +7963,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1660",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: declaration_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp declaration statement",
+        "csharp variable declaration"
+      ]
     },
     {
       "id": "csharp-grammar-deconstructing-assignment-bd5ceae7",
@@ -7335,7 +8007,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1548",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: deconstructing_assignment.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp deconstructing assignment"
+      ]
     },
     {
       "id": "csharp-grammar-deconstructor-e330a6e2",
@@ -7373,7 +8048,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1552",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: deconstructor.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp deconstructor syntax"
+      ]
     },
     {
       "id": "csharp-grammar-deconstructor-element-1750151b",
@@ -7413,7 +8091,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1557",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: deconstructor_element.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp deconstructor element"
+      ]
     },
     {
       "id": "csharp-grammar-decorated-type-parameter-ca60a635",
@@ -7454,7 +8135,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2077",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: decorated_type_parameter.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp decorated type parameter"
+      ]
     },
     {
       "id": "csharp-grammar-default-argument-872421e6",
@@ -7494,7 +8178,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2271",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: default_argument.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp default argument"
+      ]
     },
     {
       "id": "csharp-grammar-default-literal-17240177",
@@ -7534,7 +8221,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1212",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: default_literal.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp default literal"
+      ]
     },
     {
       "id": "csharp-grammar-default-value-expression-d0c5c96b",
@@ -7575,7 +8265,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1203",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: default_value_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp default value expression"
+      ]
     },
     {
       "id": "csharp-grammar-delegate-creation-expression-a48155a4",
@@ -7616,7 +8309,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1157",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: delegate_creation_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delegate creation"
+      ]
     },
     {
       "id": "csharp-grammar-delegate-declaration-055b3184",
@@ -7656,7 +8352,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2708",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: delegate_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delegate declaration"
+      ]
     },
     {
       "id": "csharp-grammar-delegate-header-9826f14e",
@@ -7696,7 +8395,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2714",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: delegate_header.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delegate header"
+      ]
     },
     {
       "id": "csharp-grammar-delegate-modifier-cd929371",
@@ -7736,7 +8438,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2720",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: delegate_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delegate modifier"
+      ]
     },
     {
       "id": "csharp-grammar-delegate-type-75d655d2",
@@ -7776,7 +8481,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L639",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: delegate_type.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp delegate type"
+      ]
     },
     {
       "id": "csharp-grammar-dependent-access-f337d080",
@@ -7816,7 +8524,10 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1011",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: dependent_access.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp dependent access"
+      ]
     },
     {
       "id": "csharp-grammar-designation-c1193613",
@@ -7854,7 +8565,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L773",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: designation.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp designation",
+        "c# tuple designation"
+      ]
     },
     {
       "id": "csharp-grammar-designations-0172d631",
@@ -7892,7 +8607,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L780",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: designations.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp designations",
+        "c# tuple designations"
+      ]
     },
     {
       "id": "csharp-grammar-discard-designation-3f233cba",
@@ -7932,7 +8651,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L762",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: discard_designation.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp discard designation",
+        "c# underscore discard"
+      ]
     },
     {
       "id": "csharp-grammar-discard-pattern-f0dff2b8",
@@ -7972,7 +8695,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L806",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: discard_pattern.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp discard pattern",
+        "c# pattern matching discard"
+      ]
     },
     {
       "id": "csharp-grammar-discard-token-be7407a5",
@@ -8012,7 +8739,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L116",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: discard_token.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp discard token",
+        "c# underscore token"
+      ]
     },
     {
       "id": "csharp-grammar-do-statement-bb36b03a",
@@ -8052,7 +8783,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1835",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: do_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp do statement",
+        "c# do while loop"
+      ]
     },
     {
       "id": "csharp-grammar-element-access-8463492f",
@@ -8092,7 +8827,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1042",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: element_access.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp element access",
+        "c# array access"
+      ]
     },
     {
       "id": "csharp-grammar-element-initializer-5688cff0",
@@ -8132,7 +8871,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1117",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: element_initializer.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp element initializer",
+        "c# collection initializer"
+      ]
     },
     {
       "id": "csharp-grammar-element-initializer-list-7b62c8b1",
@@ -8173,7 +8916,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1113",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: element_initializer_list.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp element initializer list",
+        "c# initializer list"
+      ]
     },
     {
       "id": "csharp-grammar-embedded-statement-0b666fe1",
@@ -8213,7 +8960,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1622",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: embedded_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp embedded statement",
+        "c# statement block"
+      ]
     },
     {
       "id": "csharp-grammar-empty-statement-0c8ced23",
@@ -8253,7 +9004,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1650",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: empty_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp empty statement",
+        "c# semicolon statement"
+      ]
     },
     {
       "id": "csharp-grammar-enum-base-4301ea6b",
@@ -8293,7 +9048,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2674",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_base.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum base",
+        "c# enum type"
+      ]
     },
     {
       "id": "csharp-grammar-enum-body-bb9934b9",
@@ -8333,7 +9092,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2683",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_body.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum body",
+        "c# enum definition"
+      ]
     },
     {
       "id": "csharp-grammar-enum-declaration-2d44da95",
@@ -8373,7 +9136,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2670",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum declaration",
+        "c# enum declaration"
+      ]
     },
     {
       "id": "csharp-grammar-enum-member-declaration-443d18ba",
@@ -8414,7 +9181,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2703",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_member_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum member declaration",
+        "define enum member"
+      ]
     },
     {
       "id": "csharp-grammar-enum-member-declarations-75a38327",
@@ -8455,7 +9226,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2698",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_member_declarations.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum member declarations",
+        "multiple enum members"
+      ]
     },
     {
       "id": "csharp-grammar-enum-modifier-318b9716",
@@ -8495,7 +9270,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2689",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum modifier",
+        "enum access modifiers"
+      ]
     },
     {
       "id": "csharp-grammar-enum-type-8d9cb5aa",
@@ -8535,7 +9314,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L705",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: enum_type.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp enum type",
+        "enum type definition"
+      ]
     },
     {
       "id": "csharp-grammar-equality-expression-65de4db0",
@@ -8575,7 +9358,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1343",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: equality_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp equality expression",
+        "equality comparison syntax"
+      ]
     },
     {
       "id": "csharp-grammar-event-accessor-declarations-82706989",
@@ -8616,7 +9403,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2391",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: event_accessor_declarations.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp event accessors",
+        "event add remove accessors"
+      ]
     },
     {
       "id": "csharp-grammar-event-declaration-12fe578f",
@@ -8656,7 +9447,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2369",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: event_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp event declaration",
+        "define class event"
+      ]
     },
     {
       "id": "csharp-grammar-event-modifier-da121906",
@@ -8696,7 +9491,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2375",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: event_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp event modifier",
+        "event access modifiers"
+      ]
     },
     {
       "id": "csharp-grammar-exception-filter-d9c93b7d",
@@ -8736,7 +9535,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1933",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: exception_filter.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp exception filter",
+        "catch exception filter"
+      ]
     },
     {
       "id": "csharp-grammar-exception-specifier-50fdab63",
@@ -8776,7 +9579,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1929",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: exception_specifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp exception specifier",
+        "catch exception type"
+      ]
     },
     {
       "id": "csharp-grammar-exclusive-or-expression-c5df0906",
@@ -8817,7 +9624,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1355",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: exclusive_or_expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp exclusive or",
+        "bitwise xor operator"
+      ]
     },
     {
       "id": "csharp-grammar-explicit-anonymous-function-parameter-8448dc3e",
@@ -8859,7 +9670,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1429",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicit_anonymous_function_parameter.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous function parameter",
+        "anonymous parameter syntax"
+      ]
     },
     {
       "id": "csharp-grammar-explicit-anonymous-function-parameter-list-9b69c8cf",
@@ -8902,7 +9717,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1424",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicit_anonymous_function_parameter_list.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous parameter list",
+        "anonymous parameter list"
+      ]
     },
     {
       "id": "csharp-grammar-explicit-anonymous-function-signature-db803dd7",
@@ -8944,7 +9763,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1420",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicit_anonymous_function_signature.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp anonymous function signature",
+        "anonymous function signature"
+      ]
     },
     {
       "id": "csharp-grammar-explicitly-typed-default-d0a73d34",
@@ -8985,7 +9808,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1208",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicitly_typed_default.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp default value",
+        "default value expression"
+      ]
     },
     {
       "id": "csharp-grammar-explicitly-typed-local-variable-declaration-4b99e0c1",
@@ -9028,7 +9855,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1685",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicitly_typed_local_variable_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp local variable declaration",
+        "c# explicit type declaration"
+      ]
     },
     {
       "id": "csharp-grammar-explicitly-typed-local-variable-declarator-db867a72",
@@ -9071,7 +9902,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1694",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicitly_typed_local_variable_declarator.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp variable declarator",
+        "c# variable declaration syntax"
+      ]
     },
     {
       "id": "csharp-grammar-explicitly-typed-local-variable-declarators-dde4483e",
@@ -9114,7 +9949,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1689",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicitly_typed_local_variable_declarators.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp variable declarators",
+        "c# multiple variable declaration"
+      ]
     },
     {
       "id": "csharp-grammar-explicitly-typed-ref-local-variable-declaration-f9b9fe16",
@@ -9158,7 +9997,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1704",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: explicitly_typed_ref_local_variable_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp ref local variable",
+        "c# ref local declaration"
+      ]
     },
     {
       "id": "csharp-grammar-expression-b8bc0e4f",
@@ -9196,7 +10039,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1594",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: expression.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp expression",
+        "c# expression syntax"
+      ]
     },
     {
       "id": "csharp-grammar-expression-list-cb754126",
@@ -9236,7 +10083,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1122",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: expression_list.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp expression list",
+        "c# comma separated expressions"
+      ]
     },
     {
       "id": "csharp-grammar-expression-statement-a6220938",
@@ -9276,7 +10127,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1765",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: expression_statement.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp expression statement",
+        "c# statement syntax"
+      ]
     },
     {
       "id": "csharp-grammar-extern-alias-directive-8ab6b65b",
@@ -9317,7 +10172,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2006",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: extern_alias_directive.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp extern alias",
+        "c# alias directive"
+      ]
     },
     {
       "id": "csharp-grammar-field-declaration-8b89fc7d",
@@ -9357,7 +10216,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2158",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: field_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp field declaration",
+        "c# class field"
+      ]
     },
     {
       "id": "csharp-grammar-field-modifier-0c190137",
@@ -9397,7 +10260,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2162",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: field_modifier.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp field modifier",
+        "c# field access modifier"
+      ]
     },
     {
       "id": "csharp-grammar-finalizer-body-961c65ae",
@@ -9437,7 +10304,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2551",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: finalizer_body.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp finalizer body",
+        "c# finalizer syntax"
+      ]
     },
     {
       "id": "csharp-grammar-finalizer-declaration-16151817",
@@ -9477,7 +10348,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2543",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: finalizer_declaration.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp finalizer declaration",
+        "c# destructor syntax"
+      ]
     },
     {
       "id": "csharp-grammar-finally-clause-e3dd15f9",
@@ -9517,7 +10392,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L1941",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: finally_clause.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp finally clause",
+        "c# try finally"
+      ]
     },
     {
       "id": "csharp-grammar-fixed-parameter-1199d917",
@@ -9557,7 +10436,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2267",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: fixed_parameter.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp fixed parameter",
+        "c# method parameter"
+      ]
     },
     {
       "id": "csharp-grammar-fixed-parameters-d201b321",
@@ -9597,7 +10480,11 @@
       "removed_in": null,
       "source_url": "https://github.com/dotnet/csharpstandard/blob/draft-v8/standard/grammar.md#L2263",
       "provenance": "dotnet/csharpstandard Annex A ANTLR blocks: fixed_parameters.",
-      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included."
+      "limitations": "Normalized grammar, not executable code. Includes lexer fragments and unsafe productions; later feature proposals are not included.",
+      "search_phrases": [
+        "csharp fixed parameters",
+        "c# method parameters"
+      ]
     },
     {
       "id": "csharp-grammar-fixed-pointer-declarator-35079eac",

@@ -65,7 +65,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: access-level-modifier.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift access level modifiers",
+        "swift private fileprivate syntax"
+      ]
     },
     {
       "id": "swift-grammar-actor-body-62d442aa",
@@ -103,7 +107,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: actor-body.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift actor body",
+        "swift actor syntax"
+      ]
     },
     {
       "id": "swift-grammar-actor-declaration-8d565c4f",
@@ -141,7 +149,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: actor-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift actor declaration",
+        "swift actor definition"
+      ]
     },
     {
       "id": "swift-grammar-actor-isolation-modifier-6a61e225",
@@ -180,7 +192,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: actor-isolation-modifier.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift actor isolation",
+        "swift nonisolated"
+      ]
     },
     {
       "id": "swift-grammar-actor-member-ee0118d6",
@@ -218,7 +234,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: actor-member.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift actor member",
+        "swift actor content"
+      ]
     },
     {
       "id": "swift-grammar-actor-members-43c8b64c",
@@ -256,7 +276,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: actor-members.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift actor members",
+        "swift actor body"
+      ]
     },
     {
       "id": "swift-grammar-actor-name-d565b24f",
@@ -294,7 +318,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: actor-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift actor name",
+        "swift actor identifier"
+      ]
     },
     {
       "id": "swift-grammar-any-type-f042d465",
@@ -332,7 +360,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: any-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift any type",
+        "swift any keyword"
+      ]
     },
     {
       "id": "swift-grammar-architecture-4ca303a3",
@@ -368,7 +400,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: architecture.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift architecture",
+        "swift target architecture"
+      ]
     },
     {
       "id": "swift-grammar-argument-label-0c5dca08",
@@ -406,7 +442,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: argument-label.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift argument label",
+        "swift function label"
+      ]
     },
     {
       "id": "swift-grammar-argument-name-e69713f3",
@@ -444,7 +484,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: argument-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift argument name",
+        "swift function parameter"
+      ]
     },
     {
       "id": "swift-grammar-argument-names-922a36bb",
@@ -482,7 +526,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: argument-names.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift argument names",
+        "swift function parameters"
+      ]
     },
     {
       "id": "swift-grammar-array-literal-66e5c504",
@@ -520,7 +568,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: array-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift array literal",
+        "swift array syntax"
+      ]
     },
     {
       "id": "swift-grammar-array-literal-item-7530fd74",
@@ -559,7 +611,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: array-literal-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift array literal item",
+        "swift array element syntax"
+      ]
     },
     {
       "id": "swift-grammar-array-literal-items-738491fa",
@@ -598,7 +654,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: array-literal-items.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift array literal items",
+        "swift array elements"
+      ]
     },
     {
       "id": "swift-grammar-array-type-f7978d30",
@@ -636,7 +696,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: array-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift array type",
+        "swift array type syntax"
+      ]
     },
     {
       "id": "swift-grammar-as-pattern-b53ba997",
@@ -674,7 +738,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Patterns",
       "provenance": "The Swift Programming Language, Summary of the Grammar: as-pattern.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift as pattern",
+        "swift pattern matching as"
+      ]
     },
     {
       "id": "swift-grammar-assignment-operator-2589e56a",
@@ -712,7 +780,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: assignment-operator.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift assignment operator",
+        "swift equals operator"
+      ]
     },
     {
       "id": "swift-grammar-attribute-a92bfd02",
@@ -748,7 +820,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Attributes",
       "provenance": "The Swift Programming Language, Summary of the Grammar: attribute.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift attribute syntax",
+        "swift attribute"
+      ]
     },
     {
       "id": "swift-grammar-attribute-argument-clause-07ba04ce",
@@ -787,7 +863,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Attributes",
       "provenance": "The Swift Programming Language, Summary of the Grammar: attribute-argument-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift attribute argument clause",
+        "swift attribute arguments"
+      ]
     },
     {
       "id": "swift-grammar-attribute-name-be6ed8f8",
@@ -825,7 +905,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Attributes",
       "provenance": "The Swift Programming Language, Summary of the Grammar: attribute-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift attribute name"
+      ]
     },
     {
       "id": "swift-grammar-attributes-f1b4db36",
@@ -861,7 +944,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Attributes",
       "provenance": "The Swift Programming Language, Summary of the Grammar: attributes.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift attributes",
+        "swift attribute list"
+      ]
     },
     {
       "id": "swift-grammar-availability-argument-d9696ef2",
@@ -899,7 +986,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: availability-argument.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift availability argument",
+        "swift availability check"
+      ]
     },
     {
       "id": "swift-grammar-availability-arguments-fbe422e5",
@@ -937,7 +1028,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: availability-arguments.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift availability arguments",
+        "swift availability list"
+      ]
     },
     {
       "id": "swift-grammar-availability-condition-300ab187",
@@ -975,7 +1070,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: availability-condition.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift availability check",
+        "swift available version"
+      ]
     },
     {
       "id": "swift-grammar-await-operator-376d534d",
@@ -1013,7 +1112,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: await-operator.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift await operator",
+        "swift async await"
+      ]
     },
     {
       "id": "swift-grammar-balanced-token-d43d48b8",
@@ -1051,7 +1154,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Attributes",
       "provenance": "The Swift Programming Language, Summary of the Grammar: balanced-token.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift balanced token",
+        "swift parser tokens"
+      ]
     },
     {
       "id": "swift-grammar-balanced-tokens-051ac124",
@@ -1089,7 +1196,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Attributes",
       "provenance": "The Swift Programming Language, Summary of the Grammar: balanced-tokens.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift balanced tokens",
+        "swift token list"
+      ]
     },
     {
       "id": "swift-grammar-binary-digit-e76a6770",
@@ -1127,7 +1238,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: binary-digit.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift binary digit",
+        "swift binary number"
+      ]
     },
     {
       "id": "swift-grammar-binary-literal-1667b274",
@@ -1165,7 +1280,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: binary-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift binary literal",
+        "swift binary number"
+      ]
     },
     {
       "id": "swift-grammar-binary-literal-character-4db54b23",
@@ -1204,7 +1323,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: binary-literal-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift binary character",
+        "swift binary literal"
+      ]
     },
     {
       "id": "swift-grammar-binary-literal-characters-7bbf442a",
@@ -1243,7 +1366,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: binary-literal-characters.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift binary characters",
+        "swift binary literal"
+      ]
     },
     {
       "id": "swift-grammar-boolean-literal-30e88089",
@@ -1281,7 +1408,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: boolean-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift boolean literal",
+        "swift true false"
+      ]
     },
     {
       "id": "swift-grammar-boxed-protocol-type-1175b27a",
@@ -1320,7 +1451,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: boxed-protocol-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift boxed protocol",
+        "swift any protocol"
+      ]
     },
     {
       "id": "swift-grammar-branch-statement-1ad27dc2",
@@ -1358,7 +1493,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: branch-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift branch statement",
+        "swift control flow"
+      ]
     },
     {
       "id": "swift-grammar-break-statement-c388493d",
@@ -1396,7 +1535,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: break-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift break statement",
+        "swift loop break"
+      ]
     },
     {
       "id": "swift-grammar-capture-list-74c61027",
@@ -1434,7 +1577,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: capture-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift capture list"
+      ]
     },
     {
       "id": "swift-grammar-capture-list-item-1fef9fc7",
@@ -1473,7 +1619,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: capture-list-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift capture list item"
+      ]
     },
     {
       "id": "swift-grammar-capture-list-items-c6b52af7",
@@ -1512,7 +1661,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: capture-list-items.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift capture list items"
+      ]
     },
     {
       "id": "swift-grammar-capture-specifier-3a8f9421",
@@ -1550,7 +1702,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: capture-specifier.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift capture specifier"
+      ]
     },
     {
       "id": "swift-grammar-case-condition-e228b4ae",
@@ -1588,7 +1743,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: case-condition.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift case condition"
+      ]
     },
     {
       "id": "swift-grammar-case-item-list-061214ef",
@@ -1627,7 +1785,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: case-item-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift case item list"
+      ]
     },
     {
       "id": "swift-grammar-case-label-2f735157",
@@ -1665,7 +1826,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: case-label.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift case label"
+      ]
     },
     {
       "id": "swift-grammar-catch-clause-c4d7264a",
@@ -1703,7 +1867,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: catch-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift catch clause"
+      ]
     },
     {
       "id": "swift-grammar-catch-clauses-54538fa1",
@@ -1741,7 +1908,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: catch-clauses.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift catch clauses"
+      ]
     },
     {
       "id": "swift-grammar-catch-pattern-0228932c",
@@ -1779,7 +1949,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: catch-pattern.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift catch pattern"
+      ]
     },
     {
       "id": "swift-grammar-catch-pattern-list-4e685d73",
@@ -1818,7 +1991,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: catch-pattern-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift catch pattern list"
+      ]
     },
     {
       "id": "swift-grammar-class-body-1c7218c0",
@@ -1856,7 +2032,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: class-body.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift class body"
+      ]
     },
     {
       "id": "swift-grammar-class-declaration-87dce011",
@@ -1894,7 +2073,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: class-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift class declaration",
+        "swift define class"
+      ]
     },
     {
       "id": "swift-grammar-class-member-ebad82fc",
@@ -1932,7 +2115,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: class-member.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift class member",
+        "swift class declaration members"
+      ]
     },
     {
       "id": "swift-grammar-class-members-c816de84",
@@ -1970,7 +2157,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: class-members.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift class members",
+        "swift class body members"
+      ]
     },
     {
       "id": "swift-grammar-class-name-0e02ad29",
@@ -2008,7 +2199,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: class-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift class name",
+        "swift class identifier"
+      ]
     },
     {
       "id": "swift-grammar-closure-expression-8c226f75",
@@ -2046,7 +2241,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: closure-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift closure expression",
+        "swift closure syntax"
+      ]
     },
     {
       "id": "swift-grammar-closure-parameter-eda8bb34",
@@ -2084,7 +2283,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: closure-parameter.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift closure parameter",
+        "swift closure argument"
+      ]
     },
     {
       "id": "swift-grammar-closure-parameter-clause-6a0cf101",
@@ -2123,7 +2326,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: closure-parameter-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift closure parameter clause",
+        "swift closure parameters"
+      ]
     },
     {
       "id": "swift-grammar-closure-parameter-list-3fdc14d7",
@@ -2162,7 +2369,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: closure-parameter-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift closure parameter list",
+        "swift closure arguments"
+      ]
     },
     {
       "id": "swift-grammar-closure-parameter-name-b3aa22fc",
@@ -2201,7 +2412,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: closure-parameter-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift closure parameter name",
+        "swift closure argument name"
+      ]
     },
     {
       "id": "swift-grammar-closure-signature-6f4199ea",
@@ -2239,7 +2454,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: closure-signature.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift closure signature",
+        "swift closure definition"
+      ]
     },
     {
       "id": "swift-grammar-code-block-18e7d84e",
@@ -2277,7 +2496,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: code-block.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift code block",
+        "swift block syntax"
+      ]
     },
     {
       "id": "swift-grammar-comment-c44bb2fd",
@@ -2313,7 +2536,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: comment.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift comment syntax",
+        "swift line comment"
+      ]
     },
     {
       "id": "swift-grammar-comment-text-a6f7607b",
@@ -2351,7 +2578,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: comment-text.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift comment text",
+        "swift comment content"
+      ]
     },
     {
       "id": "swift-grammar-comment-text-item-7cec005b",
@@ -2390,7 +2621,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: comment-text-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift comment text item",
+        "swift comment character"
+      ]
     },
     {
       "id": "swift-grammar-compilation-condition-fe0fc467",
@@ -2428,7 +2663,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: compilation-condition.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift compilation condition",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-compiler-control-statement-31f25bb7",
@@ -2467,7 +2706,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: compiler-control-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift compiler control",
+        "swift diagnostic directive"
+      ]
     },
     {
       "id": "swift-grammar-condition-596d40a4",
@@ -2503,7 +2746,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: condition.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift condition",
+        "swift if condition"
+      ]
     },
     {
       "id": "swift-grammar-condition-list-d3ae1514",
@@ -2541,7 +2788,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: condition-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift condition list",
+        "swift multiple conditions"
+      ]
     },
     {
       "id": "swift-grammar-conditional-compilation-block-a06aa53e",
@@ -2580,7 +2831,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: conditional-compilation-block.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift conditional compilation",
+        "swift if directive"
+      ]
     },
     {
       "id": "swift-grammar-conditional-expression-b5d7ab90",
@@ -2618,7 +2873,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: conditional-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift conditional expression",
+        "swift if switch expression"
+      ]
     },
     {
       "id": "swift-grammar-conditional-operator-aea204f7",
@@ -2656,7 +2915,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: conditional-operator.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift conditional operator",
+        "swift ternary operator"
+      ]
     },
     {
       "id": "swift-grammar-conditional-switch-case-fc274ef1",
@@ -2695,7 +2958,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: conditional-switch-case.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift conditional switch",
+        "swift switch case"
+      ]
     },
     {
       "id": "swift-grammar-conformance-requirement-28e92921",
@@ -2733,7 +3000,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: conformance-requirement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift conformance requirement",
+        "swift protocol conformance"
+      ]
     },
     {
       "id": "swift-grammar-constant-declaration-e913b732",
@@ -2771,7 +3042,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: constant-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift constant declaration",
+        "swift let keyword"
+      ]
     },
     {
       "id": "swift-grammar-continue-statement-270d160a",
@@ -2809,7 +3084,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: continue-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift continue statement",
+        "swift continue loop"
+      ]
     },
     {
       "id": "swift-grammar-control-transfer-statement-a21421a6",
@@ -2848,7 +3127,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: control-transfer-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift control transfer",
+        "swift break continue return"
+      ]
     },
     {
       "id": "swift-grammar-decimal-digit-63dd820c",
@@ -2886,7 +3169,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-digit.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal digit",
+        "swift number digit"
+      ]
     },
     {
       "id": "swift-grammar-decimal-digits-aa8c2556",
@@ -2924,7 +3211,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-digits.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal digits",
+        "swift number sequence"
+      ]
     },
     {
       "id": "swift-grammar-decimal-exponent-67c6fe2d",
@@ -2962,7 +3253,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-exponent.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal exponent",
+        "swift float exponent"
+      ]
     },
     {
       "id": "swift-grammar-decimal-fraction-913ad80c",
@@ -3000,7 +3295,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-fraction.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal fraction",
+        "swift float fraction"
+      ]
     },
     {
       "id": "swift-grammar-decimal-literal-03a4324a",
@@ -3038,7 +3337,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal literal",
+        "swift number literal"
+      ]
     },
     {
       "id": "swift-grammar-decimal-literal-character-6d3a0ec3",
@@ -3077,7 +3380,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-literal-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal character",
+        "swift number character"
+      ]
     },
     {
       "id": "swift-grammar-decimal-literal-characters-5f661456",
@@ -3116,7 +3423,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: decimal-literal-characters.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift decimal characters",
+        "swift number sequence"
+      ]
     },
     {
       "id": "swift-grammar-declaration-abcd0ee1",
@@ -3152,7 +3463,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift declaration",
+        "swift declaration syntax"
+      ]
     },
     {
       "id": "swift-grammar-declaration-modifier-2f279666",
@@ -3190,7 +3505,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: declaration-modifier.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift declaration modifier",
+        "swift access modifier"
+      ]
     },
     {
       "id": "swift-grammar-declaration-modifiers-dbc8cf25",
@@ -3228,7 +3547,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: declaration-modifiers.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift declaration modifiers",
+        "swift access control modifiers"
+      ]
     },
     {
       "id": "swift-grammar-default-argument-clause-23fa08e9",
@@ -3267,7 +3590,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: default-argument-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift default argument",
+        "swift function default parameter"
+      ]
     },
     {
       "id": "swift-grammar-default-label-28ea2bd2",
@@ -3305,7 +3632,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: default-label.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift default label",
+        "swift switch default case"
+      ]
     },
     {
       "id": "swift-grammar-defer-statement-3da00d08",
@@ -3343,7 +3674,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: defer-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift defer statement",
+        "swift defer block"
+      ]
     },
     {
       "id": "swift-grammar-deinitializer-declaration-4777b72a",
@@ -3381,7 +3716,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: deinitializer-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift deinitializer",
+        "swift deinit method"
+      ]
     },
     {
       "id": "swift-grammar-dictionary-literal-6793201f",
@@ -3419,7 +3758,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dictionary-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dictionary literal",
+        "swift dictionary syntax"
+      ]
     },
     {
       "id": "swift-grammar-dictionary-literal-item-85e5b7b6",
@@ -3458,7 +3801,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dictionary-literal-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dictionary item",
+        "swift dictionary key value"
+      ]
     },
     {
       "id": "swift-grammar-dictionary-literal-items-dd9b3a49",
@@ -3497,7 +3844,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dictionary-literal-items.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dictionary items"
+      ]
     },
     {
       "id": "swift-grammar-dictionary-type-1127e552",
@@ -3535,7 +3885,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dictionary-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dictionary type"
+      ]
     },
     {
       "id": "swift-grammar-didset-clause-ecd7f10a",
@@ -3574,7 +3927,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: didSet-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift didset",
+        "swift property observer"
+      ]
     },
     {
       "id": "swift-grammar-do-statement-f01f5739",
@@ -3612,7 +3969,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: do-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift do statement",
+        "swift do catch block"
+      ]
     },
     {
       "id": "swift-grammar-dot-operator-character-78505e66",
@@ -3651,7 +4012,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dot-operator-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dot operator",
+        "swift dot character"
+      ]
     },
     {
       "id": "swift-grammar-dot-operator-characters-7ce5edb5",
@@ -3690,7 +4055,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dot-operator-characters.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dot operator characters",
+        "swift dot sequence"
+      ]
     },
     {
       "id": "swift-grammar-dot-operator-head-7d34939f",
@@ -3729,7 +4098,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: dot-operator-head.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift dot operator head",
+        "swift dot operator"
+      ]
     },
     {
       "id": "swift-grammar-element-name-e3fae5bf",
@@ -3767,7 +4140,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: element-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift element name",
+        "swift identifier"
+      ]
     },
     {
       "id": "swift-grammar-else-clause-9bd47143",
@@ -3805,7 +4182,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: else-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift else clause",
+        "swift if else"
+      ]
     },
     {
       "id": "swift-grammar-else-directive-a2efd8fc",
@@ -3843,7 +4224,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: else-directive.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift else directive",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-else-directive-clause-700d698f",
@@ -3882,7 +4267,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: else-directive-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift else directive clause",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-elseif-directive-1c468bd7",
@@ -3920,7 +4309,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: elseif-directive.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift elseif directive",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-elseif-directive-clause-cafa39cb",
@@ -3959,7 +4352,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: elseif-directive-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift elseif directive clause",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-elseif-directive-clauses-19388cb2",
@@ -3998,7 +4395,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: elseif-directive-clauses.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift elseif directive clauses",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-endif-directive-2112e7f5",
@@ -4036,7 +4437,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: endif-directive.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift endif directive",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-enum-case-name-2511de6b",
@@ -4075,7 +4480,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: enum-case-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift enum case name",
+        "swift enum case"
+      ]
     },
     {
       "id": "swift-grammar-enum-case-pattern-fe68dcb8",
@@ -4114,7 +4523,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Patterns",
       "provenance": "The Swift Programming Language, Summary of the Grammar: enum-case-pattern.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift enum case pattern",
+        "swift enum matching"
+      ]
     },
     {
       "id": "swift-grammar-enum-declaration-ca0275ba",
@@ -4152,7 +4565,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: enum-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift enum declaration"
+      ]
     },
     {
       "id": "swift-grammar-enum-name-cf4bdb5e",
@@ -4190,7 +4606,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: enum-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift enum name"
+      ]
     },
     {
       "id": "swift-grammar-environment-ba528516",
@@ -4226,7 +4645,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: environment.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift environment target"
+      ]
     },
     {
       "id": "swift-grammar-escape-sequence-a9e6920e",
@@ -4264,7 +4686,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift escape sequence"
+      ]
     },
     {
       "id": "swift-grammar-escaped-character-c83bb96c",
@@ -4302,7 +4727,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: escaped-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift escaped character"
+      ]
     },
     {
       "id": "swift-grammar-escaped-newline-9568a78b",
@@ -4340,7 +4768,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: escaped-newline.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift escaped newline"
+      ]
     },
     {
       "id": "swift-grammar-explicit-member-expression-f9d22b5a",
@@ -4379,7 +4810,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: explicit-member-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift explicit member expression"
+      ]
     },
     {
       "id": "swift-grammar-expression-b8bc0e4f",
@@ -4415,7 +4849,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift expression"
+      ]
     },
     {
       "id": "swift-grammar-expression-pattern-15618c6a",
@@ -4453,7 +4890,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Patterns",
       "provenance": "The Swift Programming Language, Summary of the Grammar: expression-pattern.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift expression pattern"
+      ]
     },
     {
       "id": "swift-grammar-extended-regular-expression-literal-delimiter-3b0abe9b",
@@ -4494,7 +4934,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: extended-regular-expression-literal-delimiter.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift regex literal delimiter"
+      ]
     },
     {
       "id": "swift-grammar-extended-string-literal-delimiter-8ba9fe4c",
@@ -4534,7 +4977,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: extended-string-literal-delimiter.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift string literal delimiter"
+      ]
     },
     {
       "id": "swift-grammar-extension-body-26601f91",
@@ -4572,7 +5018,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: extension-body.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift extension body",
+        "extension syntax"
+      ]
     },
     {
       "id": "swift-grammar-extension-declaration-e0474a98",
@@ -4610,7 +5060,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: extension-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift extension declaration"
+      ]
     },
     {
       "id": "swift-grammar-extension-member-34a5901f",
@@ -4648,7 +5101,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: extension-member.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift extension member"
+      ]
     },
     {
       "id": "swift-grammar-extension-members-cb0a7774",
@@ -4686,7 +5142,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: extension-members.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift extension members"
+      ]
     },
     {
       "id": "swift-grammar-external-parameter-name-b18dec66",
@@ -4725,7 +5184,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: external-parameter-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift external parameter name"
+      ]
     },
     {
       "id": "swift-grammar-fallthrough-statement-ccf75390",
@@ -4763,7 +5225,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: fallthrough-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift fallthrough statement"
+      ]
     },
     {
       "id": "swift-grammar-file-path-e2ad9af4",
@@ -4801,7 +5266,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: file-path.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift file path"
+      ]
     },
     {
       "id": "swift-grammar-floating-point-e-cecfeccc",
@@ -4840,7 +5308,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: floating-point-e.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift floating point exponent"
+      ]
     },
     {
       "id": "swift-grammar-floating-point-literal-1ad1c484",
@@ -4879,7 +5350,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: floating-point-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift floating point literal"
+      ]
     },
     {
       "id": "swift-grammar-floating-point-p-2971274d",
@@ -4918,7 +5392,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: floating-point-p.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift floating point p"
+      ]
     },
     {
       "id": "swift-grammar-for-in-statement-149b3e57",
@@ -4957,7 +5434,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: for-in-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift for in loop"
+      ]
     },
     {
       "id": "swift-grammar-forced-value-expression-2318e6b3",
@@ -4996,7 +5476,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: forced-value-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift forced value"
+      ]
     },
     {
       "id": "swift-grammar-function-body-1f921895",
@@ -5034,7 +5517,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-body.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function body"
+      ]
     },
     {
       "id": "swift-grammar-function-call-argument-10b525ac",
@@ -5073,7 +5559,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-call-argument.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function call argument"
+      ]
     },
     {
       "id": "swift-grammar-function-call-argument-clause-3c588d50",
@@ -5113,7 +5602,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-call-argument-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function call arguments"
+      ]
     },
     {
       "id": "swift-grammar-function-call-argument-list-b13e9bc3",
@@ -5153,7 +5645,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-call-argument-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function call argument list"
+      ]
     },
     {
       "id": "swift-grammar-function-call-expression-eaf749b2",
@@ -5192,7 +5687,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-call-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function call expression"
+      ]
     },
     {
       "id": "swift-grammar-function-declaration-48875f7d",
@@ -5230,7 +5728,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function declaration"
+      ]
     },
     {
       "id": "swift-grammar-function-head-ed424707",
@@ -5268,7 +5769,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-head.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function head"
+      ]
     },
     {
       "id": "swift-grammar-function-name-3e2962a2",
@@ -5306,7 +5810,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function name"
+      ]
     },
     {
       "id": "swift-grammar-function-result-3fe129fa",
@@ -5344,7 +5851,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-result.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function result"
+      ]
     },
     {
       "id": "swift-grammar-function-signature-55345b1b",
@@ -5382,7 +5892,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-signature.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function signature"
+      ]
     },
     {
       "id": "swift-grammar-function-type-3623f1d1",
@@ -5420,7 +5933,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function type"
+      ]
     },
     {
       "id": "swift-grammar-function-type-argument-d4db9d6e",
@@ -5459,7 +5975,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-type-argument.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function type argument"
+      ]
     },
     {
       "id": "swift-grammar-function-type-argument-clause-abedd273",
@@ -5499,7 +6018,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-type-argument-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function type arguments",
+        "function type syntax"
+      ]
     },
     {
       "id": "swift-grammar-function-type-argument-list-f413a65d",
@@ -5539,7 +6062,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: function-type-argument-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift function argument list",
+        "swift function parameters"
+      ]
     },
     {
       "id": "swift-grammar-generic-argument-46e96bf5",
@@ -5577,7 +6104,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-argument.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic argument",
+        "swift generic type parameter"
+      ]
     },
     {
       "id": "swift-grammar-generic-argument-clause-16de303a",
@@ -5616,7 +6147,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-argument-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic argument clause",
+        "swift generic syntax"
+      ]
     },
     {
       "id": "swift-grammar-generic-argument-list-d40de991",
@@ -5655,7 +6190,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-argument-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic argument list",
+        "swift generic parameters"
+      ]
     },
     {
       "id": "swift-grammar-generic-parameter-3c81c9e5",
@@ -5693,7 +6232,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-parameter.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic parameter",
+        "swift generic type"
+      ]
     },
     {
       "id": "swift-grammar-generic-parameter-clause-e0449aeb",
@@ -5732,7 +6275,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-parameter-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic parameter clause",
+        "swift generic syntax"
+      ]
     },
     {
       "id": "swift-grammar-generic-parameter-list-3041d4be",
@@ -5771,7 +6318,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-parameter-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic parameter list",
+        "swift generic parameters"
+      ]
     },
     {
       "id": "swift-grammar-generic-where-clause-c534d046",
@@ -5810,7 +6361,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Generic-Parameters-and-Arguments",
       "provenance": "The Swift Programming Language, Summary of the Grammar: generic-where-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift generic where clause",
+        "swift generic constraint"
+      ]
     },
     {
       "id": "swift-grammar-getter-clause-6ecd0b23",
@@ -5848,7 +6403,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: getter-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift getter clause",
+        "swift property getter"
+      ]
     },
     {
       "id": "swift-grammar-getter-keyword-clause-ab8e5f35",
@@ -5887,7 +6446,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: getter-keyword-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift getter keyword",
+        "swift property getter"
+      ]
     },
     {
       "id": "swift-grammar-getter-setter-block-ed7d1be7",
@@ -5926,7 +6489,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: getter-setter-block.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift getter setter block",
+        "swift property accessors"
+      ]
     },
     {
       "id": "swift-grammar-getter-setter-keyword-block-f5741283",
@@ -5966,7 +6533,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: getter-setter-keyword-block.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift getter setter keyword",
+        "swift property accessors"
+      ]
     },
     {
       "id": "swift-grammar-guard-statement-e03e14d7",
@@ -6004,7 +6575,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: guard-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift guard statement",
+        "swift guard else"
+      ]
     },
     {
       "id": "swift-grammar-hexadecimal-digit-5dd18f43",
@@ -6042,7 +6617,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: hexadecimal-digit.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift hexadecimal digit",
+        "swift hex digit"
+      ]
     },
     {
       "id": "swift-grammar-hexadecimal-exponent-cffb4819",
@@ -6080,7 +6659,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: hexadecimal-exponent.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift hexadecimal exponent",
+        "swift hex exponent"
+      ]
     },
     {
       "id": "swift-grammar-hexadecimal-fraction-bca77f98",
@@ -6118,7 +6701,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: hexadecimal-fraction.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift hexadecimal fraction",
+        "swift hex fraction"
+      ]
     },
     {
       "id": "swift-grammar-hexadecimal-literal-c3eac6a0",
@@ -6156,7 +6743,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: hexadecimal-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift hexadecimal literal",
+        "swift hex number"
+      ]
     },
     {
       "id": "swift-grammar-hexadecimal-literal-character-0b6f84ff",
@@ -6195,7 +6786,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: hexadecimal-literal-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift hex literal character",
+        "swift hex char"
+      ]
     },
     {
       "id": "swift-grammar-hexadecimal-literal-characters-3d0f917c",
@@ -6234,7 +6829,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: hexadecimal-literal-characters.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift hex literal characters",
+        "swift hex characters"
+      ]
     },
     {
       "id": "swift-grammar-identifier-285437db",
@@ -6270,7 +6869,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: identifier.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift identifier",
+        "swift identifier syntax"
+      ]
     },
     {
       "id": "swift-grammar-identifier-character-967308a8",
@@ -6308,7 +6911,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: identifier-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift identifier character",
+        "swift identifier char"
+      ]
     },
     {
       "id": "swift-grammar-identifier-characters-d000dea5",
@@ -6346,7 +6953,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: identifier-characters.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift identifier characters",
+        "swift identifier chars"
+      ]
     },
     {
       "id": "swift-grammar-identifier-head-16ee8ad2",
@@ -6384,7 +6995,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: identifier-head.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift identifier head",
+        "swift identifier start"
+      ]
     },
     {
       "id": "swift-grammar-identifier-list-518278a3",
@@ -6422,7 +7037,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: identifier-list.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift identifier list"
+      ]
     },
     {
       "id": "swift-grammar-identifier-pattern-8f0336f9",
@@ -6460,7 +7078,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Patterns",
       "provenance": "The Swift Programming Language, Summary of the Grammar: identifier-pattern.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift identifier pattern",
+        "swift pattern matching identifier"
+      ]
     },
     {
       "id": "swift-grammar-if-directive-43447e34",
@@ -6498,7 +7120,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: if-directive.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift if directive",
+        "swift conditional compilation"
+      ]
     },
     {
       "id": "swift-grammar-if-directive-clause-7ba80fd5",
@@ -6537,7 +7163,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: if-directive-clause.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift if directive clause",
+        "swift conditional compilation block"
+      ]
     },
     {
       "id": "swift-grammar-if-expression-53b2f0d0",
@@ -6575,7 +7205,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: if-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift if expression",
+        "swift if statement result"
+      ]
     },
     {
       "id": "swift-grammar-if-expression-tail-28bb1292",
@@ -6614,7 +7248,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: if-expression-tail.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift if expression tail",
+        "swift if else expression"
+      ]
     },
     {
       "id": "swift-grammar-if-statement-7d598b99",
@@ -6652,7 +7290,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: if-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift if statement",
+        "swift if control flow"
+      ]
     },
     {
       "id": "swift-grammar-implicit-member-expression-3ff92cd2",
@@ -6691,7 +7333,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: implicit-member-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift implicit member",
+        "swift dot syntax member"
+      ]
     },
     {
       "id": "swift-grammar-implicit-parameter-name-a88d3200",
@@ -6730,7 +7376,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: implicit-parameter-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift implicit parameter",
+        "swift numbered parameter"
+      ]
     },
     {
       "id": "swift-grammar-implicitly-unwrapped-optional-type-bfa9d6c8",
@@ -6770,7 +7420,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: implicitly-unwrapped-optional-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift implicitly unwrapped",
+        "swift force unwrap type"
+      ]
     },
     {
       "id": "swift-grammar-import-declaration-737ec268",
@@ -6808,7 +7462,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: import-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift import declaration",
+        "swift import module"
+      ]
     },
     {
       "id": "swift-grammar-import-kind-77eecff3",
@@ -6846,7 +7504,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: import-kind.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift import kind",
+        "swift import type"
+      ]
     },
     {
       "id": "swift-grammar-import-path-7341c7b8",
@@ -6884,7 +7546,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: import-path.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift import path",
+        "swift import module path"
+      ]
     },
     {
       "id": "swift-grammar-in-out-expression-07f9b718",
@@ -6923,7 +7589,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: in-out-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift inout expression",
+        "swift inout parameter"
+      ]
     },
     {
       "id": "swift-grammar-infix-expression-6ad465de",
@@ -6961,7 +7631,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: infix-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift infix expression syntax"
+      ]
     },
     {
       "id": "swift-grammar-infix-expressions-09143b3d",
@@ -6999,7 +7672,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: infix-expressions.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift infix expressions"
+      ]
     },
     {
       "id": "swift-grammar-infix-operator-346e4460",
@@ -7037,7 +7713,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: infix-operator.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift infix operator"
+      ]
     },
     {
       "id": "swift-grammar-infix-operator-declaration-c2bae3c8",
@@ -7076,7 +7755,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: infix-operator-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift infix operator declaration"
+      ]
     },
     {
       "id": "swift-grammar-infix-operator-group-5e0d1b77",
@@ -7115,7 +7797,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: infix-operator-group.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift infix operator group"
+      ]
     },
     {
       "id": "swift-grammar-initializer-f9d7a792",
@@ -7151,7 +7836,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: initializer.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift initializer syntax"
+      ]
     },
     {
       "id": "swift-grammar-initializer-body-c9941e48",
@@ -7189,7 +7877,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: initializer-body.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift initializer body"
+      ]
     },
     {
       "id": "swift-grammar-initializer-declaration-4f5053c4",
@@ -7227,7 +7918,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: initializer-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift initializer declaration"
+      ]
     },
     {
       "id": "swift-grammar-initializer-expression-57dd223a",
@@ -7265,7 +7959,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: initializer-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift initializer expression"
+      ]
     },
     {
       "id": "swift-grammar-initializer-head-7773c234",
@@ -7303,7 +8000,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: initializer-head.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift initializer head"
+      ]
     },
     {
       "id": "swift-grammar-inline-space-789767c9",
@@ -7341,7 +8041,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: inline-space.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift inline space"
+      ]
     },
     {
       "id": "swift-grammar-inline-spaces-ce8a3ee7",
@@ -7379,7 +8082,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: inline-spaces.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift inline spaces"
+      ]
     },
     {
       "id": "swift-grammar-integer-literal-f77c108e",
@@ -7417,7 +8123,10 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: integer-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift integer literal"
+      ]
     },
     {
       "id": "swift-grammar-interpolated-string-literal-87019ef0",
@@ -7456,7 +8165,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: interpolated-string-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift interpolated string",
+        "swift string interpolation"
+      ]
     },
     {
       "id": "swift-grammar-interpolated-text-dc9f5f51",
@@ -7494,7 +8207,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: interpolated-text.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift interpolated text",
+        "swift string interpolation text"
+      ]
     },
     {
       "id": "swift-grammar-interpolated-text-item-fdbfd932",
@@ -7533,7 +8250,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: interpolated-text-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift interpolated text item",
+        "swift string interpolation item"
+      ]
     },
     {
       "id": "swift-grammar-is-pattern-92891687",
@@ -7571,7 +8292,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Patterns",
       "provenance": "The Swift Programming Language, Summary of the Grammar: is-pattern.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift is pattern",
+        "swift type check pattern"
+      ]
     },
     {
       "id": "swift-grammar-key-path-component-540a8ce1",
@@ -7610,7 +8335,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: key-path-component.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift key path component",
+        "swift keypath"
+      ]
     },
     {
       "id": "swift-grammar-key-path-components-0c110939",
@@ -7649,7 +8378,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: key-path-components.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift key path components",
+        "swift keypath chain"
+      ]
     },
     {
       "id": "swift-grammar-key-path-expression-0c6431df",
@@ -7688,7 +8421,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: key-path-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift key path expression",
+        "swift keypath syntax"
+      ]
     },
     {
       "id": "swift-grammar-key-path-postfix-21c9e003",
@@ -7727,7 +8464,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: key-path-postfix.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift key path postfix",
+        "swift keypath access"
+      ]
     },
     {
       "id": "swift-grammar-key-path-postfixes-76080910",
@@ -7766,7 +8507,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: key-path-postfixes.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift key path postfixes",
+        "swift keypath chain"
+      ]
     },
     {
       "id": "swift-grammar-key-path-string-expression-40035788",
@@ -7806,7 +8551,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: key-path-string-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift key path string",
+        "swift keypath string"
+      ]
     },
     {
       "id": "swift-grammar-label-name-01154f31",
@@ -7844,7 +8593,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: label-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift label name",
+        "swift statement label"
+      ]
     },
     {
       "id": "swift-grammar-labeled-statement-3540541f",
@@ -7882,7 +8635,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: labeled-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift labeled statement",
+        "swift loop label"
+      ]
     },
     {
       "id": "swift-grammar-labeled-trailing-closure-7713e4e6",
@@ -7921,7 +8678,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: labeled-trailing-closure.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift labeled trailing closure",
+        "swift trailing closure"
+      ]
     },
     {
       "id": "swift-grammar-labeled-trailing-closures-6169a2b8",
@@ -7960,7 +8721,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: labeled-trailing-closures.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift labeled trailing closures",
+        "swift trailing closures"
+      ]
     },
     {
       "id": "swift-grammar-line-break-11e627d8",
@@ -7998,7 +8763,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: line-break.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift line break characters",
+        "newline representation"
+      ]
     },
     {
       "id": "swift-grammar-line-control-statement-f94330be",
@@ -8037,7 +8806,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: line-control-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift source location",
+        "line control statement"
+      ]
     },
     {
       "id": "swift-grammar-line-number-e59577f7",
@@ -8075,7 +8848,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: line-number.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift line number",
+        "line number format"
+      ]
     },
     {
       "id": "swift-grammar-literal-829f8d84",
@@ -8111,7 +8888,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift literal types",
+        "swift literal syntax"
+      ]
     },
     {
       "id": "swift-grammar-literal-expression-7c8d00c0",
@@ -8149,7 +8930,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: literal-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift literal expression",
+        "literal value expression"
+      ]
     },
     {
       "id": "swift-grammar-local-parameter-name-804656f9",
@@ -8188,7 +8973,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: local-parameter-name.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift local parameter name",
+        "function parameter name"
+      ]
     },
     {
       "id": "swift-grammar-loop-statement-f8fb6179",
@@ -8226,7 +9015,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Statements",
       "provenance": "The Swift Programming Language, Summary of the Grammar: loop-statement.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift loop statement",
+        "loop syntax swift"
+      ]
     },
     {
       "id": "swift-grammar-macro-declaration-117ce795",
@@ -8264,7 +9057,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: macro-declaration.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift macro declaration",
+        "define swift macro"
+      ]
     },
     {
       "id": "swift-grammar-macro-definition-f096da44",
@@ -8302,7 +9099,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: macro-definition.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift macro definition",
+        "macro body definition"
+      ]
     },
     {
       "id": "swift-grammar-macro-expansion-expression-0e8292aa",
@@ -8341,7 +9142,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Expressions",
       "provenance": "The Swift Programming Language, Summary of the Grammar: macro-expansion-expression.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift macro expansion",
+        "macro expansion syntax"
+      ]
     },
     {
       "id": "swift-grammar-macro-function-signature-result-2c13e241",
@@ -8381,7 +9186,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: macro-function-signature-result.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift macro result",
+        "macro return type"
+      ]
     },
     {
       "id": "swift-grammar-macro-head-69b7ef7e",
@@ -8419,7 +9228,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: macro-head.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift macro head",
+        "macro declaration head"
+      ]
     },
     {
       "id": "swift-grammar-macro-signature-29d12fc4",
@@ -8457,7 +9270,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: macro-signature.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift macro signature",
+        "macro signature syntax"
+      ]
     },
     {
       "id": "swift-grammar-metatype-type-db8888d0",
@@ -8495,7 +9312,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Types",
       "provenance": "The Swift Programming Language, Summary of the Grammar: metatype-type.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift metatype type",
+        "metatype syntax"
+      ]
     },
     {
       "id": "swift-grammar-multiline-comment-82905f6c",
@@ -8533,7 +9354,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-comment.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline comment",
+        "multiline comment syntax"
+      ]
     },
     {
       "id": "swift-grammar-multiline-comment-text-1371fb33",
@@ -8572,7 +9397,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-comment-text.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline comment",
+        "swift block comment"
+      ]
     },
     {
       "id": "swift-grammar-multiline-comment-text-item-25333a6b",
@@ -8612,7 +9441,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-comment-text-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift comment text",
+        "swift multiline comment content"
+      ]
     },
     {
       "id": "swift-grammar-multiline-interpolated-text-d9e1036b",
@@ -8651,7 +9484,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-interpolated-text.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline interpolation",
+        "swift string interpolation"
+      ]
     },
     {
       "id": "swift-grammar-multiline-interpolated-text-item-1809e953",
@@ -8691,7 +9528,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-interpolated-text-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline interpolation",
+        "swift string interpolation item"
+      ]
     },
     {
       "id": "swift-grammar-multiline-quoted-text-6a704262",
@@ -8730,7 +9571,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-quoted-text.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline quoted text",
+        "swift string literal content"
+      ]
     },
     {
       "id": "swift-grammar-multiline-quoted-text-item-d2ad6e6d",
@@ -8770,7 +9615,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-quoted-text-item.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift quoted text",
+        "swift string character"
+      ]
     },
     {
       "id": "swift-grammar-multiline-string-literal-closing-delimiter-cc0dc66a",
@@ -8811,7 +9660,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-string-literal-closing-delimiter.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline string delimiter",
+        "swift string closing"
+      ]
     },
     {
       "id": "swift-grammar-multiline-string-literal-opening-delimiter-dba458cc",
@@ -8852,7 +9705,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: multiline-string-literal-opening-delimiter.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift multiline string delimiter",
+        "swift string opening"
+      ]
     },
     {
       "id": "swift-grammar-mutation-modifier-7335f8fb",
@@ -8890,7 +9747,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Declarations",
       "provenance": "The Swift Programming Language, Summary of the Grammar: mutation-modifier.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift mutation modifier",
+        "swift mutating keyword"
+      ]
     },
     {
       "id": "swift-grammar-nil-literal-35ebbcd7",
@@ -8928,7 +9789,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: nil-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift nil literal",
+        "swift nil value"
+      ]
     },
     {
       "id": "swift-grammar-numeric-literal-ba5c00c9",
@@ -8966,7 +9831,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: numeric-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift numeric literal",
+        "swift number syntax"
+      ]
     },
     {
       "id": "swift-grammar-octal-digit-519a8f49",
@@ -9004,7 +9873,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: octal-digit.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift octal digit",
+        "swift octal number"
+      ]
     },
     {
       "id": "swift-grammar-octal-literal-ee793033",
@@ -9042,7 +9915,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: octal-literal.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift octal literal",
+        "swift octal number"
+      ]
     },
     {
       "id": "swift-grammar-octal-literal-character-be56445f",
@@ -9081,7 +9958,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: octal-literal-character.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift octal literal character",
+        "swift octal digit"
+      ]
     },
     {
       "id": "swift-grammar-octal-literal-characters-55bff0b2",
@@ -9120,7 +10001,11 @@
       "removed_in": null,
       "source_url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/summaryofthegrammar/#Lexical-Structure",
       "provenance": "The Swift Programming Language, Summary of the Grammar: octal-literal-characters.",
-      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded."
+      "limitations": "Normalized grammar, not executable code. Beta documentation snapshot, not a release guarantee. Compiler-only productions excluded.",
+      "search_phrases": [
+        "swift octal literal characters",
+        "swift octal number"
+      ]
     },
     {
       "id": "swift-grammar-opaque-type-0335f9ed",

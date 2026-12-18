@@ -65,7 +65,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4126",
       "provenance": "Ruby project, parse.y including %rule helpers: after_rescue.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rescue block syntax",
+        "ruby after rescue context"
+      ]
     },
     {
       "id": "ruby-grammar-allow-exits-ac63bf65",
@@ -104,7 +108,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3107",
       "provenance": "Ruby project, parse.y including %rule helpers: allow_exits.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby allow exits",
+        "ruby grammar"
+      ]
     },
     {
       "id": "ruby-grammar-aref-args-6eb73a30",
@@ -143,7 +151,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4140",
       "provenance": "Ruby project, parse.y including %rule helpers: aref_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby aref args",
+        "ruby array access grammar"
+      ]
     },
     {
       "id": "ruby-grammar-arg-b25f03de",
@@ -180,7 +192,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3832",
       "provenance": "Ruby project, parse.y including %rule helpers: arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby assignment grammar",
+        "ruby arg grammar"
+      ]
     },
     {
       "id": "ruby-grammar-arg-rhs-af56822d",
@@ -219,7 +235,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4157",
       "provenance": "Ruby project, parse.y including %rule helpers: arg_rhs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby arg rhs",
+        "ruby assignment grammar"
+      ]
     },
     {
       "id": "ruby-grammar-arg-splat-c6b7840e",
@@ -258,7 +278,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4337",
       "provenance": "Ruby project, parse.y including %rule helpers: arg_splat.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby arg splat",
+        "ruby splat operator"
+      ]
     },
     {
       "id": "ruby-grammar-arg-value-e86a73c6",
@@ -297,7 +321,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4133",
       "provenance": "Ruby project, parse.y including %rule helpers: arg_value.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby arg value",
+        "ruby grammar"
+      ]
     },
     {
       "id": "ruby-grammar-args-090772cf",
@@ -334,7 +362,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4314",
       "provenance": "Ruby project, parse.y including %rule helpers: args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby args",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-args-forward-5fb77c16",
@@ -373,7 +405,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6486",
       "provenance": "Ruby project, parse.y including %rule helpers: args_forward.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby args forward",
+        "ruby forward arguments"
+      ]
     },
     {
       "id": "ruby-grammar-args-tail-b6760d37",
@@ -412,7 +448,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6371",
       "provenance": "Ruby project, parse.y including %rule helpers: args_tail.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby args tail",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-assoc-a0683526",
@@ -449,7 +489,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6789",
       "provenance": "Ruby project, parse.y including %rule helpers: assoc.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby assoc",
+        "ruby hash syntax"
+      ]
     },
     {
       "id": "ruby-grammar-assoc-list-2298ae6f",
@@ -488,7 +532,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6754",
       "provenance": "Ruby project, parse.y including %rule helpers: assoc_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby assoc list",
+        "ruby hash grammar"
+      ]
     },
     {
       "id": "ruby-grammar-assocs-0a2bfe3d",
@@ -525,7 +573,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6762",
       "provenance": "Ruby project, parse.y including %rule helpers: assocs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby assocs",
+        "ruby hash grammar"
+      ]
     },
     {
       "id": "ruby-grammar-backref-51c9c69a",
@@ -562,7 +614,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6312",
       "provenance": "Ruby project, parse.y including %rule helpers: backref.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby backref syntax",
+        "ruby regex backreference"
+      ]
     },
     {
       "id": "ruby-grammar-begin-block-0ddcaed9",
@@ -601,7 +657,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3030",
       "provenance": "Ruby project, parse.y including %rule helpers: begin_block.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby begin block",
+        "ruby begin end block"
+      ]
     },
     {
       "id": "ruby-grammar-begin-defined-10d506ec",
@@ -640,7 +700,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4119",
       "provenance": "Ruby project, parse.y including %rule helpers: begin_defined.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby begin defined",
+        "ruby defined keyword"
+      ]
     },
     {
       "id": "ruby-grammar-blkarg-mark-ba77c273",
@@ -679,7 +743,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6681",
       "provenance": "Ruby project, parse.y including %rule helpers: blkarg_mark.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby blkarg mark",
+        "ruby block argument"
+      ]
     },
     {
       "id": "ruby-grammar-block-arg-fc66369f",
@@ -718,7 +786,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4288",
       "provenance": "Ruby project, parse.y including %rule helpers: block_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block arg",
+        "ruby block argument"
+      ]
     },
     {
       "id": "ruby-grammar-block-args-tail-b456edd1",
@@ -758,7 +830,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4996",
       "provenance": "Ruby project, parse.y including %rule helpers: block_args_tail.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block args tail",
+        "ruby block arguments"
+      ]
     },
     {
       "id": "ruby-grammar-block-call-a67a867e",
@@ -797,7 +873,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5248",
       "provenance": "Ruby project, parse.y including %rule helpers: block_call.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block call",
+        "ruby block invocation"
+      ]
     },
     {
       "id": "ruby-grammar-block-command-6fe3c144",
@@ -836,7 +916,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3441",
       "provenance": "Ruby project, parse.y including %rule helpers: block_command.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block command"
+      ]
     },
     {
       "id": "ruby-grammar-block-open-065386a9",
@@ -875,7 +958,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3028",
       "provenance": "Ruby project, parse.y including %rule helpers: block_open.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block open",
+        "ruby block start"
+      ]
     },
     {
       "id": "ruby-grammar-block-param-1d347946",
@@ -914,7 +1001,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5026",
       "provenance": "Ruby project, parse.y including %rule helpers: block_param.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block param",
+        "ruby block parameter"
+      ]
     },
     {
       "id": "ruby-grammar-block-param-def-d1495b76",
@@ -954,7 +1045,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5111",
       "provenance": "Ruby project, parse.y including %rule helpers: block_param_def.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block param def",
+        "ruby block parameter"
+      ]
     },
     {
       "id": "ruby-grammar-bodystmt-38805e1d",
@@ -991,7 +1086,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3040",
       "provenance": "Ruby project, parse.y including %rule helpers: bodystmt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby body statement",
+        "ruby block syntax"
+      ]
     },
     {
       "id": "ruby-grammar-brace-block-a8a5eaf0",
@@ -1030,7 +1129,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5345",
       "provenance": "Ruby project, parse.y including %rule helpers: brace_block.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby brace block",
+        "ruby block syntax"
+      ]
     },
     {
       "id": "ruby-grammar-brace-body-b1282929",
@@ -1069,7 +1172,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5359",
       "provenance": "Ruby project, parse.y including %rule helpers: brace_body.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby brace body",
+        "ruby block body"
+      ]
     },
     {
       "id": "ruby-grammar-bv-decls-eb310f0f",
@@ -1108,7 +1215,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5140",
       "provenance": "Ruby project, parse.y including %rule helpers: bv_decls.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block variable",
+        "ruby variable declaration"
+      ]
     },
     {
       "id": "ruby-grammar-bvar-2416dc18",
@@ -1145,7 +1256,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5146",
       "provenance": "Ruby project, parse.y including %rule helpers: bvar.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block variable",
+        "ruby variable name"
+      ]
     },
     {
       "id": "ruby-grammar-call-args-9e95911d",
@@ -1184,7 +1299,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4223",
       "provenance": "Ruby project, parse.y including %rule helpers: call_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby call arguments",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-call-op-2960d421",
@@ -1223,7 +1342,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6843",
       "provenance": "Ruby project, parse.y including %rule helpers: call_op.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby call operator",
+        "ruby method call"
+      ]
     },
     {
       "id": "ruby-grammar-call-op2-aa45c530",
@@ -1262,7 +1385,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6847",
       "provenance": "Ruby project, parse.y including %rule helpers: call_op2.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby call operator",
+        "ruby method call"
+      ]
     },
     {
       "id": "ruby-grammar-case-args-797cec33",
@@ -1301,7 +1428,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5397",
       "provenance": "Ruby project, parse.y including %rule helpers: case_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby case arguments",
+        "ruby case statement"
+      ]
     },
     {
       "id": "ruby-grammar-case-body-799c3115",
@@ -1340,7 +1471,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5421",
       "provenance": "Ruby project, parse.y including %rule helpers: case_body.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby case body",
+        "ruby case statement"
+      ]
     },
     {
       "id": "ruby-grammar-cases-352b8477",
@@ -1377,7 +1512,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5431",
       "provenance": "Ruby project, parse.y including %rule helpers: cases.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby case statement",
+        "ruby case else"
+      ]
     },
     {
       "id": "ruby-grammar-cmd-brace-block-6d711f0d",
@@ -1417,7 +1556,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3449",
       "provenance": "Ruby project, parse.y including %rule helpers: cmd_brace_block.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby brace block",
+        "ruby block syntax"
+      ]
     },
     {
       "id": "ruby-grammar-cname-6a283978",
@@ -1454,7 +1597,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3727",
       "provenance": "Ruby project, parse.y including %rule helpers: cname.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby cname identifier"
+      ]
     },
     {
       "id": "ruby-grammar-command-5d347fd9",
@@ -1491,7 +1637,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3464",
       "provenance": "Ruby project, parse.y including %rule helpers: command.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby command syntax"
+      ]
     },
     {
       "id": "ruby-grammar-command-args-d17c6760",
@@ -1530,7 +1679,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4250",
       "provenance": "Ruby project, parse.y including %rule helpers: command_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby command arguments"
+      ]
     },
     {
       "id": "ruby-grammar-command-asgn-eacc845a",
@@ -1569,7 +1721,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3242",
       "provenance": "Ruby project, parse.y including %rule helpers: command_asgn.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby command assignment"
+      ]
     },
     {
       "id": "ruby-grammar-command-call-74778148",
@@ -1608,7 +1763,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3437",
       "provenance": "Ruby project, parse.y including %rule helpers: command_call.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby command call"
+      ]
     },
     {
       "id": "ruby-grammar-command-rhs-0b779e64",
@@ -1647,7 +1805,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3318",
       "provenance": "Ruby project, parse.y including %rule helpers: command_rhs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby command rhs"
+      ]
     },
     {
       "id": "ruby-grammar-compstmt-c26a3c39",
@@ -1684,7 +1845,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3070",
       "provenance": "Ruby project, parse.y including %rule helpers: compstmt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby compound statement"
+      ]
     },
     {
       "id": "ruby-grammar-cpath-77a905d8",
@@ -1721,7 +1885,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3738",
       "provenance": "Ruby project, parse.y including %rule helpers: cpath.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby cpath"
+      ]
     },
     {
       "id": "ruby-grammar-def-name-6de106bb",
@@ -1760,7 +1927,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3384",
       "provenance": "Ruby project, parse.y including %rule helpers: def_name.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby def name"
+      ]
     },
     {
       "id": "ruby-grammar-defn-head-1feb305c",
@@ -1799,7 +1969,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3396",
       "provenance": "Ruby project, parse.y including %rule helpers: defn_head.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby defn head"
+      ]
     },
     {
       "id": "ruby-grammar-defs-head-94de7650",
@@ -1838,7 +2011,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3405",
       "provenance": "Ruby project, parse.y including %rule helpers: defs_head.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby defs head"
+      ]
     },
     {
       "id": "ruby-grammar-do-ac0b52a2",
@@ -1875,7 +2051,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4895",
       "provenance": "Ruby project, parse.y including %rule helpers: do.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby do keyword"
+      ]
     },
     {
       "id": "ruby-grammar-do-block-123f3a4a",
@@ -1914,7 +2093,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5240",
       "provenance": "Ruby project, parse.y including %rule helpers: do_block.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby do block",
+        "ruby do end block"
+      ]
     },
     {
       "id": "ruby-grammar-do-body-fcb512ad",
@@ -1953,7 +2136,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5376",
       "provenance": "Ruby project, parse.y including %rule helpers: do_body.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby do body",
+        "ruby block body"
+      ]
     },
     {
       "id": "ruby-grammar-dot-or-colon-cb2ffe26",
@@ -1993,7 +2180,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6839",
       "provenance": "Ruby project, parse.y including %rule helpers: dot_or_colon.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby dot or colon",
+        "ruby method call syntax"
+      ]
     },
     {
       "id": "ruby-grammar-dsym-29c8ead4",
@@ -2030,7 +2221,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6247",
       "provenance": "Ruby project, parse.y including %rule helpers: dsym.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby dsym",
+        "ruby dynamic symbol"
+      ]
     },
     {
       "id": "ruby-grammar-endless-arg-0a40e707",
@@ -2069,7 +2264,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4080",
       "provenance": "Ruby project, parse.y including %rule helpers: endless_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby endless arg",
+        "ruby endless method argument"
+      ]
     },
     {
       "id": "ruby-grammar-endless-command-8f61605d",
@@ -2108,7 +2307,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3304",
       "provenance": "Ruby project, parse.y including %rule helpers: endless_command.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby endless command",
+        "ruby endless method"
+      ]
     },
     {
       "id": "ruby-grammar-exc-list-f444d737",
@@ -2147,7 +2350,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5950",
       "provenance": "Ruby project, parse.y including %rule helpers: exc_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby exc list",
+        "ruby exception list"
+      ]
     },
     {
       "id": "ruby-grammar-exc-var-de3dc057",
@@ -2186,7 +2393,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5962",
       "provenance": "Ruby project, parse.y including %rule helpers: exc_var.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby exc var",
+        "ruby exception variable"
+      ]
     },
     {
       "id": "ruby-grammar-excessed-comma-a2950233",
@@ -2225,7 +2436,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5018",
       "provenance": "Ruby project, parse.y including %rule helpers: excessed_comma.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby excessed comma",
+        "ruby trailing comma"
+      ]
     },
     {
       "id": "ruby-grammar-expr-60ba1dd5",
@@ -2262,7 +2477,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3334",
       "provenance": "Ruby project, parse.y including %rule helpers: expr.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby expr",
+        "ruby expression"
+      ]
     },
     {
       "id": "ruby-grammar-expr-value-806da51c",
@@ -2301,7 +2520,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3419",
       "provenance": "Ruby project, parse.y including %rule helpers: expr_value.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby expr value",
+        "ruby expression value"
+      ]
     },
     {
       "id": "ruby-grammar-expr-value-do-6d883b05",
@@ -2341,7 +2564,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3430",
       "provenance": "Ruby project, parse.y including %rule helpers: expr_value_do.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby do block",
+        "ruby expression do"
+      ]
     },
     {
       "id": "ruby-grammar-f-any-kwrest-3df8c83a",
@@ -2381,7 +2608,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4986",
       "provenance": "Ruby project, parse.y including %rule helpers: f_any_kwrest.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby keyword rest argument",
+        "ruby kwrest"
+      ]
     },
     {
       "id": "ruby-grammar-f-arg-3ae39f5c",
@@ -2420,7 +2651,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6578",
       "provenance": "Ruby project, parse.y including %rule helpers: f_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby method arguments",
+        "ruby argument list"
+      ]
     },
     {
       "id": "ruby-grammar-f-arg-asgn-4bc0472d",
@@ -2460,7 +2695,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6546",
       "provenance": "Ruby project, parse.y including %rule helpers: f_arg_asgn.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby argument assignment",
+        "ruby method assignment"
+      ]
     },
     {
       "id": "ruby-grammar-f-arg-item-697c3420",
@@ -2500,7 +2739,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6554",
       "provenance": "Ruby project, parse.y including %rule helpers: f_arg_item.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby argument item",
+        "ruby method arg"
+      ]
     },
     {
       "id": "ruby-grammar-f-arglist-97638672",
@@ -2539,7 +2782,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6353",
       "provenance": "Ruby project, parse.y including %rule helpers: f_arglist.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby argument list",
+        "ruby method args"
+      ]
     },
     {
       "id": "ruby-grammar-f-args-bcf5e743",
@@ -2578,7 +2825,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6408",
       "provenance": "Ruby project, parse.y including %rule helpers: f_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby method arguments",
+        "ruby args list"
+      ]
     },
     {
       "id": "ruby-grammar-f-bad-arg-df1fc154",
@@ -2618,7 +2869,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6497",
       "provenance": "Ruby project, parse.y including %rule helpers: f_bad_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby bad argument",
+        "ruby invalid argument"
+      ]
     },
     {
       "id": "ruby-grammar-f-block-arg-ea644dd0",
@@ -2658,7 +2913,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6685",
       "provenance": "Ruby project, parse.y including %rule helpers: f_block_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block argument",
+        "ruby block arg"
+      ]
     },
     {
       "id": "ruby-grammar-f-block-kw-99588044",
@@ -2698,7 +2957,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6625",
       "provenance": "Ruby project, parse.y including %rule helpers: f_block_kw.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby block keyword",
+        "ruby block arg"
+      ]
     },
     {
       "id": "ruby-grammar-f-eq-e53d59db",
@@ -2737,7 +3000,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4994",
       "provenance": "Ruby project, parse.y including %rule helpers: f_eq.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby equality operator",
+        "ruby equals"
+      ]
     },
     {
       "id": "ruby-grammar-f-kw-6f0cd2b7",
@@ -2776,7 +3043,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6611",
       "provenance": "Ruby project, parse.y including %rule helpers: f_kw.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby keyword argument",
+        "ruby kwarg"
+      ]
     },
     {
       "id": "ruby-grammar-f-kwarg-kw-a6bfdbe6",
@@ -2815,7 +3086,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2932",
       "provenance": "Ruby project, parse.y including %rule helpers: f_kwarg(kw).",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby keyword arguments",
+        "ruby kwarg syntax"
+      ]
     },
     {
       "id": "ruby-grammar-f-kwrest-658f8a3c",
@@ -2854,7 +3129,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6649",
       "provenance": "Ruby project, parse.y including %rule helpers: f_kwrest.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby keyword rest",
+        "ruby kwrest argument"
+      ]
     },
     {
       "id": "ruby-grammar-f-label-4d35dea5",
@@ -2893,7 +3172,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6591",
       "provenance": "Ruby project, parse.y including %rule helpers: f_label.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby label argument",
+        "ruby hash label"
+      ]
     },
     {
       "id": "ruby-grammar-f-larglist-03a423a3",
@@ -2932,7 +3215,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5207",
       "provenance": "Ruby project, parse.y including %rule helpers: f_larglist.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby argument list",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-f-marg-97ded9f6",
@@ -2971,7 +3258,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4922",
       "provenance": "Ruby project, parse.y including %rule helpers: f_marg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby method argument",
+        "ruby method parameter"
+      ]
     },
     {
       "id": "ruby-grammar-f-marg-list-a2d2874a",
@@ -3011,7 +3302,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4934",
       "provenance": "Ruby project, parse.y including %rule helpers: f_marg_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby argument list",
+        "ruby method parameters"
+      ]
     },
     {
       "id": "ruby-grammar-f-margs-3efd6b8a",
@@ -3050,7 +3345,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4946",
       "provenance": "Ruby project, parse.y including %rule helpers: f_margs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby method arguments",
+        "ruby argument syntax"
+      ]
     },
     {
       "id": "ruby-grammar-f-no-kwarg-9314cff6",
@@ -3090,7 +3389,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6643",
       "provenance": "Ruby project, parse.y including %rule helpers: f_no_kwarg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby no keyword arg",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-f-norm-arg-0e8bfa5c",
@@ -3130,7 +3433,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6535",
       "provenance": "Ruby project, parse.y including %rule helpers: f_norm_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby normal argument",
+        "ruby method parameter"
+      ]
     },
     {
       "id": "ruby-grammar-f-opt-value-3fe08f0c",
@@ -3169,7 +3476,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2910",
       "provenance": "Ruby project, parse.y including %rule helpers: f_opt(value).",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional argument",
+        "ruby method default argument"
+      ]
     },
     {
       "id": "ruby-grammar-f-opt-paren-args-abe3b729",
@@ -3210,7 +3521,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6333",
       "provenance": "Ruby project, parse.y including %rule helpers: f_opt_paren_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby argument list",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-f-optarg-value-32da8b6a",
@@ -3249,7 +3564,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2919",
       "provenance": "Ruby project, parse.y including %rule helpers: f_optarg(value).",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional argument",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-f-paren-args-f05d3c6b",
@@ -3289,7 +3608,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6343",
       "provenance": "Ruby project, parse.y including %rule helpers: f_paren_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby paren args",
+        "ruby method arguments syntax"
+      ]
     },
     {
       "id": "ruby-grammar-f-rest-arg-9dc16cf2",
@@ -3329,7 +3652,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6667",
       "provenance": "Ruby project, parse.y including %rule helpers: f_rest_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rest argument",
+        "ruby splat operator argument"
+      ]
     },
     {
       "id": "ruby-grammar-f-rest-marg-9deaa4f0",
@@ -3369,7 +3696,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4973",
       "provenance": "Ruby project, parse.y including %rule helpers: f_rest_marg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rest argument",
+        "ruby splat argument"
+      ]
     },
     {
       "id": "ruby-grammar-fcall-48fe02f3",
@@ -3406,7 +3737,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3457",
       "provenance": "Ruby project, parse.y including %rule helpers: fcall.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby fcall",
+        "ruby function call"
+      ]
     },
     {
       "id": "ruby-grammar-fitem-bf3870b6",
@@ -3443,7 +3778,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3765",
       "provenance": "Ruby project, parse.y including %rule helpers: fitem.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby fitem",
+        "ruby method item"
+      ]
     },
     {
       "id": "ruby-grammar-fname-22b074c0",
@@ -3480,7 +3819,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3755",
       "provenance": "Ruby project, parse.y including %rule helpers: fname.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby fname",
+        "ruby method name"
+      ]
     },
     {
       "id": "ruby-grammar-for-var-1fa06de4",
@@ -3519,7 +3862,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4918",
       "provenance": "Ruby project, parse.y including %rule helpers: for_var.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby for variable",
+        "ruby for loop variable"
+      ]
     },
     {
       "id": "ruby-grammar-ident-or-const-0caa23d8",
@@ -3559,7 +3906,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2897",
       "provenance": "Ruby project, parse.y including %rule helpers: ident_or_const.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby ident or const",
+        "ruby identifier constant"
+      ]
     },
     {
       "id": "ruby-grammar-if-tail-26fff092",
@@ -3598,7 +3949,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4899",
       "provenance": "Ruby project, parse.y including %rule helpers: if_tail.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby if tail",
+        "ruby if else syntax"
+      ]
     },
     {
       "id": "ruby-grammar-inline-primary-11bb061b",
@@ -3637,7 +3992,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4373",
       "provenance": "Ruby project, parse.y including %rule helpers: inline_primary.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby inline primary",
+        "ruby primary expression"
+      ]
     },
     {
       "id": "ruby-grammar-it-id-a536fd79",
@@ -3676,7 +4035,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5168",
       "provenance": "Ruby project, parse.y including %rule helpers: it_id.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby it id",
+        "ruby it identifier"
+      ]
     },
     {
       "id": "ruby-grammar-k-end-bf773469",
@@ -3715,7 +4078,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3109",
       "provenance": "Ruby project, parse.y including %rule helpers: k_END.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby end keyword",
+        "ruby end of file"
+      ]
     },
     {
       "id": "ruby-grammar-k-begin-d42e0efc",
@@ -3754,7 +4121,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4719",
       "provenance": "Ruby project, parse.y including %rule helpers: k_begin.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby begin keyword",
+        "ruby begin block"
+      ]
     },
     {
       "id": "ruby-grammar-k-case-7c5c103c",
@@ -3793,7 +4164,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4767",
       "provenance": "Ruby project, parse.y including %rule helpers: k_case.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby case keyword",
+        "ruby case statement"
+      ]
     },
     {
       "id": "ruby-grammar-k-class-0657db9c",
@@ -3832,7 +4207,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4782",
       "provenance": "Ruby project, parse.y including %rule helpers: k_class.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby class keyword",
+        "ruby define class"
+      ]
     },
     {
       "id": "ruby-grammar-k-def-7326d03a",
@@ -3871,7 +4250,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4800",
       "provenance": "Ruby project, parse.y including %rule helpers: k_def.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby def keyword",
+        "ruby define method"
+      ]
     },
     {
       "id": "ruby-grammar-k-do-fab3071e",
@@ -3910,7 +4293,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4808",
       "provenance": "Ruby project, parse.y including %rule helpers: k_do.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby do keyword",
+        "ruby do block"
+      ]
     },
     {
       "id": "ruby-grammar-k-do-block-093595d6",
@@ -3950,7 +4337,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4815",
       "provenance": "Ruby project, parse.y including %rule helpers: k_do_block.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby do block",
+        "ruby block syntax"
+      ]
     },
     {
       "id": "ruby-grammar-k-else-ef768c4b",
@@ -3989,7 +4380,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4843",
       "provenance": "Ruby project, parse.y including %rule helpers: k_else.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby else keyword",
+        "ruby else statement"
+      ]
     },
     {
       "id": "ruby-grammar-k-elsif-4c6500c1",
@@ -4028,7 +4423,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4858",
       "provenance": "Ruby project, parse.y including %rule helpers: k_elsif.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby elsif keyword",
+        "ruby elsif statement"
+      ]
     },
     {
       "id": "ruby-grammar-k-end-12b8eeb0",
@@ -4067,7 +4466,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4865",
       "provenance": "Ruby project, parse.y including %rule helpers: k_end.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby end keyword",
+        "ruby end block"
+      ]
     },
     {
       "id": "ruby-grammar-k-ensure-7bca7e4a",
@@ -4106,7 +4509,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4830",
       "provenance": "Ruby project, parse.y including %rule helpers: k_ensure.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby ensure keyword",
+        "ruby ensure block"
+      ]
     },
     {
       "id": "ruby-grammar-k-for-7d071282",
@@ -4145,7 +4552,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4774",
       "provenance": "Ruby project, parse.y including %rule helpers: k_for.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby for keyword",
+        "ruby for loop"
+      ]
     },
     {
       "id": "ruby-grammar-k-if-5eceee7e",
@@ -4184,7 +4595,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4726",
       "provenance": "Ruby project, parse.y including %rule helpers: k_if.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby if statement"
+      ]
     },
     {
       "id": "ruby-grammar-k-module-728337b3",
@@ -4223,7 +4637,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4791",
       "provenance": "Ruby project, parse.y including %rule helpers: k_module.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby module keyword"
+      ]
     },
     {
       "id": "ruby-grammar-k-rescue-208a8a90",
@@ -4262,7 +4679,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4822",
       "provenance": "Ruby project, parse.y including %rule helpers: k_rescue.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rescue block"
+      ]
     },
     {
       "id": "ruby-grammar-k-return-a15477d3",
@@ -4301,7 +4721,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4876",
       "provenance": "Ruby project, parse.y including %rule helpers: k_return.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby return keyword"
+      ]
     },
     {
       "id": "ruby-grammar-k-unless-666d8d69",
@@ -4340,7 +4763,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4744",
       "provenance": "Ruby project, parse.y including %rule helpers: k_unless.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby unless statement"
+      ]
     },
     {
       "id": "ruby-grammar-k-until-d405417f",
@@ -4379,7 +4805,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4759",
       "provenance": "Ruby project, parse.y including %rule helpers: k_until.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby until loop"
+      ]
     },
     {
       "id": "ruby-grammar-k-when-d32f1a43",
@@ -4418,7 +4847,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4837",
       "provenance": "Ruby project, parse.y including %rule helpers: k_when.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby when statement"
+      ]
     },
     {
       "id": "ruby-grammar-k-while-3a358d0e",
@@ -4457,7 +4889,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4751",
       "provenance": "Ruby project, parse.y including %rule helpers: k_while.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby while loop"
+      ]
     },
     {
       "id": "ruby-grammar-k-yield-9ddfc438",
@@ -4496,7 +4931,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4883",
       "provenance": "Ruby project, parse.y including %rule helpers: k_yield.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby yield keyword"
+      ]
     },
     {
       "id": "ruby-grammar-keyword-variable-d1f24b7f",
@@ -4535,7 +4973,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6279",
       "provenance": "Ruby project, parse.y including %rule helpers: keyword_variable.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby keyword variable"
+      ]
     },
     {
       "id": "ruby-grammar-kwrest-mark-5fe125fa",
@@ -4574,7 +5015,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6639",
       "provenance": "Ruby project, parse.y including %rule helpers: kwrest_mark.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby keyword rest mark"
+      ]
     },
     {
       "id": "ruby-grammar-lambda-554e79e6",
@@ -4611,7 +5055,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5174",
       "provenance": "Ruby project, parse.y including %rule helpers: lambda.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby lambda"
+      ]
     },
     {
       "id": "ruby-grammar-lambda-body-af325705",
@@ -4650,7 +5097,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5223",
       "provenance": "Ruby project, parse.y including %rule helpers: lambda_body.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby lambda body",
+        "lambda syntax"
+      ]
     },
     {
       "id": "ruby-grammar-lex-ctxt-a9fe27f2",
@@ -4689,7 +5140,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4113",
       "provenance": "Ruby project, parse.y including %rule helpers: lex_ctxt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby lexical context"
+      ]
     },
     {
       "id": "ruby-grammar-lhs-e8d0d04f",
@@ -4726,7 +5180,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3684",
       "provenance": "Ruby project, parse.y including %rule helpers: lhs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby left hand side"
+      ]
     },
     {
       "id": "ruby-grammar-literal-829f8d84",
@@ -4763,7 +5220,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5980",
       "provenance": "Ruby project, parse.y including %rule helpers: literal.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby literal types"
+      ]
     },
     {
       "id": "ruby-grammar-max-numparam-2e65af1b",
@@ -4802,7 +5262,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5157",
       "provenance": "Ruby project, parse.y including %rule helpers: max_numparam.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby max numparam"
+      ]
     },
     {
       "id": "ruby-grammar-method-call-ddbe50d0",
@@ -4841,7 +5304,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5286",
       "provenance": "Ruby project, parse.y including %rule helpers: method_call.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby method call"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-eef49680",
@@ -4878,7 +5344,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3539",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-basic-553002bd",
@@ -4917,7 +5386,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3555",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs_basic.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment basic"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-head-7222ee78",
@@ -4956,7 +5428,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3615",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs_head.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment head"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-inner-c9ab6ce5",
@@ -4995,7 +5470,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3547",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs_inner.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment inner"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-item-bf59eccd",
@@ -5034,7 +5512,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3607",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs_item.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment item"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-node-717cf668",
@@ -5073,7 +5554,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3639",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs_node.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment node"
+      ]
     },
     {
       "id": "ruby-grammar-mlhs-post-b576380d",
@@ -5112,7 +5596,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3627",
       "provenance": "Ruby project, parse.y including %rule helpers: mlhs_post.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple assignment",
+        "mlhs post syntax"
+      ]
     },
     {
       "id": "ruby-grammar-mrhs-bac23a9e",
@@ -5149,7 +5637,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4356",
       "provenance": "Ruby project, parse.y including %rule helpers: mrhs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby multiple right hand side"
+      ]
     },
     {
       "id": "ruby-grammar-mrhs-arg-c1416253",
@@ -5188,7 +5679,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4351",
       "provenance": "Ruby project, parse.y including %rule helpers: mrhs_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby mrhs arg"
+      ]
     },
     {
       "id": "ruby-grammar-none-140bedbf",
@@ -5264,7 +5758,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6270",
       "provenance": "Ruby project, parse.y including %rule helpers: nonlocal_var.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby nonlocal variable"
+      ]
     },
     {
       "id": "ruby-grammar-numeric-15f450a5",
@@ -5301,7 +5798,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6255",
       "provenance": "Ruby project, parse.y including %rule helpers: numeric.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby numeric literal"
+      ]
     },
     {
       "id": "ruby-grammar-numparam-4face062",
@@ -5338,7 +5838,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5163",
       "provenance": "Ruby project, parse.y including %rule helpers: numparam.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby numparam"
+      ]
     },
     {
       "id": "ruby-grammar-op-037aeaea",
@@ -5375,7 +5878,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3786",
       "provenance": "Ruby project, parse.y including %rule helpers: op.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby operator list"
+      ]
     },
     {
       "id": "ruby-grammar-operation-9bf5a24e",
@@ -5412,7 +5918,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6826",
       "provenance": "Ruby project, parse.y including %rule helpers: operation.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby operation"
+      ]
     },
     {
       "id": "ruby-grammar-operation2-79e65d23",
@@ -5449,7 +5958,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6830",
       "provenance": "Ruby project, parse.y including %rule helpers: operation2.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby operation2"
+      ]
     },
     {
       "id": "ruby-grammar-operation3-ccac26d8",
@@ -5486,7 +5998,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6834",
       "provenance": "Ruby project, parse.y including %rule helpers: operation3.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby operation3"
+      ]
     },
     {
       "id": "ruby-grammar-opt-args-tail-tail-61931eac",
@@ -5526,7 +6041,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2945",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_args_tail(tail).",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby opt args tail"
+      ]
     },
     {
       "id": "ruby-grammar-opt-block-arg-6bb14e18",
@@ -5566,7 +6084,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4301",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_block_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional block argument",
+        "ruby block parameter"
+      ]
     },
     {
       "id": "ruby-grammar-opt-block-param-3c68efc6",
@@ -5606,7 +6128,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5104",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_block_param.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional block parameter",
+        "ruby block arg definition"
+      ]
     },
     {
       "id": "ruby-grammar-opt-bv-decl-4e55ad72",
@@ -5646,7 +6172,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5128",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_bv_decl.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional variable declaration",
+        "ruby variable declaration"
+      ]
     },
     {
       "id": "ruby-grammar-opt-call-args-74720d27",
@@ -5686,7 +6216,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4205",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_call_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional call arguments",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-opt-else-7b2cf66c",
@@ -5725,7 +6259,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4910",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_else.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional else",
+        "ruby else block"
+      ]
     },
     {
       "id": "ruby-grammar-opt-ensure-305c2660",
@@ -5764,7 +6302,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5970",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_ensure.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional ensure",
+        "ruby ensure block"
+      ]
     },
     {
       "id": "ruby-grammar-opt-f-block-arg-263f003c",
@@ -5805,7 +6347,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6699",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_f_block_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional block argument",
+        "ruby block argument"
+      ]
     },
     {
       "id": "ruby-grammar-opt-paren-args-ef150abd",
@@ -5845,7 +6391,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4198",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_paren_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional paren args",
+        "ruby method arguments"
+      ]
     },
     {
       "id": "ruby-grammar-opt-rescue-dc3c080f",
@@ -5884,7 +6434,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5926",
       "provenance": "Ruby project, parse.y including %rule helpers: opt_rescue.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby optional rescue",
+        "ruby rescue block"
+      ]
     },
     {
       "id": "ruby-grammar-p-alt-cbb02eef",
@@ -5923,7 +6477,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5524",
       "provenance": "Ruby project, parse.y including %rule helpers: p_alt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby pattern alternative",
+        "ruby pattern matching"
+      ]
     },
     {
       "id": "ruby-grammar-p-any-kwrest-9465a85a",
@@ -5963,7 +6521,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5814",
       "provenance": "Ruby project, parse.y including %rule helpers: p_any_kwrest.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby pattern kwrest",
+        "ruby keyword rest"
+      ]
     },
     {
       "id": "ruby-grammar-p-arg-79fa2ea2",
@@ -6002,7 +6564,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5724",
       "provenance": "Ruby project, parse.y including %rule helpers: p_arg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby pattern argument",
+        "ruby pattern matching"
+      ]
     },
     {
       "id": "ruby-grammar-p-args-a4cdc2ad",
@@ -6041,7 +6607,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5643",
       "provenance": "Ruby project, parse.y including %rule helpers: p_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby pattern arguments",
+        "ruby pattern matching"
+      ]
     },
     {
       "id": "ruby-grammar-p-args-head-70dda128",
@@ -6081,7 +6651,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5672",
       "provenance": "Ruby project, parse.y including %rule helpers: p_args_head.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby args head",
+        "ruby argument list"
+      ]
     },
     {
       "id": "ruby-grammar-p-args-post-c09664d8",
@@ -6121,7 +6695,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5716",
       "provenance": "Ruby project, parse.y including %rule helpers: p_args_post.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby args post",
+        "ruby post arguments"
+      ]
     },
     {
       "id": "ruby-grammar-p-args-tail-2304cd01",
@@ -6161,7 +6739,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5683",
       "provenance": "Ruby project, parse.y including %rule helpers: p_args_tail.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby args tail",
+        "ruby argument tail"
+      ]
     },
     {
       "id": "ruby-grammar-p-as-31ac678c",
@@ -6200,7 +6782,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5514",
       "provenance": "Ruby project, parse.y including %rule helpers: p_as.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby association",
+        "ruby hash association"
+      ]
     },
     {
       "id": "ruby-grammar-p-case-body-1454830d",
@@ -6240,7 +6826,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5446",
       "provenance": "Ruby project, parse.y including %rule helpers: p_case_body.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby case body",
+        "ruby case in"
+      ]
     },
     {
       "id": "ruby-grammar-p-cases-1be62884",
@@ -6279,7 +6869,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5462",
       "provenance": "Ruby project, parse.y including %rule helpers: p_cases.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby cases",
+        "ruby case statement"
+      ]
     },
     {
       "id": "ruby-grammar-p-const-c1f1a22d",
@@ -6318,7 +6912,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5909",
       "provenance": "Ruby project, parse.y including %rule helpers: p_const.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby constant",
+        "ruby constant reference"
+      ]
     },
     {
       "id": "ruby-grammar-p-expr-40af7351",
@@ -6357,7 +6955,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5511",
       "provenance": "Ruby project, parse.y including %rule helpers: p_expr.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby expression",
+        "ruby expression syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-expr-basic-110343b0",
@@ -6397,7 +6999,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5546",
       "provenance": "Ruby project, parse.y including %rule helpers: p_expr_basic.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby expression basic",
+        "ruby basic expression"
+      ]
     },
     {
       "id": "ruby-grammar-p-expr-ref-74b0fd44",
@@ -6437,7 +7043,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5902",
       "provenance": "Ruby project, parse.y including %rule helpers: p_expr_ref.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby expression reference",
+        "ruby expression ref"
+      ]
     },
     {
       "id": "ruby-grammar-p-find-a9d8b16e",
@@ -6476,7 +7086,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5695",
       "provenance": "Ruby project, parse.y including %rule helpers: p_find.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby find",
+        "ruby pattern find"
+      ]
     },
     {
       "id": "ruby-grammar-p-in-kwarg-b0d12e0b",
@@ -6516,7 +7130,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5438",
       "provenance": "Ruby project, parse.y including %rule helpers: p_in_kwarg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby kwarg",
+        "ruby keyword argument"
+      ]
     },
     {
       "id": "ruby-grammar-p-kw-a2c7ecea",
@@ -6555,7 +7173,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5762",
       "provenance": "Ruby project, parse.y including %rule helpers: p_kw.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p keyword",
+        "ruby p method syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-kw-label-bbcba7ef",
@@ -6595,7 +7217,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5780",
       "provenance": "Ruby project, parse.y including %rule helpers: p_kw_label.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p keyword label",
+        "ruby p label syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-kwarg-498d0f31",
@@ -6634,7 +7260,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5753",
       "provenance": "Ruby project, parse.y including %rule helpers: p_kwarg.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p keyword argument",
+        "ruby p keyword param"
+      ]
     },
     {
       "id": "ruby-grammar-p-kwargs-76c51e13",
@@ -6673,7 +7303,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5731",
       "provenance": "Ruby project, parse.y including %rule helpers: p_kwargs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p keywords",
+        "ruby p keyword arguments"
+      ]
     },
     {
       "id": "ruby-grammar-p-kwnorest-4b4c1ad3",
@@ -6712,7 +7346,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5808",
       "provenance": "Ruby project, parse.y including %rule helpers: p_kwnorest.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p keyword rest"
+      ]
     },
     {
       "id": "ruby-grammar-p-kwrest-d9c0b59c",
@@ -6751,7 +7388,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5796",
       "provenance": "Ruby project, parse.y including %rule helpers: p_kwrest.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p keyword rest"
+      ]
     },
     {
       "id": "ruby-grammar-p-lbracket-1b5825de",
@@ -6790,7 +7430,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5539",
       "provenance": "Ruby project, parse.y including %rule helpers: p_lbracket.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p lbracket",
+        "ruby bracket syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-lparen-87ec865c",
@@ -6829,7 +7473,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5532",
       "provenance": "Ruby project, parse.y including %rule helpers: p_lparen.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p lparen",
+        "ruby parenthesis syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-pktbl-393dea55",
@@ -6868,7 +7516,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5436",
       "provenance": "Ruby project, parse.y including %rule helpers: p_pktbl.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p pktbl",
+        "ruby table syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-primitive-d347230e",
@@ -6907,7 +7559,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5866",
       "provenance": "Ruby project, parse.y including %rule helpers: p_primitive.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p primitive",
+        "ruby primitive syntax"
+      ]
     },
     {
       "id": "ruby-grammar-p-pvtbl-5c0c6fb8",
@@ -6946,7 +7602,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5435",
       "provenance": "Ruby project, parse.y including %rule helpers: p_pvtbl.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p pvtbl",
+        "ruby private table"
+      ]
     },
     {
       "id": "ruby-grammar-p-rest-0cda014f",
@@ -6985,7 +7645,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5703",
       "provenance": "Ruby project, parse.y including %rule helpers: p_rest.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby p rest",
+        "ruby rest argument"
+      ]
     },
     {
       "id": "ruby-grammar-p-top-expr-ee8dcf51",
@@ -7025,7 +7689,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5466",
       "provenance": "Ruby project, parse.y including %rule helpers: p_top_expr.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby top expression",
+        "ruby top level expression"
+      ]
     },
     {
       "id": "ruby-grammar-p-top-expr-body-2a16e101",
@@ -7066,7 +7734,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5481",
       "provenance": "Ruby project, parse.y including %rule helpers: p_top_expr_body.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby top expression body"
+      ]
     },
     {
       "id": "ruby-grammar-p-value-f74cc566",
@@ -7105,7 +7776,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5822",
       "provenance": "Ruby project, parse.y including %rule helpers: p_value.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby primary value"
+      ]
     },
     {
       "id": "ruby-grammar-p-var-ref-bf7aa2d8",
@@ -7145,7 +7819,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5883",
       "provenance": "Ruby project, parse.y including %rule helpers: p_var_ref.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby variable reference"
+      ]
     },
     {
       "id": "ruby-grammar-p-variable-3cebca29",
@@ -7184,7 +7861,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5875",
       "provenance": "Ruby project, parse.y including %rule helpers: p_variable.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby variable name"
+      ]
     },
     {
       "id": "ruby-grammar-paren-args-0357f63f",
@@ -7223,7 +7903,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4171",
       "provenance": "Ruby project, parse.y including %rule helpers: paren_args.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby paren args"
+      ]
     },
     {
       "id": "ruby-grammar-primary-986a1b71",
@@ -7260,7 +7943,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4384",
       "provenance": "Ruby project, parse.y including %rule helpers: primary.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby primary expression"
+      ]
     },
     {
       "id": "ruby-grammar-primary-value-1acd3ba7",
@@ -7299,7 +7985,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4712",
       "provenance": "Ruby project, parse.y including %rule helpers: primary_value.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby primary value"
+      ]
     },
     {
       "id": "ruby-grammar-program-1310ca2c",
@@ -7336,7 +8025,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2967",
       "provenance": "Ruby project, parse.y including %rule helpers: program.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby program structure"
+      ]
     },
     {
       "id": "ruby-grammar-qsym-list-d1eda523",
@@ -7375,7 +8067,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6096",
       "provenance": "Ruby project, parse.y including %rule helpers: qsym_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby qsym list"
+      ]
     },
     {
       "id": "ruby-grammar-qsymbols-33443bc1",
@@ -7412,7 +8107,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6081",
       "provenance": "Ruby project, parse.y including %rule helpers: qsymbols.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby qsymbols"
+      ]
     },
     {
       "id": "ruby-grammar-qword-list-22c5a66b",
@@ -7451,7 +8149,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6084",
       "provenance": "Ruby project, parse.y including %rule helpers: qword_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby qword list"
+      ]
     },
     {
       "id": "ruby-grammar-qwords-664d0fae",
@@ -7488,7 +8189,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6078",
       "provenance": "Ruby project, parse.y including %rule helpers: qwords.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby qwords"
+      ]
     },
     {
       "id": "ruby-grammar-rbrace-1764f3ca",
@@ -7525,7 +8229,10 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6857",
       "provenance": "Ruby project, parse.y including %rule helpers: rbrace.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rbrace"
+      ]
     },
     {
       "id": "ruby-grammar-rbracket-128bc2dc",
@@ -7562,7 +8269,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6854",
       "provenance": "Ruby project, parse.y including %rule helpers: rbracket.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rbracket",
+        "ruby closing bracket"
+      ]
     },
     {
       "id": "ruby-grammar-regexp-0af6c667",
@@ -7599,7 +8310,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6032",
       "provenance": "Ruby project, parse.y including %rule helpers: regexp.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby regexp syntax",
+        "ruby regex literal"
+      ]
     },
     {
       "id": "ruby-grammar-regexp-contents-bc7560ff",
@@ -7638,7 +8353,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6132",
       "provenance": "Ruby project, parse.y including %rule helpers: regexp_contents.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby regexp contents",
+        "ruby regex content"
+      ]
     },
     {
       "id": "ruby-grammar-rel-expr-64623258",
@@ -7677,7 +8396,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4100",
       "provenance": "Ruby project, parse.y including %rule helpers: rel_expr.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby relational expression",
+        "ruby comparison operator"
+      ]
     },
     {
       "id": "ruby-grammar-relop-98c065a5",
@@ -7714,7 +8437,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4094",
       "provenance": "Ruby project, parse.y including %rule helpers: relop.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby relational operator",
+        "ruby comparison"
+      ]
     },
     {
       "id": "ruby-grammar-restarg-mark-c6c45633",
@@ -7753,7 +8480,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6663",
       "provenance": "Ruby project, parse.y including %rule helpers: restarg_mark.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby restarg mark",
+        "ruby splat operator"
+      ]
     },
     {
       "id": "ruby-grammar-reswords-040cfe4b",
@@ -7790,7 +8521,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3818",
       "provenance": "Ruby project, parse.y including %rule helpers: reswords.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby reserved words",
+        "ruby keywords"
+      ]
     },
     {
       "id": "ruby-grammar-rparen-5d543537",
@@ -7827,7 +8562,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6851",
       "provenance": "Ruby project, parse.y including %rule helpers: rparen.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby rparen",
+        "ruby closing parenthesis"
+      ]
     },
     {
       "id": "ruby-grammar-simple-numeric-69f526c7",
@@ -7866,7 +8605,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6264",
       "provenance": "Ruby project, parse.y including %rule helpers: simple_numeric.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby simple numeric",
+        "ruby number literal"
+      ]
     },
     {
       "id": "ruby-grammar-singleton-e234ee35",
@@ -7903,7 +8646,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6711",
       "provenance": "Ruby project, parse.y including %rule helpers: singleton.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby singleton",
+        "ruby singleton class"
+      ]
     },
     {
       "id": "ruby-grammar-ssym-f689523e",
@@ -7940,7 +8687,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6227",
       "provenance": "Ruby project, parse.y including %rule helpers: ssym.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby ssym",
+        "ruby symbol literal"
+      ]
     },
     {
       "id": "ruby-grammar-stmt-35f1322f",
@@ -7977,7 +8728,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3116",
       "provenance": "Ruby project, parse.y including %rule helpers: stmt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby stmt",
+        "ruby statement"
+      ]
     },
     {
       "id": "ruby-grammar-stmt-or-begin-d3c99af2",
@@ -8017,7 +8772,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3093",
       "provenance": "Ruby project, parse.y including %rule helpers: stmt_or_begin.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby stmt or begin",
+        "ruby begin block"
+      ]
     },
     {
       "id": "ruby-grammar-stmts-babf02d5",
@@ -8054,7 +8813,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3076",
       "provenance": "Ruby project, parse.y including %rule helpers: stmts.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby stmts",
+        "ruby statements"
+      ]
     },
     {
       "id": "ruby-grammar-string-473287f8",
@@ -8091,7 +8854,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5998",
       "provenance": "Ruby project, parse.y including %rule helpers: string.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string literal",
+        "ruby string definition"
+      ]
     },
     {
       "id": "ruby-grammar-string1-93fedde4",
@@ -8128,7 +8895,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6007",
       "provenance": "Ruby project, parse.y including %rule helpers: string1.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string content",
+        "string body syntax"
+      ]
     },
     {
       "id": "ruby-grammar-string-content-e1a2fd73",
@@ -8167,7 +8938,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6163",
       "provenance": "Ruby project, parse.y including %rule helpers: string_content.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string content",
+        "string interpolation content"
+      ]
     },
     {
       "id": "ruby-grammar-string-contents-750ed825",
@@ -8206,7 +8981,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6108",
       "provenance": "Ruby project, parse.y including %rule helpers: string_contents.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string contents",
+        "string content sequence"
+      ]
     },
     {
       "id": "ruby-grammar-string-dend-bd21c597",
@@ -8245,7 +9024,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6211",
       "provenance": "Ruby project, parse.y including %rule helpers: string_dend.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string end",
+        "string termination"
+      ]
     },
     {
       "id": "ruby-grammar-string-dvar-b76a119b",
@@ -8284,7 +9067,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6215",
       "provenance": "Ruby project, parse.y including %rule helpers: string_dvar.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string dvar",
+        "string dynamic variable"
+      ]
     },
     {
       "id": "ruby-grammar-strings-e967d16d",
@@ -8321,7 +9108,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L5984",
       "provenance": "Ruby project, parse.y including %rule helpers: strings.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby string literals",
+        "ruby string types"
+      ]
     },
     {
       "id": "ruby-grammar-superclass-fca7e5a2",
@@ -8358,7 +9149,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6316",
       "provenance": "Ruby project, parse.y including %rule helpers: superclass.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby superclass",
+        "define superclass"
+      ]
     },
     {
       "id": "ruby-grammar-sym-0599b22a",
@@ -8395,7 +9190,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6243",
       "provenance": "Ruby project, parse.y including %rule helpers: sym.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby symbol",
+        "ruby symbol syntax"
+      ]
     },
     {
       "id": "ruby-grammar-symbol-b76a7ca1",
@@ -8432,7 +9231,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6223",
       "provenance": "Ruby project, parse.y including %rule helpers: symbol.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby symbol",
+        "ruby symbol literal"
+      ]
     },
     {
       "id": "ruby-grammar-symbol-list-e32761bf",
@@ -8471,7 +9274,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6066",
       "provenance": "Ruby project, parse.y including %rule helpers: symbol_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby symbol list",
+        "list of symbols"
+      ]
     },
     {
       "id": "ruby-grammar-symbols-1ea50a8c",
@@ -8508,7 +9315,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6063",
       "provenance": "Ruby project, parse.y including %rule helpers: symbols.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby symbols",
+        "ruby symbol array"
+      ]
     },
     {
       "id": "ruby-grammar-term-599f7703",
@@ -8545,7 +9356,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6864",
       "provenance": "Ruby project, parse.y including %rule helpers: term.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby term",
+        "ruby statement terminator"
+      ]
     },
     {
       "id": "ruby-grammar-terms-51d2361f",
@@ -8582,7 +9397,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6872",
       "provenance": "Ruby project, parse.y including %rule helpers: terms.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby terms",
+        "ruby statement list"
+      ]
     },
     {
       "id": "ruby-grammar-then-21af6f12",
@@ -8619,7 +9438,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L4890",
       "provenance": "Ruby project, parse.y including %rule helpers: then.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby then keyword",
+        "then statement"
+      ]
     },
     {
       "id": "ruby-grammar-top-compstmt-55a3593d",
@@ -8658,7 +9481,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2993",
       "provenance": "Ruby project, parse.y including %rule helpers: top_compstmt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby top level statement",
+        "ruby script statement"
+      ]
     },
     {
       "id": "ruby-grammar-top-stmt-77f1b331",
@@ -8697,7 +9524,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3016",
       "provenance": "Ruby project, parse.y including %rule helpers: top_stmt.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby top statement",
+        "ruby statement syntax"
+      ]
     },
     {
       "id": "ruby-grammar-top-stmts-2e82afbb",
@@ -8736,7 +9567,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2999",
       "provenance": "Ruby project, parse.y including %rule helpers: top_stmts.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby top statements",
+        "ruby script block"
+      ]
     },
     {
       "id": "ruby-grammar-trailer-542fca62",
@@ -8773,7 +9608,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6860",
       "provenance": "Ruby project, parse.y including %rule helpers: trailer.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby trailer",
+        "ruby syntax trailer"
+      ]
     },
     {
       "id": "ruby-grammar-undef-list-d12e57b0",
@@ -8812,7 +9651,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L3773",
       "provenance": "Ruby project, parse.y including %rule helpers: undef_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby undef list",
+        "ruby undefine method list"
+      ]
     },
     {
       "id": "ruby-grammar-user-or-keyword-variable-fc368b07",
@@ -8853,7 +9696,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2902",
       "provenance": "Ruby project, parse.y including %rule helpers: user_or_keyword_variable.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby variable",
+        "ruby identifier"
+      ]
     },
     {
       "id": "ruby-grammar-user-variable-7cfd61fd",
@@ -8892,7 +9739,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6275",
       "provenance": "Ruby project, parse.y including %rule helpers: user_variable.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby user variable",
+        "ruby variable name"
+      ]
     },
     {
       "id": "ruby-grammar-var-lhs-97499e03",
@@ -8931,7 +9782,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6305",
       "provenance": "Ruby project, parse.y including %rule helpers: var_lhs.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby variable lhs",
+        "ruby assignment target"
+      ]
     },
     {
       "id": "ruby-grammar-var-ref-10c025f4",
@@ -8970,7 +9825,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6288",
       "provenance": "Ruby project, parse.y including %rule helpers: var_ref.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby variable reference",
+        "ruby variable value"
+      ]
     },
     {
       "id": "ruby-grammar-word-98c1eb4e",
@@ -9007,7 +9866,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6054",
       "provenance": "Ruby project, parse.y including %rule helpers: word.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby word",
+        "ruby string word"
+      ]
     },
     {
       "id": "ruby-grammar-word-list-136fcf65",
@@ -9046,7 +9909,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6042",
       "provenance": "Ruby project, parse.y including %rule helpers: word_list.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby word list",
+        "ruby array of words"
+      ]
     },
     {
       "id": "ruby-grammar-words-dba36bff",
@@ -9083,7 +9950,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6039",
       "provenance": "Ruby project, parse.y including %rule helpers: words.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby words",
+        "ruby word array"
+      ]
     },
     {
       "id": "ruby-grammar-words-begin-word-list-8e88d4f3",
@@ -9123,7 +9994,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L2958",
       "provenance": "Ruby project, parse.y including %rule helpers: words(begin, word_list).",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby words begin",
+        "ruby word array syntax"
+      ]
     },
     {
       "id": "ruby-grammar-xstring-61b31bb1",
@@ -9160,7 +10035,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6020",
       "provenance": "Ruby project, parse.y including %rule helpers: xstring.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby xstring",
+        "ruby backtick string"
+      ]
     },
     {
       "id": "ruby-grammar-xstring-contents-2ff596d7",
@@ -9199,7 +10078,11 @@
       "removed_in": null,
       "source_url": "https://github.com/ruby/ruby/blob/v3_4_0/parse.y#L6120",
       "provenance": "Ruby project, parse.y including %rule helpers: xstring_contents.",
-      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion."
+      "limitations": "Normalized grammar, not executable code. Implementation rules, not Prism. Excludes lexer, action code and parser generator expansion.",
+      "search_phrases": [
+        "ruby xstring contents",
+        "ruby backtick string content"
+      ]
     }
   ]
 }

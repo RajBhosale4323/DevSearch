@@ -65,7 +65,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#AliasDecl",
       "provenance": "Go specification, EBNF blocks: AliasDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go alias declaration",
+        "golang type alias syntax"
+      ]
     },
     {
       "id": "go-grammar-arguments-7f816072",
@@ -102,7 +106,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Arguments",
       "provenance": "Go specification, EBNF blocks: Arguments.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function arguments",
+        "go argument list syntax"
+      ]
     },
     {
       "id": "go-grammar-arraylength-13045371",
@@ -141,7 +149,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ArrayLength",
       "provenance": "Go specification, EBNF blocks: ArrayLength.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go array length",
+        "go array size"
+      ]
     },
     {
       "id": "go-grammar-arraytype-54977eb8",
@@ -180,7 +192,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ArrayType",
       "provenance": "Go specification, EBNF blocks: ArrayType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go array type",
+        "go array declaration"
+      ]
     },
     {
       "id": "go-grammar-assignment-153cdaae",
@@ -217,7 +233,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Assignment",
       "provenance": "Go specification, EBNF blocks: Assignment.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go assignment",
+        "go assignment operator"
+      ]
     },
     {
       "id": "go-grammar-basetype-416782bd",
@@ -256,7 +276,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#BaseType",
       "provenance": "Go specification, EBNF blocks: BaseType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go base type",
+        "go type system"
+      ]
     },
     {
       "id": "go-grammar-basiclit-2dbb2e76",
@@ -295,7 +319,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#BasicLit",
       "provenance": "Go specification, EBNF blocks: BasicLit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go basic literal",
+        "go literal grammar"
+      ]
     },
     {
       "id": "go-grammar-block-211d0bb8",
@@ -332,7 +360,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Block",
       "provenance": "Go specification, EBNF blocks: Block.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go block",
+        "go code block"
+      ]
     },
     {
       "id": "go-grammar-breakstmt-21131359",
@@ -371,7 +403,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#BreakStmt",
       "provenance": "Go specification, EBNF blocks: BreakStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go break statement",
+        "go break"
+      ]
     },
     {
       "id": "go-grammar-channel-ce4683e7",
@@ -408,7 +444,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Channel",
       "provenance": "Go specification, EBNF blocks: Channel.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go channel",
+        "go channel expression"
+      ]
     },
     {
       "id": "go-grammar-channeltype-2db33071",
@@ -447,7 +487,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ChannelType",
       "provenance": "Go specification, EBNF blocks: ChannelType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go channel type",
+        "go channel declaration"
+      ]
     },
     {
       "id": "go-grammar-commcase-04d11d06",
@@ -486,7 +530,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#CommCase",
       "provenance": "Go specification, EBNF blocks: CommCase.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go comm case",
+        "go select statement"
+      ]
     },
     {
       "id": "go-grammar-commclause-0e0b08da",
@@ -525,7 +573,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#CommClause",
       "provenance": "Go specification, EBNF blocks: CommClause.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go comm clause",
+        "go select case"
+      ]
     },
     {
       "id": "go-grammar-compositelit-084090a0",
@@ -564,7 +616,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#CompositeLit",
       "provenance": "Go specification, EBNF blocks: CompositeLit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go composite literal",
+        "go struct slice literal"
+      ]
     },
     {
       "id": "go-grammar-condition-39b36d38",
@@ -601,7 +657,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Condition",
       "provenance": "Go specification, EBNF blocks: Condition.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go condition expression",
+        "go if condition"
+      ]
     },
     {
       "id": "go-grammar-constdecl-08117071",
@@ -640,7 +700,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ConstDecl",
       "provenance": "Go specification, EBNF blocks: ConstDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go const declaration",
+        "go constant definition"
+      ]
     },
     {
       "id": "go-grammar-constspec-f962c998",
@@ -679,7 +743,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ConstSpec",
       "provenance": "Go specification, EBNF blocks: ConstSpec.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go const spec",
+        "go constant specifier"
+      ]
     },
     {
       "id": "go-grammar-continuestmt-08ff6a41",
@@ -718,7 +786,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ContinueStmt",
       "provenance": "Go specification, EBNF blocks: ContinueStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go continue statement",
+        "go continue loop"
+      ]
     },
     {
       "id": "go-grammar-conversion-1f04a853",
@@ -755,7 +827,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Conversion",
       "provenance": "Go specification, EBNF blocks: Conversion.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type conversion",
+        "go convert type"
+      ]
     },
     {
       "id": "go-grammar-declaration-7609342d",
@@ -792,7 +868,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Declaration",
       "provenance": "Go specification, EBNF blocks: Declaration.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go declaration",
+        "go declaration syntax"
+      ]
     },
     {
       "id": "go-grammar-deferstmt-4b211344",
@@ -831,7 +911,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#DeferStmt",
       "provenance": "Go specification, EBNF blocks: DeferStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go defer statement",
+        "go defer function"
+      ]
     },
     {
       "id": "go-grammar-element-4e5b548d",
@@ -868,7 +952,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Element",
       "provenance": "Go specification, EBNF blocks: Element.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go element",
+        "go element syntax"
+      ]
     },
     {
       "id": "go-grammar-elementlist-f9078a89",
@@ -907,7 +995,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ElementList",
       "provenance": "Go specification, EBNF blocks: ElementList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go element list"
+      ]
     },
     {
       "id": "go-grammar-elementtype-f190dcf0",
@@ -946,7 +1037,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ElementType",
       "provenance": "Go specification, EBNF blocks: ElementType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go element type"
+      ]
     },
     {
       "id": "go-grammar-embeddedfield-4eece8c3",
@@ -985,7 +1079,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#EmbeddedField",
       "provenance": "Go specification, EBNF blocks: EmbeddedField.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go embedded field",
+        "go struct composition"
+      ]
     },
     {
       "id": "go-grammar-emptystmt-84b620c7",
@@ -1024,7 +1122,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#EmptyStmt",
       "provenance": "Go specification, EBNF blocks: EmptyStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go empty statement",
+        "go semicolon statement"
+      ]
     },
     {
       "id": "go-grammar-exprcaseclause-20caa223",
@@ -1064,7 +1166,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ExprCaseClause",
       "provenance": "Go specification, EBNF blocks: ExprCaseClause.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go switch case",
+        "go expression switch"
+      ]
     },
     {
       "id": "go-grammar-exprswitchcase-957a0b74",
@@ -1104,7 +1210,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ExprSwitchCase",
       "provenance": "Go specification, EBNF blocks: ExprSwitchCase.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go switch case",
+        "go case clause"
+      ]
     },
     {
       "id": "go-grammar-exprswitchstmt-468eabd6",
@@ -1144,7 +1254,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ExprSwitchStmt",
       "provenance": "Go specification, EBNF blocks: ExprSwitchStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go switch statement",
+        "go expression switch"
+      ]
     },
     {
       "id": "go-grammar-expression-c67415bc",
@@ -1181,7 +1295,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Expression",
       "provenance": "Go specification, EBNF blocks: Expression.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go expression",
+        "go binary expression"
+      ]
     },
     {
       "id": "go-grammar-expressionlist-be55a3c7",
@@ -1220,7 +1338,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ExpressionList",
       "provenance": "Go specification, EBNF blocks: ExpressionList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go expression list",
+        "go comma expression"
+      ]
     },
     {
       "id": "go-grammar-expressionstmt-42b441a5",
@@ -1259,7 +1381,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ExpressionStmt",
       "provenance": "Go specification, EBNF blocks: ExpressionStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go expression statement",
+        "go statement"
+      ]
     },
     {
       "id": "go-grammar-fallthroughstmt-5f51f8d0",
@@ -1298,7 +1424,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FallthroughStmt",
       "provenance": "Go specification, EBNF blocks: FallthroughStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go fallthrough",
+        "go switch fallthrough"
+      ]
     },
     {
       "id": "go-grammar-fielddecl-ce6c67dc",
@@ -1337,7 +1467,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FieldDecl",
       "provenance": "Go specification, EBNF blocks: FieldDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go field declaration",
+        "go struct field"
+      ]
     },
     {
       "id": "go-grammar-fieldname-960b3d9f",
@@ -1376,7 +1510,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FieldName",
       "provenance": "Go specification, EBNF blocks: FieldName.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go field name",
+        "go struct field"
+      ]
     },
     {
       "id": "go-grammar-forclause-c737ad7a",
@@ -1415,7 +1553,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ForClause",
       "provenance": "Go specification, EBNF blocks: ForClause.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go for clause",
+        "go for loop"
+      ]
     },
     {
       "id": "go-grammar-forstmt-b2da4418",
@@ -1454,7 +1596,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ForStmt",
       "provenance": "Go specification, EBNF blocks: ForStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go for loop syntax",
+        "golang for statement"
+      ]
     },
     {
       "id": "go-grammar-functionbody-6aab7d95",
@@ -1493,7 +1639,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FunctionBody",
       "provenance": "Go specification, EBNF blocks: FunctionBody.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function body"
+      ]
     },
     {
       "id": "go-grammar-functiondecl-3f0d329d",
@@ -1532,7 +1681,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FunctionDecl",
       "provenance": "Go specification, EBNF blocks: FunctionDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function declaration"
+      ]
     },
     {
       "id": "go-grammar-functionlit-433f63e7",
@@ -1571,7 +1723,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FunctionLit",
       "provenance": "Go specification, EBNF blocks: FunctionLit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function literal"
+      ]
     },
     {
       "id": "go-grammar-functionname-495c79ea",
@@ -1610,7 +1765,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FunctionName",
       "provenance": "Go specification, EBNF blocks: FunctionName.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function name"
+      ]
     },
     {
       "id": "go-grammar-functiontype-e5629c82",
@@ -1649,7 +1807,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#FunctionType",
       "provenance": "Go specification, EBNF blocks: FunctionType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function type"
+      ]
     },
     {
       "id": "go-grammar-gostmt-e1861c31",
@@ -1687,7 +1848,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#GoStmt",
       "provenance": "Go specification, EBNF blocks: GoStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go go statement",
+        "golang goroutine"
+      ]
     },
     {
       "id": "go-grammar-gotostmt-e0b4a2cb",
@@ -1726,7 +1891,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#GotoStmt",
       "provenance": "Go specification, EBNF blocks: GotoStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go goto statement"
+      ]
     },
     {
       "id": "go-grammar-identifierlist-8ef2524d",
@@ -1765,7 +1933,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#IdentifierList",
       "provenance": "Go specification, EBNF blocks: IdentifierList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go identifier list"
+      ]
     },
     {
       "id": "go-grammar-ifstmt-5c71ad1e",
@@ -1804,7 +1975,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#IfStmt",
       "provenance": "Go specification, EBNF blocks: IfStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go if statement"
+      ]
     },
     {
       "id": "go-grammar-importdecl-dd5b4273",
@@ -1843,7 +2017,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ImportDecl",
       "provenance": "Go specification, EBNF blocks: ImportDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go import declaration"
+      ]
     },
     {
       "id": "go-grammar-importpath-cfe0d185",
@@ -1882,7 +2059,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ImportPath",
       "provenance": "Go specification, EBNF blocks: ImportPath.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go import path"
+      ]
     },
     {
       "id": "go-grammar-importspec-1405feb4",
@@ -1921,7 +2101,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ImportSpec",
       "provenance": "Go specification, EBNF blocks: ImportSpec.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go import spec",
+        "go import syntax"
+      ]
     },
     {
       "id": "go-grammar-incdecstmt-9f6a24d4",
@@ -1961,7 +2145,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#IncDecStmt",
       "provenance": "Go specification, EBNF blocks: IncDecStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go increment decrement",
+        "go ++ -- statement"
+      ]
     },
     {
       "id": "go-grammar-index-39c3be11",
@@ -1998,7 +2186,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Index",
       "provenance": "Go specification, EBNF blocks: Index.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go index expression",
+        "go array slice index"
+      ]
     },
     {
       "id": "go-grammar-initstmt-5d770cc2",
@@ -2037,7 +2229,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#InitStmt",
       "provenance": "Go specification, EBNF blocks: InitStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go init statement",
+        "go if for init"
+      ]
     },
     {
       "id": "go-grammar-interfaceelem-aeba5e55",
@@ -2076,7 +2272,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#InterfaceElem",
       "provenance": "Go specification, EBNF blocks: InterfaceElem.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go interface element",
+        "go interface methods"
+      ]
     },
     {
       "id": "go-grammar-interfacetype-0a77dad7",
@@ -2115,7 +2315,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#InterfaceType",
       "provenance": "Go specification, EBNF blocks: InterfaceType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go interface type",
+        "go define interface"
+      ]
     },
     {
       "id": "go-grammar-key-99a52df3",
@@ -2152,7 +2356,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Key",
       "provenance": "Go specification, EBNF blocks: Key.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go key",
+        "go map key"
+      ]
     },
     {
       "id": "go-grammar-keytype-4a6d314f",
@@ -2191,7 +2399,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#KeyType",
       "provenance": "Go specification, EBNF blocks: KeyType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go key type",
+        "go map key type"
+      ]
     },
     {
       "id": "go-grammar-keyedelement-195dde2d",
@@ -2230,7 +2442,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#KeyedElement",
       "provenance": "Go specification, EBNF blocks: KeyedElement.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go keyed element",
+        "go map keyed element"
+      ]
     },
     {
       "id": "go-grammar-label-0e66373f",
@@ -2267,7 +2483,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Label",
       "provenance": "Go specification, EBNF blocks: Label.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go label",
+        "go label statement"
+      ]
     },
     {
       "id": "go-grammar-labeledstmt-0ef1da16",
@@ -2306,7 +2526,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#LabeledStmt",
       "provenance": "Go specification, EBNF blocks: LabeledStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go labeled statement",
+        "go label statement"
+      ]
     },
     {
       "id": "go-grammar-literal-a6230c2a",
@@ -2343,7 +2567,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Literal",
       "provenance": "Go specification, EBNF blocks: Literal.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go literal syntax",
+        "go basic literal"
+      ]
     },
     {
       "id": "go-grammar-literaltype-32ab9658",
@@ -2382,7 +2610,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#LiteralType",
       "provenance": "Go specification, EBNF blocks: LiteralType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go literal type",
+        "go type literal"
+      ]
     },
     {
       "id": "go-grammar-literalvalue-cc957842",
@@ -2421,7 +2653,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#LiteralValue",
       "provenance": "Go specification, EBNF blocks: LiteralValue.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go literal value",
+        "go struct literal"
+      ]
     },
     {
       "id": "go-grammar-maptype-a87850a5",
@@ -2460,7 +2696,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#MapType",
       "provenance": "Go specification, EBNF blocks: MapType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go map type",
+        "go map declaration"
+      ]
     },
     {
       "id": "go-grammar-methoddecl-ef917853",
@@ -2499,7 +2739,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#MethodDecl",
       "provenance": "Go specification, EBNF blocks: MethodDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go method declaration",
+        "go method syntax"
+      ]
     },
     {
       "id": "go-grammar-methodelem-ad167e58",
@@ -2538,7 +2782,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#MethodElem",
       "provenance": "Go specification, EBNF blocks: MethodElem.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go method element",
+        "go method signature"
+      ]
     },
     {
       "id": "go-grammar-methodexpr-a5e3b896",
@@ -2577,7 +2825,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#MethodExpr",
       "provenance": "Go specification, EBNF blocks: MethodExpr.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go method expression",
+        "go method call"
+      ]
     },
     {
       "id": "go-grammar-methodname-6d08256f",
@@ -2616,7 +2868,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#MethodName",
       "provenance": "Go specification, EBNF blocks: MethodName.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go method name",
+        "go method identifier"
+      ]
     },
     {
       "id": "go-grammar-operand-c81de843",
@@ -2653,7 +2909,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Operand",
       "provenance": "Go specification, EBNF blocks: Operand.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go operand",
+        "go expression operand"
+      ]
     },
     {
       "id": "go-grammar-operandname-1c113c7a",
@@ -2692,7 +2952,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#OperandName",
       "provenance": "Go specification, EBNF blocks: OperandName.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go operand name",
+        "go identifier"
+      ]
     },
     {
       "id": "go-grammar-packageclause-28b5000d",
@@ -2731,7 +2995,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#PackageClause",
       "provenance": "Go specification, EBNF blocks: PackageClause.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go package clause",
+        "go package declaration"
+      ]
     },
     {
       "id": "go-grammar-packagename-42cb58b7",
@@ -2770,7 +3038,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#PackageName",
       "provenance": "Go specification, EBNF blocks: PackageName.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go package name",
+        "go package identifier"
+      ]
     },
     {
       "id": "go-grammar-parameterdecl-0eb1d977",
@@ -2809,7 +3081,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ParameterDecl",
       "provenance": "Go specification, EBNF blocks: ParameterDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go parameter declaration",
+        "go function parameters"
+      ]
     },
     {
       "id": "go-grammar-parameterlist-784c001c",
@@ -2848,7 +3124,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ParameterList",
       "provenance": "Go specification, EBNF blocks: ParameterList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go parameter list",
+        "go function parameter list"
+      ]
     },
     {
       "id": "go-grammar-parameters-e68b36b1",
@@ -2885,7 +3165,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Parameters",
       "provenance": "Go specification, EBNF blocks: Parameters.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go parameters",
+        "go function parameter block"
+      ]
     },
     {
       "id": "go-grammar-pointertype-5154f453",
@@ -2924,7 +3208,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#PointerType",
       "provenance": "Go specification, EBNF blocks: PointerType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go pointer type",
+        "go pointer syntax"
+      ]
     },
     {
       "id": "go-grammar-poststmt-4f91516e",
@@ -2963,7 +3251,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#PostStmt",
       "provenance": "Go specification, EBNF blocks: PostStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go post statement",
+        "go for loop post"
+      ]
     },
     {
       "id": "go-grammar-primaryexpr-e1500a79",
@@ -3002,7 +3294,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#PrimaryExpr",
       "provenance": "Go specification, EBNF blocks: PrimaryExpr.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go primary expression",
+        "go expression syntax"
+      ]
     },
     {
       "id": "go-grammar-qualifiedident-0de36ce2",
@@ -3041,7 +3337,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#QualifiedIdent",
       "provenance": "Go specification, EBNF blocks: QualifiedIdent.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go qualified identifier",
+        "go package identifier"
+      ]
     },
     {
       "id": "go-grammar-rangeclause-0f1d409d",
@@ -3080,7 +3380,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#RangeClause",
       "provenance": "Go specification, EBNF blocks: RangeClause.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go range clause",
+        "go for range loop"
+      ]
     },
     {
       "id": "go-grammar-receiver-86cec081",
@@ -3117,7 +3421,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Receiver",
       "provenance": "Go specification, EBNF blocks: Receiver.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go receiver",
+        "go method receiver"
+      ]
     },
     {
       "id": "go-grammar-receivertype-f9da4898",
@@ -3156,7 +3464,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ReceiverType",
       "provenance": "Go specification, EBNF blocks: ReceiverType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go receiver type",
+        "go method receiver type"
+      ]
     },
     {
       "id": "go-grammar-recvexpr-bdd7b052",
@@ -3195,7 +3507,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#RecvExpr",
       "provenance": "Go specification, EBNF blocks: RecvExpr.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go recv expr",
+        "go channel receive"
+      ]
     },
     {
       "id": "go-grammar-recvstmt-2acbcdc3",
@@ -3234,7 +3550,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#RecvStmt",
       "provenance": "Go specification, EBNF blocks: RecvStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go recv stmt",
+        "go channel receive statement"
+      ]
     },
     {
       "id": "go-grammar-result-6e7d50e8",
@@ -3271,7 +3591,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Result",
       "provenance": "Go specification, EBNF blocks: Result.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go function result",
+        "go return type syntax"
+      ]
     },
     {
       "id": "go-grammar-returnstmt-0e2707de",
@@ -3310,7 +3634,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ReturnStmt",
       "provenance": "Go specification, EBNF blocks: ReturnStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go return statement",
+        "go return syntax"
+      ]
     },
     {
       "id": "go-grammar-selectstmt-9d1b334e",
@@ -3349,7 +3677,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#SelectStmt",
       "provenance": "Go specification, EBNF blocks: SelectStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go select statement",
+        "go select channel syntax"
+      ]
     },
     {
       "id": "go-grammar-selector-f02a172a",
@@ -3386,7 +3718,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Selector",
       "provenance": "Go specification, EBNF blocks: Selector.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go selector",
+        "go field selector"
+      ]
     },
     {
       "id": "go-grammar-sendstmt-ecb36bae",
@@ -3425,7 +3761,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#SendStmt",
       "provenance": "Go specification, EBNF blocks: SendStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go send statement",
+        "go channel send"
+      ]
     },
     {
       "id": "go-grammar-shortvardecl-0d678499",
@@ -3465,7 +3805,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#ShortVarDecl",
       "provenance": "Go specification, EBNF blocks: ShortVarDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go short variable declaration",
+        "go := operator"
+      ]
     },
     {
       "id": "go-grammar-signature-f1a73e22",
@@ -3502,7 +3846,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Signature",
       "provenance": "Go specification, EBNF blocks: Signature.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go signature",
+        "go function signature"
+      ]
     },
     {
       "id": "go-grammar-simplestmt-af2adb8d",
@@ -3541,7 +3889,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#SimpleStmt",
       "provenance": "Go specification, EBNF blocks: SimpleStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go simple statement",
+        "go simple statement syntax"
+      ]
     },
     {
       "id": "go-grammar-slice-87bd7865",
@@ -3578,7 +3930,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Slice",
       "provenance": "Go specification, EBNF blocks: Slice.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go slice",
+        "go slice syntax"
+      ]
     },
     {
       "id": "go-grammar-slicetype-2b8d2260",
@@ -3617,7 +3973,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#SliceType",
       "provenance": "Go specification, EBNF blocks: SliceType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go slice type",
+        "go slice type syntax"
+      ]
     },
     {
       "id": "go-grammar-sourcefile-940d8e9a",
@@ -3656,7 +4016,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#SourceFile",
       "provenance": "Go specification, EBNF blocks: SourceFile.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go source file",
+        "go file structure"
+      ]
     },
     {
       "id": "go-grammar-statement-6171b2a4",
@@ -3693,7 +4057,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Statement",
       "provenance": "Go specification, EBNF blocks: Statement.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go statement",
+        "go statement syntax"
+      ]
     },
     {
       "id": "go-grammar-statementlist-7d006576",
@@ -3732,7 +4100,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#StatementList",
       "provenance": "Go specification, EBNF blocks: StatementList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go statement list",
+        "go code block statements"
+      ]
     },
     {
       "id": "go-grammar-structtype-f9c1c778",
@@ -3771,7 +4143,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#StructType",
       "provenance": "Go specification, EBNF blocks: StructType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go struct type",
+        "go define struct"
+      ]
     },
     {
       "id": "go-grammar-switchstmt-2c6ac532",
@@ -3810,7 +4186,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#SwitchStmt",
       "provenance": "Go specification, EBNF blocks: SwitchStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go switch statement",
+        "go switch"
+      ]
     },
     {
       "id": "go-grammar-tag-1503916a",
@@ -3847,7 +4227,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Tag",
       "provenance": "Go specification, EBNF blocks: Tag.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go tag",
+        "go struct tag"
+      ]
     },
     {
       "id": "go-grammar-topleveldecl-9fecdca3",
@@ -3887,7 +4271,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TopLevelDecl",
       "provenance": "Go specification, EBNF blocks: TopLevelDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go top level declaration",
+        "go declaration"
+      ]
     },
     {
       "id": "go-grammar-type-baaddf70",
@@ -3924,7 +4312,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#Type",
       "provenance": "Go specification, EBNF blocks: Type.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type",
+        "go type definition"
+      ]
     },
     {
       "id": "go-grammar-typeargs-9ffad255",
@@ -3963,7 +4355,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeArgs",
       "provenance": "Go specification, EBNF blocks: TypeArgs.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type args",
+        "go generic type"
+      ]
     },
     {
       "id": "go-grammar-typeassertion-1cce7d9e",
@@ -4002,7 +4398,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeAssertion",
       "provenance": "Go specification, EBNF blocks: TypeAssertion.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type assertion",
+        "go interface assertion"
+      ]
     },
     {
       "id": "go-grammar-typecaseclause-f4da728c",
@@ -4042,7 +4442,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeCaseClause",
       "provenance": "Go specification, EBNF blocks: TypeCaseClause.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type case clause",
+        "go type switch"
+      ]
     },
     {
       "id": "go-grammar-typeconstraint-a8c56c96",
@@ -4081,7 +4485,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeConstraint",
       "provenance": "Go specification, EBNF blocks: TypeConstraint.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type constraint",
+        "go generic constraint"
+      ]
     },
     {
       "id": "go-grammar-typedecl-9aefceea",
@@ -4120,7 +4528,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeDecl",
       "provenance": "Go specification, EBNF blocks: TypeDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type declaration",
+        "go type definition"
+      ]
     },
     {
       "id": "go-grammar-typedef-78e4caec",
@@ -4159,7 +4571,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeDef",
       "provenance": "Go specification, EBNF blocks: TypeDef.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type definition",
+        "define custom type"
+      ]
     },
     {
       "id": "go-grammar-typeelem-bbb1ad82",
@@ -4198,7 +4614,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeElem",
       "provenance": "Go specification, EBNF blocks: TypeElem.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type union"
+      ]
     },
     {
       "id": "go-grammar-typelist-23a70b4f",
@@ -4237,7 +4656,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeList",
       "provenance": "Go specification, EBNF blocks: TypeList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type list"
+      ]
     },
     {
       "id": "go-grammar-typelit-5b608a6f",
@@ -4276,7 +4698,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeLit",
       "provenance": "Go specification, EBNF blocks: TypeLit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type literal"
+      ]
     },
     {
       "id": "go-grammar-typename-552a5f99",
@@ -4315,7 +4740,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeName",
       "provenance": "Go specification, EBNF blocks: TypeName.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type name"
+      ]
     },
     {
       "id": "go-grammar-typeparamdecl-5b4a146f",
@@ -4355,7 +4783,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeParamDecl",
       "provenance": "Go specification, EBNF blocks: TypeParamDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type parameter declaration"
+      ]
     },
     {
       "id": "go-grammar-typeparamlist-a3e903a3",
@@ -4395,7 +4826,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeParamList",
       "provenance": "Go specification, EBNF blocks: TypeParamList.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type parameter list"
+      ]
     },
     {
       "id": "go-grammar-typeparameters-4ea9768a",
@@ -4434,7 +4868,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeParameters",
       "provenance": "Go specification, EBNF blocks: TypeParameters.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type parameters"
+      ]
     },
     {
       "id": "go-grammar-typespec-0965efa7",
@@ -4473,7 +4910,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeSpec",
       "provenance": "Go specification, EBNF blocks: TypeSpec.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type spec"
+      ]
     },
     {
       "id": "go-grammar-typeswitchcase-e92798a8",
@@ -4513,7 +4953,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeSwitchCase",
       "provenance": "Go specification, EBNF blocks: TypeSwitchCase.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type switch case"
+      ]
     },
     {
       "id": "go-grammar-typeswitchguard-de6548a7",
@@ -4553,7 +4996,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeSwitchGuard",
       "provenance": "Go specification, EBNF blocks: TypeSwitchGuard.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type switch guard"
+      ]
     },
     {
       "id": "go-grammar-typeswitchstmt-4846fecb",
@@ -4593,7 +5039,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeSwitchStmt",
       "provenance": "Go specification, EBNF blocks: TypeSwitchStmt.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type switch statement"
+      ]
     },
     {
       "id": "go-grammar-typeterm-689b8c37",
@@ -4632,7 +5081,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#TypeTerm",
       "provenance": "Go specification, EBNF blocks: TypeTerm.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go type term",
+        "underlying type definition"
+      ]
     },
     {
       "id": "go-grammar-unaryexpr-d9a8fcfc",
@@ -4671,7 +5124,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#UnaryExpr",
       "provenance": "Go specification, EBNF blocks: UnaryExpr.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unary expression"
+      ]
     },
     {
       "id": "go-grammar-underlyingtype-63d003a6",
@@ -4710,7 +5166,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#UnderlyingType",
       "provenance": "Go specification, EBNF blocks: UnderlyingType.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go underlying type"
+      ]
     },
     {
       "id": "go-grammar-vardecl-819cfb51",
@@ -4749,7 +5208,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#VarDecl",
       "provenance": "Go specification, EBNF blocks: VarDecl.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go variable declaration"
+      ]
     },
     {
       "id": "go-grammar-varspec-771f7068",
@@ -4788,7 +5250,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#VarSpec",
       "provenance": "Go specification, EBNF blocks: VarSpec.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go variable spec"
+      ]
     },
     {
       "id": "go-grammar-add-op-0d22c0d5",
@@ -4827,7 +5292,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#add_op",
       "provenance": "Go specification, EBNF blocks: add_op.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go arithmetic operators"
+      ]
     },
     {
       "id": "go-grammar-assign-op-9c4c3b9c",
@@ -4866,7 +5334,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#assign_op",
       "provenance": "Go specification, EBNF blocks: assign_op.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go assignment operator"
+      ]
     },
     {
       "id": "go-grammar-big-u-value-db390d22",
@@ -4906,7 +5377,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#big_u_value",
       "provenance": "Go specification, EBNF blocks: big_u_value.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unicode value"
+      ]
     },
     {
       "id": "go-grammar-binary-digit-d10c8c97",
@@ -4945,7 +5419,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#binary_digit",
       "provenance": "Go specification, EBNF blocks: binary_digit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go binary digit"
+      ]
     },
     {
       "id": "go-grammar-binary-digits-9a282b54",
@@ -4984,7 +5461,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#binary_digits",
       "provenance": "Go specification, EBNF blocks: binary_digits.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go binary digits"
+      ]
     },
     {
       "id": "go-grammar-binary-lit-8c111a37",
@@ -5023,7 +5503,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#binary_lit",
       "provenance": "Go specification, EBNF blocks: binary_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go binary literal"
+      ]
     },
     {
       "id": "go-grammar-binary-op-da327aa5",
@@ -5062,7 +5545,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#binary_op",
       "provenance": "Go specification, EBNF blocks: binary_op.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go binary operator"
+      ]
     },
     {
       "id": "go-grammar-byte-value-1990bcf6",
@@ -5101,7 +5587,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#byte_value",
       "provenance": "Go specification, EBNF blocks: byte_value.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go byte value",
+        "byte literal syntax"
+      ]
     },
     {
       "id": "go-grammar-decimal-digit-56f4b707",
@@ -5140,7 +5630,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#decimal_digit",
       "provenance": "Go specification, EBNF blocks: decimal_digit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go decimal digit"
+      ]
     },
     {
       "id": "go-grammar-decimal-digits-d9e85b92",
@@ -5179,7 +5672,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#decimal_digits",
       "provenance": "Go specification, EBNF blocks: decimal_digits.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go decimal digits"
+      ]
     },
     {
       "id": "go-grammar-decimal-exponent-522abe61",
@@ -5218,7 +5714,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#decimal_exponent",
       "provenance": "Go specification, EBNF blocks: decimal_exponent.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go decimal exponent"
+      ]
     },
     {
       "id": "go-grammar-decimal-float-lit-81b8d2d6",
@@ -5258,7 +5757,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#decimal_float_lit",
       "provenance": "Go specification, EBNF blocks: decimal_float_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go decimal float literal"
+      ]
     },
     {
       "id": "go-grammar-decimal-lit-c318ae10",
@@ -5297,7 +5799,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#decimal_lit",
       "provenance": "Go specification, EBNF blocks: decimal_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go decimal literal"
+      ]
     },
     {
       "id": "go-grammar-escaped-char-537f03c6",
@@ -5336,7 +5841,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#escaped_char",
       "provenance": "Go specification, EBNF blocks: escaped_char.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go escaped character"
+      ]
     },
     {
       "id": "go-grammar-float-lit-50d3185a",
@@ -5375,7 +5883,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#float_lit",
       "provenance": "Go specification, EBNF blocks: float_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go float literal"
+      ]
     },
     {
       "id": "go-grammar-hex-byte-value-5df81b68",
@@ -5415,7 +5926,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_byte_value",
       "provenance": "Go specification, EBNF blocks: hex_byte_value.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex byte value"
+      ]
     },
     {
       "id": "go-grammar-hex-digit-306a0b23",
@@ -5454,7 +5968,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_digit",
       "provenance": "Go specification, EBNF blocks: hex_digit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex digit"
+      ]
     },
     {
       "id": "go-grammar-hex-digits-283ac1a5",
@@ -5493,7 +6010,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_digits",
       "provenance": "Go specification, EBNF blocks: hex_digits.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex digits"
+      ]
     },
     {
       "id": "go-grammar-hex-exponent-16b02f46",
@@ -5532,7 +6052,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_exponent",
       "provenance": "Go specification, EBNF blocks: hex_exponent.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex exponent"
+      ]
     },
     {
       "id": "go-grammar-hex-float-lit-4690e170",
@@ -5572,7 +6095,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_float_lit",
       "provenance": "Go specification, EBNF blocks: hex_float_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex float literal"
+      ]
     },
     {
       "id": "go-grammar-hex-lit-63153aa0",
@@ -5611,7 +6137,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_lit",
       "provenance": "Go specification, EBNF blocks: hex_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex literal",
+        "go hexadecimal number"
+      ]
     },
     {
       "id": "go-grammar-hex-mantissa-562e7d9d",
@@ -5650,7 +6180,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#hex_mantissa",
       "provenance": "Go specification, EBNF blocks: hex_mantissa.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go hex mantissa",
+        "go float hex mantissa"
+      ]
     },
     {
       "id": "go-grammar-identifier-285437db",
@@ -5687,7 +6221,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#identifier",
       "provenance": "Go specification, EBNF blocks: identifier.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go identifier",
+        "go variable naming"
+      ]
     },
     {
       "id": "go-grammar-imaginary-lit-7ece8337",
@@ -5726,7 +6264,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#imaginary_lit",
       "provenance": "Go specification, EBNF blocks: imaginary_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go imaginary literal",
+        "go complex number"
+      ]
     },
     {
       "id": "go-grammar-int-lit-e35578ee",
@@ -5765,7 +6307,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#int_lit",
       "provenance": "Go specification, EBNF blocks: int_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go int literal",
+        "go integer number"
+      ]
     },
     {
       "id": "go-grammar-interpreted-string-lit-e2647336",
@@ -5805,7 +6351,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#interpreted_string_lit",
       "provenance": "Go specification, EBNF blocks: interpreted_string_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go interpreted string",
+        "go string literal"
+      ]
     },
     {
       "id": "go-grammar-letter-f80105ef",
@@ -5842,7 +6392,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#letter",
       "provenance": "Go specification, EBNF blocks: letter.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go letter",
+        "go identifier character"
+      ]
     },
     {
       "id": "go-grammar-little-u-value-b87a4f24",
@@ -5882,7 +6436,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#little_u_value",
       "provenance": "Go specification, EBNF blocks: little_u_value.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unicode value",
+        "go unicode escape"
+      ]
     },
     {
       "id": "go-grammar-mul-op-53183786",
@@ -5921,7 +6479,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#mul_op",
       "provenance": "Go specification, EBNF blocks: mul_op.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go multiplication operator",
+        "go arithmetic operators"
+      ]
     },
     {
       "id": "go-grammar-newline-ea889d83",
@@ -5958,7 +6520,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#newline",
       "provenance": "Go specification, EBNF blocks: newline.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go newline",
+        "go line break"
+      ]
     },
     {
       "id": "go-grammar-octal-byte-value-a6303119",
@@ -5998,7 +6564,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#octal_byte_value",
       "provenance": "Go specification, EBNF blocks: octal_byte_value.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go octal byte",
+        "go byte value"
+      ]
     },
     {
       "id": "go-grammar-octal-digit-b5d6a801",
@@ -6037,7 +6607,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#octal_digit",
       "provenance": "Go specification, EBNF blocks: octal_digit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go octal digit",
+        "go octal number"
+      ]
     },
     {
       "id": "go-grammar-octal-digits-99724906",
@@ -6076,7 +6650,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#octal_digits",
       "provenance": "Go specification, EBNF blocks: octal_digits.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go octal digits",
+        "go octal literal format"
+      ]
     },
     {
       "id": "go-grammar-octal-lit-0b399631",
@@ -6115,7 +6693,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#octal_lit",
       "provenance": "Go specification, EBNF blocks: octal_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go octal literal",
+        "go octal number"
+      ]
     },
     {
       "id": "go-grammar-raw-string-lit-9c9cc637",
@@ -6155,7 +6737,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#raw_string_lit",
       "provenance": "Go specification, EBNF blocks: raw_string_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go raw string literal",
+        "go backtick string"
+      ]
     },
     {
       "id": "go-grammar-rel-op-636aa45c",
@@ -6194,7 +6780,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#rel_op",
       "provenance": "Go specification, EBNF blocks: rel_op.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go relational operators",
+        "go comparison operators"
+      ]
     },
     {
       "id": "go-grammar-rune-lit-0c4ba9a7",
@@ -6233,7 +6823,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#rune_lit",
       "provenance": "Go specification, EBNF blocks: rune_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go rune literal",
+        "go character literal"
+      ]
     },
     {
       "id": "go-grammar-string-lit-968631d0",
@@ -6272,7 +6866,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#string_lit",
       "provenance": "Go specification, EBNF blocks: string_lit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go string literal",
+        "go string syntax"
+      ]
     },
     {
       "id": "go-grammar-unary-op-4ee261d2",
@@ -6311,7 +6909,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#unary_op",
       "provenance": "Go specification, EBNF blocks: unary_op.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unary operator",
+        "go unary op"
+      ]
     },
     {
       "id": "go-grammar-unicode-char-27812c12",
@@ -6350,7 +6952,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#unicode_char",
       "provenance": "Go specification, EBNF blocks: unicode_char.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unicode char",
+        "go unicode character"
+      ]
     },
     {
       "id": "go-grammar-unicode-digit-a1e0399a",
@@ -6389,7 +6995,11 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#unicode_digit",
       "provenance": "Go specification, EBNF blocks: unicode_digit.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unicode digit",
+        "go unicode decimal"
+      ]
     },
     {
       "id": "go-grammar-unicode-letter-67e98def",
@@ -6428,7 +7038,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#unicode_letter",
       "provenance": "Go specification, EBNF blocks: unicode_letter.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unicode letter"
+      ]
     },
     {
       "id": "go-grammar-unicode-value-b64deb9c",
@@ -6467,7 +7080,10 @@
       "removed_in": null,
       "source_url": "https://go.dev/ref/spec#unicode_value",
       "provenance": "Go specification, EBNF blocks: unicode_value.",
-      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries."
+      "limitations": "Normalized grammar, not executable code. Semicolon insertion, operator precedence tables and prose restrictions are not separate entries.",
+      "search_phrases": [
+        "go unicode value"
+      ]
     }
   ]
 }

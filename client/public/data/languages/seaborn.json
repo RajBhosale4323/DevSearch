@@ -42,7 +42,11 @@
       "source_url": "https://seaborn.pydata.org/tutorial.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "scatterplot from a dataframe name columns with data, x, and y; hue encodes a category using color. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"length\": [10, 12, 14], \"mass\": [20, 25, 32], \"kind\": [\"a\", \"a\", \"b\"]})\nfig, ax = plt.subplots()\nsns.scatterplot(data=df, x=\"length\", y=\"mass\", hue=\"kind\", ax=ax)\nprint(ax.get_xlabel(), ax.get_ylabel()) scatterplot hue dataframe length mass practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn scatterplot dataframe",
+        "seaborn plot from dataframe"
+      ]
     },
     {
       "id": "seaborn-002",
@@ -65,7 +69,11 @@
       "source_url": "https://seaborn.pydata.org/tutorial.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "histogram a histogram groups numeric values into bins to show a distribution. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"score\": [60, 70, 70, 90]})\nfig, ax = plt.subplots()\nsns.histplot(data=df, x=\"score\", bins=3, ax=ax)\nprint(ax.get_xlabel()) histplot distribution score practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn histogram",
+        "plot distribution seaborn"
+      ]
     },
     {
       "id": "seaborn-003",
@@ -88,7 +96,11 @@
       "source_url": "https://seaborn.pydata.org/tutorial.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "heatmap from pivot table a heatmap expects a rectangular numeric matrix; pivot unique categories to rows and columns first. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ntable = pd.dataframe({\"day\": [\"m\", \"m\", \"t\"], \"time\": [\"lunch\", \"dinner\", \"lunch\"], \"tip\": [2, 4, 3]})\nwide = table.pivot(index=\"day\", columns=\"time\", values=\"tip\")\nfig, ax = plt.subplots()\nsns.heatmap(wide, annot=true, ax=ax)\nprint(wide.shape) heatmap pivot (2, 2) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn heatmap pivot",
+        "seaborn heatmap from dataframe"
+      ]
     },
     {
       "id": "seaborn-004",
@@ -112,7 +124,11 @@
       "source_url": "https://seaborn.pydata.org/tutorial.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot missing plot column a misspelled x/y/hue column causes a variable-not-found error. inspect df.columns and pass names exactly as stored. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"mass_g\": [20]})\nprint(\"mass_g\" in df.columns) valueerror column data true practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn missing data",
+        "seaborn plot troubleshooting"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.FacetGrid",
@@ -130,7 +146,11 @@
         "sns.facetgrid"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid",
+        "seaborn multiplot grid"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.__init__",
@@ -149,7 +169,11 @@
         "sns.facetgrid.__init__"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.__init__.html#seaborn.FacetGrid.__init__",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid init",
+        "seaborn grid setup"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.add_legend",
@@ -169,7 +193,11 @@
         "sns.facetgrid.add_legend"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.add_legend.html#seaborn.FacetGrid.add_legend",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn add legend",
+        "seaborn facetgrid legend"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.apply",
@@ -188,7 +216,11 @@
         "sns.facetgrid.apply"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.apply.html#seaborn.FacetGrid.apply",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid apply",
+        "seaborn apply function"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.despine",
@@ -207,7 +239,11 @@
         "sns.facetgrid.despine"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.despine.html#seaborn.FacetGrid.despine",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn despine",
+        "seaborn remove spines"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.facet_axis",
@@ -227,7 +263,11 @@
         "sns.facetgrid.facet_axis"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.facet_axis.html#seaborn.FacetGrid.facet_axis",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facet axis",
+        "seaborn facetgrid axis"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.facet_data",
@@ -247,7 +287,11 @@
         "sns.facetgrid.facet_data"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.facet_data.html#seaborn.FacetGrid.facet_data",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facet data",
+        "seaborn facetgrid data"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.map",
@@ -266,7 +310,11 @@
         "sns.facetgrid.map"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.map.html#seaborn.FacetGrid.map",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid map",
+        "seaborn plot function"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.map_dataframe",
@@ -286,7 +334,11 @@
         "sns.facetgrid.map_dataframe"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.map_dataframe.html#seaborn.FacetGrid.map_dataframe",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn map dataframe",
+        "seaborn facetgrid map"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.pipe",
@@ -305,7 +357,11 @@
         "sns.facetgrid.pipe"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.pipe.html#seaborn.FacetGrid.pipe",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid pipe method",
+        "seaborn pipe function"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.refline",
@@ -324,7 +380,11 @@
         "sns.facetgrid.refline"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.refline.html#seaborn.FacetGrid.refline",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid refline",
+        "seaborn add reference line"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.savefig",
@@ -343,7 +403,11 @@
         "sns.facetgrid.savefig"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.savefig.html#seaborn.FacetGrid.savefig",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid savefig",
+        "seaborn save plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set",
@@ -362,7 +426,11 @@
         "sns.facetgrid.set"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set.html#seaborn.FacetGrid.set",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set",
+        "seaborn facetgrid properties"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set_axis_labels",
@@ -383,7 +451,11 @@
         "sns.facetgrid.set_axis_labels"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_axis_labels.html#seaborn.FacetGrid.set_axis_labels",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set axis labels",
+        "seaborn axis labels"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set_titles",
@@ -403,7 +475,11 @@
         "titles"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_titles.html#seaborn.FacetGrid.set_titles",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set titles",
+        "seaborn facet titles"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set_xlabels",
@@ -423,7 +499,11 @@
         "xlabels"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_xlabels.html#seaborn.FacetGrid.set_xlabels",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set xlabels",
+        "seaborn x axis labels"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set_xticklabels",
@@ -443,7 +523,11 @@
         "xticklabels"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_xticklabels.html#seaborn.FacetGrid.set_xticklabels",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set xticklabels",
+        "seaborn x tick labels"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set_ylabels",
@@ -463,7 +547,11 @@
         "ylabels"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_ylabels.html#seaborn.FacetGrid.set_ylabels",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set ylabels",
+        "seaborn y axis labels"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.set_yticklabels",
@@ -483,7 +571,11 @@
         "yticklabels"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_yticklabels.html#seaborn.FacetGrid.set_yticklabels",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set yticklabels",
+        "seaborn y tick labels"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.tick_params",
@@ -503,7 +595,11 @@
         "tick"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.tick_params.html#seaborn.FacetGrid.tick_params",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid tick params",
+        "seaborn tick parameters"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.FacetGrid.tight_layout",
@@ -523,7 +619,11 @@
         "tight"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.tight_layout.html#seaborn.FacetGrid.tight_layout",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid tight layout",
+        "seaborn tight layout"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.JointGrid",
@@ -541,7 +641,11 @@
         "sns.jointgrid"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.html#seaborn.JointGrid",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid",
+        "seaborn joint plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.__init__",
@@ -560,7 +664,11 @@
         "sns.jointgrid.__init__"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.__init__.html#seaborn.JointGrid.__init__",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid init",
+        "seaborn joint plot setup"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.apply",
@@ -579,7 +687,11 @@
         "sns.jointgrid.apply"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.apply.html#seaborn.JointGrid.apply",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid apply",
+        "seaborn apply function"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.pipe",
@@ -598,7 +710,11 @@
         "sns.jointgrid.pipe"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.pipe.html#seaborn.JointGrid.pipe",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid pipe",
+        "seaborn pipe function"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.plot",
@@ -617,7 +733,11 @@
         "sns.jointgrid.plot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.plot.html#seaborn.JointGrid.plot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid plot",
+        "seaborn joint plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.plot_joint",
@@ -637,7 +757,11 @@
         "sns.jointgrid.plot_joint"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.plot_joint.html#seaborn.JointGrid.plot_joint",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot joint",
+        "seaborn joint plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.plot_marginals",
@@ -657,7 +781,11 @@
         "sns.jointgrid.plot_marginals"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.plot_marginals.html#seaborn.JointGrid.plot_marginals",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot marginals",
+        "seaborn marginal plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.refline",
@@ -676,7 +804,11 @@
         "sns.jointgrid.refline"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.refline.html#seaborn.JointGrid.refline",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid refline",
+        "seaborn reference line"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.savefig",
@@ -695,7 +827,11 @@
         "sns.jointgrid.savefig"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.savefig.html#seaborn.JointGrid.savefig",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid savefig",
+        "seaborn save plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.set",
@@ -714,7 +850,11 @@
         "sns.jointgrid.set"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.set.html#seaborn.JointGrid.set",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid set",
+        "seaborn plot settings"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.JointGrid.set_axis_labels",
@@ -735,7 +875,11 @@
         "sns.jointgrid.set_axis_labels"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.set_axis_labels.html#seaborn.JointGrid.set_axis_labels",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid labels",
+        "seaborn axis labels"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.PairGrid",
@@ -753,7 +897,11 @@
         "sns.pairgrid"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.html#seaborn.PairGrid",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid",
+        "seaborn pair plot grid"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.__init__",
@@ -772,7 +920,10 @@
         "sns.pairgrid.__init__"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.__init__.html#seaborn.PairGrid.__init__",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid init"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.add_legend",
@@ -792,7 +943,10 @@
         "sns.pairgrid.add_legend"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.add_legend.html#seaborn.PairGrid.add_legend",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid add legend"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.apply",
@@ -811,7 +965,10 @@
         "sns.pairgrid.apply"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.apply.html#seaborn.PairGrid.apply",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid apply"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.map",
@@ -830,7 +987,10 @@
         "sns.pairgrid.map"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map.html#seaborn.PairGrid.map",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.map_diag",
@@ -850,7 +1010,10 @@
         "sns.pairgrid.map_diag"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_diag.html#seaborn.PairGrid.map_diag",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map diag"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.map_lower",
@@ -870,7 +1033,10 @@
         "sns.pairgrid.map_lower"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_lower.html#seaborn.PairGrid.map_lower",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map lower"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.map_offdiag",
@@ -890,7 +1056,10 @@
         "sns.pairgrid.map_offdiag"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_offdiag.html#seaborn.PairGrid.map_offdiag",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map offdiag"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.map_upper",
@@ -910,7 +1079,10 @@
         "upper"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_upper.html#seaborn.PairGrid.map_upper",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map upper"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.pipe",
@@ -929,7 +1101,10 @@
         "sns.pairgrid.pipe"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.pipe.html#seaborn.PairGrid.pipe",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid pipe"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.savefig",
@@ -948,7 +1123,10 @@
         "sns.pairgrid.savefig"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.savefig.html#seaborn.PairGrid.savefig",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid savefig"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.set",
@@ -967,7 +1145,10 @@
         "sns.pairgrid.set"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.set.html#seaborn.PairGrid.set",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid set"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.tick_params",
@@ -987,7 +1168,11 @@
         "tick"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.tick_params.html#seaborn.PairGrid.tick_params",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid tick params",
+        "seaborn pairgrid ticks"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.PairGrid.tight_layout",
@@ -1007,7 +1192,11 @@
         "tight"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.tight_layout.html#seaborn.PairGrid.tight_layout",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid tight layout",
+        "seaborn pairgrid layout"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.moves.Dodge",
@@ -1027,7 +1216,11 @@
         "sns._core.moves.dodge"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dodge.html#seaborn.objects.Dodge",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dodge move",
+        "seaborn dodge plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.moves.Jitter",
@@ -1047,7 +1240,11 @@
         "sns._core.moves.jitter"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Jitter.html#seaborn.objects.Jitter",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jitter move",
+        "seaborn jitter plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.moves.Move",
@@ -1067,7 +1264,11 @@
         "sns._core.moves.move"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Move.html#seaborn.objects.Move",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn move",
+        "seaborn plot move"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.moves.Norm",
@@ -1087,7 +1288,11 @@
         "sns._core.moves.norm"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Norm.html#seaborn.objects.Norm",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn norm move",
+        "seaborn normalization move"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.moves.Shift",
@@ -1107,7 +1312,11 @@
         "sns._core.moves.shift"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Shift.html#seaborn.objects.Shift",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn shift move",
+        "seaborn shift plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.moves.Stack",
@@ -1127,7 +1336,11 @@
         "stack"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stack.html#seaborn.objects.Stack",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn stack move",
+        "seaborn stack plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.plot.Plot",
@@ -1146,7 +1359,11 @@
         "sns._core.plot.plot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#seaborn.objects.Plot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot",
+        "seaborn plot object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.scales.Boolean",
@@ -1166,7 +1383,11 @@
         "sns._core.scales.boolean"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boolean scale",
+        "seaborn boolean scale type"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.scales.Continuous",
@@ -1186,7 +1407,11 @@
         "sns._core.scales.continuous"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous scale",
+        "seaborn continuous scale type"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.scales.Nominal",
@@ -1206,7 +1431,11 @@
         "sns._core.scales.nominal"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal scale",
+        "seaborn nominal scale type"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.scales.Scale",
@@ -1226,7 +1455,11 @@
         "sns._core.scales.scale"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Scale.html#seaborn.objects.Scale",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn scale class",
+        "seaborn core scale"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._core.scales.Temporal",
@@ -1246,7 +1479,11 @@
         "temporal"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn temporal scale",
+        "seaborn time scale"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.area.Area",
@@ -1265,7 +1502,11 @@
         "sns._marks.area.area"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Area.html#seaborn.objects.Area",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn area mark",
+        "seaborn area plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.area.Band",
@@ -1285,7 +1526,11 @@
         "sns._marks.area.band"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Band.html#seaborn.objects.Band",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn band mark",
+        "seaborn band plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.bar.Bar",
@@ -1304,7 +1549,11 @@
         "sns._marks.bar.bar"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bar.html#seaborn.objects.Bar",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn bar mark",
+        "seaborn bar plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.bar.Bars",
@@ -1324,7 +1573,11 @@
         "sns._marks.bar.bars"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bars.html#seaborn.objects.Bars",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn bars mark",
+        "seaborn bars plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.base.Mark",
@@ -1344,7 +1597,11 @@
         "sns._marks.base.mark"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Mark.html#seaborn.objects.Mark",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn mark base",
+        "seaborn base mark"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.dot.Dot",
@@ -1363,7 +1620,11 @@
         "sns._marks.dot.dot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dot.html#seaborn.objects.Dot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dot mark",
+        "seaborn dot plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.dot.Dots",
@@ -1383,7 +1644,11 @@
         "sns._marks.dot.dots"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dots.html#seaborn.objects.Dots",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dots mark",
+        "seaborn dots plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.line.Dash",
@@ -1403,7 +1668,11 @@
         "sns._marks.line.dash"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dash.html#seaborn.objects.Dash",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dash mark",
+        "seaborn dash plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.line.Line",
@@ -1422,7 +1691,11 @@
         "sns._marks.line.line"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Line.html#seaborn.objects.Line",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line mark",
+        "seaborn line plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.line.Lines",
@@ -1442,7 +1715,11 @@
         "sns._marks.line.lines"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Lines.html#seaborn.objects.Lines",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line marks",
+        "seaborn line plot settings"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.line.Path",
@@ -1462,7 +1739,11 @@
         "sns._marks.line.path"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Path.html#seaborn.objects.Path",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line path",
+        "seaborn path marks"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.line.Paths",
@@ -1482,7 +1763,11 @@
         "sns._marks.line.paths"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Paths.html#seaborn.objects.Paths",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line paths",
+        "seaborn line path marks"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.line.Range",
@@ -1502,7 +1787,11 @@
         "sns._marks.line.range"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Range.html#seaborn.objects.Range",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line range",
+        "seaborn range marks"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._marks.text.Text",
@@ -1521,7 +1810,11 @@
         "text"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Text.html#seaborn.objects.Text",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn text marks",
+        "seaborn text plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.aggregation.Agg",
@@ -1541,7 +1834,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Agg.html#seaborn.objects.Agg",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn aggregation",
+        "seaborn stat aggregation"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.aggregation.Est",
@@ -1561,7 +1858,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Est.html#seaborn.objects.Est",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn estimation",
+        "seaborn errorbar estimation"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.base.Stat",
@@ -1581,7 +1882,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stat.html#seaborn.objects.Stat",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn stat base",
+        "seaborn base stat"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.counting.Count",
@@ -1601,7 +1906,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Count.html#seaborn.objects.Count",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn count stat",
+        "seaborn count plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.counting.Hist",
@@ -1621,7 +1930,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Hist.html#seaborn.objects.Hist",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn hist stat",
+        "seaborn histogram plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.density.KDE",
@@ -1641,7 +1954,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.KDE.html#seaborn.objects.KDE",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn kde",
+        "seaborn density plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.order.Perc",
@@ -1661,7 +1978,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Perc.html#seaborn.objects.Perc",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn percentile",
+        "seaborn percentile stat"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn._stats.regression.PolyFit",
@@ -1681,7 +2002,11 @@
         "stats"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.PolyFit.html#seaborn.objects.PolyFit",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn polyfit",
+        "seaborn polynomial regression fit"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.axes_style",
@@ -1700,7 +2025,11 @@
         "style"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.axes_style.html#seaborn.axes_style",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn axes style",
+        "seaborn set plot style"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.axisgrid.FacetGrid",
@@ -1719,7 +2048,11 @@
         "sns.axisgrid.facetgrid"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid",
+        "seaborn multi-plot grid"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.axisgrid.JointGrid",
@@ -1738,7 +2071,11 @@
         "sns.axisgrid.jointgrid"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.html#seaborn.JointGrid",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid",
+        "seaborn joint plot grid"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.axisgrid.PairGrid",
@@ -1757,7 +2094,11 @@
         "sns.axisgrid.pairgrid"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.html#seaborn.PairGrid",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid",
+        "seaborn pair plot grid"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.barplot",
@@ -1775,7 +2116,11 @@
         "sns.barplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.barplot.html#seaborn.barplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn barplot",
+        "seaborn draw bar chart"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.blend_palette",
@@ -1794,7 +2139,11 @@
         "sns.blend_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.blend_palette.html#seaborn.blend_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn blend palette",
+        "seaborn create color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.boxenplot",
@@ -1812,7 +2161,11 @@
         "sns.boxenplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boxenplot",
+        "seaborn boxen plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.boxplot",
@@ -1830,7 +2183,11 @@
         "sns.boxplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.boxplot.html#seaborn.boxplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boxplot",
+        "seaborn draw box plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.catplot",
@@ -1848,7 +2205,11 @@
         "sns.catplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.catplot.html#seaborn.catplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn catplot",
+        "seaborn categorical plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.choose_colorbrewer_palette",
@@ -1868,7 +2229,11 @@
         "sns.choose_colorbrewer_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_colorbrewer_palette.html#seaborn.choose_colorbrewer_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn colorbrewer",
+        "seaborn colorbrewer palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.choose_cubehelix_palette",
@@ -1888,7 +2253,11 @@
         "sns.choose_cubehelix_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_cubehelix_palette.html#seaborn.choose_cubehelix_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn cubehelix",
+        "seaborn cubehelix palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.choose_dark_palette",
@@ -1908,7 +2277,11 @@
         "sns.choose_dark_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_dark_palette.html#seaborn.choose_dark_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dark palette",
+        "seaborn color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.choose_diverging_palette",
@@ -1928,7 +2301,11 @@
         "sns.choose_diverging_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_diverging_palette.html#seaborn.choose_diverging_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn diverging palette",
+        "seaborn color map"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.choose_light_palette",
@@ -1948,7 +2325,11 @@
         "sns.choose_light_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_light_palette.html#seaborn.choose_light_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn light palette",
+        "seaborn color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.clustermap",
@@ -1966,7 +2347,11 @@
         "sns.clustermap"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.clustermap.html#seaborn.clustermap",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn clustermap",
+        "seaborn cluster map"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.color_palette",
@@ -1985,7 +2370,11 @@
         "sns.color_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.color_palette.html#seaborn.color_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn color palette",
+        "seaborn color map"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.countplot",
@@ -2003,7 +2392,11 @@
         "sns.countplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.countplot.html#seaborn.countplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn countplot",
+        "seaborn count plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.crayon_palette",
@@ -2022,7 +2415,11 @@
         "sns.crayon_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.crayon_palette.html#seaborn.crayon_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn crayon palette",
+        "seaborn color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.cubehelix_palette",
@@ -2041,7 +2438,11 @@
         "sns.cubehelix_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.cubehelix_palette.html#seaborn.cubehelix_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn cubehelix palette",
+        "seaborn color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.dark_palette",
@@ -2060,7 +2461,11 @@
         "sns.dark_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.dark_palette.html#seaborn.dark_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dark palette",
+        "seaborn color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.desaturate",
@@ -2078,7 +2483,11 @@
         "sns.desaturate"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.desaturate.html#seaborn.desaturate",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn desaturate",
+        "seaborn color desaturate"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.despine",
@@ -2096,7 +2505,11 @@
         "sns.despine"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.despine.html#seaborn.despine",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn despine",
+        "seaborn remove spines"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.displot",
@@ -2114,7 +2527,11 @@
         "sns.displot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.displot.html#seaborn.displot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn displot",
+        "seaborn distribution plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.distplot",
@@ -2132,7 +2549,10 @@
         "sns.distplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.distplot.html#seaborn.distplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn distplot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.diverging_palette",
@@ -2151,7 +2571,10 @@
         "sns.diverging_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.diverging_palette.html#seaborn.diverging_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn diverging palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.ecdfplot",
@@ -2169,7 +2592,10 @@
         "sns.ecdfplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.ecdfplot.html#seaborn.ecdfplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn ecdfplot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.get_data_home",
@@ -2189,7 +2615,10 @@
         "sns.get_data_home"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.get_data_home.html#seaborn.get_data_home",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn get data home"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.get_dataset_names",
@@ -2209,7 +2638,10 @@
         "sns.get_dataset_names"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.get_dataset_names.html#seaborn.get_dataset_names",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn get dataset names"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.heatmap",
@@ -2227,7 +2659,10 @@
         "sns.heatmap"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.heatmap.html#seaborn.heatmap",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn heatmap"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.histplot",
@@ -2245,7 +2680,10 @@
         "sns.histplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.histplot.html#seaborn.histplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn histplot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.hls_palette",
@@ -2264,7 +2702,10 @@
         "sns.hls_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.hls_palette.html#seaborn.hls_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn hls palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.husl_palette",
@@ -2283,7 +2724,10 @@
         "sns.husl_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.husl_palette.html#seaborn.husl_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn husl palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.jointplot",
@@ -2301,7 +2745,10 @@
         "sns.jointplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointplot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.kdeplot",
@@ -2319,7 +2766,10 @@
         "sns.kdeplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.kdeplot.html#seaborn.kdeplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn kdeplot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.light_palette",
@@ -2338,7 +2788,10 @@
         "sns.light_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.light_palette.html#seaborn.light_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn light palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.lineplot",
@@ -2356,7 +2809,11 @@
         "sns.lineplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.lineplot.html#seaborn.lineplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn lineplot",
+        "draw line chart"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.lmplot",
@@ -2374,7 +2831,11 @@
         "sns.lmplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.lmplot.html#seaborn.lmplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn lmplot",
+        "linear regression plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.load_dataset",
@@ -2393,7 +2854,10 @@
         "sns.load_dataset"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.load_dataset.html#seaborn.load_dataset",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn load dataset"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.move_legend",
@@ -2412,7 +2876,10 @@
         "sns.move_legend"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.move_legend.html#seaborn.move_legend",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn move legend"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.mpl_palette",
@@ -2431,7 +2898,10 @@
         "sns.mpl_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.mpl_palette.html#seaborn.mpl_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn matplotlib palette"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Agg",
@@ -2450,7 +2920,10 @@
         "sns.objects.agg"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Agg.html#seaborn.objects.Agg",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects agg"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Area",
@@ -2469,7 +2942,10 @@
         "sns.objects.area"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Area.html#seaborn.objects.Area",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects area"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Band",
@@ -2488,7 +2964,10 @@
         "sns.objects.band"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Band.html#seaborn.objects.Band",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects band"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Bar",
@@ -2507,7 +2986,10 @@
         "sns.objects.bar"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bar.html#seaborn.objects.Bar",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects bar"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Bars",
@@ -2526,7 +3008,10 @@
         "sns.objects.bars"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bars.html#seaborn.objects.Bars",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects bars"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Boolean",
@@ -2545,7 +3030,10 @@
         "sns.objects.boolean"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects boolean"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Boolean.label",
@@ -2565,7 +3053,10 @@
         "sns.objects.boolean.label"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean.label",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects boolean label"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Boolean.tick",
@@ -2585,7 +3076,10 @@
         "tick"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean.tick",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boolean tick"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Continuous",
@@ -2604,7 +3098,10 @@
         "sns.objects.continuous"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous scale"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Continuous.label",
@@ -2624,7 +3121,10 @@
         "sns.objects.continuous.label"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous.label",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous label"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Continuous.tick",
@@ -2644,7 +3144,10 @@
         "tick"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous.tick",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous tick"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Count",
@@ -2663,7 +3166,10 @@
         "sns.objects.count"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Count.html#seaborn.objects.Count",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn count plot"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Dash",
@@ -2682,7 +3188,10 @@
         "sns.objects.dash"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dash.html#seaborn.objects.Dash",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dash object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Dodge",
@@ -2701,7 +3210,10 @@
         "sns.objects.dodge"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dodge.html#seaborn.objects.Dodge",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dodge object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Dot",
@@ -2720,7 +3232,10 @@
         "sns.objects.dot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dot.html#seaborn.objects.Dot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dot object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Dots",
@@ -2739,7 +3254,10 @@
         "sns.objects.dots"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dots.html#seaborn.objects.Dots",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dots object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Est",
@@ -2758,7 +3276,10 @@
         "sns.objects.est"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Est.html#seaborn.objects.Est",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn est object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Hist",
@@ -2777,7 +3298,10 @@
         "sns.objects.hist"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Hist.html#seaborn.objects.Hist",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn hist object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Jitter",
@@ -2796,7 +3320,10 @@
         "sns.objects.jitter"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Jitter.html#seaborn.objects.Jitter",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jitter object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.KDE",
@@ -2815,7 +3342,11 @@
         "sns.objects.kde"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.KDE.html#seaborn.objects.KDE",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn kde object",
+        "seaborn kernel density estimation"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Line",
@@ -2834,7 +3365,11 @@
         "sns.objects.line"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Line.html#seaborn.objects.Line",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line object",
+        "seaborn line plot object"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Lines",
@@ -2853,7 +3388,11 @@
         "sns.objects.lines"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Lines.html#seaborn.objects.Lines",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn lines object",
+        "seaborn line collection"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Mark",
@@ -2872,7 +3411,11 @@
         "sns.objects.mark"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Mark.html#seaborn.objects.Mark",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn mark object",
+        "seaborn visual mark"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Move",
@@ -2891,7 +3434,11 @@
         "sns.objects.move"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Move.html#seaborn.objects.Move",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn move object",
+        "seaborn data move"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Nominal",
@@ -2910,7 +3457,11 @@
         "sns.objects.nominal"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal object",
+        "seaborn nominal data"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Nominal.label",
@@ -2930,7 +3481,11 @@
         "sns.objects.nominal.label"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal.label",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal label",
+        "seaborn nominal formatter"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Nominal.tick",
@@ -2950,7 +3505,11 @@
         "tick"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal.tick",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal tick",
+        "seaborn nominal locator"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Norm",
@@ -2969,7 +3528,11 @@
         "sns.objects.norm"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Norm.html#seaborn.objects.Norm",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn norm object",
+        "seaborn normalization"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Path",
@@ -2988,7 +3551,11 @@
         "sns.objects.path"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Path.html#seaborn.objects.Path",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn path object",
+        "seaborn path visual"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Paths",
@@ -3007,7 +3574,11 @@
         "sns.objects.paths"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Paths.html#seaborn.objects.Paths",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn paths object",
+        "seaborn path collection"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Perc",
@@ -3026,7 +3597,11 @@
         "sns.objects.perc"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Perc.html#seaborn.objects.Perc",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn perc object",
+        "seaborn percentile"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Plot",
@@ -3045,7 +3620,11 @@
         "sns.objects.plot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#seaborn.objects.Plot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot object",
+        "seaborn plot constructor"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.add",
@@ -3065,7 +3644,11 @@
         "sns.objects.plot.add"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.add.html#seaborn.objects.Plot.add",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot add",
+        "seaborn add layer"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.facet",
@@ -3085,7 +3668,11 @@
         "sns.objects.plot.facet"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.facet.html#seaborn.objects.Plot.facet",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot facet",
+        "seaborn facet grid"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.label",
@@ -3105,7 +3692,11 @@
         "sns.objects.plot.label"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.label.html#seaborn.objects.Plot.label",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot label",
+        "seaborn add labels"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.layout",
@@ -3125,7 +3716,11 @@
         "sns.objects.plot.layout"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.layout.html#seaborn.objects.Plot.layout",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot layout",
+        "seaborn plot size"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.limit",
@@ -3145,7 +3740,11 @@
         "sns.objects.plot.limit"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.limit.html#seaborn.objects.Plot.limit",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot limit",
+        "seaborn axis limits"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.on",
@@ -3165,7 +3764,11 @@
         "sns.objects.plot.on"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.on.html#seaborn.objects.Plot.on",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot on",
+        "seaborn plot target"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.pair",
@@ -3185,7 +3788,11 @@
         "sns.objects.plot.pair"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.pair.html#seaborn.objects.Plot.pair",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot pair",
+        "seaborn pair plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.plot",
@@ -3204,7 +3811,11 @@
         "sns.objects.plot.plot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.plot.html#seaborn.objects.Plot.plot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot",
+        "seaborn plot method"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.save",
@@ -3224,7 +3835,11 @@
         "sns.objects.plot.save"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.save.html#seaborn.objects.Plot.save",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot save",
+        "seaborn save plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.scale",
@@ -3244,7 +3859,11 @@
         "sns.objects.plot.scale"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.scale.html#seaborn.objects.Plot.scale",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot scale",
+        "seaborn plot scales"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.share",
@@ -3264,7 +3883,11 @@
         "sns.objects.plot.share"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.share.html#seaborn.objects.Plot.share",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot share",
+        "seaborn share axes"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.show",
@@ -3284,7 +3907,11 @@
         "sns.objects.plot.show"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.show.html#seaborn.objects.Plot.show",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot show",
+        "display seaborn plot"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Plot.theme",
@@ -3304,7 +3931,11 @@
         "theme"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.theme.html#seaborn.objects.Plot.theme",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot theme",
+        "set seaborn plot theme"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.PolyFit",
@@ -3323,7 +3954,11 @@
         "sns.objects.polyfit"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.PolyFit.html#seaborn.objects.PolyFit",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn polyfit",
+        "seaborn polynomial fit"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Range",
@@ -3342,7 +3977,11 @@
         "sns.objects.range"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Range.html#seaborn.objects.Range",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects range",
+        "seaborn range mark"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Scale",
@@ -3361,7 +4000,11 @@
         "sns.objects.scale"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Scale.html#seaborn.objects.Scale",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects scale",
+        "seaborn plot scale"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Shift",
@@ -3380,7 +4023,11 @@
         "sns.objects.shift"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Shift.html#seaborn.objects.Shift",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects shift",
+        "seaborn shift data"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Stack",
@@ -3399,7 +4046,11 @@
         "stack"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stack.html#seaborn.objects.Stack",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects stack",
+        "seaborn stack data"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Stat",
@@ -3418,7 +4069,11 @@
         "stat"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stat.html#seaborn.objects.Stat",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects stat",
+        "seaborn statistical transform"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Temporal",
@@ -3437,7 +4092,11 @@
         "temporal"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects temporal",
+        "seaborn temporal data"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Temporal.label",
@@ -3457,7 +4116,11 @@
         "temporal"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal.label",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn temporal label",
+        "seaborn temporal axis label"
+      ]
     },
     {
       "id": "seaborn:api:method:seaborn.objects.Temporal.tick",
@@ -3477,7 +4140,11 @@
         "tick"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal.tick",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn temporal tick",
+        "seaborn temporal axis ticks"
+      ]
     },
     {
       "id": "seaborn:api:class:seaborn.objects.Text",
@@ -3496,7 +4163,11 @@
         "text"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Text.html#seaborn.objects.Text",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects text",
+        "seaborn text mark"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.pairplot",
@@ -3514,7 +4185,11 @@
         "sns.pairplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairplot",
+        "seaborn pair plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.plotting_context",
@@ -3533,7 +4208,10 @@
         "sns.plotting_context"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.plotting_context.html#seaborn.plotting_context",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plotting context settings"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.pointplot",
@@ -3551,7 +4229,10 @@
         "sns.pointplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.pointplot.html#seaborn.pointplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pointplot usage"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.regplot",
@@ -3569,7 +4250,10 @@
         "sns.regplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.regplot.html#seaborn.regplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn regplot usage"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.relplot",
@@ -3587,7 +4271,10 @@
         "sns.relplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.relplot.html#seaborn.relplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn relplot usage"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.reset_defaults",
@@ -3606,7 +4293,10 @@
         "sns.reset_defaults"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.reset_defaults.html#seaborn.reset_defaults",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn reset defaults"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.reset_orig",
@@ -3625,7 +4315,10 @@
         "sns.reset_orig"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.reset_orig.html#seaborn.reset_orig",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn reset original settings"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.residplot",
@@ -3643,7 +4336,10 @@
         "sns.residplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.residplot.html#seaborn.residplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn residplot usage"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.rugplot",
@@ -3661,7 +4357,10 @@
         "sns.rugplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.rugplot.html#seaborn.rugplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn rugplot usage"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.saturate",
@@ -3679,7 +4378,10 @@
         "sns.saturate"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.saturate.html#seaborn.saturate",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn saturate color"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.scatterplot",
@@ -3697,7 +4399,10 @@
         "sns.scatterplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn scatterplot usage"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set",
@@ -3715,7 +4420,10 @@
         "sns.set"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set.html#seaborn.set",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set plot parameters"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set_color_codes",
@@ -3735,7 +4443,10 @@
         "sns.set_color_codes"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_color_codes.html#seaborn.set_color_codes",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set color codes"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set_context",
@@ -3754,7 +4465,10 @@
         "sns.set_context"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_context.html#seaborn.set_context",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set context"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set_hls_values",
@@ -3774,7 +4488,11 @@
         "values"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_hls_values.html#seaborn.set_hls_values",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set hls values",
+        "set color hls"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set_palette",
@@ -3793,7 +4511,11 @@
         "sns.set_palette"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_palette.html#seaborn.set_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set palette",
+        "seaborn color palette"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set_style",
@@ -3812,7 +4534,11 @@
         "style"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_style.html#seaborn.set_style",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set style",
+        "seaborn plot style"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.set_theme",
@@ -3831,7 +4557,11 @@
         "theme"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_theme.html#seaborn.set_theme",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set theme",
+        "seaborn plot theme"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.stripplot",
@@ -3849,7 +4579,11 @@
         "stripplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn stripplot",
+        "seaborn strip plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.swarmplot",
@@ -3867,7 +4601,11 @@
         "swarmplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.swarmplot.html#seaborn.swarmplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn swarmplot",
+        "seaborn swarm plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.violinplot",
@@ -3885,7 +4623,11 @@
         "violinplot"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.violinplot.html#seaborn.violinplot",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn violinplot",
+        "seaborn violin plot"
+      ]
     },
     {
       "id": "seaborn:api:function:seaborn.xkcd_palette",
@@ -3904,7 +4646,11 @@
         "xkcd"
       ],
       "doc_link": "https://seaborn.pydata.org/generated/seaborn.xkcd_palette.html#seaborn.xkcd_palette",
-      "source_version": "0.13.2"
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn xkcd palette",
+        "seaborn xkcd colors"
+      ]
     }
   ]
 }

@@ -1,8 +1,16 @@
+import TopicIcon from '../TopicIcon';
+import { preferences } from '../preferences';
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import { DEFAULT_LAUNCH_SPEED, getLaunchDuration, LAUNCH_EXIT_DURATION, readLaunchSpeed, shouldSkipLaunchAnimation } from './languageLaunchSettings.js';
 
+const sections = {
+    'All topics': [],
+    'Data & ML': ['python', 'numpy', 'pandas', 'web-scraping', 'matplotlib', 'seaborn', 'sql'],
+    'Web': ['html', 'css', 'javascript', 'typescript', 'react', 'nodejs', 'expressjs', 'php', 'web-scraping'],
+    'Languages': ['python', 'javascript', 'typescript', 'c', 'cpp', 'csharp', 'go', 'java', 'kotlin', 'swift', 'rust', 'ruby', 'php', 'sql'],
+};
 const LANGUAGE_CACHE_KEY = 'devsearch_languages_v2';
 const isValidLanguageList = (value) => Array.isArray(value) && value.every(
     (language) => language && typeof language.id === 'string' && typeof language.name === 'string'
@@ -17,6 +25,8 @@ export default function Languages() {
             return [];
         }
     });
+    const [section, setSection] = useState('All topics');
+    const { order, motion } = preferences();
     const [filterQuery, setFilterQuery] = useState('');
     const [loading, setLoading] = useState(() => {
         try {
@@ -94,7 +104,7 @@ export default function Languages() {
         try { reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { /* Fall through to the configured animation. */ }
         const speed = readLaunchSpeed();
         const duration = getLaunchDuration(speed);
-        if (shouldSkipLaunchAnimation(speed, reducedMotion)) {
+        if (motion === 'Off' || shouldSkipLaunchAnimation(speed, reducedMotion)) {
             navigate(`/${lang.id}`);
             return;
         }
@@ -110,6 +120,7 @@ export default function Languages() {
 
     const query = filterQuery.trim().toLowerCase();
     const filteredLanguages = languages.filter((lang) => {
+        if (sections[section].length && !sections[section].includes(lang.id)) return false;
         if (!query) return true;
         const name = (lang.name || '').toLowerCase();
         const id = (lang.id || '').toLowerCase();
@@ -118,6 +129,8 @@ export default function Languages() {
         return name.includes(query) || id.includes(query) || aliases.includes(query) || scope.includes(query);
     });
 
+    if (order === 'A–Z') filteredLanguages.sort((a, b) => a.name.localeCompare(b.name));
+    if (order === 'Most entries') filteredLanguages.sort((a, b) => b.count - a.count);
     if (loading) {
         return (
             <div className="text-center my-5 py-5">
@@ -138,108 +151,32 @@ export default function Languages() {
     }
 
     return (
-        <div className="row justify-content-center my-4">
-            <div className="col-lg-11 text-center">
-                <h1 className="display-5 fw-bold text-dark mb-2">Select a Topic</h1>
-                <p className="text-secondary fs-6 mb-4">
-                    Search a language, library or workflow. Open a topic for syntax, tags and examples.
-                </p>
-
-                {/* Live Language Filter Bar */}
-                <div className="row justify-content-center mb-5">
-                    <div className="col-md-6 col-lg-5">
-                        <div className="input-group shadow-sm">
-                            <span className="input-group-text bg-white border-end-0 text-muted">🔍</span>
-                            <input
-                                ref={searchInputRef}
-                                type="text"
-                                className="form-control border-start-0 border-end-0 py-2"
-                                placeholder="Filter topics (e.g. JS, SQL, arrays)..."
-                                value={filterQuery}
-                                onChange={(e) => setFilterQuery(e.target.value)}
-                                autoComplete="off"
-                            />
-                            {filterQuery && (
-                                <button
-                                    className="btn btn-outline-secondary border-start-0 bg-white"
-                                    type="button"
-                                    onClick={() => {
-                                        setFilterQuery('');
-                                        searchInputRef.current?.focus();
-                                    }}
-                                    title="Clear filter"
-                                >
-                                    ✕
-                                </button>
-                            )}
-                        </div>
-                        <div className="d-flex justify-content-between align-items-center mt-2 px-1">
-                            <small className="text-secondary">
-                                Showing {filteredLanguages.length} of {languages.length} topics
-                            </small>
-                            <small className="text-muted fst-italic">Instant search (/ or Ctrl+K)</small>
-                        </div>
-                    </div>
-                </div>
-
-                {/* Languages Grid */}
-                <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4" id="languages-grid">
-                    {filteredLanguages.map((lang) => (
-                        <div key={lang.id} className="col lang-col">
-                            <button
-                                type="button"
-                                onClick={() => handleLanguageClick(lang)}
-                                className={`card lang-card p-4 h-100 text-center d-flex flex-column align-items-center justify-content-center text-decoration-none${launchingLanguage?.id === lang.id ? ' lang-card-launching' : ''}`}
-                                style={{ cursor: launchingLanguage ? 'wait' : 'pointer' }}
-                                disabled={Boolean(launchingLanguage)}
-                                aria-label={`Open ${lang.name} reference`}
-                            >
-                                <span className="h3 font-monospace text-success mb-3">{lang.name.slice(0, 3)}</span>
-                                <h3 className="h5 fw-bold text-dark mb-1">{lang.name}</h3>
-                                <div className="mt-2">
-                                    <div className="small text-secondary mb-2">{lang.version_label}</div>
-                                    {lang.count !== undefined && lang.count > 0 ? (
-                                        <span className="badge bg-success bg-opacity-10 text-success border border-success border-opacity-25 px-2 py-1">
-                                            {lang.count} reference cards &rarr;
-                                        </span>
-                                    ) : (
-                                        <span className="badge bg-secondary bg-opacity-10 text-secondary border border-secondary border-opacity-25 px-2 py-1">
-                                            Reference docs &rarr;
-                                        </span>
-                                    )}
-                                </div>
-                            </button>
-                        </div>
-                    ))}
-                </div>
-                {launchingLanguage && (
-                    <div className={`language-launch-overlay${launchExpanded ? ' is-expanded' : ''}${launchExiting ? ' is-exiting' : ''}`} style={{ '--launch-duration': `${launchDuration}ms` }} aria-hidden="true">
-                        <span className="language-launch-glow" />
-                        <span className="display-1 language-launch-icon">💻</span>
-                        <span className="h2 fw-bold mt-3">Opening {launchingLanguage.name}…</span>
-                    </div>
-                )}
-
-                {/* No matching language state */}
-                {filteredLanguages.length === 0 && (
-                    <div className="card p-5 text-center my-4 shadow-sm">
-                        <p className="h5 text-dark mb-2">No topics found</p>
-                        <p className="text-secondary small mb-3">No indexed topics match your filter.</p>
-                        <div>
-                            <button
-                                type="button"
-                                className="btn btn-outline-success btn-sm px-3"
-                                onClick={() => {
-                                    setFilterQuery('');
-                                    searchInputRef.current?.focus();
-                                }}
-                            >
-                                Reset Filter
-                            </button>
-                        </div>
-                    </div>
-                )}
+        <section className="desk topic-index">
+            <header className="desk-head">
+                <div><span className="folio">DevSearch / Index</span><h1>My code notebook</h1></div>
+                <label className="topic-finder">
+                    <span className="visually-hidden">Find a topic</span>
+                    <input type="search" ref={searchInputRef} placeholder="Find a topic or library…" value={filterQuery} onChange={e => setFilterQuery(e.target.value)} />
+                    <kbd>/</kbd>
+                </label>
+            </header>
+            <div className="topic-tabs" role="group" aria-label="Filter topics">
+                {Object.keys(sections).map(name => <button type="button" key={name} aria-pressed={name === section} onClick={() => setSection(name)}>{name}</button>)}
+                <small aria-live="polite">{filteredLanguages.length} of {languages.length} topics</small>
             </div>
-        </div>
+            {error && <p role="alert">Using saved topics. {error}</p>}
+            <div className="topic-grid">
+                {filteredLanguages.map((lang, i) => <button key={lang.id} type="button" className="topic-slip" style={{ '--i': Math.min(i, 10) }}
+                    disabled={Boolean(launchingLanguage)} onClick={() => handleLanguageClick(lang)} aria-label={`Open ${lang.name} reference`}>
+                    <TopicIcon id={lang.id} />
+                    <span className="slip-body"><strong>{lang.name}</strong><small>{lang.count.toLocaleString('en-US')} entries</small></span>
+                    <span className="turn-arrow" aria-hidden="true">↗</span>
+                </button>)}
+            </div>
+            {!filteredLanguages.length && <p className="my-4">No topic matches. <button className="paper-btn" onClick={() => { setFilterQuery(''); setSection('All topics'); searchInputRef.current.focus(); }}>Clear filters</button></p>}
+            {launchingLanguage && <div className={`language-launch-overlay${launchExpanded ? ' is-expanded' : ''}${launchExiting ? ' is-exiting' : ''}`} style={{ '--launch-duration': `${launchDuration}ms` }} role="status">
+                <TopicIcon id={launchingLanguage.id} size={84} /><h2 className="mt-3">Opening {launchingLanguage.name}…</h2>
+            </div>}
+        </section>
     );
 }

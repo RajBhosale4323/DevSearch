@@ -1,5 +1,5 @@
 {
-  "version": "2083cac0ac2ce447ab49",
+  "version": "45f470ab3e35a34d52fc",
   "languages": [
     {
       "id": "python",
@@ -16,7 +16,7 @@
       "coverage_note": "Language reference, grammar, operators and built-ins. Not the entire standard library.",
       "version_label": "3.15.3",
       "tag_count": 952,
-      "sha256": "4f26fb5b7ea02c3b3c3cb240c383f5bb308d0d5e2651137a3ce9a091b7ff4f72"
+      "sha256": "1b2f14ce79ad2d382b3cff129a209a3951c5edee3246944968d233366d1eacff"
     },
     {
       "id": "numpy",
@@ -38,7 +38,7 @@
       "api_symbols": 2535,
       "unresolved_signatures": 7,
       "tag_count": 6262,
-      "sha256": "edcaff0d5adff72b579b343ef5e953d4088856f21cde85ec6e44820336977a95"
+      "sha256": "602c8685bfc9bde95aa95657cb31b8bc6e776e3c6257dc23949e5b01d4d6a97d"
     },
     {
       "id": "pandas",
@@ -60,7 +60,7 @@
       "api_symbols": 1795,
       "unresolved_signatures": 114,
       "tag_count": 4447,
-      "sha256": "b91f7a48e867487f2735ec82a93b3b5720c24d06a9fa7a14e217499eefbfaab6"
+      "sha256": "86a5866eec4ea44c3d7e62f98f08567a57b77a7abc557579e8b26d937e6d4bbf"
     },
     {
       "id": "web-scraping",
@@ -84,7 +84,7 @@
       "api_symbols": 447,
       "unresolved_signatures": 2,
       "tag_count": 717,
-      "sha256": "9daf3301db55c8b1a61bddc0b500a23547a67327311e56a078713e12d0ee5ad0"
+      "sha256": "76d75039091f946d0b81204c7752a44da4e9821a9d59763dc37bf001268432d8"
     },
     {
       "id": "matplotlib",
@@ -107,7 +107,7 @@
       "api_symbols": 7162,
       "unresolved_signatures": 286,
       "tag_count": 9369,
-      "sha256": "b400a656cb2c855028714ad8dbde9a35cacb64a085bebac2cd428d950f4423e4"
+      "sha256": "7d72412a63600feb81348e65a9be20c8520bb150a4812826ff1e0fb5c79e16d8"
     },
     {
       "id": "seaborn",
@@ -129,7 +129,7 @@
       "api_symbols": 197,
       "unresolved_signatures": 0,
       "tag_count": 546,
-      "sha256": "41069011f02226db976c70effe793e414a1187044a98b227be2fd0b2a1956c35"
+      "sha256": "611478959b7908f4dfd05461dc639c0a23a38c21dda5e812cc7be30c151fc058"
     },
     {
       "id": "c",
@@ -144,7 +144,7 @@
       "count": 201,
       "version_label": "C23 draft N3096",
       "tag_count": 338,
-      "sha256": "162e6bee67a69e1f19e87054c8358245b8a06beca628889b2a435d1d6979bd5f"
+      "sha256": "a7a448c4cb9ddff4296e730793dc4a9511fe8ddaf2a27a03395ae5adfd333d37"
     },
     {
       "id": "cpp",
@@ -162,7 +162,7 @@
       "count": 412,
       "version_label": "working draft 52a6c452fec2",
       "tag_count": 648,
-      "sha256": "1547315fc1ae35d4c97e2bbfd951fa0a50fe4a81e9fbc29fc2667efb9ef5feca"
+      "sha256": "1132697c567c6ea2572855865bfd9c75977b7b1198e30dad02651792a5129e0d"
     },
     {
       "id": "csharp",
@@ -181,7 +181,7 @@
       "count": 514,
       "version_label": "8.0 draft-v8",
       "tag_count": 769,
-      "sha256": "06db653492bb49fe37b2c49b72c5d9ec52d761c2f036b3c88f061da5d47e1c63"
+      "sha256": "5d75177bba96035fbdc35a6d3b51c3beeb9e929db463c349c2e93bdd5bce3941"
     },
     {
       "id": "java",
@@ -196,7 +196,7 @@
       "count": 326,
       "version_label": "SE 25",
       "tag_count": 514,
-      "sha256": "d01f39d98271e291693690ea1948d80afb30f25b7d7010481be1f8ae9fa9e16b"
+      "sha256": "eb501bcfb2adef435198910ce798e03e8959abc16d88af6383b517e1c8b5c2fe"
     },
     {
       "id": "go",
@@ -213,7 +213,7 @@
       "count": 166,
       "version_label": "1.27",
       "tag_count": 268,
-      "sha256": "3009b27e3ee421590680c4327eac5e6b6ba0232468187127febaa541d5f4ce17"
+      "sha256": "57b7c52725c42e9d43330a2ef58ac3fbdb4e1484812dda7e81849173446bcbb7"
     },
     {
       "id": "rust",
@@ -230,7 +230,7 @@
       "count": 343,
       "version_label": "1.95.0",
       "tag_count": 556,
-      "sha256": "6a87b1b6dfd6e82bddbf0861192913d360bfea1cbb106fea02ed47eac34f3f51"
+      "sha256": "87389aad1d109850a0fdbfba1c06cfe1c7fbef6690ec600a6315f283cba142a5"
     },
     {
       "id": "kotlin",
@@ -247,7 +247,7 @@
       "count": 353,
       "version_label": "1.9-rfc+0.1",
       "tag_count": 483,
-      "sha256": "e714cc745c721d127bf763652250df856a15cadeb8e133cea88bc5e6d8fd96d7"
+      "sha256": "7bafe4b2856516ebddf6ca328616876200b8abdde477d5ccfb129e1c7a271337"
     },
     {
       "id": "swift",
@@ -262,7 +262,7 @@
       "count": 399,
       "version_label": "6.4 beta",
       "tag_count": 601,
-      "sha256": "0065ece4a68935417d2e90698b71fcaf8edfe9a04a63326165a3698627a26e31"
+      "sha256": "8d5592ea30e9565c68d44695edfafd01a6fe0201828be6130adad6f5af609a49"
     },
     {
       "id": "php",
@@ -277,7 +277,7 @@
       "count": 177,
       "version_label": "8.5.0",
       "tag_count": 284,
-      "sha256": "930342244d595728d1cc8fd2533a3f65a19ed5f6962bb9b1a3a8a8869342d796"
+      "sha256": "9d47317d352d4995f5a180213dcd174c11f30f81b1fbc713b9733abe033e30cc"
     },
     {
       "id": "ruby",
@@ -294,7 +294,7 @@
       "count": 237,
       "version_label": "3.4.0",
       "tag_count": 361,
-      "sha256": "8e90a2c1578807ad4698ebd08530809ae8fee521f182cc140abbc769e213ff78"
+      "sha256": "9ec37ec3ca01bb0704ca064d04893231a3d12238e01c32b462619797527ee1a8"
     },
     {
       "id": "javascript",
@@ -313,7 +313,7 @@
       "count": 2758,
       "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
       "tag_count": 2446,
-      "sha256": "8a92d79a071763f8317b92587ac58a669e2dab1a9c0de50ed3ec8b0ebd80e6f9"
+      "sha256": "f65953142e019b8a07fa0f1a171cfb41e6c2b39f76e1414881d951f9c7124a1a"
     },
     {
       "id": "typescript",
@@ -330,7 +330,7 @@
       "count": 1000,
       "version_label": "6.0.3",
       "tag_count": 651,
-      "sha256": "605f244e7ee5052f5c334096482292e70a9757f840f1b7bbc81004a4c9703df2"
+      "sha256": "38fb531229fdd696a66a16a61953e1ccbd640babb6456b68b3dfc32364125d15"
     },
     {
       "id": "html",
@@ -347,7 +347,7 @@
       "count": 555,
       "version_label": "Living Standard 18 December 2026",
       "tag_count": 367,
-      "sha256": "bb52f863b2ef38d612a15206a31f8db639aa1074da38c0545a5309f2bc18fc08"
+      "sha256": "09c4355195c93a18d79ec772ebc8f2166aaf56ee06adca569bdf559f1f3e43ab"
     },
     {
       "id": "css",
@@ -364,7 +364,7 @@
       "count": 1876,
       "version_label": "@webref/css 8.8.4",
       "tag_count": 237,
-      "sha256": "657a0080cd103eeddb5f6293060572305a26b3bed1c4a7ee169d702a549195b2"
+      "sha256": "471424f13a7adc71f26cd0d770c9464f411dff6811a1d5293d4787e207b7d4b0"
     },
     {
       "id": "react",
@@ -383,7 +383,7 @@
       "count": 1687,
       "version_label": "19.3",
       "tag_count": 214,
-      "sha256": "0f4db86d543ebba223d9613fb665430641191545ba427fb85f62ab5fdb94cda3"
+      "sha256": "277610f81b6f9ca497f84f831379e4617291457a3b7c9bb3fa23d83fc6bf09b1"
     },
     {
       "id": "nodejs",
@@ -401,7 +401,7 @@
       "count": 5436,
       "version_label": "26.12.1",
       "tag_count": 316,
-      "sha256": "1f5bf527bc25401acf4a55fadf0153581046fb37523b633468b7ff05cefb3f33"
+      "sha256": "b9c218525f995735fc1cf255c536b61a2a5520d22c216bab34401688ae01e0af"
     },
     {
       "id": "expressjs",
@@ -419,7 +419,7 @@
       "count": 124,
       "version_label": "5.x",
       "tag_count": 16,
-      "sha256": "5bd1830c8b4f4156abb9c300035e412f4bb0e1d25c29711a08fac01c2721503f"
+      "sha256": "a001ec29319929bcab2b3cf98eb03eea05ee05cd1c4ca1c74cdd5b39c892ac56"
     },
     {
       "id": "sql",
@@ -437,7 +437,7 @@
       "count": 1616,
       "version_label": "PostgreSQL 18",
       "tag_count": 101,
-      "sha256": "9952513d8964c2bd02f2af3c095a0ffa808a09a09e9bfe9355d91fdc003e6542"
+      "sha256": "336e15d09f31335ed82b3f6807c32c3365fcb2f40a566b023a969b67a2a34bc0"
     }
   ],
   "topics": [
@@ -461,7 +461,7 @@
       "api_symbols": 2535,
       "unresolved_signatures": 7,
       "tag_count": 6262,
-      "sha256": "edcaff0d5adff72b579b343ef5e953d4088856f21cde85ec6e44820336977a95"
+      "sha256": "602c8685bfc9bde95aa95657cb31b8bc6e776e3c6257dc23949e5b01d4d6a97d"
     },
     {
       "id": "pandas",
@@ -483,7 +483,7 @@
       "api_symbols": 1795,
       "unresolved_signatures": 114,
       "tag_count": 4447,
-      "sha256": "b91f7a48e867487f2735ec82a93b3b5720c24d06a9fa7a14e217499eefbfaab6"
+      "sha256": "86a5866eec4ea44c3d7e62f98f08567a57b77a7abc557579e8b26d937e6d4bbf"
     },
     {
       "id": "web-scraping",
@@ -507,7 +507,7 @@
       "api_symbols": 447,
       "unresolved_signatures": 2,
       "tag_count": 717,
-      "sha256": "9daf3301db55c8b1a61bddc0b500a23547a67327311e56a078713e12d0ee5ad0"
+      "sha256": "76d75039091f946d0b81204c7752a44da4e9821a9d59763dc37bf001268432d8"
     },
     {
       "id": "matplotlib",
@@ -530,7 +530,7 @@
       "api_symbols": 7162,
       "unresolved_signatures": 286,
       "tag_count": 9369,
-      "sha256": "b400a656cb2c855028714ad8dbde9a35cacb64a085bebac2cd428d950f4423e4"
+      "sha256": "7d72412a63600feb81348e65a9be20c8520bb150a4812826ff1e0fb5c79e16d8"
     },
     {
       "id": "seaborn",
@@ -552,7 +552,7 @@
       "api_symbols": 197,
       "unresolved_signatures": 0,
       "tag_count": 546,
-      "sha256": "41069011f02226db976c70effe793e414a1187044a98b227be2fd0b2a1956c35"
+      "sha256": "611478959b7908f4dfd05461dc639c0a23a38c21dda5e812cc7be30c151fc058"
     },
     {
       "id": "c",
@@ -567,7 +567,7 @@
       "count": 201,
       "version_label": "C23 draft N3096",
       "tag_count": 338,
-      "sha256": "162e6bee67a69e1f19e87054c8358245b8a06beca628889b2a435d1d6979bd5f"
+      "sha256": "a7a448c4cb9ddff4296e730793dc4a9511fe8ddaf2a27a03395ae5adfd333d37"
     },
     {
       "id": "cpp",
@@ -585,7 +585,7 @@
       "count": 412,
       "version_label": "working draft 52a6c452fec2",
       "tag_count": 648,
-      "sha256": "1547315fc1ae35d4c97e2bbfd951fa0a50fe4a81e9fbc29fc2667efb9ef5feca"
+      "sha256": "1132697c567c6ea2572855865bfd9c75977b7b1198e30dad02651792a5129e0d"
     },
     {
       "id": "csharp",
@@ -604,7 +604,7 @@
       "count": 514,
       "version_label": "8.0 draft-v8",
       "tag_count": 769,
-      "sha256": "06db653492bb49fe37b2c49b72c5d9ec52d761c2f036b3c88f061da5d47e1c63"
+      "sha256": "5d75177bba96035fbdc35a6d3b51c3beeb9e929db463c349c2e93bdd5bce3941"
     },
     {
       "id": "java",
@@ -619,7 +619,7 @@
       "count": 326,
       "version_label": "SE 25",
       "tag_count": 514,
-      "sha256": "d01f39d98271e291693690ea1948d80afb30f25b7d7010481be1f8ae9fa9e16b"
+      "sha256": "eb501bcfb2adef435198910ce798e03e8959abc16d88af6383b517e1c8b5c2fe"
     },
     {
       "id": "go",
@@ -636,7 +636,7 @@
       "count": 166,
       "version_label": "1.27",
       "tag_count": 268,
-      "sha256": "3009b27e3ee421590680c4327eac5e6b6ba0232468187127febaa541d5f4ce17"
+      "sha256": "57b7c52725c42e9d43330a2ef58ac3fbdb4e1484812dda7e81849173446bcbb7"
     },
     {
       "id": "rust",
@@ -653,7 +653,7 @@
       "count": 343,
       "version_label": "1.95.0",
       "tag_count": 556,
-      "sha256": "6a87b1b6dfd6e82bddbf0861192913d360bfea1cbb106fea02ed47eac34f3f51"
+      "sha256": "87389aad1d109850a0fdbfba1c06cfe1c7fbef6690ec600a6315f283cba142a5"
     },
     {
       "id": "kotlin",
@@ -670,7 +670,7 @@
       "count": 353,
       "version_label": "1.9-rfc+0.1",
       "tag_count": 483,
-      "sha256": "e714cc745c721d127bf763652250df856a15cadeb8e133cea88bc5e6d8fd96d7"
+      "sha256": "7bafe4b2856516ebddf6ca328616876200b8abdde477d5ccfb129e1c7a271337"
     },
     {
       "id": "swift",
@@ -685,7 +685,7 @@
       "count": 399,
       "version_label": "6.4 beta",
       "tag_count": 601,
-      "sha256": "0065ece4a68935417d2e90698b71fcaf8edfe9a04a63326165a3698627a26e31"
+      "sha256": "8d5592ea30e9565c68d44695edfafd01a6fe0201828be6130adad6f5af609a49"
     },
     {
       "id": "php",
@@ -700,7 +700,7 @@
       "count": 177,
       "version_label": "8.5.0",
       "tag_count": 284,
-      "sha256": "930342244d595728d1cc8fd2533a3f65a19ed5f6962bb9b1a3a8a8869342d796"
+      "sha256": "9d47317d352d4995f5a180213dcd174c11f30f81b1fbc713b9733abe033e30cc"
     },
     {
       "id": "ruby",
@@ -717,7 +717,7 @@
       "count": 237,
       "version_label": "3.4.0",
       "tag_count": 361,
-      "sha256": "8e90a2c1578807ad4698ebd08530809ae8fee521f182cc140abbc769e213ff78"
+      "sha256": "9ec37ec3ca01bb0704ca064d04893231a3d12238e01c32b462619797527ee1a8"
     },
     {
       "id": "javascript",
@@ -736,7 +736,7 @@
       "count": 2758,
       "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
       "tag_count": 2446,
-      "sha256": "8a92d79a071763f8317b92587ac58a669e2dab1a9c0de50ed3ec8b0ebd80e6f9"
+      "sha256": "f65953142e019b8a07fa0f1a171cfb41e6c2b39f76e1414881d951f9c7124a1a"
     },
     {
       "id": "typescript",
@@ -753,7 +753,7 @@
       "count": 1000,
       "version_label": "6.0.3",
       "tag_count": 651,
-      "sha256": "605f244e7ee5052f5c334096482292e70a9757f840f1b7bbc81004a4c9703df2"
+      "sha256": "38fb531229fdd696a66a16a61953e1ccbd640babb6456b68b3dfc32364125d15"
     },
     {
       "id": "html",
@@ -770,7 +770,7 @@
       "count": 555,
       "version_label": "Living Standard 18 December 2026",
       "tag_count": 367,
-      "sha256": "bb52f863b2ef38d612a15206a31f8db639aa1074da38c0545a5309f2bc18fc08"
+      "sha256": "09c4355195c93a18d79ec772ebc8f2166aaf56ee06adca569bdf559f1f3e43ab"
     },
     {
       "id": "css",
@@ -787,7 +787,7 @@
       "count": 1876,
       "version_label": "@webref/css 8.8.4",
       "tag_count": 237,
-      "sha256": "657a0080cd103eeddb5f6293060572305a26b3bed1c4a7ee169d702a549195b2"
+      "sha256": "471424f13a7adc71f26cd0d770c9464f411dff6811a1d5293d4787e207b7d4b0"
     },
     {
       "id": "react",
@@ -806,7 +806,7 @@
       "count": 1687,
       "version_label": "19.3",
       "tag_count": 214,
-      "sha256": "0f4db86d543ebba223d9613fb665430641191545ba427fb85f62ab5fdb94cda3"
+      "sha256": "277610f81b6f9ca497f84f831379e4617291457a3b7c9bb3fa23d83fc6bf09b1"
     },
     {
       "id": "nodejs",
@@ -824,7 +824,7 @@
       "count": 5436,
       "version_label": "26.12.1",
       "tag_count": 316,
-      "sha256": "1f5bf527bc25401acf4a55fadf0153581046fb37523b633468b7ff05cefb3f33"
+      "sha256": "b9c218525f995735fc1cf255c536b61a2a5520d22c216bab34401688ae01e0af"
     },
     {
       "id": "expressjs",
@@ -842,7 +842,7 @@
       "count": 124,
       "version_label": "5.x",
       "tag_count": 16,
-      "sha256": "5bd1830c8b4f4156abb9c300035e412f4bb0e1d25c29711a08fac01c2721503f"
+      "sha256": "a001ec29319929bcab2b3cf98eb03eea05ee05cd1c4ca1c74cdd5b39c892ac56"
     },
     {
       "id": "sql",
@@ -860,7 +860,7 @@
       "count": 1616,
       "version_label": "PostgreSQL 18",
       "tag_count": 101,
-      "sha256": "9952513d8964c2bd02f2af3c095a0ffa808a09a09e9bfe9355d91fdc003e6542"
+      "sha256": "336e15d09f31335ed82b3f6807c32c3365fcb2f40a566b023a969b67a2a34bc0"
     }
   ]
 }

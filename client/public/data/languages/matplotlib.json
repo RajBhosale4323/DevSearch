@@ -42,7 +42,11 @@
       "source_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "line chart with labels use a figure and axes; the axes methods make it clear which plot is being customized. import matplotlib.pyplot as plt\nfig, ax = plt.subplots()\nax.plot([1, 2, 3], [2, 4, 3], label=\"score\")\nax.set(xlabel=\"week\", ylabel=\"points\", title=\"weekly score\")\nax.legend() line figure axes a labeled line chart with legend “score”. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib line plot labels",
+        "add labels to matplotlib chart"
+      ]
     },
     {
       "id": "matplotlib-002",
@@ -65,7 +69,11 @@
       "source_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "bar chart bar charts compare values across categories. import matplotlib.pyplot as plt\nfig, ax = plt.subplots()\nax.bar([\"a\", \"b\"], [3, 5])\nprint(len(ax.patches)) bar categories 2 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib bar chart",
+        "plot bar graph"
+      ]
     },
     {
       "id": "matplotlib-003",
@@ -88,7 +96,11 @@
       "source_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "subplots subplots returns a figure and an array of axes. plot on the specific axes you intend. import matplotlib.pyplot as plt\nfig, axes = plt.subplots(1, 2)\naxes[0].plot([1, 2], [2, 3])\naxes[1].bar([\"a\"], [4])\nprint(len(axes)) subplots axes 2 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib subplots",
+        "matplotlib multiple plots"
+      ]
     },
     {
       "id": "matplotlib-004",
@@ -111,7 +123,11 @@
       "source_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "save a figure save before closing the figure. pass a filename and explicit format extension. import matplotlib.pyplot as plt\nfig, ax = plt.subplots()\nax.plot([0, 1], [0, 1])\nfig.savefig(\"trend.png\", dpi=150) savefig png creates trend.png in the current directory. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib save figure",
+        "matplotlib save plot"
+      ]
     },
     {
       "id": "matplotlib-005",
@@ -135,7 +151,11 @@
       "source_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot x/y length mismatch plot needs corresponding x and y values. compare lengths and confirm each pair represents the same observations. import matplotlib.pyplot as plt\nx = [1, 2, 3]\ny = [4, 5, 6]\nprint(len(x) == len(y)) valueerror shape plot true practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib length mismatch",
+        "matplotlib plot error"
+      ]
     },
     {
       "id": "matplotlib:api:class:dateutil.relativedelta.relativedelta",
@@ -153,7 +173,11 @@
         "relativedelta"
       ],
       "doc_link": "https://matplotlib.org/stable/api/dates_api.html#matplotlib.dates.relativedelta",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib relativedelta",
+        "python date math"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib",
@@ -168,7 +192,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/index.html#module-matplotlib",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib library",
+        "matplotlib documentation"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.MatplotlibDeprecationWarning",
@@ -185,7 +213,11 @@
         "matplotlibdeprecationwarning"
       ],
       "doc_link": "https://matplotlib.org/stable/api/matplotlib_configuration_api.html#matplotlib.MatplotlibDeprecationWarning",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib deprecation warning",
+        "matplotlib warning"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.RcParams",
@@ -202,7 +234,11 @@
         "rcparams"
       ],
       "doc_link": "https://matplotlib.org/stable/api/matplotlib_configuration_api.html#matplotlib.RcParams",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib rcparams",
+        "matplotlib configuration"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.RcParams.copy",
@@ -220,7 +256,11 @@
         "rcparams"
       ],
       "doc_link": "https://matplotlib.org/stable/api/matplotlib_configuration_api.html#matplotlib.RcParams.copy",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib rcparams copy",
+        "matplotlib config copy"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.RcParams.find_all",
@@ -239,7 +279,11 @@
         "rcparams"
       ],
       "doc_link": "https://matplotlib.org/stable/api/matplotlib_configuration_api.html#matplotlib.RcParams.find_all",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib rcparams find",
+        "matplotlib config search"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._afm",
@@ -256,7 +300,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#module-matplotlib._afm",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm",
+        "matplotlib font metrics"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._afm.AFM",
@@ -273,7 +321,11 @@
         "matplotlib._afm.afm"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm class",
+        "matplotlib font metrics"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib._afm.AFM.family_name",
@@ -292,7 +344,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.family_name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm family name",
+        "matplotlib font family name"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_angle",
@@ -311,7 +367,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_angle",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get angle",
+        "matplotlib font angle"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_ascender",
@@ -330,7 +390,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_ascender",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get ascender",
+        "matplotlib font ascender"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_capheight",
@@ -349,7 +413,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_capheight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get capheight",
+        "matplotlib font capheight"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_char_index",
@@ -369,7 +437,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_char_index",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get char index",
+        "matplotlib font char index"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_descender",
@@ -388,7 +460,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_descender",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get descender",
+        "matplotlib font descender"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_familyname",
@@ -407,7 +483,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_familyname",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get familyname",
+        "matplotlib font family"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_fontname",
@@ -426,7 +506,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_fontname",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get fontname",
+        "matplotlib font name"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_fullname",
@@ -445,7 +529,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_fullname",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get fullname",
+        "matplotlib font full name"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_glyph_name",
@@ -465,7 +553,11 @@
         "name"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_glyph_name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get glyph name",
+        "matplotlib font glyph"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_kern_dist_from_name",
@@ -487,7 +579,11 @@
         "name"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_kern_dist_from_name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get kern dist",
+        "matplotlib font kerning"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_str_bbox_and_descent",
@@ -509,7 +605,11 @@
         "str"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_str_bbox_and_descent",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm get str bbox",
+        "matplotlib font bbox"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_underline_thickness",
@@ -529,7 +629,11 @@
         "underline"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_underline_thickness",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm underline thickness",
+        "matplotlib font metrics"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_weight",
@@ -548,7 +652,11 @@
         "weight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_weight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm weight",
+        "matplotlib font weight"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_width_char",
@@ -568,7 +676,11 @@
         "width"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_width_char",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm char width",
+        "matplotlib font width"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_width_from_char_name",
@@ -590,7 +702,11 @@
         "width"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_width_from_char_name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm char width",
+        "matplotlib font width"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._afm.AFM.get_xheight",
@@ -609,7 +725,11 @@
         "xheight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.get_xheight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm xheight",
+        "matplotlib font height"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib._afm.AFM.postscript_name",
@@ -628,7 +748,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.AFM.postscript_name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm postscript",
+        "matplotlib font name"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._afm.CharMetrics",
@@ -646,7 +770,11 @@
         "matplotlib._afm.charmetrics"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CharMetrics",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm char metrics",
+        "matplotlib font metrics"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.CharMetrics.bbox",
@@ -665,7 +793,11 @@
         "matplotlib._afm.charmetrics.bbox"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CharMetrics.bbox",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm bbox",
+        "matplotlib font bbox"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.CharMetrics.name",
@@ -684,7 +816,11 @@
         "name"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CharMetrics.name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm char name",
+        "matplotlib font name"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.CharMetrics.width",
@@ -703,7 +839,11 @@
         "width"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CharMetrics.width",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm char width",
+        "matplotlib font width"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._afm.CompositePart",
@@ -721,7 +861,11 @@
         "matplotlib._afm.compositepart"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CompositePart",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm composite",
+        "matplotlib font metrics"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.CompositePart.dx",
@@ -740,7 +884,10 @@
         "matplotlib._afm.compositepart.dx"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CompositePart.dx",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm composite part dx"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.CompositePart.dy",
@@ -759,7 +906,10 @@
         "matplotlib._afm.compositepart.dy"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CompositePart.dy",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm composite part dy"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.CompositePart.name",
@@ -778,7 +928,10 @@
         "name"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.CompositePart.name",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm composite part name"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._afm.FontMetricsHeader",
@@ -796,7 +949,10 @@
         "matplotlib._afm.fontmetricsheader"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm font metrics header"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Ascender",
@@ -815,7 +971,10 @@
         "matplotlib._afm.fontmetricsheader.ascender"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Ascender",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm ascender"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.CapHeight",
@@ -834,7 +993,10 @@
         "matplotlib._afm.fontmetricsheader.capheight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.CapHeight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm cap height"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Capheight",
@@ -853,7 +1015,10 @@
         "matplotlib._afm.fontmetricsheader.capheight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Capheight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm capheight"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.CharacterSet",
@@ -872,7 +1037,10 @@
         "matplotlib._afm.fontmetricsheader.characterset"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.CharacterSet",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm character set"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Characters",
@@ -891,7 +1059,10 @@
         "matplotlib._afm.fontmetricsheader.characters"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Characters",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm characters"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Descender",
@@ -910,7 +1081,10 @@
         "matplotlib._afm.fontmetricsheader.descender"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Descender",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm descender"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.EncodingScheme",
@@ -929,7 +1103,10 @@
         "matplotlib._afm.fontmetricsheader.encodingscheme"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.EncodingScheme",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm encoding scheme"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.FamilyName",
@@ -948,7 +1125,10 @@
         "matplotlib._afm.fontmetricsheader.familyname"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.FamilyName",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib afm family name"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.FontBBox",
@@ -967,7 +1147,11 @@
         "matplotlib._afm.fontmetricsheader.fontbbox"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.FontBBox",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font bbox",
+        "afm font metrics bounding box"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.FontName",
@@ -986,7 +1170,11 @@
         "matplotlib._afm.fontmetricsheader.fontname"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.FontName",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font name",
+        "afm font metrics name"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.FullName",
@@ -1005,7 +1193,11 @@
         "matplotlib._afm.fontmetricsheader.fullname"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.FullName",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font full name",
+        "afm font metrics full name"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.IsFixedPitch",
@@ -1024,7 +1216,11 @@
         "matplotlib._afm.fontmetricsheader.isfixedpitch"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.IsFixedPitch",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font fixed pitch",
+        "afm font metrics fixed pitch"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.ItalicAngle",
@@ -1043,7 +1239,11 @@
         "matplotlib._afm.fontmetricsheader.italicangle"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.ItalicAngle",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font italic angle",
+        "afm font metrics italic"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Notice",
@@ -1062,7 +1262,11 @@
         "notice"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Notice",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font notice",
+        "afm font metrics notice"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.StartCharMetrics",
@@ -1081,7 +1285,11 @@
         "startcharmetrics"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.StartCharMetrics",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font char metrics",
+        "afm font metrics start"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.StartFontMetrics",
@@ -1100,7 +1308,11 @@
         "startfontmetrics"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.StartFontMetrics",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font metrics",
+        "afm font metrics header"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.StdHW",
@@ -1119,7 +1331,11 @@
         "stdhw"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.StdHW",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font stdhw",
+        "afm font metrics stdhw"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.StdVW",
@@ -1138,7 +1354,11 @@
         "stdvw"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.StdVW",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font stdvw",
+        "afm font metrics stdvw"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.UnderlinePosition",
@@ -1157,7 +1377,11 @@
         "underlineposition"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.UnderlinePosition",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font underline pos",
+        "afm font metrics underline"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.UnderlineThickness",
@@ -1176,7 +1400,11 @@
         "underlinethickness"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.UnderlineThickness",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font underline thick",
+        "afm font metrics underline"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Version",
@@ -1195,7 +1423,11 @@
         "version"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Version",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font metrics version",
+        "matplotlib afm version"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.Weight",
@@ -1214,7 +1446,11 @@
         "weight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.Weight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font weight",
+        "matplotlib afm weight"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._afm.FontMetricsHeader.XHeight",
@@ -1233,7 +1469,11 @@
         "xheight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_afm_api.html#matplotlib._afm.FontMetricsHeader.XHeight",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib font xheight",
+        "matplotlib afm xheight"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._api",
@@ -1250,7 +1490,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#module-matplotlib._api",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib api module",
+        "matplotlib internal api"
+      ]
     },
     {
       "id": "matplotlib:api:exception:matplotlib._api.UnsupportedError",
@@ -1268,7 +1512,11 @@
         "unsupportederror"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.UnsupportedError",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib unsupported error",
+        "matplotlib api error"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.caching_module_getattr",
@@ -1288,7 +1536,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.caching_module_getattr",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib caching getattr",
+        "matplotlib internal caching"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.check_in_list",
@@ -1308,7 +1560,11 @@
         "matplotlib._api.check_in_list"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.check_in_list",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib check in list",
+        "matplotlib validate input"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.check_isinstance",
@@ -1327,7 +1583,11 @@
         "matplotlib._api.check_isinstance"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.check_isinstance",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib check isinstance",
+        "matplotlib type check"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.check_shape",
@@ -1346,7 +1606,11 @@
         "shape"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.check_shape",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib check shape",
+        "matplotlib validate shape"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._api.classproperty",
@@ -1364,7 +1628,11 @@
         "matplotlib._api.classproperty"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.classproperty",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib classproperty",
+        "matplotlib property decorator"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib._api.classproperty.fget",
@@ -1383,7 +1651,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.classproperty.fget",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib classproperty fget",
+        "matplotlib property getter"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.define_aliases",
@@ -1402,7 +1674,11 @@
         "matplotlib._api.define_aliases"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.define_aliases",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib define aliases",
+        "matplotlib internal alias"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._api.deprecation",
@@ -1420,7 +1696,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#module-matplotlib._api.deprecation",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib deprecation",
+        "matplotlib deprecation warning"
+      ]
     },
     {
       "id": "matplotlib:api:exception:matplotlib._api.deprecation.MatplotlibDeprecationWarning",
@@ -1439,7 +1719,11 @@
         "matplotlibdeprecationwarning"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.MatplotlibDeprecationWarning",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib deprecation warning",
+        "matplotlib warning class"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.delete_parameter",
@@ -1459,7 +1743,11 @@
         "parameter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.delete_parameter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib delete parameter",
+        "matplotlib deprecate parameter"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.deprecate_method_override",
@@ -1480,7 +1768,11 @@
         "override"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.deprecate_method_override",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib deprecate method",
+        "matplotlib method override deprecation"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._api.deprecation.deprecate_privatize_attribute",
@@ -1501,7 +1793,11 @@
         "privatize"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.deprecate_privatize_attribute",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib deprecate attribute",
+        "matplotlib privatize attribute"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.deprecated",
@@ -1520,7 +1816,11 @@
         "matplotlib._api.deprecation.deprecated"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.deprecated",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib deprecated",
+        "matplotlib deprecation decorator"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.make_keyword_only",
@@ -1541,7 +1841,11 @@
         "only"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.make_keyword_only",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib keyword only",
+        "matplotlib deprecate keyword"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.rename_parameter",
@@ -1561,7 +1865,11 @@
         "rename"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.rename_parameter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib rename parameter",
+        "matplotlib deprecate parameter"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.suppress_matplotlib_deprecation_warning",
@@ -1581,7 +1889,11 @@
         "warning"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.suppress_matplotlib_deprecation_warning",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib suppress warning",
+        "matplotlib ignore deprecation"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.deprecation.warn_deprecated",
@@ -1601,7 +1913,11 @@
         "warn"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.deprecation.warn_deprecated",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib warn deprecated",
+        "matplotlib deprecation warning"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.getitem_checked",
@@ -1620,7 +1936,11 @@
         "matplotlib._api.getitem_checked"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.getitem_checked",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib getitem checked",
+        "matplotlib dict access"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.kwarg_error",
@@ -1639,7 +1959,11 @@
         "matplotlib._api.kwarg_error"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.kwarg_error",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib kwarg error",
+        "matplotlib keyword argument validation"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.list_suggestion_error_msg",
@@ -1660,7 +1984,11 @@
         "suggestion"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.list_suggestion_error_msg",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib suggestion error",
+        "matplotlib list suggestion message"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.nargs_error",
@@ -1679,7 +2007,11 @@
         "nargs"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.nargs_error",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib nargs error",
+        "matplotlib argument count error"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.recursive_subclasses",
@@ -1698,7 +2030,11 @@
         "subclasses"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.recursive_subclasses",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib recursive subclasses",
+        "matplotlib find subclasses"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.select_matching_signature",
@@ -1718,7 +2054,11 @@
         "signature"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.select_matching_signature",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib signature matching",
+        "matplotlib match function signature"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._api.unsupported_method",
@@ -1737,7 +2077,11 @@
         "unsupported"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.unsupported_method",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib unsupported method",
+        "matplotlib method error"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._api.warn_external",
@@ -1756,7 +2100,11 @@
         "warn"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_api_api.html#matplotlib._api.warn_external",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib warn external",
+        "matplotlib external warning"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._docstring",
@@ -1773,7 +2121,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_docstring_api.html#module-matplotlib._docstring",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib docstring",
+        "matplotlib docstring utility"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._docstring.Substitution",
@@ -1791,7 +2143,11 @@
         "substitution"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_docstring_api.html#matplotlib._docstring.Substitution",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib substitution",
+        "matplotlib docstring substitution"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._docstring.copy",
@@ -1809,7 +2165,11 @@
         "matplotlib._docstring.copy"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_docstring_api.html#matplotlib._docstring.copy",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib docstring copy",
+        "matplotlib copy docstring"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._docstring.kwarg_doc",
@@ -1828,7 +2188,11 @@
         "matplotlib._docstring.kwarg_doc"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_docstring_api.html#matplotlib._docstring.kwarg_doc",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib kwarg doc",
+        "matplotlib docstring kwarg"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._enums",
@@ -1845,7 +2209,11 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_enums_api.html#module-matplotlib._enums",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib enums",
+        "matplotlib enum constants"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._enums.CapStyle",
@@ -1863,7 +2231,11 @@
         "matplotlib._enums.capstyle"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_enums_api.html#matplotlib._enums.CapStyle",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib capstyle",
+        "matplotlib line cap style"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._enums.CapStyle.demo",
@@ -1882,7 +2254,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_enums_api.html#matplotlib._enums.CapStyle.demo",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib capstyle demo",
+        "matplotlib capstyle example"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._enums.JoinStyle",
@@ -1900,7 +2276,11 @@
         "matplotlib._enums.joinstyle"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_enums_api.html#matplotlib._enums.JoinStyle",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib joinstyle",
+        "matplotlib line join style"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._enums.JoinStyle.demo",
@@ -1919,7 +2299,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_enums_api.html#matplotlib._enums.JoinStyle.demo",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib joinstyle demo",
+        "matplotlib joinstyle example"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._tight_bbox",
@@ -1937,7 +2321,11 @@
         "tight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_tight_bbox_api.html#module-matplotlib._tight_bbox",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib tight bbox",
+        "matplotlib bounding box"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._tight_bbox.adjust_bbox",
@@ -1956,7 +2344,11 @@
         "tight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_tight_bbox_api.html#matplotlib._tight_bbox.adjust_bbox",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib adjust bbox",
+        "matplotlib bounding box"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._tight_bbox.process_figure_for_rasterizing",
@@ -1978,7 +2370,11 @@
         "tight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_tight_bbox_api.html#matplotlib._tight_bbox.process_figure_for_rasterizing",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib process figure",
+        "matplotlib rasterizing"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._tight_layout",
@@ -1996,7 +2392,11 @@
         "tight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_tight_layout_api.html#module-matplotlib._tight_layout",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib tight layout",
+        "matplotlib layout"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._tight_layout.get_subplotspec_list",
@@ -2017,7 +2417,11 @@
         "tight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_tight_layout_api.html#matplotlib._tight_layout.get_subplotspec_list",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get subplotspec list",
+        "matplotlib subplots"
+      ]
     },
     {
       "id": "matplotlib:api:function:matplotlib._tight_layout.get_tight_layout_figure",
@@ -2037,7 +2441,11 @@
         "tight"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_tight_layout_api.html#matplotlib._tight_layout.get_tight_layout_figure",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get tight layout figure",
+        "matplotlib layout"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib._type1font",
@@ -2054,7 +2462,11 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#module-matplotlib._type1font",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font",
+        "matplotlib font"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib._type1font.Type1Font",
@@ -2071,7 +2483,11 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font class",
+        "matplotlib font"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._type1font.Type1Font.decrypted",
@@ -2089,7 +2505,10 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font.decrypted",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font decrypted"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._type1font.Type1Font.parts",
@@ -2107,7 +2526,10 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font.parts",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font parts"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib._type1font.Type1Font.prop",
@@ -2125,7 +2547,10 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font.prop",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font property"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._type1font.Type1Font.subset",
@@ -2143,7 +2568,10 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font.subset",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font subset"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._type1font.Type1Font.transform",
@@ -2161,7 +2589,10 @@
         "type1font"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font.transform",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font transform"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib._type1font.Type1Font.with_encoding",
@@ -2180,7 +2611,10 @@
         "with"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_type1font.html#matplotlib._type1font.Type1Font.with_encoding",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib type1font encoding"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib.animation",
@@ -2197,7 +2631,10 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/animation_api.html#module-matplotlib.animation",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.AbstractMovieWriter",
@@ -2215,7 +2652,10 @@
         "matplotlib.animation.abstractmoviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib movie writer"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.AbstractMovieWriter.__init__",
@@ -2234,7 +2674,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib movie writer init"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.AbstractMovieWriter.finish",
@@ -2253,7 +2696,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter.finish",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib movie writer finish"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.animation.AbstractMovieWriter.frame_size",
@@ -2273,7 +2719,10 @@
         "size"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter.frame_size",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib movie writer frame size"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.AbstractMovieWriter.grab_frame",
@@ -2293,7 +2742,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter.grab_frame",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib movie writer grab frame"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.AbstractMovieWriter.saving",
@@ -2312,7 +2764,10 @@
         "saving"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter.saving",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation saving"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.AbstractMovieWriter.setup",
@@ -2331,7 +2786,10 @@
         "setup"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.AbstractMovieWriter.html#matplotlib.animation.AbstractMovieWriter.setup",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation setup"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.Animation",
@@ -2348,7 +2806,10 @@
         "matplotlib.animation.animation"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation class"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.__init__",
@@ -2366,7 +2827,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation init"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.new_frame_seq",
@@ -2386,7 +2850,10 @@
         "seq"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.new_frame_seq",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation frame sequence"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.new_saved_frame_seq",
@@ -2407,7 +2874,10 @@
         "seq"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.new_saved_frame_seq",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation saved frames"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.pause",
@@ -2425,7 +2895,10 @@
         "pause"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.pause",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation pause"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.resume",
@@ -2443,7 +2916,10 @@
         "resume"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.resume",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation resume"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.save",
@@ -2461,7 +2937,10 @@
         "save"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.save",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation save"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.to_html5_video",
@@ -2481,7 +2960,10 @@
         "video"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.to_html5_video",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation to html5"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.Animation.to_jshtml",
@@ -2500,7 +2982,10 @@
         "to"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.Animation.html#matplotlib.animation.Animation.to_jshtml",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation to jshtml"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.ArtistAnimation",
@@ -2518,7 +3003,10 @@
         "matplotlib.animation.artistanimation"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ArtistAnimation.html#matplotlib.animation.ArtistAnimation",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist animation"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.ArtistAnimation.__init__",
@@ -2537,7 +3025,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ArtistAnimation.html#matplotlib.animation.ArtistAnimation.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artistanimation init"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.FFMpegBase",
@@ -2555,7 +3046,10 @@
         "matplotlib.animation.ffmpegbase"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegBase.html#matplotlib.animation.FFMpegBase",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegbase class"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FFMpegBase.__init__",
@@ -2574,7 +3068,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegBase.html#matplotlib.animation.FFMpegBase.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegbase init"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.animation.FFMpegBase.output_args",
@@ -2594,7 +3091,10 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegBase.html#matplotlib.animation.FFMpegBase.output_args",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegbase output args"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.FFMpegFileWriter",
@@ -2612,7 +3112,10 @@
         "matplotlib.animation.ffmpegfilewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegFileWriter.html#matplotlib.animation.FFMpegFileWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegfilewriter"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FFMpegFileWriter.__init__",
@@ -2631,7 +3134,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegFileWriter.html#matplotlib.animation.FFMpegFileWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegfilewriter init"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib.animation.FFMpegFileWriter.supported_formats",
@@ -2651,7 +3157,10 @@
         "supported"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegFileWriter.html#matplotlib.animation.FFMpegFileWriter.supported_formats",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegfilewriter formats"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.FFMpegWriter",
@@ -2669,7 +3178,10 @@
         "matplotlib.animation.ffmpegwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegWriter.html#matplotlib.animation.FFMpegWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegwriter"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FFMpegWriter.__init__",
@@ -2688,7 +3200,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FFMpegWriter.html#matplotlib.animation.FFMpegWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib ffmpegwriter init"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.FileMovieWriter",
@@ -2706,7 +3221,10 @@
         "matplotlib.animation.filemoviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FileMovieWriter.html#matplotlib.animation.FileMovieWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib filemoviewriter"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FileMovieWriter.__init__",
@@ -2725,7 +3243,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FileMovieWriter.html#matplotlib.animation.FileMovieWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib filemoviewriter init"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FileMovieWriter.finish",
@@ -2744,7 +3265,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FileMovieWriter.html#matplotlib.animation.FileMovieWriter.finish",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib filemoviewriter finish"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.animation.FileMovieWriter.frame_format",
@@ -2764,7 +3288,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FileMovieWriter.html#matplotlib.animation.FileMovieWriter.frame_format",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib movie writer frame format",
+        "matplotlib animation frame format"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FileMovieWriter.grab_frame",
@@ -2784,7 +3312,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FileMovieWriter.html#matplotlib.animation.FileMovieWriter.grab_frame",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib grab frame",
+        "matplotlib animation save frame"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FileMovieWriter.setup",
@@ -2803,7 +3335,11 @@
         "setup"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FileMovieWriter.html#matplotlib.animation.FileMovieWriter.setup",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation setup",
+        "matplotlib movie writer setup"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.FuncAnimation",
@@ -2821,7 +3357,11 @@
         "matplotlib.animation.funcanimation"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html#matplotlib.animation.FuncAnimation",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib funcanimation",
+        "matplotlib animation class"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FuncAnimation.__init__",
@@ -2840,7 +3380,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html#matplotlib.animation.FuncAnimation.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib funcanimation init",
+        "matplotlib animation constructor"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FuncAnimation.new_frame_seq",
@@ -2861,7 +3405,11 @@
         "seq"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html#matplotlib.animation.FuncAnimation.new_frame_seq",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation frame sequence",
+        "matplotlib frame generator"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.FuncAnimation.new_saved_frame_seq",
@@ -2883,7 +3431,11 @@
         "seq"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.FuncAnimation.html#matplotlib.animation.FuncAnimation.new_saved_frame_seq",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib saved frame sequence",
+        "matplotlib animation frames"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.HTMLWriter",
@@ -2901,7 +3453,11 @@
         "matplotlib.animation.htmlwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib html writer",
+        "matplotlib animation html"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.HTMLWriter.__init__",
@@ -2920,7 +3476,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib html writer init",
+        "matplotlib animation writer"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.HTMLWriter.finish",
@@ -2939,7 +3499,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter.finish",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib html writer finish",
+        "matplotlib animation finish"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.HTMLWriter.grab_frame",
@@ -2959,7 +3523,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter.grab_frame",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib html writer grab",
+        "matplotlib animation frame"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.HTMLWriter.isAvailable",
@@ -2978,7 +3546,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter.isAvailable",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib html writer available",
+        "matplotlib animation check"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.HTMLWriter.setup",
@@ -2997,7 +3569,11 @@
         "setup"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter.setup",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib animation setup",
+        "htmlwriter setup"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib.animation.HTMLWriter.supported_formats",
@@ -3017,7 +3593,11 @@
         "supported"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.HTMLWriter.html#matplotlib.animation.HTMLWriter.supported_formats",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib htmlwriter formats",
+        "supported animation formats"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.ImageMagickBase",
@@ -3035,7 +3615,11 @@
         "matplotlib.animation.imagemagickbase"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickBase.html#matplotlib.animation.ImageMagickBase",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick base",
+        "imagemagick animation base"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.ImageMagickBase.__init__",
@@ -3054,7 +3638,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickBase.html#matplotlib.animation.ImageMagickBase.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick init",
+        "imagemagick writer init"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.ImageMagickBase.bin_path",
@@ -3074,7 +3662,11 @@
         "path"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickBase.html#matplotlib.animation.ImageMagickBase.bin_path",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick path",
+        "imagemagick bin path"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.ImageMagickBase.isAvailable",
@@ -3093,7 +3685,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickBase.html#matplotlib.animation.ImageMagickBase.isAvailable",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick available",
+        "check imagemagick"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.ImageMagickFileWriter",
@@ -3111,7 +3707,11 @@
         "matplotlib.animation.imagemagickfilewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickFileWriter.html#matplotlib.animation.ImageMagickFileWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick writer",
+        "imagemagick writer class"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.ImageMagickFileWriter.__init__",
@@ -3130,7 +3730,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickFileWriter.html#matplotlib.animation.ImageMagickFileWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick init",
+        "imagemagick writer init"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.animation.ImageMagickFileWriter.input_names",
@@ -3150,7 +3754,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickFileWriter.html#matplotlib.animation.ImageMagickFileWriter.input_names",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick input",
+        "imagemagick input names"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib.animation.ImageMagickFileWriter.supported_formats",
@@ -3170,7 +3778,11 @@
         "supported"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickFileWriter.html#matplotlib.animation.ImageMagickFileWriter.supported_formats",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick formats",
+        "imagemagick supported formats"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.ImageMagickWriter",
@@ -3188,7 +3800,11 @@
         "matplotlib.animation.imagemagickwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickWriter.html#matplotlib.animation.ImageMagickWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick writer",
+        "imagemagick writer"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.ImageMagickWriter.__init__",
@@ -3207,7 +3823,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickWriter.html#matplotlib.animation.ImageMagickWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick init",
+        "imagemagick writer init"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib.animation.ImageMagickWriter.input_names",
@@ -3227,7 +3847,11 @@
         "names"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.ImageMagickWriter.html#matplotlib.animation.ImageMagickWriter.input_names",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib imagemagick input names",
+        "animation imagemagick writer inputs"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.MovieWriter",
@@ -3245,7 +3869,11 @@
         "moviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter",
+        "matplotlib animation writer"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriter.__init__",
@@ -3264,7 +3892,11 @@
         "moviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter init",
+        "initialize matplotlib moviewriter"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriter.bin_path",
@@ -3284,7 +3916,11 @@
         "path"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.bin_path",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter bin path",
+        "get moviewriter binary path"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriter.finish",
@@ -3303,7 +3939,11 @@
         "moviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.finish",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter finish",
+        "finish animation writing"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriter.grab_frame",
@@ -3323,7 +3963,11 @@
         "moviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.grab_frame",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter grab frame",
+        "save animation frame"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriter.isAvailable",
@@ -3342,7 +3986,11 @@
         "moviewriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.isAvailable",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter available",
+        "check if writer available"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriter.setup",
@@ -3361,7 +4009,11 @@
         "setup"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.setup",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter setup",
+        "setup animation writer"
+      ]
     },
     {
       "id": "matplotlib:api:attribute:matplotlib.animation.MovieWriter.supported_formats",
@@ -3381,7 +4033,11 @@
         "supported"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriter.html#matplotlib.animation.MovieWriter.supported_formats",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter formats",
+        "supported animation formats"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.MovieWriterRegistry",
@@ -3399,7 +4055,11 @@
         "moviewriterregistry"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriterRegistry.html#matplotlib.animation.MovieWriterRegistry",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter registry",
+        "animation writer registry"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriterRegistry.__init__",
@@ -3418,7 +4078,11 @@
         "moviewriterregistry"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriterRegistry.html#matplotlib.animation.MovieWriterRegistry.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter registry init",
+        "init writer registry"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriterRegistry.is_available",
@@ -3438,7 +4102,11 @@
         "moviewriterregistry"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriterRegistry.html#matplotlib.animation.MovieWriterRegistry.is_available",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter is available",
+        "check writer availability"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriterRegistry.list",
@@ -3457,7 +4125,11 @@
         "moviewriterregistry"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriterRegistry.html#matplotlib.animation.MovieWriterRegistry.list",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib moviewriter list",
+        "list animation writers"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.MovieWriterRegistry.register",
@@ -3476,7 +4148,10 @@
         "register"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.MovieWriterRegistry.html#matplotlib.animation.MovieWriterRegistry.register",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib register moviewriter"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.PillowWriter",
@@ -3494,7 +4169,10 @@
         "pillowwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html#matplotlib.animation.PillowWriter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib pillowwriter animation"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.PillowWriter.__init__",
@@ -3513,7 +4191,10 @@
         "pillowwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html#matplotlib.animation.PillowWriter.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib pillowwriter init"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.PillowWriter.finish",
@@ -3532,7 +4213,10 @@
         "pillowwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html#matplotlib.animation.PillowWriter.finish",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib pillowwriter finish"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.PillowWriter.grab_frame",
@@ -3552,7 +4236,10 @@
         "pillowwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html#matplotlib.animation.PillowWriter.grab_frame",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib pillowwriter grab frame"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.PillowWriter.isAvailable",
@@ -3571,7 +4258,10 @@
         "pillowwriter"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html#matplotlib.animation.PillowWriter.isAvailable",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib pillowwriter is available"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.PillowWriter.setup",
@@ -3590,7 +4280,10 @@
         "setup"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.PillowWriter.html#matplotlib.animation.PillowWriter.setup",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib pillowwriter setup"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.animation.TimedAnimation",
@@ -3608,7 +4301,10 @@
         "timedanimation"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.TimedAnimation.html#matplotlib.animation.TimedAnimation",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib timed animation"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.animation.TimedAnimation.__init__",
@@ -3627,7 +4323,10 @@
         "timedanimation"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.animation.TimedAnimation.html#matplotlib.animation.TimedAnimation.__init__",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib timed animation init"
+      ]
     },
     {
       "id": "matplotlib:api:module:matplotlib.artist",
@@ -3644,7 +4343,10 @@
         "module"
       ],
       "doc_link": "https://matplotlib.org/stable/api/artist_api.html#module-matplotlib.artist",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist module"
+      ]
     },
     {
       "id": "matplotlib:api:class:matplotlib.artist.Artist",
@@ -3661,7 +4363,10 @@
         "matplotlib.artist.artist"
       ],
       "doc_link": "https://matplotlib.org/stable/api/artist_api.html#matplotlib.artist.Artist",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist class"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.add_callback",
@@ -3680,7 +4385,10 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.add_callback.html#matplotlib.artist.Artist.add_callback",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist add callback"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.artist.Artist.axes",
@@ -3698,7 +4406,10 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.axes.html#matplotlib.artist.Artist.axes",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist axes"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.contains",
@@ -3716,7 +4427,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.contains.html#matplotlib.artist.Artist.contains",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist contains",
+        "check if point in artist"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.convert_xunits",
@@ -3735,7 +4450,11 @@
         "xunits"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.convert_xunits.html#matplotlib.artist.Artist.convert_xunits",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib convert xunits",
+        "matplotlib x units conversion"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.convert_yunits",
@@ -3754,7 +4473,11 @@
         "yunits"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.convert_yunits.html#matplotlib.artist.Artist.convert_yunits",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib convert yunits",
+        "matplotlib y units conversion"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.draw",
@@ -3772,7 +4495,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.draw.html#matplotlib.artist.Artist.draw",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist draw",
+        "matplotlib render artist"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.artist.Artist.figure",
@@ -3790,7 +4517,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.figure.html#matplotlib.artist.Artist.figure",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist figure",
+        "matplotlib get artist figure"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.findobj",
@@ -3808,7 +4539,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.findobj.html#matplotlib.artist.Artist.findobj",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist findobj",
+        "matplotlib find objects"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.format_cursor_data",
@@ -3828,7 +4563,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.format_cursor_data.html#matplotlib.artist.Artist.format_cursor_data",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib format cursor data",
+        "matplotlib cursor data"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_agg_filter",
@@ -3848,7 +4587,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_agg_filter.html#matplotlib.artist.Artist.get_agg_filter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get agg filter",
+        "matplotlib agg filter"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_alpha",
@@ -3867,7 +4610,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_alpha.html#matplotlib.artist.Artist.get_alpha",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get alpha",
+        "matplotlib artist alpha"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_animated",
@@ -3886,7 +4633,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_animated.html#matplotlib.artist.Artist.get_animated",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get animated",
+        "matplotlib artist animation"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_children",
@@ -3905,7 +4656,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_children.html#matplotlib.artist.Artist.get_children",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get children",
+        "matplotlib artist children"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_clip_box",
@@ -3925,7 +4680,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_clip_box.html#matplotlib.artist.Artist.get_clip_box",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get clip box",
+        "matplotlib clip box"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_clip_on",
@@ -3945,7 +4704,11 @@
         "on"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_clip_on.html#matplotlib.artist.Artist.get_clip_on",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get clip on",
+        "matplotlib clip on"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_clip_path",
@@ -3965,7 +4728,11 @@
         "path"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_clip_path.html#matplotlib.artist.Artist.get_clip_path",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib get clip path",
+        "matplotlib clip path"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_cursor_data",
@@ -3985,7 +4752,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_cursor_data.html#matplotlib.artist.Artist.get_cursor_data",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist cursor data",
+        "get artist cursor info"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_figure",
@@ -4004,7 +4775,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_figure.html#matplotlib.artist.Artist.get_figure",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist get figure",
+        "get artist parent figure"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_gid",
@@ -4023,7 +4798,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_gid.html#matplotlib.artist.Artist.get_gid",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist get gid",
+        "get artist group id"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_in_layout",
@@ -4043,7 +4822,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_in_layout.html#matplotlib.artist.Artist.get_in_layout",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist in layout",
+        "check artist in layout"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_label",
@@ -4062,7 +4845,11 @@
         "method"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_label.html#matplotlib.artist.Artist.get_label",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist get label",
+        "get artist label"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_mouseover",
@@ -4081,7 +4868,11 @@
         "mouseover"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_mouseover.html#matplotlib.artist.Artist.get_mouseover",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist mouseover",
+        "check mouseover enabled"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_path_effects",
@@ -4101,7 +4892,11 @@
         "path"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_path_effects.html#matplotlib.artist.Artist.get_path_effects",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist path effects",
+        "get artist path effects"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_picker",
@@ -4120,7 +4915,11 @@
         "picker"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_picker.html#matplotlib.artist.Artist.get_picker",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist picker",
+        "get artist picker"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_rasterized",
@@ -4139,7 +4938,11 @@
         "rasterized"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_rasterized.html#matplotlib.artist.Artist.get_rasterized",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist rasterized",
+        "check artist rasterized"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_sketch_params",
@@ -4159,7 +4962,11 @@
         "sketch"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_sketch_params.html#matplotlib.artist.Artist.get_sketch_params",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist sketch params",
+        "get sketch parameters"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_snap",
@@ -4178,7 +4985,11 @@
         "snap"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_snap.html#matplotlib.artist.Artist.get_snap",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist snap",
+        "check artist snap"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_tightbbox",
@@ -4197,7 +5008,11 @@
         "tightbbox"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_tightbbox.html#matplotlib.artist.Artist.get_tightbbox",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist tight bbox",
+        "get tight bounding box"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_transform",
@@ -4216,7 +5031,11 @@
         "transform"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_transform.html#matplotlib.artist.Artist.get_transform",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist transform",
+        "get artist transform"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_transformed_clip_path_and_affine",
@@ -4239,7 +5058,11 @@
         "transformed"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_transformed_clip_path_and_affine.html#matplotlib.artist.Artist.get_transformed_clip_path_and_affine",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist transform affine",
+        "get affine transform"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_url",
@@ -4258,7 +5081,11 @@
         "url"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_url.html#matplotlib.artist.Artist.get_url",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist url",
+        "get artist url"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_visible",
@@ -4277,7 +5104,11 @@
         "visible"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_visible.html#matplotlib.artist.Artist.get_visible",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist visible",
+        "check if artist visible"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_window_extent",
@@ -4297,7 +5128,11 @@
         "window"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_window_extent.html#matplotlib.artist.Artist.get_window_extent",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist window extent",
+        "get artist bounding box"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.get_zorder",
@@ -4316,7 +5151,11 @@
         "zorder"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.get_zorder.html#matplotlib.artist.Artist.get_zorder",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist zorder",
+        "get artist zorder"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.have_units",
@@ -4335,7 +5174,11 @@
         "units"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.have_units.html#matplotlib.artist.Artist.have_units",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist units",
+        "check artist units"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.is_transform_set",
@@ -4355,7 +5198,11 @@
         "transform"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.is_transform_set.html#matplotlib.artist.Artist.is_transform_set",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist transform",
+        "check artist transform"
+      ]
     },
     {
       "id": "matplotlib:api:property:matplotlib.artist.Artist.mouseover",
@@ -4373,7 +5220,11 @@
         "property"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.mouseover.html#matplotlib.artist.Artist.mouseover",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist mouseover",
+        "artist mouseover event"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.pchanged",
@@ -4391,7 +5242,11 @@
         "pchanged"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.pchanged.html#matplotlib.artist.Artist.pchanged",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist pchanged",
+        "artist property changed"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.pick",
@@ -4409,7 +5264,11 @@
         "pick"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.pick.html#matplotlib.artist.Artist.pick",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist pick",
+        "artist pick event"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.pickable",
@@ -4427,7 +5286,11 @@
         "pickable"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.pickable.html#matplotlib.artist.Artist.pickable",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist pickable",
+        "check if artist pickable"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.properties",
@@ -4445,7 +5308,11 @@
         "properties"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.properties.html#matplotlib.artist.Artist.properties",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist properties",
+        "get artist properties"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.remove",
@@ -4463,7 +5330,11 @@
         "remove"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.remove.html#matplotlib.artist.Artist.remove",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist remove",
+        "remove artist from plot"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.remove_callback",
@@ -4482,7 +5353,11 @@
         "remove"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.remove_callback.html#matplotlib.artist.Artist.remove_callback",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist remove callback",
+        "remove artist callback"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.set",
@@ -4500,7 +5375,11 @@
         "set"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.set.html#matplotlib.artist.Artist.set",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist set",
+        "set artist properties"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.set_agg_filter",
@@ -4520,7 +5399,11 @@
         "set"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.set_agg_filter.html#matplotlib.artist.Artist.set_agg_filter",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist set agg filter",
+        "set artist filter"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.set_alpha",
@@ -4539,7 +5422,11 @@
         "set"
       ],
       "doc_link": "https://matplotlib.org/stable/api/_as_gen/matplotlib.artist.Artist.set_alpha.html#matplotlib.artist.Artist.set_alpha",
-      "source_version": "3.11.2"
+      "source_version": "3.11.2",
+      "search_phrases": [
+        "matplotlib artist set alpha",
+        "set artist transparency"
+      ]
     },
     {
       "id": "matplotlib:api:method:matplotlib.artist.Artist.set_animated",

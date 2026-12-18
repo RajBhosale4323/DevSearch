@@ -43,7 +43,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 1 — request with timeout send a request to an authorized practice page with a finite timeout so a stalled connection does not wait forever. import requests\nurl = \"https://quotes.toscrape.com/page/1/\"\nresponse = requests.get(url, timeout=(3, 10))\nprint(response.status_code) requests timeout step-1 200 on successful practice page access. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "python requests timeout",
+        "web scraping request timeout"
+      ]
     },
     {
       "id": "web-scraping-002",
@@ -67,7 +71,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 2 — check response status a response object can exist for http errors. raise_for_status turns error status codes into an exception before parsing. response.raise_for_status()\nprint(response.ok) status-code raise_for_status step-2 true for a successful response. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping check status",
+        "requests raise for status"
+      ]
     },
     {
       "id": "web-scraping-003",
@@ -91,7 +99,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 3 — parse html beautifulsoup builds a searchable tree from response text. lxml is an optional parser dependency; html.parser ships with python. from bs4 import beautifulsoup\nsoup = beautifulsoup(response.text, \"html.parser\")\nprint(soup.title.get_text(strip=true)) beautifulsoup parser step-3 quotes to scrape practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping parse html",
+        "beautifulsoup parse html"
+      ]
     },
     {
       "id": "web-scraping-004",
@@ -115,7 +127,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 4 — select and check elements css selectors locate repeated quote cards. check a selected element before calling methods on it. quotes = soup.select(\"div.quote\")\nprint(len(quotes) > 0) css-selector select step-4 true when quote cards are present. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping select elements",
+        "beautifulsoup select css"
+      ]
     },
     {
       "id": "web-scraping-005",
@@ -139,7 +155,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 5 — normalize fields extract text with whitespace cleanup and tolerate optional tags. for card in quotes:\n    text = card.select_one(\".text\")\n    author = card.select_one(\".author\")\n    if text and author:\n        print(author.get_text(strip=true))\n        break normalize text step-5 albert einstein practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping normalize",
+        "web scraping data cleaning"
+      ]
     },
     {
       "id": "web-scraping-006",
@@ -164,7 +184,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 6 — save safely create the output directory before writing. this example stores the authorized response html for later inspection. from pathlib import path\nout = path(\"scraped_data\")\nout.mkdir(parents=true, exist_ok=true)\n(out / \"page-1.html\").write_text(response.text, encoding=\"utf-8\")\nprint((out / \"page-1.html\").exists()) save mkdir encoding step-6 true practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping save data",
+        "python save file"
+      ]
     },
     {
       "id": "web-scraping-007",
@@ -188,7 +212,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "step 7 — paginate politely stop when no cards remain; pause between pages. stop on errors rather than retrying aggressively. import requests\nimport time\nfrom bs4 import beautifulsoup\nfor page in range(1, 4):\n    url = f\"https://quotes.toscrape.com/page/{page}/\"\n    r = requests.get(url, timeout=(3, 10))\n    r.raise_for_status()\n    page_soup = beautifulsoup(r.text, \"html.parser\")\n    cards = page_soup.select(\"div.quote\")\n    if not cards:\n        break\n    print(f\"page {page}: {len(cards)} quotes\")\n    if not page_soup.select_one(\"li.next a[href]\"):\n        break\n    time.sleep(1) pagination polite step-7 page number and card count for each fetched page; stops on empty results. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping pagination",
+        "web scraping crawl pages"
+      ]
     },
     {
       "id": "web-scraping-008",
@@ -212,7 +240,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot timeout symptom: requests.exceptions.timeout. likely slow/unreachable server or network. check the url and connectivity, use a reasonable connect/read timeout, then retry later once; do not hammer the site. import requests\nrequests.get(\"https://quotes.toscrape.com/\", timeout=(3, 10)) timeout network troubleshooting either a response arrives or a timeout exception is raised within the configured wait. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping timeout",
+        "requests timeout"
+      ]
     },
     {
       "id": "web-scraping-009",
@@ -237,7 +269,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot http 403 or 429 403 means forbidden; 429 means too many requests. verify permission and terms, reduce request frequency or stop. do not rotate identities or evade controls. if response.status_code in (403, 429):\n    print(\"stop and review site access rules\") 403 429 rate-limit troubleshooting stop rather than retrying against a block. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping 403 429",
+        "web scraping http error"
+      ]
     },
     {
       "id": "web-scraping-010",
@@ -261,7 +297,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot empty selector results symptom: zero cards. check status, inspect saved response html, compare selectors to response markup, and determine whether content is javascript-rendered. prefer an official api; do not evade access controls. cards = soup.select(\"div.quote\")\nprint(len(cards)) empty-result selector javascript a non-negative integer; zero triggers inspection, not blind retries. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping empty results",
+        "beautifulsoup select error"
+      ]
     },
     {
       "id": "web-scraping-011",
@@ -284,7 +324,11 @@
       "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot missing next page symptom: pagination stops early. inspect the page’s actual next link and stop condition; do not guess page urls indefinitely. next_link = soup.select_one(\"li.next a\")\nprint(next_link.get(\"href\") if next_link else \"no next page\") pagination next-page a relative next-page path or “no next page”. practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping next page",
+        "web scraping pagination"
+      ]
     },
     {
       "id": "web-scraping:api:class:bs4.BeautifulSoup",
@@ -302,7 +346,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping beautifulsoup",
+        "bs4 initialization"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.ASCII_SPACES",
@@ -322,7 +370,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "web scraping bs4 spaces",
+        "beautifulsoup whitespace"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.DEFAULT_BUILDER_FEATURES",
@@ -343,7 +395,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup default builder features",
+        "bs4 parser features"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.EMPTY_ELEMENT_EVENT",
@@ -364,7 +420,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup empty element event",
+        "bs4 empty element"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.END_ELEMENT_EVENT",
@@ -385,7 +445,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup end element event",
+        "bs4 end tag event"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.MAIN_CONTENT_STRING_TYPES",
@@ -407,7 +471,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup main content string types",
+        "bs4 string types"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.ROOT_TAG_NAME",
@@ -428,7 +496,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup root tag name",
+        "bs4 root tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.START_ELEMENT_EVENT",
@@ -449,7 +521,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup start element event",
+        "bs4 start tag event"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.STRING_ELEMENT_EVENT",
@@ -470,7 +546,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup string element event",
+        "bs4 string event"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.childGenerator",
@@ -489,7 +569,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup child generator",
+        "bs4 child generator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.children",
@@ -508,7 +592,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup children",
+        "bs4 children iterator"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.copy_self",
@@ -528,7 +616,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup copy self",
+        "bs4 copy object"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.css",
@@ -547,7 +639,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup css",
+        "bs4 css selector"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.decode",
@@ -566,7 +662,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decode",
+        "bs4 decode html"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.decode_contents",
@@ -586,7 +686,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decode contents",
+        "bs4 get html content"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.decompose",
@@ -605,7 +709,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decompose",
+        "bs4 remove element"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.decomposed",
@@ -624,7 +732,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decomposed",
+        "bs4 check decomposed"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.default",
@@ -643,7 +755,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup default",
+        "bs4 default settings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.descendants",
@@ -662,7 +778,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup descendants",
+        "bs4 get descendants"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.encode_contents",
@@ -682,7 +802,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup encode contents",
+        "bs4 get html"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.endData",
@@ -701,7 +825,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup end data",
+        "bs4 parser data"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.extract",
@@ -720,7 +848,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup extract",
+        "bs4 remove element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.fetchAllPrevious",
@@ -739,7 +871,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch all previous",
+        "bs4 find previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.fetchNextSiblings",
@@ -758,7 +894,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch next siblings",
+        "bs4 find siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.fetchParents",
@@ -777,7 +917,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch parents",
+        "bs4 find parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.fetchPreviousSiblings",
@@ -796,7 +940,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch previous siblings",
+        "bs4 get previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findAll",
@@ -815,7 +963,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all",
+        "bs4 find all elements"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findAllNext",
@@ -834,7 +986,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all next"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findAllPrevious",
@@ -853,7 +1008,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findChild",
@@ -872,7 +1030,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find child"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findChildren",
@@ -891,7 +1052,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findNext",
@@ -910,7 +1074,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findNextSibling",
@@ -929,7 +1096,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findNextSiblings",
@@ -948,7 +1118,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findParent",
@@ -967,7 +1140,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parent"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findParents",
@@ -986,7 +1162,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findPrevious",
@@ -1005,7 +1184,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findPreviousSibling",
@@ -1024,7 +1206,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous sibling",
+        "bs4 find previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.findPreviousSiblings",
@@ -1043,7 +1229,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous siblings",
+        "bs4 find previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_all",
@@ -1063,7 +1253,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all",
+        "bs4 find all elements"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_all_next",
@@ -1084,7 +1278,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all next",
+        "bs4 find all next"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_all_previous",
@@ -1105,7 +1303,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all previous",
+        "bs4 find all previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_next",
@@ -1125,7 +1327,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next",
+        "bs4 find next element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_next_sibling",
@@ -1146,7 +1352,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next sibling",
+        "bs4 find next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_next_siblings",
@@ -1167,7 +1377,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next siblings",
+        "bs4 find next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_parent",
@@ -1187,7 +1401,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parent",
+        "bs4 find parent"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_parents",
@@ -1207,7 +1425,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parents",
+        "bs4 find parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_previous",
@@ -1227,7 +1449,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous",
+        "bs4 find previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_previous_sibling",
@@ -1248,7 +1474,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous sibling",
+        "bs4 find previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.find_previous_siblings",
@@ -1269,7 +1499,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous siblings",
+        "bs4 previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.format_string",
@@ -1289,7 +1523,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup format string",
+        "bs4 string formatter"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.formatter_for_name",
@@ -1310,7 +1548,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup formatter name",
+        "bs4 get formatter"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.get",
@@ -1329,7 +1571,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get attribute",
+        "bs4 get tag attribute"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.getText",
@@ -1348,7 +1594,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text",
+        "bs4 extract text"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.get_attribute_list",
@@ -1369,7 +1619,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get attribute list",
+        "bs4 get attribute"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.get_text",
@@ -1389,7 +1643,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text",
+        "bs4 get text content"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.handle_data",
@@ -1409,7 +1667,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup handle data",
+        "bs4 handle data"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.handle_endtag",
@@ -1429,7 +1691,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup handle endtag",
+        "bs4 handle end tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.handle_starttag",
@@ -1449,7 +1715,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup handle starttag",
+        "bs4 handle start tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.has_attr",
@@ -1469,7 +1739,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup has attribute",
+        "bs4 check attribute"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.has_key",
@@ -1489,7 +1763,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup check key",
+        "bs4 has_key method"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.hidden",
@@ -1508,7 +1786,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup hidden attribute",
+        "bs4 hidden element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.insert_after",
@@ -1528,7 +1810,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup insert after",
+        "bs4 insert after element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.insert_before",
@@ -1548,7 +1834,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup insert before",
+        "bs4 insert before element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.isSelfClosing",
@@ -1567,7 +1857,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup isselfclosing",
+        "bs4 self closing tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.is_empty_element",
@@ -1588,7 +1882,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup is empty element",
+        "bs4 empty tag check"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.known_xml",
@@ -1608,7 +1906,11 @@
         "xml"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup known xml",
+        "bs4 xml parsing"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.new_string",
@@ -1628,7 +1930,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup new string",
+        "bs4 create string"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.new_tag",
@@ -1648,7 +1954,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup new tag",
+        "bs4 create tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.next",
@@ -1667,7 +1977,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next",
+        "bs4 next element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.nextGenerator",
@@ -1686,7 +2000,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next generator",
+        "bs4 next element generator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.nextSibling",
@@ -1705,7 +2023,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next sibling",
+        "bs4 next sibling element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.nextSiblingGenerator",
@@ -1724,7 +2046,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next sibling generator",
+        "bs4 iterate next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.next_elements",
@@ -1744,7 +2070,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next elements",
+        "bs4 get next elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.next_siblings",
@@ -1764,7 +2094,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next siblings",
+        "bs4 get next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.object_was_parsed",
@@ -1785,7 +2119,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup object parsed",
+        "bs4 check object parsed"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.parentGenerator",
@@ -1804,7 +2142,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup parent generator",
+        "bs4 iterate parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.parents",
@@ -1823,7 +2165,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup parents",
+        "bs4 get all parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.parserClass",
@@ -1842,7 +2188,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup parser class",
+        "bs4 parser class"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.popTag",
@@ -1861,7 +2211,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup pop tag",
+        "bs4 pop tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.prettify",
@@ -1880,7 +2234,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup prettify",
+        "bs4 format html"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.previous",
@@ -1899,7 +2257,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous",
+        "bs4 get previous element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.previousGenerator",
@@ -1918,7 +2280,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous generator",
+        "bs4 iterate previous"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.previousSibling",
@@ -1937,7 +2303,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous sibling",
+        "bs4 get previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.previousSiblingGenerator",
@@ -1956,7 +2326,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous sibling generator",
+        "bs4 previous sibling iterator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.previous_elements",
@@ -1976,7 +2350,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous elements",
+        "bs4 previous elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.previous_siblings",
@@ -1996,7 +2374,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous siblings",
+        "bs4 previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.pushTag",
@@ -2015,7 +2397,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup push tag",
+        "bs4 push tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.recursiveChildGenerator",
@@ -2034,7 +2420,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup recursive child generator",
+        "bs4 child generator"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.renderContents",
@@ -2053,7 +2443,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup render contents",
+        "bs4 render html"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.replaceWith",
@@ -2072,7 +2466,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with",
+        "bs4 replace element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.replaceWithChildren",
@@ -2091,7 +2489,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with children",
+        "bs4 replace children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.replace_with",
@@ -2111,7 +2513,11 @@
         "with"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with",
+        "bs4 replace element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.replace_with_children",
@@ -2132,7 +2538,11 @@
         "with"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with children",
+        "bs4 replace children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.reset",
@@ -2151,7 +2561,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup reset",
+        "bs4 reset"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.select",
@@ -2170,7 +2584,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup select",
+        "bs4 css selector"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.select_one",
@@ -2190,7 +2608,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup select one"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.self_and_descendants",
@@ -2211,7 +2632,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and descendants"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.self_and_next_elements",
@@ -2233,7 +2657,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and next elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.self_and_next_siblings",
@@ -2255,7 +2682,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.self_and_parents",
@@ -2276,7 +2706,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.self_and_previous_elements",
@@ -2298,7 +2731,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and previous elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.self_and_previous_siblings",
@@ -2320,7 +2756,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.setup",
@@ -2339,7 +2778,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup setup"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.smooth",
@@ -2358,7 +2800,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup smooth"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.string",
@@ -2377,7 +2822,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup string"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.string_container",
@@ -2397,7 +2845,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup string container"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.strings",
@@ -2416,7 +2867,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup strings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.stripped_strings",
@@ -2436,7 +2890,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup stripped strings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.BeautifulSoup.text",
@@ -2455,7 +2912,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.unwrap",
@@ -2474,7 +2934,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup unwrap"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.BeautifulSoup.wrap",
@@ -2493,7 +2956,10 @@
         "wrap"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup wrap"
+      ]
     },
     {
       "id": "web-scraping:api:class:bs4.NavigableString",
@@ -2511,7 +2977,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.PREFIX",
@@ -2530,7 +2999,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup string prefix"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.SUFFIX",
@@ -2549,7 +3021,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup string suffix"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.decompose",
@@ -2568,7 +3043,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decompose"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.decomposed",
@@ -2587,7 +3065,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decomposed"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.default",
@@ -2606,7 +3087,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup default"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.extract",
@@ -2625,7 +3109,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup extract"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.fetchAllPrevious",
@@ -2644,7 +3131,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch all previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.fetchNextSiblings",
@@ -2663,7 +3153,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.fetchParents",
@@ -2682,7 +3175,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.fetchPreviousSiblings",
@@ -2701,7 +3197,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findAllNext",
@@ -2720,7 +3219,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all next"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findAllPrevious",
@@ -2739,7 +3241,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findNext",
@@ -2758,7 +3263,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findNextSibling",
@@ -2777,7 +3285,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findNextSiblings",
@@ -2796,7 +3307,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findParent",
@@ -2815,7 +3329,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parent"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findParents",
@@ -2834,7 +3351,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findPrevious",
@@ -2853,7 +3373,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findPreviousSibling",
@@ -2872,7 +3395,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.findPreviousSiblings",
@@ -2891,7 +3417,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find previous siblings",
+        "beautifulsoup find previous nodes"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_all_next",
@@ -2912,7 +3442,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find all next",
+        "beautifulsoup find next elements"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_all_previous",
@@ -2933,7 +3467,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find all previous",
+        "beautifulsoup find previous elements"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_next",
@@ -2953,7 +3491,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find next",
+        "beautifulsoup find next node"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_next_sibling",
@@ -2974,7 +3516,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find next sibling",
+        "beautifulsoup next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_next_siblings",
@@ -2995,7 +3541,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find next siblings",
+        "beautifulsoup next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_parent",
@@ -3015,7 +3565,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find parent",
+        "beautifulsoup find parent node"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_parents",
@@ -3035,7 +3589,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find parents",
+        "beautifulsoup find parent nodes"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_previous",
@@ -3055,7 +3613,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find previous",
+        "beautifulsoup find previous node"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_previous_sibling",
@@ -3076,7 +3638,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find previous sibling",
+        "beautifulsoup previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.find_previous_siblings",
@@ -3097,7 +3663,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 find previous siblings",
+        "beautifulsoup previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.format_string",
@@ -3117,7 +3687,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 format string",
+        "beautifulsoup string format"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.formatter_for_name",
@@ -3138,7 +3712,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup formatter",
+        "bs4 string formatter"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.getText",
@@ -3157,7 +3735,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text",
+        "bs4 get text"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.get_text",
@@ -3177,7 +3759,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text",
+        "bs4 get text method"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.hidden",
@@ -3196,7 +3782,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string hidden",
+        "bs4 string hidden"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.insert_after",
@@ -3216,7 +3806,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup insert after",
+        "bs4 insert after"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.insert_before",
@@ -3236,7 +3830,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup insert before",
+        "bs4 insert before"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.known_xml",
@@ -3256,7 +3854,11 @@
         "xml"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string xml",
+        "bs4 xml string"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.name",
@@ -3275,7 +3877,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup string name",
+        "bs4 string name"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.new_string",
@@ -3295,7 +3901,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup new string",
+        "bs4 create string"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.new_tag",
@@ -3315,7 +3925,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup new tag",
+        "bs4 create tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.next",
@@ -3334,7 +3948,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next",
+        "bs4 next element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.nextGenerator",
@@ -3353,7 +3971,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next generator",
+        "bs4 next generator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.nextSibling",
@@ -3372,7 +3994,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next sibling",
+        "bs4 navigate next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.nextSiblingGenerator",
@@ -3391,7 +4017,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next sibling generator",
+        "bs4 iterate next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.next_elements",
@@ -3411,7 +4041,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next elements",
+        "bs4 navigate next elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.next_siblings",
@@ -3431,7 +4065,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup next siblings",
+        "bs4 get next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.output_ready",
@@ -3451,7 +4089,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup output ready",
+        "bs4 format string output"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.parentGenerator",
@@ -3470,7 +4112,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup parent generator",
+        "bs4 iterate parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.parents",
@@ -3489,7 +4135,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup parents",
+        "bs4 get all parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.previous",
@@ -3508,7 +4158,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous",
+        "bs4 navigate previous"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.previousGenerator",
@@ -3527,7 +4181,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous generator",
+        "bs4 iterate previous"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.previousSibling",
@@ -3546,7 +4204,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous sibling",
+        "bs4 get previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.previousSiblingGenerator",
@@ -3565,7 +4227,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous sibling generator",
+        "bs4 iterate previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.previous_elements",
@@ -3585,7 +4251,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous elements",
+        "bs4 navigate previous elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.previous_siblings",
@@ -3605,7 +4275,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous siblings",
+        "bs4 get previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.replaceWith",
@@ -3624,7 +4298,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace navigable string"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.replace_with",
@@ -3644,7 +4321,10 @@
         "with"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace_with method"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.self_and_next_elements",
@@ -3666,7 +4346,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.self_and_next_siblings",
@@ -3688,7 +4371,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.self_and_parents",
@@ -3709,7 +4395,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.self_and_previous_elements",
@@ -3731,7 +4420,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string previous elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.self_and_previous_siblings",
@@ -3753,7 +4445,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.setup",
@@ -3772,7 +4467,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string setup"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.string",
@@ -3791,7 +4489,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string text"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.strings",
@@ -3810,7 +4511,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string strings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.stripped_strings",
@@ -3830,7 +4534,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string stripped strings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.NavigableString.text",
@@ -3849,7 +4556,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string text"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.NavigableString.wrap",
@@ -3868,7 +4578,10 @@
         "wrap"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup navigable string wrap"
+      ]
     },
     {
       "id": "web-scraping:api:class:bs4.ResultSet",
@@ -3886,7 +4599,10 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup result set"
+      ]
     },
     {
       "id": "web-scraping:api:class:bs4.Tag",
@@ -3904,7 +4620,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag object",
+        "bs4 tag class"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.EMPTY_ELEMENT_EVENT",
@@ -3925,7 +4645,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 empty element event",
+        "beautifulsoup empty element"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.END_ELEMENT_EVENT",
@@ -3946,7 +4670,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 end element event",
+        "beautifulsoup end tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.MAIN_CONTENT_STRING_TYPES",
@@ -3968,7 +4696,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 main content string types",
+        "beautifulsoup string types"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.START_ELEMENT_EVENT",
@@ -3989,7 +4721,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 start element event",
+        "beautifulsoup start tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.STRING_ELEMENT_EVENT",
@@ -4010,7 +4746,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 string element event",
+        "beautifulsoup string event"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.childGenerator",
@@ -4029,7 +4769,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag child generator",
+        "beautifulsoup child iterator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.children",
@@ -4048,7 +4792,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag children",
+        "beautifulsoup get children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.copy_self",
@@ -4068,7 +4816,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag copy",
+        "beautifulsoup copy tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.css",
@@ -4087,7 +4839,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag css",
+        "beautifulsoup css selector"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.decode",
@@ -4106,7 +4862,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag decode",
+        "beautifulsoup decode tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.decode_contents",
@@ -4126,7 +4886,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag decode contents",
+        "beautifulsoup decode contents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.decompose",
@@ -4145,7 +4909,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "bs4 tag decompose",
+        "beautifulsoup remove tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.decomposed",
@@ -4164,7 +4932,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup decompose tag",
+        "remove element from soup"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.default",
@@ -4183,7 +4955,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag default",
+        "bs4 tag default value"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.descendants",
@@ -4202,7 +4978,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag descendants",
+        "get all tag descendants"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.encode_contents",
@@ -4222,7 +5002,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup encode contents",
+        "encode tag contents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.extract",
@@ -4241,7 +5025,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag extract",
+        "remove tag from tree"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.fetchAllPrevious",
@@ -4260,7 +5048,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch all previous",
+        "get all previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.fetchNextSiblings",
@@ -4279,7 +5071,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch next siblings",
+        "get next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.fetchParents",
@@ -4298,7 +5094,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch parents",
+        "get tag parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.fetchPreviousSiblings",
@@ -4317,7 +5117,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup fetch previous siblings",
+        "get previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findAll",
@@ -4336,7 +5140,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all",
+        "find all tags"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findAllNext",
@@ -4355,7 +5163,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all next",
+        "find all next tags"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findAllPrevious",
@@ -4374,7 +5186,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all previous",
+        "find all previous tags"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findChild",
@@ -4393,7 +5209,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find child",
+        "find single child"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findChildren",
@@ -4412,7 +5232,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find children",
+        "find all children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findNext",
@@ -4431,7 +5255,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next",
+        "find next tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findNextSibling",
@@ -4450,7 +5278,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next sibling",
+        "bs4 get next tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findNextSiblings",
@@ -4469,7 +5301,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next siblings",
+        "bs4 get all next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findParent",
@@ -4488,7 +5324,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parent",
+        "bs4 get parent tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findParents",
@@ -4507,7 +5347,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parents",
+        "bs4 get all parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findPrevious",
@@ -4526,7 +5370,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous",
+        "bs4 get previous tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findPreviousSibling",
@@ -4545,7 +5393,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous sibling",
+        "bs4 get previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.findPreviousSiblings",
@@ -4564,7 +5416,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous siblings",
+        "bs4 get all previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_all",
@@ -4584,7 +5440,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all",
+        "bs4 find all tags"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_all_next",
@@ -4605,7 +5465,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all next",
+        "bs4 find all next tags"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_all_previous",
@@ -4626,7 +5490,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find all previous",
+        "bs4 find all previous tags"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_next",
@@ -4646,7 +5514,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next",
+        "bs4 find next tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_next_sibling",
@@ -4667,7 +5539,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next sibling",
+        "bs4 find next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_next_siblings",
@@ -4688,7 +5564,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find next siblings",
+        "bs4 find next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_parent",
@@ -4708,7 +5588,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parent",
+        "bs4 find parent"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_parents",
@@ -4728,7 +5612,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find parents",
+        "bs4 find parents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_previous",

@@ -41,7 +41,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "create an array np.array converts a python sequence into a numpy array. arrays usually hold one data type, unlike general python lists. import numpy as np\na = np.array([2, 4, 6])\nprint(a * 2) array vectorization [ 4  8 12] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy create array",
+        "initialize numpy array"
+      ]
     },
     {
       "id": "numpy-002",
@@ -64,7 +68,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "shape and reshape shape gives each dimension length. reshape changes dimensions without changing the number of elements. import numpy as np\na = np.arange(6)\nb = a.reshape(2, 3)\nprint(b.shape) shape reshape (2, 3) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy reshape array",
+        "numpy array shape"
+      ]
     },
     {
       "id": "numpy-003",
@@ -87,7 +95,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "select by mask a boolean condition selects all matching elements without a python loop. import numpy as np\na = np.array([1, 4, 7])\nprint(a[a > 3]) filter boolean-indexing [4 7] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy boolean indexing",
+        "numpy select by mask"
+      ]
     },
     {
       "id": "numpy-004",
@@ -110,7 +122,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "sum by axis for a 2-d array, axis=0 reduces rows and returns one sum per column; axis=1 returns one sum per row. import numpy as np\na = np.array([[1, 2], [3, 4]])\nprint(a.sum(axis=0))\nprint(a.sum(axis=1)) axis aggregation [4 6]\n[3 7] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy sum axis",
+        "numpy sum array"
+      ]
     },
     {
       "id": "numpy-005",
@@ -133,7 +149,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "broadcast compatible shapes trailing dimensions broadcast when equal or one dimension is 1; incompatible dimensions raise a shape error. import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a + np.array([10, 20, 30])) broadcasting shape [[11 22 33]\n [14 25 36]] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast shapes",
+        "numpy array broadcasting"
+      ]
     },
     {
       "id": "numpy-006",
@@ -157,7 +177,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot broadcast shape mismatch operands such as (2, 3) and (2,) are incompatible because trailing dimensions 3 and 2 differ. compare shapes from the right; reshape only when row/column meaning is clear. import numpy as np\na = np.ones((2, 3))\nb = np.array([10, 20]).reshape(2, 1)\nprint((a + b).shape) valueerror broadcasting shape-error (2, 3) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast error",
+        "numpy shape mismatch"
+      ]
     },
     {
       "id": "numpy-007",
@@ -184,7 +208,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "create arrays from patterns use zeros, ones, full, eye, arange, or linspace when data follows a regular pattern. arange uses a stop value that is excluded; linspace includes both endpoints by default. import numpy as np\nprint(np.zeros((2, 2)).shape)\nprint(np.arange(1, 6, 2))\nprint(np.linspace(0, 1, 3)) zeros ones full eye arange linspace (2, 2)\n[1 3 5]\n[0.  0.5 1. ] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy create arrays",
+        "numpy zeros ones"
+      ]
     },
     {
       "id": "numpy-008",
@@ -211,7 +239,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "inspect array properties use shape, size, ndim, dtype, itemsize, and nbytes to inspect dimensions and storage. import numpy as np\na = np.array([[1, 2], [3, 4]], dtype=np.int32)\nprint(a.shape, a.size, a.ndim, a.dtype, a.itemsize, a.nbytes) shape size ndim dtype itemsize nbytes (2, 2) 4 2 int32 4 16 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array properties",
+        "numpy dtype shape"
+      ]
     },
     {
       "id": "numpy-009",
@@ -235,7 +267,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "convert an array dtype astype returns a converted array; it does not change the original array in place. choose a target dtype that can represent the values. import numpy as np\na = np.array([1, 2, 3])\nb = a.astype(np.float64)\nprint(b.dtype, a.dtype) astype dtype conversion float64 int64 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy convert dtype",
+        "numpy astype"
+      ]
     },
     {
       "id": "numpy-010",
@@ -260,7 +296,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "index a 2-d array use row and column positions in one pair of brackets. the first index is the row; the second is the column. import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a[1, 2]) indexing 2d row column 6 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy index 2d",
+        "numpy array indexing"
+      ]
     },
     {
       "id": "numpy-011",
@@ -283,7 +323,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "slice rows and columns use start:stop:step for each axis. the stop position is excluded, like ordinary python slices. import numpy as np\na = np.arange(1, 13).reshape(3, 4)\nprint(a[:2, 1:3]) slicing indexing [[2 3]\n [6 7]] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy slice array",
+        "numpy array slicing"
+      ]
     },
     {
       "id": "numpy-012",
@@ -306,7 +350,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "fancy index by positions pass an integer sequence to select positions in a chosen order; repeated positions are allowed. import numpy as np\na = np.array([10, 20, 30, 40])\nprint(a[[3, 0, 3]]) fancy-indexing integer-indexing [40 10 40] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy fancy indexing",
+        "numpy index array"
+      ]
     },
     {
       "id": "numpy-013",
@@ -330,7 +378,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "a slice is usually a view basic slices usually share memory with the original array. mutating the view can change the original; call copy when independent data is needed. import numpy as np\na = np.array([1, 2, 3, 4])\nview = a[1:3]\nview[0] = 99\nprint(a.tolist()) view copy memory [1, 99, 3, 4] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy slice view",
+        "numpy array view"
+      ]
     },
     {
       "id": "numpy-014",
@@ -353,7 +405,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "vectorize element-wise math array arithmetic applies element-wise without writing a python loop. this is called vectorization. import numpy as np\na = np.array([1, 2, 3])\nprint(a ** 2, a + 10) vectorization arithmetic [1 4 9] [11 12 13] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy vectorize elementwise math",
+        "numpy array elementwise operations"
+      ]
     },
     {
       "id": "numpy-015",
@@ -377,7 +433,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "create and index a 3-d array a 3-d array has three axes. use one index per axis, or slices to keep dimensions. import numpy as np\na = np.arange(1, 13).reshape(2, 2, 3)\nprint(a.shape, a[1, 0, 2]) 3d axes indexing (2, 2, 3) 9 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy create 3d array",
+        "numpy reshape 3d array"
+      ]
     },
     {
       "id": "numpy-016",
@@ -401,7 +461,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "reduce across an axis for a 2-d array, axis=0 reduces rows and leaves one value per column; axis=1 reduces columns and leaves one value per row. import numpy as np\na = np.array([[1, 2, 3], [4, 5, 6]])\nprint(a.sum(axis=0))\nprint(a.sum(axis=1)) axis sum aggregation [5 7 9]\n[ 6 15] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy reduce across axis",
+        "numpy array reduction"
+      ]
     },
     {
       "id": "numpy-017",
@@ -432,7 +496,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "common aggregate functions numpy provides sum, prod, min, max, argmin, argmax, mean, median, std, and var for common summaries. import numpy as np\na = np.array([1, 2, 3, 4, 5])\nprint(a.min(), a.argmax(), a.mean(), np.median(a)) sum prod min max argmin argmax mean median std var 1 4 3.0 3.0 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy aggregate functions",
+        "numpy array aggregation"
+      ]
     },
     {
       "id": "numpy-018",
@@ -463,7 +531,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "math, rounding, and unique values use ufuncs such as sqrt, square, log, exp, round, floor, ceil, abs, sort, and unique. check domains and dtype when choosing functions. import numpy as np\na = np.array([1, 2, -3])\nprint(np.square(a))\nprint(np.unique(a))\nprint(np.floor(2.8)) sqrt square log exp round floor ceil abs sort unique [1 4 9]\n[-3  1  2]\n2.0 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy math rounding unique",
+        "numpy array math"
+      ]
     },
     {
       "id": "numpy-019",
@@ -489,7 +561,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "normalize a vector standardization subtracts the mean and divides by standard deviation. for columns, reduce along axis=0 and keep dimensions aligned. import numpy as np\na = np.array([[1, 2], [3, 4], [5, 6]])\nnormalized = (a - a.mean(axis=0)) / a.std(axis=0)\nprint(np.round(normalized.mean(axis=0), 8)) normalization mean std axis broadcasting [0. 0.] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy normalize vector",
+        "numpy vector normalization"
+      ]
     },
     {
       "id": "numpy-020",
@@ -514,7 +590,11 @@
       "source_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "compare list and array memory carefully ndarray.nbytes reports array element storage. sys.getsizeof(list) reports only the list container, not all referenced python objects; never multiply it by the element count as a total-memory estimate. import numpy as np\nimport sys\nvalues = [1, 2, 3]\na = np.array(values, dtype=np.int64)\nshallow_list_bytes = sys.getsizeof(values) + sum(sys.getsizeof(x) for x in values)\nprint(a.nbytes > 0, shallow_list_bytes > 0) memory nbytes sys.getsizeof list-vs-array true true practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy list vs array memory",
+        "numpy array memory"
+      ]
     },
     {
       "id": "numpy:api:attribute:ndarray.__array_finalize__",
@@ -533,7 +613,11 @@
         "numpy"
       ],
       "doc_link": "https://numpy.org/doc/2.5/user/c-info.beyond-basics.html#ndarray.__array_finalize__",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array finalize",
+        "numpy array finalize method"
+      ]
     },
     {
       "id": "numpy:api:attribute:ndarray.__array_priority__",
@@ -552,7 +636,10 @@
         "priority"
       ],
       "doc_link": "https://numpy.org/doc/2.5/user/c-info.beyond-basics.html#ndarray.__array_priority__",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array priority"
+      ]
     },
     {
       "id": "numpy:api:attribute:ndarray.__array_wrap__",
@@ -571,7 +658,11 @@
         "wrap"
       ],
       "doc_link": "https://numpy.org/doc/2.5/user/c-info.beyond-basics.html#ndarray.__array_wrap__",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array wrap",
+        "numpy array wrap method"
+      ]
     },
     {
       "id": "numpy:api:function:ndpointer",
@@ -587,7 +678,11 @@
         "numpy"
       ],
       "doc_link": "https://numpy.org/doc/2.5/user/c-info.python-as-glue.html#ndpointer",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy ndpointer",
+        "numpy ndpointer type"
+      ]
     },
     {
       "id": "numpy:api:module:numpy",
@@ -602,7 +697,11 @@
         "numpy"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/index.html#module-numpy",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy library",
+        "numpy python library"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.__array_namespace_info__",
@@ -622,7 +721,11 @@
         "numpy.__array_namespace_info__"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.__array_namespace_info__.html#numpy.__array_namespace_info__",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array namespace info",
+        "numpy array api info"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.__array_namespace_info__.capabilities",
@@ -643,7 +746,11 @@
         "numpy.__array_namespace_info__.capabilities"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.__array_namespace_info__.capabilities.html#numpy.__array_namespace_info__.capabilities",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array capabilities",
+        "numpy namespace capabilities"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.__array_namespace_info__.default_device",
@@ -665,7 +772,11 @@
         "numpy.__array_namespace_info__.default_device"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.__array_namespace_info__.default_device.html#numpy.__array_namespace_info__.default_device",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy default device",
+        "numpy array device"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.__array_namespace_info__.default_dtypes",
@@ -687,7 +798,11 @@
         "numpy.__array_namespace_info__.default_dtypes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.__array_namespace_info__.default_dtypes.html#numpy.__array_namespace_info__.default_dtypes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy default dtypes",
+        "numpy array dtypes"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.__array_namespace_info__.devices",
@@ -708,7 +823,11 @@
         "numpy.__array_namespace_info__.devices"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.__array_namespace_info__.devices.html#numpy.__array_namespace_info__.devices",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array devices",
+        "numpy device list"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.__array_namespace_info__.dtypes",
@@ -729,7 +848,11 @@
         "numpy.__array_namespace_info__.dtypes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.__array_namespace_info__.dtypes.html#numpy.__array_namespace_info__.dtypes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy dtypes",
+        "numpy array dtypes"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.absolute",
@@ -747,7 +870,11 @@
         "numpy.absolute"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.absolute.html#numpy.absolute",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy absolute",
+        "numpy abs value"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.acos",
@@ -765,7 +892,11 @@
         "numpy.acos"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.acos.html#numpy.acos",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy acos",
+        "numpy inverse cosine"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.acosh",
@@ -783,7 +914,11 @@
         "numpy.acosh"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.acosh.html#numpy.acosh",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy acosh",
+        "numpy inverse hyperbolic"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.add",
@@ -801,7 +936,11 @@
         "numpy.add"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.add.html#numpy.add",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy add",
+        "numpy addition"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.all",
@@ -819,7 +958,11 @@
         "numpy.all"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.all.html#numpy.all",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy all",
+        "numpy array all"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.allclose",
@@ -837,7 +980,11 @@
         "numpy.allclose"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.allclose.html#numpy.allclose",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy allclose",
+        "compare arrays tolerance"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.amax",
@@ -855,7 +1002,11 @@
         "numpy.amax"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.amax.html#numpy.amax",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy amax",
+        "numpy array maximum"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.amin",
@@ -873,7 +1024,11 @@
         "numpy.amin"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.amin.html#numpy.amin",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy amin",
+        "numpy array minimum"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.angle",
@@ -891,7 +1046,11 @@
         "numpy.angle"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.angle.html#numpy.angle",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy angle",
+        "numpy complex angle"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.any",
@@ -909,7 +1068,11 @@
         "numpy.any"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.any.html#numpy.any",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy any",
+        "numpy check any true"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.append",
@@ -927,7 +1090,11 @@
         "numpy.append"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.append.html#numpy.append",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy append",
+        "numpy add to array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.apply_along_axis",
@@ -947,7 +1114,10 @@
         "numpy.apply_along_axis"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.apply_along_axis.html#numpy.apply_along_axis",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy apply along axis"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.apply_over_axes",
@@ -967,7 +1137,10 @@
         "over"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.apply_over_axes.html#numpy.apply_over_axes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy apply over axes"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.arange",
@@ -985,7 +1158,11 @@
         "numpy.arange"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arange.html#numpy.arange",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arange",
+        "numpy range array"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arccos",
@@ -1003,7 +1180,11 @@
         "numpy.arccos"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arccos.html#numpy.arccos",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arccos",
+        "numpy inverse cosine"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arccosh",
@@ -1021,7 +1202,11 @@
         "numpy.arccosh"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arccosh.html#numpy.arccosh",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arccosh",
+        "numpy inverse hyperbolic cosine"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arcsin",
@@ -1039,7 +1224,11 @@
         "numpy.arcsin"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arcsin.html#numpy.arcsin",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arcsin",
+        "numpy inverse sine"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arcsinh",
@@ -1057,7 +1246,11 @@
         "numpy.arcsinh"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arcsinh.html#numpy.arcsinh",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arcsinh",
+        "numpy inverse hyperbolic sine"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arctan",
@@ -1075,7 +1268,11 @@
         "numpy.arctan"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arctan.html#numpy.arctan",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arctan",
+        "numpy inverse tangent"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arctan2",
@@ -1093,7 +1290,11 @@
         "numpy.arctan2"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arctan2.html#numpy.arctan2",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arctan2",
+        "numpy 2-argument arctangent"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.arctanh",
@@ -1111,7 +1312,11 @@
         "numpy.arctanh"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.arctanh.html#numpy.arctanh",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy arctanh",
+        "numpy inverse hyperbolic tangent"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.argmax",
@@ -1129,7 +1334,11 @@
         "numpy.argmax"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.argmax.html#numpy.argmax",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy argmax",
+        "numpy index of max"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.argmin",
@@ -1147,7 +1356,11 @@
         "numpy.argmin"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.argmin.html#numpy.argmin",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy argmin",
+        "numpy index of min"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.argpartition",
@@ -1165,7 +1378,11 @@
         "numpy.argpartition"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.argpartition.html#numpy.argpartition",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy argpartition",
+        "numpy partition indices"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.argsort",
@@ -1183,7 +1400,11 @@
         "numpy.argsort"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.argsort.html#numpy.argsort",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy argsort",
+        "numpy sort indices"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.argwhere",
@@ -1201,7 +1422,11 @@
         "numpy.argwhere"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.argwhere.html#numpy.argwhere",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy argwhere",
+        "numpy find indices"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.around",
@@ -1219,7 +1444,11 @@
         "numpy.around"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.around.html#numpy.around",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy around",
+        "numpy round array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array",
@@ -1237,7 +1466,11 @@
         "numpy.array"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array.html#numpy.array",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array",
+        "numpy create array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array2string",
@@ -1255,7 +1488,11 @@
         "numpy.array2string"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array2string.html#numpy.array2string",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array to string",
+        "numpy print array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array_equal",
@@ -1274,7 +1511,11 @@
         "numpy.array_equal"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array_equal.html#numpy.array_equal",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array equal",
+        "numpy compare arrays"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array_equiv",
@@ -1293,7 +1534,11 @@
         "numpy.array_equiv"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array_equiv.html#numpy.array_equiv",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array equiv",
+        "numpy check array equivalence"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array_repr",
@@ -1312,7 +1557,11 @@
         "repr"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array_repr.html#numpy.array_repr",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array repr",
+        "numpy array representation"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array_split",
@@ -1331,7 +1580,11 @@
         "split"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array_split.html#numpy.array_split",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array split",
+        "numpy split array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.array_str",
@@ -1350,7 +1603,11 @@
         "str"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.array_str.html#numpy.array_str",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy array str",
+        "numpy array string representation"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.asanyarray",
@@ -1368,7 +1625,11 @@
         "numpy.asanyarray"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asanyarray.html#numpy.asanyarray",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asanyarray",
+        "numpy convert to array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.asarray",
@@ -1386,7 +1647,11 @@
         "numpy.asarray"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asarray.html#numpy.asarray",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asarray",
+        "numpy convert to array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.asarray_chkfinite",
@@ -1405,7 +1670,11 @@
         "numpy.asarray_chkfinite"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asarray_chkfinite.html#numpy.asarray_chkfinite",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asarray chkfinite",
+        "numpy array finite check"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.ascontiguousarray",
@@ -1423,7 +1692,11 @@
         "numpy.ascontiguousarray"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.ascontiguousarray.html#numpy.ascontiguousarray",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy ascontiguousarray",
+        "numpy contiguous array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.asfortranarray",
@@ -1441,7 +1714,11 @@
         "numpy.asfortranarray"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asfortranarray.html#numpy.asfortranarray",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asfortranarray",
+        "numpy fortran array"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.asin",
@@ -1459,7 +1736,11 @@
         "numpy.asin"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asin.html#numpy.asin",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asin",
+        "numpy arcsin"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.asinh",
@@ -1477,7 +1758,11 @@
         "numpy.asinh"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asinh.html#numpy.asinh",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asinh",
+        "numpy arcsinh"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.asmatrix",
@@ -1495,7 +1780,11 @@
         "numpy.asmatrix"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.asmatrix.html#numpy.asmatrix",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy asmatrix",
+        "numpy convert to matrix"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.astype",
@@ -1513,7 +1802,11 @@
         "numpy.astype"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.astype.html#numpy.astype",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy astype",
+        "numpy cast array type"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.atan",
@@ -1531,7 +1824,11 @@
         "numpy.atan"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.atan.html#numpy.atan",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy atan",
+        "numpy arctangent"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.atan2",
@@ -1549,7 +1846,11 @@
         "numpy.atan2"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.atan2.html#numpy.atan2",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy atan2",
+        "numpy arctangent 2"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.atanh",
@@ -1567,7 +1868,11 @@
         "numpy.atanh"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.atanh.html#numpy.atanh",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy atanh",
+        "numpy inverse hyperbolic tangent"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.atleast_1d",
@@ -1586,7 +1891,11 @@
         "numpy.atleast_1d"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.atleast_1d.html#numpy.atleast_1d",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy atleast 1d",
+        "numpy array 1d"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.atleast_2d",
@@ -1605,7 +1914,11 @@
         "numpy.atleast_2d"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.atleast_2d.html#numpy.atleast_2d",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy atleast 2d",
+        "numpy array 2d"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.atleast_3d",
@@ -1624,7 +1937,11 @@
         "numpy.atleast_3d"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.atleast_3d.html#numpy.atleast_3d",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy atleast 3d",
+        "numpy array 3d"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.average",
@@ -1642,7 +1959,11 @@
         "numpy.average"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.average.html#numpy.average",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy average",
+        "numpy mean calculation"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.bartlett",
@@ -1660,7 +1981,11 @@
         "numpy.bartlett"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bartlett.html#numpy.bartlett",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bartlett",
+        "numpy bartlett window"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.base_repr",
@@ -1679,7 +2004,11 @@
         "repr"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.base_repr.html#numpy.base_repr",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy base repr",
+        "numpy number base"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.binary_repr",
@@ -1698,7 +2027,11 @@
         "repr"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.binary_repr.html#numpy.binary_repr",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy binary representation",
+        "convert number to binary string"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.bincount",
@@ -1716,7 +2049,11 @@
         "numpy.bincount"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bincount.html#numpy.bincount",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bincount",
+        "numpy count occurrences of integers"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_and",
@@ -1735,7 +2072,11 @@
         "numpy.bitwise_and"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_and.html#numpy.bitwise_and",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise and",
+        "numpy bitwise and operation"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_count",
@@ -1754,7 +2095,11 @@
         "numpy.bitwise_count"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_count.html#numpy.bitwise_count",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise count",
+        "numpy count set bits"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_invert",
@@ -1773,7 +2118,11 @@
         "numpy.bitwise_invert"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_invert.html#numpy.bitwise_invert",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise invert",
+        "numpy bitwise not"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_left_shift",
@@ -1793,7 +2142,11 @@
         "shift"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_left_shift.html#numpy.bitwise_left_shift",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise left shift",
+        "numpy left shift"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_or",
@@ -1812,7 +2165,11 @@
         "or"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_or.html#numpy.bitwise_or",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise or",
+        "numpy bitwise or operation"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_right_shift",
@@ -1832,7 +2189,11 @@
         "shift"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_right_shift.html#numpy.bitwise_right_shift",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise right shift",
+        "numpy right shift"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.bitwise_xor",
@@ -1851,7 +2212,11 @@
         "xor"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bitwise_xor.html#numpy.bitwise_xor",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bitwise xor",
+        "numpy bitwise xor operation"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.blackman",
@@ -1869,7 +2234,11 @@
         "numpy.blackman"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.blackman.html#numpy.blackman",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy blackman",
+        "numpy blackman window"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.block",
@@ -1887,7 +2256,11 @@
         "numpy.block"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.block.html#numpy.block",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy block",
+        "numpy assemble arrays"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.bmat",
@@ -1905,7 +2278,11 @@
         "numpy.bmat"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.bmat.html#numpy.bmat",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bmat",
+        "numpy block matrix"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.bool",
@@ -1923,7 +2300,11 @@
         "numpy.bool"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.bool",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bool type",
+        "numpy boolean conversion"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.bool_",
@@ -1941,7 +2322,11 @@
         "numpy.bool_"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.bool_",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bool_ type",
+        "numpy boolean scalar"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.broadcast",
@@ -1959,7 +2344,11 @@
         "numpy.broadcast"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.html#numpy.broadcast",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast",
+        "numpy array broadcasting"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.index",
@@ -1978,7 +2367,11 @@
         "numpy.broadcast.index"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.index.html#numpy.broadcast.index",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast index",
+        "numpy broadcast iteration"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.iters",
@@ -1997,7 +2390,11 @@
         "numpy.broadcast.iters"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.iters.html#numpy.broadcast.iters",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast iters",
+        "numpy broadcast iterator"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.nd",
@@ -2016,7 +2413,11 @@
         "numpy.broadcast.nd"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.nd.html#numpy.broadcast.nd",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast nd",
+        "numpy broadcast dimensions"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.ndim",
@@ -2035,7 +2436,11 @@
         "numpy.broadcast.ndim"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.ndim.html#numpy.broadcast.ndim",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast ndim",
+        "numpy broadcast dimensions"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.numiter",
@@ -2054,7 +2459,11 @@
         "numpy.broadcast.numiter"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.numiter.html#numpy.broadcast.numiter",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast numiter",
+        "numpy broadcast iterator"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.broadcast.reset",
@@ -2073,7 +2482,10 @@
         "reset"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.reset.html#numpy.broadcast.reset",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast reset"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.shape",
@@ -2092,7 +2504,10 @@
         "shape"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.shape.html#numpy.broadcast.shape",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast shape"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.broadcast.size",
@@ -2111,7 +2526,10 @@
         "size"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast.size.html#numpy.broadcast.size",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast size"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.broadcast_arrays",
@@ -2130,7 +2548,10 @@
         "numpy.broadcast_arrays"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast_arrays.html#numpy.broadcast_arrays",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast arrays"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.broadcast_shapes",
@@ -2149,7 +2570,10 @@
         "shapes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast_shapes.html#numpy.broadcast_shapes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast shapes"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.broadcast_to",
@@ -2168,7 +2592,10 @@
         "to"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.broadcast_to.html#numpy.broadcast_to",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy broadcast to shape"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.busday_count",
@@ -2187,7 +2614,10 @@
         "numpy.busday_count"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.busday_count.html#numpy.busday_count",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy busday count"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.busday_offset",
@@ -2206,7 +2636,10 @@
         "offset"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.busday_offset.html#numpy.busday_offset",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy busday offset"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.busdaycalendar",
@@ -2224,7 +2657,10 @@
         "numpy.busdaycalendar"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.busdaycalendar.html#numpy.busdaycalendar",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy busday calendar"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.busdaycalendar.holidays",
@@ -2243,7 +2679,10 @@
         "numpy.busdaycalendar.holidays"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.busdaycalendar.holidays.html#numpy.busdaycalendar.holidays",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy busday calendar holidays"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.busdaycalendar.weekmask",
@@ -2262,7 +2701,10 @@
         "weekmask"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.busdaycalendar.weekmask.html#numpy.busdaycalendar.weekmask",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy busday calendar weekmask"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.byte",
@@ -2280,7 +2722,10 @@
         "numpy.byte"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.byte",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy byte type"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.bytes_",
@@ -2298,7 +2743,10 @@
         "numpy.bytes_"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.bytes_",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy bytes type"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.c_",
@@ -2316,7 +2764,10 @@
         "numpy.c_"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.c_.html#numpy.c_",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy c indexer"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.can_cast",
@@ -2335,7 +2786,10 @@
         "numpy.can_cast"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.can_cast.html#numpy.can_cast",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy can cast"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.cbrt",
@@ -2353,7 +2807,10 @@
         "numpy.cbrt"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.cbrt.html#numpy.cbrt",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy cube root"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.cdouble",
@@ -2371,7 +2828,11 @@
         "numpy.cdouble"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/arrays.scalars.html#numpy.cdouble",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy cdouble",
+        "complex double precision"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.ceil",
@@ -2389,7 +2850,11 @@
         "numpy.ceil"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.ceil.html#numpy.ceil",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy ceil",
+        "round up"
+      ]
     },
     {
       "id": "numpy:api:module:numpy.char",
@@ -2407,7 +2872,10 @@
         "numpy.char"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/routines.char.html#module-numpy.char",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy char module"
+      ]
     },
     {
       "id": "numpy:api:data:numpy.char.add",
@@ -2426,7 +2894,10 @@
         "numpy.char.add"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.add.html#numpy.char.add",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy char add"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.char.array",
@@ -2445,7 +2916,10 @@
         "numpy.char.array"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.array.html#numpy.char.array",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy char array"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.char.asarray",
@@ -2464,7 +2938,10 @@
         "numpy.char.asarray"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.asarray.html#numpy.char.asarray",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy char asarray"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.char.capitalize",
@@ -2483,7 +2960,10 @@
         "numpy.char.capitalize"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.capitalize.html#numpy.char.capitalize",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy char capitalize"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.char.center",
@@ -2502,7 +2982,10 @@
         "numpy.char.center"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.center.html#numpy.char.center",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy char center"
+      ]
     },
     {
       "id": "numpy:api:class:numpy.char.chararray",
@@ -2521,7 +3004,10 @@
         "numpy.char.chararray"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.html#numpy.char.chararray",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.T",
@@ -2541,7 +3027,10 @@
         "t"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.T.html#numpy.char.chararray.T",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray transpose"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.all",
@@ -2561,7 +3050,10 @@
         "numpy.char.chararray.all"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.all.html#numpy.char.chararray.all",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray all"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.any",
@@ -2581,7 +3073,10 @@
         "numpy.char.chararray.any"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.any.html#numpy.char.chararray.any",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray any"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.argmax",
@@ -2601,7 +3096,10 @@
         "numpy.char.chararray.argmax"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.argmax.html#numpy.char.chararray.argmax",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray argmax"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.argmin",
@@ -2621,7 +3119,10 @@
         "numpy.char.chararray.argmin"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.argmin.html#numpy.char.chararray.argmin",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray argmin"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.argpartition",
@@ -2641,7 +3142,10 @@
         "numpy.char.chararray.argpartition"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.argpartition.html#numpy.char.chararray.argpartition",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray argpartition"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.argsort",
@@ -2661,7 +3165,10 @@
         "numpy.char.chararray.argsort"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.argsort.html#numpy.char.chararray.argsort",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray argsort"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.astype",
@@ -2681,7 +3188,10 @@
         "numpy.char.chararray.astype"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.astype.html#numpy.char.chararray.astype",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray astype"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.base",
@@ -2701,7 +3211,10 @@
         "numpy.char.chararray.base"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.base.html#numpy.char.chararray.base",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray base"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.byteswap",
@@ -2721,7 +3234,10 @@
         "numpy.char.chararray.byteswap"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.byteswap.html#numpy.char.chararray.byteswap",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray byteswap"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.capitalize",
@@ -2741,7 +3257,10 @@
         "numpy.char.chararray.capitalize"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.capitalize.html#numpy.char.chararray.capitalize",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray capitalize"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.center",
@@ -2761,7 +3280,10 @@
         "numpy.char.chararray.center"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.center.html#numpy.char.chararray.center",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray center"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.choose",
@@ -2781,7 +3303,10 @@
         "numpy.char.chararray.choose"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.choose.html#numpy.char.chararray.choose",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray choose"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.clip",
@@ -2801,7 +3326,10 @@
         "numpy.char.chararray.clip"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.clip.html#numpy.char.chararray.clip",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray clip"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.compress",
@@ -2821,7 +3349,10 @@
         "numpy.char.chararray.compress"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.compress.html#numpy.char.chararray.compress",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray compress"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.conj",
@@ -2841,7 +3372,11 @@
         "numpy.char.chararray.conj"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.conj.html#numpy.char.chararray.conj",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray conjugate",
+        "numpy string conjugate"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.conjugate",
@@ -2861,7 +3396,11 @@
         "numpy.char.chararray.conjugate"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.conjugate.html#numpy.char.chararray.conjugate",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray conjugate",
+        "numpy string conjugate method"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.copy",
@@ -2881,7 +3420,11 @@
         "numpy.char.chararray.copy"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.copy.html#numpy.char.chararray.copy",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray copy",
+        "numpy string array copy"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.count",
@@ -2901,7 +3444,11 @@
         "numpy.char.chararray.count"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.count.html#numpy.char.chararray.count",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray count",
+        "numpy string count"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.ctypes",
@@ -2921,7 +3468,11 @@
         "numpy.char.chararray.ctypes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.ctypes.html#numpy.char.chararray.ctypes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray ctypes",
+        "numpy ctypes interface"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.cumprod",
@@ -2941,7 +3492,11 @@
         "numpy.char.chararray.cumprod"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.cumprod.html#numpy.char.chararray.cumprod",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray cumprod",
+        "numpy string cumulative product"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.cumsum",
@@ -2961,7 +3516,11 @@
         "numpy.char.chararray.cumsum"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.cumsum.html#numpy.char.chararray.cumsum",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray cumsum",
+        "numpy string cumulative sum"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.data",
@@ -2981,7 +3540,11 @@
         "numpy.char.chararray.data"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.data.html#numpy.char.chararray.data",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray data",
+        "numpy string data"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.decode",
@@ -3001,7 +3564,11 @@
         "numpy.char.chararray.decode"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.decode.html#numpy.char.chararray.decode",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray decode",
+        "numpy string decode"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.device",
@@ -3021,7 +3588,11 @@
         "numpy.char.chararray.device"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.device.html#numpy.char.chararray.device",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray device",
+        "numpy string device"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.diagonal",
@@ -3041,7 +3612,11 @@
         "numpy.char.chararray.diagonal"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.diagonal.html#numpy.char.chararray.diagonal",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray diagonal",
+        "numpy string diagonal"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.dot",
@@ -3061,7 +3636,11 @@
         "numpy.char.chararray.dot"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.dot.html#numpy.char.chararray.dot",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray dot",
+        "numpy string dot product"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.dtype",
@@ -3081,7 +3660,11 @@
         "numpy.char.chararray.dtype"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.dtype.html#numpy.char.chararray.dtype",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray dtype",
+        "numpy char dtype"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.dump",
@@ -3101,7 +3684,11 @@
         "numpy.char.chararray.dump"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.dump.html#numpy.char.chararray.dump",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray dump",
+        "save numpy chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.dumps",
@@ -3121,7 +3708,11 @@
         "numpy.char.chararray.dumps"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.dumps.html#numpy.char.chararray.dumps",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray dumps",
+        "serialize numpy chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.encode",
@@ -3141,7 +3732,11 @@
         "numpy.char.chararray.encode"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.encode.html#numpy.char.chararray.encode",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray encode",
+        "encode numpy chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.endswith",
@@ -3161,7 +3756,11 @@
         "numpy.char.chararray.endswith"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.endswith.html#numpy.char.chararray.endswith",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray endswith",
+        "numpy string endswith"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.expandtabs",
@@ -3181,7 +3780,11 @@
         "numpy.char.chararray.expandtabs"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.expandtabs.html#numpy.char.chararray.expandtabs",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray expandtabs",
+        "numpy expand tabs"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.fill",
@@ -3201,7 +3804,11 @@
         "numpy.char.chararray.fill"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.fill.html#numpy.char.chararray.fill",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray fill",
+        "fill numpy chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.find",
@@ -3221,7 +3828,11 @@
         "numpy.char.chararray.find"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.find.html#numpy.char.chararray.find",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray find",
+        "numpy string find"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.flags",
@@ -3241,7 +3852,11 @@
         "numpy.char.chararray.flags"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.flags.html#numpy.char.chararray.flags",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray flags",
+        "numpy array flags"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.flat",
@@ -3261,7 +3876,11 @@
         "numpy.char.chararray.flat"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.flat.html#numpy.char.chararray.flat",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray flat",
+        "numpy array flat"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.flatten",
@@ -3281,7 +3900,11 @@
         "numpy.char.chararray.flatten"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.flatten.html#numpy.char.chararray.flatten",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray flatten",
+        "flatten numpy array"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.getfield",
@@ -3301,7 +3924,11 @@
         "numpy.char.chararray.getfield"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.getfield.html#numpy.char.chararray.getfield",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray getfield",
+        "numpy get field"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.imag",
@@ -3321,7 +3948,11 @@
         "numpy.char.chararray.imag"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.imag.html#numpy.char.chararray.imag",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray imag",
+        "get imaginary part chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.index",
@@ -3341,7 +3972,11 @@
         "numpy.char.chararray.index"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.index.html#numpy.char.chararray.index",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray index",
+        "find substring in chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isalnum",
@@ -3361,7 +3996,11 @@
         "numpy.char.chararray.isalnum"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isalnum.html#numpy.char.chararray.isalnum",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isalnum",
+        "check chararray alphanumeric"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isalpha",
@@ -3381,7 +4020,11 @@
         "numpy.char.chararray.isalpha"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isalpha.html#numpy.char.chararray.isalpha",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isalpha",
+        "check chararray alphabetic"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isdecimal",
@@ -3401,7 +4044,11 @@
         "numpy.char.chararray.isdecimal"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isdecimal.html#numpy.char.chararray.isdecimal",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isdecimal",
+        "check chararray decimal"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isdigit",
@@ -3421,7 +4068,11 @@
         "numpy.char.chararray.isdigit"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isdigit.html#numpy.char.chararray.isdigit",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isdigit",
+        "check chararray digits"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.islower",
@@ -3441,7 +4092,11 @@
         "numpy.char.chararray.islower"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.islower.html#numpy.char.chararray.islower",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray islower",
+        "check chararray lowercase"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isnumeric",
@@ -3461,7 +4116,11 @@
         "numpy.char.chararray.isnumeric"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isnumeric.html#numpy.char.chararray.isnumeric",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isnumeric",
+        "check chararray numeric"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isspace",
@@ -3481,7 +4140,11 @@
         "numpy.char.chararray.isspace"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isspace.html#numpy.char.chararray.isspace",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isspace",
+        "check chararray whitespace"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.istitle",
@@ -3501,7 +4164,11 @@
         "numpy.char.chararray.istitle"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.istitle.html#numpy.char.chararray.istitle",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray istitle",
+        "check chararray titlecase"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.isupper",
@@ -3521,7 +4188,11 @@
         "numpy.char.chararray.isupper"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.isupper.html#numpy.char.chararray.isupper",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray isupper",
+        "check chararray uppercase"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.item",
@@ -3541,7 +4212,11 @@
         "numpy.char.chararray.item"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.item.html#numpy.char.chararray.item",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray item",
+        "get chararray item"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.itemsize",
@@ -3561,7 +4236,11 @@
         "numpy.char.chararray.itemsize"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.itemsize.html#numpy.char.chararray.itemsize",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray itemsize",
+        "get chararray item size"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.join",
@@ -3581,7 +4260,10 @@
         "numpy.char.chararray.join"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.join.html#numpy.char.chararray.join",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray join strings"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.ljust",
@@ -3601,7 +4283,10 @@
         "numpy.char.chararray.ljust"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.ljust.html#numpy.char.chararray.ljust",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray ljust"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.lower",
@@ -3621,7 +4306,10 @@
         "numpy.char.chararray.lower"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.lower.html#numpy.char.chararray.lower",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray lower"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.lstrip",
@@ -3641,7 +4329,10 @@
         "numpy.char.chararray.lstrip"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.lstrip.html#numpy.char.chararray.lstrip",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray lstrip"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.mT",
@@ -3661,7 +4352,10 @@
         "numpy.char.chararray.mt"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.mT.html#numpy.char.chararray.mT",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray transpose"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.max",
@@ -3681,7 +4375,10 @@
         "numpy.char.chararray.max"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.max.html#numpy.char.chararray.max",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray max"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.mean",
@@ -3701,7 +4398,10 @@
         "numpy.char.chararray.mean"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.mean.html#numpy.char.chararray.mean",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray mean"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.min",
@@ -3721,7 +4421,10 @@
         "numpy.char.chararray.min"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.min.html#numpy.char.chararray.min",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray min"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.nbytes",
@@ -3741,7 +4444,10 @@
         "numpy.char.chararray.nbytes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.nbytes.html#numpy.char.chararray.nbytes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray nbytes"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.ndim",
@@ -3761,7 +4467,10 @@
         "numpy.char.chararray.ndim"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.ndim.html#numpy.char.chararray.ndim",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray ndim"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.nonzero",
@@ -3781,7 +4490,10 @@
         "numpy.char.chararray.nonzero"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.nonzero.html#numpy.char.chararray.nonzero",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray nonzero"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.partition",
@@ -3801,7 +4513,10 @@
         "partition"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.partition.html#numpy.char.chararray.partition",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray partition"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.prod",
@@ -3821,7 +4536,10 @@
         "prod"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.prod.html#numpy.char.chararray.prod",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray prod"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.put",
@@ -3841,7 +4559,10 @@
         "put"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.put.html#numpy.char.chararray.put",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray put"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.ravel",
@@ -3861,7 +4582,11 @@
         "ravel"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.ravel.html#numpy.char.chararray.ravel",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray ravel",
+        "numpy flatten chararray"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.real",
@@ -3881,7 +4606,11 @@
         "real"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.real.html#numpy.char.chararray.real",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray real",
+        "numpy chararray real part"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.repeat",
@@ -3901,7 +4630,11 @@
         "repeat"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.repeat.html#numpy.char.chararray.repeat",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray repeat",
+        "numpy repeat chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.replace",
@@ -3921,7 +4654,11 @@
         "replace"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.replace.html#numpy.char.chararray.replace",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray replace",
+        "numpy replace string"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.reshape",
@@ -3941,7 +4678,11 @@
         "reshape"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.reshape.html#numpy.char.chararray.reshape",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray reshape",
+        "numpy reshape chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.resize",
@@ -3961,7 +4702,11 @@
         "resize"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.resize.html#numpy.char.chararray.resize",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray resize",
+        "numpy resize chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.rfind",
@@ -3981,7 +4726,11 @@
         "rfind"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.rfind.html#numpy.char.chararray.rfind",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray rfind",
+        "numpy find string"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.rindex",
@@ -4001,7 +4750,11 @@
         "rindex"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.rindex.html#numpy.char.chararray.rindex",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray rindex",
+        "numpy find string index"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.rjust",
@@ -4021,7 +4774,11 @@
         "rjust"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.rjust.html#numpy.char.chararray.rjust",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray rjust",
+        "numpy right justify"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.round",
@@ -4041,7 +4798,11 @@
         "round"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.round.html#numpy.char.chararray.round",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray round",
+        "numpy round array"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.rpartition",
@@ -4061,7 +4822,11 @@
         "rpartition"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.rpartition.html#numpy.char.chararray.rpartition",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray rpartition",
+        "numpy partition string"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.rsplit",
@@ -4081,7 +4846,11 @@
         "rsplit"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.rsplit.html#numpy.char.chararray.rsplit",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray rsplit",
+        "numpy split string"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.rstrip",
@@ -4101,7 +4870,11 @@
         "rstrip"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.rstrip.html#numpy.char.chararray.rstrip",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray rstrip",
+        "numpy strip string"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.searchsorted",
@@ -4121,7 +4894,11 @@
         "searchsorted"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.searchsorted.html#numpy.char.chararray.searchsorted",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray searchsorted",
+        "numpy search sorted"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.setfield",
@@ -4141,7 +4918,11 @@
         "setfield"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.setfield.html#numpy.char.chararray.setfield",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray setfield",
+        "set numpy array field"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.setflags",
@@ -4161,7 +4942,11 @@
         "setflags"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.setflags.html#numpy.char.chararray.setflags",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray setflags",
+        "set array flags"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.shape",
@@ -4181,7 +4966,11 @@
         "shape"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.shape.html#numpy.char.chararray.shape",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray shape",
+        "get array dimensions"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.size",
@@ -4201,7 +4990,11 @@
         "size"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.size.html#numpy.char.chararray.size",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray size",
+        "get array size"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.sort",
@@ -4221,7 +5014,11 @@
         "sort"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.sort.html#numpy.char.chararray.sort",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray sort",
+        "sort numpy array"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.split",
@@ -4241,7 +5038,11 @@
         "split"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.split.html#numpy.char.chararray.split",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray split",
+        "split numpy array"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.splitlines",
@@ -4261,7 +5062,11 @@
         "splitlines"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.splitlines.html#numpy.char.chararray.splitlines",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray splitlines",
+        "split array lines"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.squeeze",
@@ -4281,7 +5086,11 @@
         "squeeze"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.squeeze.html#numpy.char.chararray.squeeze",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray squeeze",
+        "remove array dimensions"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.startswith",
@@ -4301,7 +5110,11 @@
         "startswith"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.startswith.html#numpy.char.chararray.startswith",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray startswith",
+        "check string start"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.std",
@@ -4321,7 +5134,11 @@
         "std"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.std.html#numpy.char.chararray.std",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray std",
+        "calculate array standard deviation"
+      ]
     },
     {
       "id": "numpy:api:attribute:numpy.char.chararray.strides",
@@ -4341,7 +5158,11 @@
         "strides"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.strides.html#numpy.char.chararray.strides",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray strides",
+        "get array strides"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.strip",
@@ -4361,7 +5182,11 @@
         "strip"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.strip.html#numpy.char.chararray.strip",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray strip",
+        "strip array strings"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.sum",
@@ -4381,7 +5206,11 @@
         "sum"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.sum.html#numpy.char.chararray.sum",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray sum",
+        "calculate array sum"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.swapaxes",
@@ -4401,7 +5230,11 @@
         "swapaxes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.swapaxes.html#numpy.char.chararray.swapaxes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray swapaxes",
+        "swap array axes"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.swapcase",
@@ -4421,7 +5254,11 @@
         "swapcase"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.swapcase.html#numpy.char.chararray.swapcase",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray swapcase",
+        "numpy swap case string"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.take",
@@ -4441,7 +5278,11 @@
         "take"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.take.html#numpy.char.chararray.take",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray take",
+        "numpy select array elements"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.title",
@@ -4461,7 +5302,11 @@
         "title"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.title.html#numpy.char.chararray.title",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray title",
+        "numpy string title case"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.to_device",
@@ -4482,7 +5327,11 @@
         "to"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.to_device.html#numpy.char.chararray.to_device",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray to device",
+        "move numpy array to gpu"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.tobytes",
@@ -4502,7 +5351,11 @@
         "tobytes"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.tobytes.html#numpy.char.chararray.tobytes",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray tobytes",
+        "convert chararray to bytes"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.tofile",
@@ -4522,7 +5375,11 @@
         "tofile"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.tofile.html#numpy.char.chararray.tofile",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray tofile",
+        "write numpy array to file"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.tolist",
@@ -4542,7 +5399,11 @@
         "tolist"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.tolist.html#numpy.char.chararray.tolist",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray tolist",
+        "convert chararray to list"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.trace",
@@ -4562,7 +5423,11 @@
         "trace"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.trace.html#numpy.char.chararray.trace",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray trace",
+        "numpy matrix trace"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.translate",
@@ -4582,7 +5447,11 @@
         "translate"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.translate.html#numpy.char.chararray.translate",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray translate",
+        "numpy string translate"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.transpose",
@@ -4602,7 +5471,11 @@
         "transpose"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.transpose.html#numpy.char.chararray.transpose",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray transpose",
+        "transpose chararray"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.upper",
@@ -4622,7 +5495,11 @@
         "upper"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.upper.html#numpy.char.chararray.upper",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray upper",
+        "numpy string uppercase"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.var",
@@ -4642,7 +5519,11 @@
         "var"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.var.html#numpy.char.chararray.var",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray var",
+        "numpy variance"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.view",
@@ -4662,7 +5543,11 @@
         "view"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.view.html#numpy.char.chararray.view",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray view",
+        "numpy array view"
+      ]
     },
     {
       "id": "numpy:api:method:numpy.char.chararray.zfill",
@@ -4682,7 +5567,11 @@
         "zfill"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.chararray.zfill.html#numpy.char.chararray.zfill",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray zfill",
+        "numpy string zfill"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.char.compare_chararrays",
@@ -4702,7 +5591,11 @@
         "numpy.char.compare_chararrays"
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/generated/numpy.char.compare_chararrays.html#numpy.char.compare_chararrays",
-      "source_version": "2.5.5"
+      "source_version": "2.5.5",
+      "search_phrases": [
+        "numpy chararray compare",
+        "compare numpy strings"
+      ]
     },
     {
       "id": "numpy:api:function:numpy.char.count",

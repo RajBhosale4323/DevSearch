@@ -36,7 +36,7 @@ export default function App() {
             <BrowserRouter>
                 <div className="d-flex flex-column min-vh-100">
                     <Navbar />
-                    <main className="container my-5 flex-grow-1" style={{ maxWidth: '900px' }}>
+                    <main className="container my-4 flex-grow-1" style={{ maxWidth: '1080px' }}>
                         <Routes>
                             <Route path="/" element={<RootRedirect />} />
                             <Route path="/login" element={<Login />} />

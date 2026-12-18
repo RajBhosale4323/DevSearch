@@ -62,7 +62,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): AND-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c bitwise and operator",
+        "c language and expression"
+      ]
     },
     {
       "id": "c-grammar-abstract-declarator-cdfd31a8",
@@ -100,7 +104,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): abstract-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c abstract declarator",
+        "c grammar declarator"
+      ]
     },
     {
       "id": "c-grammar-additive-expression-3a4e5aa2",
@@ -138,7 +146,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): additive-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c additive expression",
+        "c operator grammar"
+      ]
     },
     {
       "id": "c-grammar-alignment-specifier-80f3b306",
@@ -176,7 +188,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): alignment-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c alignment specifier",
+        "c alignas keyword"
+      ]
     },
     {
       "id": "c-grammar-argument-expression-list-5a04aa6e",
@@ -215,7 +231,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): argument-expression-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c argument list",
+        "c function call grammar"
+      ]
     },
     {
       "id": "c-grammar-array-abstract-declarator-358273da",
@@ -254,7 +274,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): array-abstract-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c array declarator",
+        "c array grammar"
+      ]
     },
     {
       "id": "c-grammar-array-declarator-05b5ff5a",
@@ -292,7 +316,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): array-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c array declarator",
+        "c array syntax"
+      ]
     },
     {
       "id": "c-grammar-assignment-expression-e3a13bfb",
@@ -330,7 +358,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): assignment-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c assignment expression",
+        "c assignment grammar"
+      ]
     },
     {
       "id": "c-grammar-assignment-operator-2589e56a",
@@ -368,7 +400,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): assignment-operator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c assignment operator",
+        "c operators"
+      ]
     },
     {
       "id": "c-grammar-atomic-type-specifier-bdadcab1",
@@ -407,7 +443,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): atomic-type-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c atomic type",
+        "c atomic specifier"
+      ]
     },
     {
       "id": "c-grammar-attribute-a92bfd02",
@@ -443,7 +483,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute",
+        "c attribute syntax"
+      ]
     },
     {
       "id": "c-grammar-attribute-argument-clause-07ba04ce",
@@ -482,7 +526,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-argument-clause.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute clause",
+        "c attribute arguments"
+      ]
     },
     {
       "id": "c-grammar-attribute-declaration-9ed00c55",
@@ -520,7 +568,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-declaration.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute declaration",
+        "c attribute syntax"
+      ]
     },
     {
       "id": "c-grammar-attribute-list-6641ab91",
@@ -558,7 +610,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute list syntax",
+        "c language attributes"
+      ]
     },
     {
       "id": "c-grammar-attribute-prefix-4b4ea5ac",
@@ -596,7 +652,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-prefix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute prefix",
+        "c attribute identifier"
+      ]
     },
     {
       "id": "c-grammar-attribute-prefixed-token-f8b60974",
@@ -635,7 +695,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-prefixed-token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute prefixed token",
+        "c attribute token"
+      ]
     },
     {
       "id": "c-grammar-attribute-specifier-22358103",
@@ -673,7 +737,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute specifier",
+        "c attribute syntax"
+      ]
     },
     {
       "id": "c-grammar-attribute-specifier-sequence-bbfb6b02",
@@ -712,7 +780,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-specifier-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute specifier sequence",
+        "c multiple attributes"
+      ]
     },
     {
       "id": "c-grammar-attribute-token-48a32223",
@@ -750,7 +822,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): attribute-token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c attribute token",
+        "c attribute token type"
+      ]
     },
     {
       "id": "c-grammar-balanced-token-d43d48b8",
@@ -788,7 +864,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): balanced-token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c balanced token",
+        "c balanced token sequence"
+      ]
     },
     {
       "id": "c-grammar-balanced-token-sequence-315bb476",
@@ -827,7 +907,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): balanced-token-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c balanced token sequence",
+        "c token sequence"
+      ]
     },
     {
       "id": "c-grammar-binary-constant-f7075cf5",
@@ -865,7 +949,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): binary-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c binary constant",
+        "c binary literal"
+      ]
     },
     {
       "id": "c-grammar-binary-digit-e76a6770",
@@ -903,7 +991,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): binary-digit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c binary digit"
+      ]
     },
     {
       "id": "c-grammar-binary-exponent-part-350d450d",
@@ -942,7 +1033,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): binary-exponent-part.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c binary exponent part",
+        "c binary float exponent"
+      ]
     },
     {
       "id": "c-grammar-binary-prefix-17a47b00",
@@ -980,7 +1075,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): binary-prefix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c binary prefix",
+        "c binary literal prefix"
+      ]
     },
     {
       "id": "c-grammar-bit-precise-int-suffix-1cd5535c",
@@ -1020,7 +1119,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): bit-precise-int-suffix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c bit precise integer",
+        "c bit precise suffix"
+      ]
     },
     {
       "id": "c-grammar-block-item-0e30a5a1",
@@ -1058,7 +1161,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): block-item.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c block item",
+        "c statement declaration"
+      ]
     },
     {
       "id": "c-grammar-block-item-list-1560a3ce",
@@ -1097,7 +1204,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): block-item-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c block item list",
+        "c statement list"
+      ]
     },
     {
       "id": "c-grammar-braced-initializer-b20738e6",
@@ -1135,7 +1246,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): braced-initializer.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c braced initializer",
+        "c struct initializer"
+      ]
     },
     {
       "id": "c-grammar-c-char-62eec7fb",
@@ -1172,7 +1287,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): c-char.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c character constant",
+        "c char literal"
+      ]
     },
     {
       "id": "c-grammar-c-char-sequence-7e0d93b7",
@@ -1210,7 +1329,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): c-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c char sequence",
+        "c string literal"
+      ]
     },
     {
       "id": "c-grammar-cast-expression-7fab6d77",
@@ -1248,7 +1371,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): cast-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c cast expression",
+        "c type casting"
+      ]
     },
     {
       "id": "c-grammar-character-constant-9ced8873",
@@ -1286,7 +1413,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): character-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c character constant",
+        "c char literal"
+      ]
     },
     {
       "id": "c-grammar-compound-literal-30d5d687",
@@ -1324,7 +1455,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): compound-literal.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c compound literal",
+        "c struct literal"
+      ]
     },
     {
       "id": "c-grammar-compound-statement-966fb26c",
@@ -1362,7 +1497,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): compound-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c compound statement",
+        "c code block"
+      ]
     },
     {
       "id": "c-grammar-conditional-expression-b5d7ab90",
@@ -1400,7 +1539,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): conditional-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c conditional expression",
+        "c ternary operator"
+      ]
     },
     {
       "id": "c-grammar-constant-96f6549c",
@@ -1436,7 +1579,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c constant types",
+        "c language constants"
+      ]
     },
     {
       "id": "c-grammar-constant-expression-c76ff186",
@@ -1474,7 +1621,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): constant-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c constant expression"
+      ]
     },
     {
       "id": "c-grammar-control-line-582ce1e0",
@@ -1512,7 +1662,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): control-line.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c control line",
+        "c preprocessor directive"
+      ]
     },
     {
       "id": "c-grammar-d-char-sequence-6bb01984",
@@ -1551,7 +1705,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): d-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c d char sequence"
+      ]
     },
     {
       "id": "c-grammar-d-wchar-sequence-f19a1a04",
@@ -1590,7 +1747,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): d-wchar-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c d wchar sequence"
+      ]
     },
     {
       "id": "c-grammar-dec-direction-48dd49f7",
@@ -1628,7 +1788,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): dec-direction.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c decimal direction"
+      ]
     },
     {
       "id": "c-grammar-decimal-constant-dc297b52",
@@ -1666,7 +1829,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): decimal-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c decimal constant"
+      ]
     },
     {
       "id": "c-grammar-decimal-floating-constant-9595993a",
@@ -1705,7 +1871,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): decimal-floating-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c decimal floating constant"
+      ]
     },
     {
       "id": "c-grammar-declaration-abcd0ee1",
@@ -1741,7 +1910,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): declaration.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c declaration"
+      ]
     },
     {
       "id": "c-grammar-declaration-specifier-32c8cdef",
@@ -1779,7 +1951,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): declaration-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c declaration specifier"
+      ]
     },
     {
       "id": "c-grammar-declaration-specifiers-15027fc8",
@@ -1817,7 +1992,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): declaration-specifiers.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c declaration specifiers"
+      ]
     },
     {
       "id": "c-grammar-declarator-dcfad410",
@@ -1853,7 +2031,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c declarator"
+      ]
     },
     {
       "id": "c-grammar-defined-macro-expression-ce66dede",
@@ -1892,7 +2073,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): defined-macro-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c defined macro",
+        "c preprocessor defined expression"
+      ]
     },
     {
       "id": "c-grammar-designation-c1193613",
@@ -1928,7 +2113,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): designation.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c designation",
+        "c struct designation"
+      ]
     },
     {
       "id": "c-grammar-designator-b3305184",
@@ -1964,7 +2153,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): designator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c designator",
+        "c array struct designator"
+      ]
     },
     {
       "id": "c-grammar-designator-list-092aa66d",
@@ -2002,7 +2195,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): designator-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c designator list",
+        "c struct array designators"
+      ]
     },
     {
       "id": "c-grammar-digit-95ff34cf",
@@ -2038,7 +2235,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): digit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c digit",
+        "c numeric digit"
+      ]
     },
     {
       "id": "c-grammar-digit-sequence-146de72d",
@@ -2076,7 +2277,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): digit-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c digit sequence",
+        "c numeric sequence"
+      ]
     },
     {
       "id": "c-grammar-direct-abstract-declarator-feeb34c3",
@@ -2115,7 +2320,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): direct-abstract-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c direct abstract declarator",
+        "c abstract declarator"
+      ]
     },
     {
       "id": "c-grammar-direct-declarator-904597e0",
@@ -2153,7 +2362,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): direct-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c direct declarator",
+        "c declarator syntax"
+      ]
     },
     {
       "id": "c-grammar-direction-93c4abe2",
@@ -2189,7 +2402,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): direction.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c floating point direction",
+        "c fe_downward fe_upward"
+      ]
     },
     {
       "id": "c-grammar-elif-group-aca0a042",
@@ -2227,7 +2444,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): elif-group.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c elif group",
+        "c preprocessor elif"
+      ]
     },
     {
       "id": "c-grammar-elif-groups-acdbb632",
@@ -2265,7 +2486,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): elif-groups.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c elif groups",
+        "c preprocessor elif list"
+      ]
     },
     {
       "id": "c-grammar-else-group-2eaae4ef",
@@ -2303,7 +2528,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): else-group.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c else group",
+        "c preprocessor else"
+      ]
     },
     {
       "id": "c-grammar-embed-parameter-sequence-748eddde",
@@ -2342,7 +2571,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): embed-parameter-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c embed parameter sequence",
+        "c preprocessor parameter"
+      ]
     },
     {
       "id": "c-grammar-encoding-prefix-12a72aa0",
@@ -2380,7 +2613,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): encoding-prefix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c encoding prefix",
+        "c string literal prefix"
+      ]
     },
     {
       "id": "c-grammar-endif-line-7bdb5608",
@@ -2418,7 +2655,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): endif-line.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c endif line",
+        "c preprocessor endif"
+      ]
     },
     {
       "id": "c-grammar-enum-specifier-c9640f53",
@@ -2456,7 +2697,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): enum-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c enum specifier",
+        "c enum definition"
+      ]
     },
     {
       "id": "c-grammar-enum-type-specifier-4539bfd1",
@@ -2495,7 +2740,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): enum-type-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c enum type specifier",
+        "c enum underlying type"
+      ]
     },
     {
       "id": "c-grammar-enumeration-constant-ac99da4f",
@@ -2533,7 +2782,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): enumeration-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c enumeration constant",
+        "c enum member"
+      ]
     },
     {
       "id": "c-grammar-enumerator-e421dcf6",
@@ -2569,7 +2822,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): enumerator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c enumerator",
+        "c enum item"
+      ]
     },
     {
       "id": "c-grammar-enumerator-list-4b4dab54",
@@ -2607,7 +2864,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): enumerator-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c enumerator list",
+        "c enum list"
+      ]
     },
     {
       "id": "c-grammar-equality-expression-787cf6bc",
@@ -2645,7 +2906,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): equality-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c equality expression",
+        "c equality operator"
+      ]
     },
     {
       "id": "c-grammar-escape-sequence-a9e6920e",
@@ -2683,7 +2948,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c escape sequence",
+        "c string escape"
+      ]
     },
     {
       "id": "c-grammar-exclusive-or-expression-fe168b9f",
@@ -2722,7 +2991,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): exclusive-OR-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c exclusive or",
+        "c bitwise xor"
+      ]
     },
     {
       "id": "c-grammar-exponent-part-52429b2c",
@@ -2760,7 +3033,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): exponent-part.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c exponent part",
+        "c float exponent syntax"
+      ]
     },
     {
       "id": "c-grammar-expression-b8bc0e4f",
@@ -2796,7 +3073,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c expression",
+        "c comma operator"
+      ]
     },
     {
       "id": "c-grammar-expression-statement-d495df14",
@@ -2834,7 +3115,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): expression-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c expression statement",
+        "c statement syntax"
+      ]
     },
     {
       "id": "c-grammar-external-declaration-c9d82896",
@@ -2872,7 +3157,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): external-declaration.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c external declaration",
+        "c global declaration"
+      ]
     },
     {
       "id": "c-grammar-floating-constant-37331e48",
@@ -2910,7 +3199,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): floating-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c floating constant",
+        "c float literal"
+      ]
     },
     {
       "id": "c-grammar-floating-suffix-d2cd1176",
@@ -2948,7 +3241,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): floating-suffix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c floating suffix",
+        "c float type suffix"
+      ]
     },
     {
       "id": "c-grammar-fractional-constant-8ba0bec6",
@@ -2986,7 +3283,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): fractional-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c fractional constant",
+        "c float fraction"
+      ]
     },
     {
       "id": "c-grammar-function-abstract-declarator-23cd3d81",
@@ -3025,7 +3326,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): function-abstract-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c function declarator",
+        "c function prototype"
+      ]
     },
     {
       "id": "c-grammar-function-body-1f921895",
@@ -3063,7 +3368,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): function-body.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c function body",
+        "c function definition"
+      ]
     },
     {
       "id": "c-grammar-function-declarator-968e8046",
@@ -3101,7 +3410,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): function-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c function declarator",
+        "c function declaration"
+      ]
     },
     {
       "id": "c-grammar-function-definition-24f5223d",
@@ -3139,7 +3452,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): function-definition.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c function definition",
+        "c define function"
+      ]
     },
     {
       "id": "c-grammar-function-specifier-83579758",
@@ -3177,7 +3494,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): function-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c function specifier",
+        "c inline noreturn"
+      ]
     },
     {
       "id": "c-grammar-generic-assoc-list-4d6f0571",
@@ -3216,7 +3537,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): generic-assoc-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c generic association list",
+        "c generic selection list"
+      ]
     },
     {
       "id": "c-grammar-generic-association-8943a13c",
@@ -3254,7 +3579,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): generic-association.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c generic association",
+        "c _generic association"
+      ]
     },
     {
       "id": "c-grammar-generic-selection-f2a7ab03",
@@ -3292,7 +3621,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): generic-selection.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c generic selection",
+        "c _generic expression"
+      ]
     },
     {
       "id": "c-grammar-group-ad936fcb",
@@ -3328,7 +3661,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): group.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c group",
+        "c preprocessor group"
+      ]
     },
     {
       "id": "c-grammar-group-part-c072edea",
@@ -3366,7 +3703,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): group-part.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c group part",
+        "c preprocessor group part"
+      ]
     },
     {
       "id": "c-grammar-h-char-4857f1a0",
@@ -3404,7 +3745,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): h-char.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c h-char",
+        "c header character"
+      ]
     },
     {
       "id": "c-grammar-h-char-sequence-9b70faeb",
@@ -3443,7 +3788,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): h-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c h-char-sequence",
+        "c header sequence"
+      ]
     },
     {
       "id": "c-grammar-h-pp-tokens-8767a7a3",
@@ -3482,7 +3831,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): h-pp-tokens.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c h-pp-tokens",
+        "c header tokens"
+      ]
     },
     {
       "id": "c-grammar-h-preprocessing-token-c331964a",
@@ -3521,7 +3874,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): h-preprocessing-token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c h-preprocessing-token",
+        "c header token"
+      ]
     },
     {
       "id": "c-grammar-has-c-attribute-express-2826c9c2",
@@ -3560,7 +3917,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): has-c-attribute-express.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c has-c-attribute",
+        "c attribute check"
+      ]
     },
     {
       "id": "c-grammar-has-embed-expression-566f285c",
@@ -3599,7 +3960,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): has-embed-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c has-embed",
+        "c embed check"
+      ]
     },
     {
       "id": "c-grammar-has-include-expression-be61d393",
@@ -3638,7 +4003,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): has-include-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c has-include",
+        "c include check"
+      ]
     },
     {
       "id": "c-grammar-header-name-29da27d6",
@@ -3676,7 +4045,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): header-name.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c header name",
+        "c include header"
+      ]
     },
     {
       "id": "c-grammar-header-name-tokens-19b375c0",
@@ -3715,7 +4088,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): header-name-tokens.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c header name tokens",
+        "c preprocessor header"
+      ]
     },
     {
       "id": "c-grammar-hex-quad-55805b9b",
@@ -3753,7 +4130,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hex-quad.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hex quad",
+        "c hexadecimal quad"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-constant-89951da3",
@@ -3791,7 +4172,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal constant",
+        "c hex literal"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-digit-5dd18f43",
@@ -3829,7 +4214,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-digit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal digit",
+        "c hex digit"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-digit-sequence-960f0834",
@@ -3868,7 +4257,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-digit-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal digit sequence",
+        "c hex sequence"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-escape-sequence-b3500ba5",
@@ -3907,7 +4300,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal escape",
+        "c hex escape"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-floating-constant-22dbffd5",
@@ -3946,7 +4343,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-floating-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal floating constant",
+        "c hex float"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-fractional-constant-848cb477",
@@ -3985,7 +4386,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-fractional-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal fractional constant",
+        "c hex fraction"
+      ]
     },
     {
       "id": "c-grammar-hexadecimal-prefix-bede212f",
@@ -4023,7 +4428,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): hexadecimal-prefix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c hexadecimal prefix",
+        "c hex prefix"
+      ]
     },
     {
       "id": "c-grammar-identifier-285437db",
@@ -4059,7 +4468,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=475",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): identifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c identifier",
+        "c variable name"
+      ]
     },
     {
       "id": "c-grammar-identifier-continue-34199a23",
@@ -4097,7 +4510,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=475",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): identifier-continue.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c identifier continue",
+        "c identifier"
+      ]
     },
     {
       "id": "c-grammar-identifier-list-518278a3",
@@ -4135,7 +4552,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): identifier-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c identifier list"
+      ]
     },
     {
       "id": "c-grammar-identifier-start-ea1fc18a",
@@ -4173,7 +4593,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=475",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): identifier-start.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c identifier start"
+      ]
     },
     {
       "id": "c-grammar-if-group-3787777a",
@@ -4211,7 +4634,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): if-group.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c if group"
+      ]
     },
     {
       "id": "c-grammar-if-section-452f9220",
@@ -4249,7 +4675,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): if-section.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c if section"
+      ]
     },
     {
       "id": "c-grammar-inclusive-or-expression-4325c118",
@@ -4288,7 +4717,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): inclusive-OR-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c inclusive or expression"
+      ]
     },
     {
       "id": "c-grammar-init-declarator-b1cee6fb",
@@ -4326,7 +4758,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): init-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c init declarator"
+      ]
     },
     {
       "id": "c-grammar-init-declarator-list-5ce3b670",
@@ -4365,7 +4800,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): init-declarator-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c init declarator list"
+      ]
     },
     {
       "id": "c-grammar-initializer-f9d7a792",
@@ -4401,7 +4839,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): initializer.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c initializer"
+      ]
     },
     {
       "id": "c-grammar-initializer-list-399d3e39",
@@ -4439,7 +4880,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): initializer-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c initializer list"
+      ]
     },
     {
       "id": "c-grammar-integer-constant-00b95216",
@@ -4477,7 +4921,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): integer-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c integer constant"
+      ]
     },
     {
       "id": "c-grammar-integer-suffix-7c01d871",
@@ -4515,7 +4962,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): integer-suffix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c integer suffix"
+      ]
     },
     {
       "id": "c-grammar-iteration-statement-c6eaec6f",
@@ -4553,7 +5003,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): iteration-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c iteration statement"
+      ]
     },
     {
       "id": "c-grammar-jump-statement-ac7235b8",
@@ -4591,7 +5044,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): jump-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c jump statements",
+        "goto continue break return"
+      ]
     },
     {
       "id": "c-grammar-keyword-d6d198dd",
@@ -4627,7 +5084,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=475",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): keyword.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c keywords list"
+      ]
     },
     {
       "id": "c-grammar-label-1aca80e8",
@@ -4663,7 +5123,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): label.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c label statement"
+      ]
     },
     {
       "id": "c-grammar-labeled-statement-3540541f",
@@ -4701,7 +5164,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): labeled-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c labeled statement"
+      ]
     },
     {
       "id": "c-grammar-logical-and-expression-e33910b5",
@@ -4740,7 +5206,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): logical-AND-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c logical and"
+      ]
     },
     {
       "id": "c-grammar-logical-or-expression-d3d9ad81",
@@ -4779,7 +5248,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=481",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): logical-OR-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c logical or"
+      ]
     },
     {
       "id": "c-grammar-long-long-suffix-9febd4d3",
@@ -4817,7 +5289,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): long-long-suffix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c long long suffix"
+      ]
     },
     {
       "id": "c-grammar-long-suffix-17c95080",
@@ -4855,7 +5330,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): long-suffix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c long suffix"
+      ]
     },
     {
       "id": "c-grammar-lparen-2193b391",
@@ -4891,7 +5369,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): lparen.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c left parenthesis"
+      ]
     },
     {
       "id": "c-grammar-member-declaration-533c1d5f",
@@ -4929,7 +5410,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): member-declaration.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c member declaration"
+      ]
     },
     {
       "id": "c-grammar-member-declaration-list-03b3f8a3",
@@ -4968,7 +5452,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): member-declaration-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c member declaration list"
+      ]
     },
     {
       "id": "c-grammar-member-declarator-bed6971d",
@@ -5006,7 +5493,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): member-declarator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c member declarator"
+      ]
     },
     {
       "id": "c-grammar-member-declarator-list-b8182595",
@@ -5045,7 +5535,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): member-declarator-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c member declarator list"
+      ]
     },
     {
       "id": "c-grammar-multiplicative-expression-c31bf2e0",
@@ -5083,7 +5576,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): multiplicative-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c multiplicative expression"
+      ]
     },
     {
       "id": "c-grammar-n-char-sequence-09e4c87b",
@@ -5122,7 +5618,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): n-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c n-char-sequence"
+      ]
     },
     {
       "id": "c-grammar-n-wchar-sequence-02ca3784",
@@ -5161,7 +5660,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): n-wchar-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c n-wchar-sequence"
+      ]
     },
     {
       "id": "c-grammar-new-line-73282de4",
@@ -5199,7 +5701,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): new-line.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c new line character"
+      ]
     },
     {
       "id": "c-grammar-non-directive-20246c8d",
@@ -5237,7 +5742,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): non-directive.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c non directive"
+      ]
     },
     {
       "id": "c-grammar-nondigit-51e4029e",
@@ -5273,7 +5781,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): nondigit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c nondigit character"
+      ]
     },
     {
       "id": "c-grammar-nonzero-digit-0f7663df",
@@ -5311,7 +5822,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): nonzero-digit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c nonzero digit"
+      ]
     },
     {
       "id": "c-grammar-octal-constant-c3888ab1",
@@ -5349,7 +5863,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): octal-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c octal constant"
+      ]
     },
     {
       "id": "c-grammar-octal-digit-519a8f49",
@@ -5387,7 +5904,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): octal-digit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c octal digit"
+      ]
     },
     {
       "id": "c-grammar-octal-escape-sequence-1479d1da",
@@ -5426,7 +5946,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): octal-escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c octal escape sequence"
+      ]
     },
     {
       "id": "c-grammar-on-off-switch-4e25788c",
@@ -5465,7 +5988,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=489",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): on-off-switch.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c on off switch"
+      ]
     },
     {
       "id": "c-grammar-parameter-declaration-d77e49d5",
@@ -5503,7 +6029,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): parameter-declaration.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c parameter declaration",
+        "c function parameter syntax"
+      ]
     },
     {
       "id": "c-grammar-parameter-list-580b3925",
@@ -5541,7 +6071,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): parameter-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c parameter list",
+        "c function arguments"
+      ]
     },
     {
       "id": "c-grammar-parameter-type-list-21790174",
@@ -5580,7 +6114,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): parameter-type-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c parameter type list",
+        "c function prototype"
+      ]
     },
     {
       "id": "c-grammar-pointer-1cdf95bd",
@@ -5616,7 +6154,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pointer.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pointer declaration",
+        "c pointer syntax"
+      ]
     },
     {
       "id": "c-grammar-postfix-expression-149bbf8b",
@@ -5654,7 +6196,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): postfix-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c postfix expression",
+        "c expression syntax"
+      ]
     },
     {
       "id": "c-grammar-pp-balanced-token-3aeaa0d7",
@@ -5693,7 +6239,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-balanced-token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp balanced token",
+        "c preprocessor token"
+      ]
     },
     {
       "id": "c-grammar-pp-balanced-token-sequence-aa619da1",
@@ -5733,7 +6283,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-balanced-token-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp balanced sequence",
+        "c preprocessor sequence"
+      ]
     },
     {
       "id": "c-grammar-pp-number-ed15214e",
@@ -5771,7 +6325,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-number.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp number",
+        "c preprocessor number"
+      ]
     },
     {
       "id": "c-grammar-pp-parameter-076cced5",
@@ -5809,7 +6367,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-parameter.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp parameter",
+        "c preprocessor parameter"
+      ]
     },
     {
       "id": "c-grammar-pp-parameter-clause-c073f1dd",
@@ -5848,7 +6410,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-parameter-clause.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp parameter clause",
+        "c preprocessor clause"
+      ]
     },
     {
       "id": "c-grammar-pp-parameter-name-f85e7f89",
@@ -5887,7 +6453,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-parameter-name.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp parameter name",
+        "c preprocessor name"
+      ]
     },
     {
       "id": "c-grammar-pp-prefixed-parameter-7ed7e433",
@@ -5926,7 +6496,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-prefixed-parameter.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c pp prefixed parameter",
+        "c preprocessor prefix"
+      ]
     },
     {
       "id": "c-grammar-pp-standard-parameter-c9f58042",
@@ -5965,7 +6539,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-standard-parameter.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c standard parameter",
+        "c preprocessor parameter"
+      ]
     },
     {
       "id": "c-grammar-pp-tokens-7991bf3f",
@@ -6003,7 +6581,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): pp-tokens.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c preprocessor tokens",
+        "c pp tokens"
+      ]
     },
     {
       "id": "c-grammar-predefined-constant-99786c02",
@@ -6041,7 +6623,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): predefined-constant.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c predefined constants",
+        "c true false nullptr"
+      ]
     },
     {
       "id": "c-grammar-preprocessing-file-2f108de1",
@@ -6079,7 +6665,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): preprocessing-file.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c preprocessing file",
+        "c preprocessor file"
+      ]
     },
     {
       "id": "c-grammar-preprocessing-token-00b37bdf",
@@ -6117,7 +6707,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=475",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): preprocessing-token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c preprocessing token",
+        "c preprocessor token"
+      ]
     },
     {
       "id": "c-grammar-primary-block-10fa0f1c",
@@ -6155,7 +6749,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): primary-block.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c primary block",
+        "c statement block"
+      ]
     },
     {
       "id": "c-grammar-primary-expression-b1f5a441",
@@ -6193,7 +6791,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): primary-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c primary expression",
+        "c expression syntax"
+      ]
     },
     {
       "id": "c-grammar-punctuator-cf92d28d",
@@ -6229,7 +6831,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): punctuator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c punctuator",
+        "c punctuation"
+      ]
     },
     {
       "id": "c-grammar-q-char-5acdf3f1",
@@ -6267,7 +6873,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): q-char.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c q-char",
+        "c quote char"
+      ]
     },
     {
       "id": "c-grammar-q-char-sequence-ba9ebf3d",
@@ -6306,7 +6916,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=479",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): q-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c q-char-sequence",
+        "c quote sequence"
+      ]
     },
     {
       "id": "c-grammar-relational-expression-b032f541",
@@ -6344,7 +6958,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): relational-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c relational expression",
+        "c relational operators"
+      ]
     },
     {
       "id": "c-grammar-replacement-list-becfebe1",
@@ -6382,7 +7000,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): replacement-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c replacement list",
+        "c macro replacement"
+      ]
     },
     {
       "id": "c-grammar-s-char-645b2a0b",
@@ -6420,7 +7042,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): s-char.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c source character set",
+        "c string literal characters"
+      ]
     },
     {
       "id": "c-grammar-s-char-sequence-014e964b",
@@ -6459,7 +7085,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): s-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c string character sequence",
+        "c string literal sequence"
+      ]
     },
     {
       "id": "c-grammar-secondary-block-84d0ed18",
@@ -6497,7 +7127,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): secondary-block.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c secondary block",
+        "c statement block"
+      ]
     },
     {
       "id": "c-grammar-selection-statement-db63056d",
@@ -6535,7 +7169,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): selection-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c selection statement",
+        "c if else syntax"
+      ]
     },
     {
       "id": "c-grammar-shift-expression-69e017d8",
@@ -6573,7 +7211,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): shift-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c shift expression",
+        "c bitwise shift"
+      ]
     },
     {
       "id": "c-grammar-sign-0b6f395c",
@@ -6609,7 +7251,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): sign.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c sign",
+        "c plus minus sign"
+      ]
     },
     {
       "id": "c-grammar-simple-escape-sequence-c491d82a",
@@ -6648,7 +7294,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): simple-escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c escape sequence",
+        "c string escape characters"
+      ]
     },
     {
       "id": "c-grammar-specifier-qualifier-list-72827e09",
@@ -6687,7 +7337,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): specifier-qualifier-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c specifier qualifier",
+        "c type specifier"
+      ]
     },
     {
       "id": "c-grammar-standard-attribute-e4b4b44b",
@@ -6725,7 +7379,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): standard-attribute.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c standard attribute",
+        "c attribute syntax"
+      ]
     },
     {
       "id": "c-grammar-standard-pragma-21bf9820",
@@ -6763,7 +7421,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): standard-pragma.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c standard pragma",
+        "c pragma directives"
+      ]
     },
     {
       "id": "c-grammar-statement-b111c6e1",
@@ -6799,7 +7461,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c statement",
+        "c statement types"
+      ]
     },
     {
       "id": "c-grammar-static-assert-declaration-2bf63d64",
@@ -6838,7 +7504,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): static_assert-declaration.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c static assert",
+        "c static assertion"
+      ]
     },
     {
       "id": "c-grammar-storage-class-specifier-8107aa25",
@@ -6877,7 +7547,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): storage-class-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c storage class",
+        "c storage class specifiers"
+      ]
     },
     {
       "id": "c-grammar-storage-class-specifiers-20c77b82",
@@ -6916,7 +7590,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): storage-class-specifiers.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c storage class specifiers"
+      ]
     },
     {
       "id": "c-grammar-string-literal-d074d4b9",
@@ -6954,7 +7631,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=478",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): string-literal.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c string literal syntax"
+      ]
     },
     {
       "id": "c-grammar-struct-or-union-0dc05ae4",
@@ -6993,7 +7673,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): struct-or-union.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c struct union specifier"
+      ]
     },
     {
       "id": "c-grammar-struct-or-union-specifier-7dbfa4cb",
@@ -7033,7 +7716,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): struct-or-union-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c struct union specifier"
+      ]
     },
     {
       "id": "c-grammar-text-line-2f60d838",
@@ -7071,7 +7757,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=487",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): text-line.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c text line"
+      ]
     },
     {
       "id": "c-grammar-token-3c469e9d",
@@ -7107,7 +7796,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=475",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): token.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c token types"
+      ]
     },
     {
       "id": "c-grammar-translation-unit-edadd696",
@@ -7145,7 +7837,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=486",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): translation-unit.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c translation unit"
+      ]
     },
     {
       "id": "c-grammar-type-name-2a141cdd",
@@ -7183,7 +7878,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): type-name.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c type name"
+      ]
     },
     {
       "id": "c-grammar-type-qualifier-ce9cb1da",
@@ -7221,7 +7919,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): type-qualifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c type qualifiers"
+      ]
     },
     {
       "id": "c-grammar-type-qualifier-list-eb56e0c7",
@@ -7260,7 +7961,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): type-qualifier-list.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c type qualifier list"
+      ]
     },
     {
       "id": "c-grammar-type-specifier-5808fc4a",
@@ -7298,7 +8002,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): type-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c type specifiers"
+      ]
     },
     {
       "id": "c-grammar-type-specifier-qualifier-cf7d0025",
@@ -7337,7 +8044,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=482",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): type-specifier-qualifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c type specifier qualifier"
+      ]
     },
     {
       "id": "c-grammar-typedef-name-542a5872",
@@ -7375,7 +8085,10 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=484",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): typedef-name.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c typedef name"
+      ]
     },
     {
       "id": "c-grammar-typeof-specifier-34e6f849",
@@ -7413,7 +8126,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): typeof-specifier.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c typeof specifier",
+        "c typeof operator"
+      ]
     },
     {
       "id": "c-grammar-typeof-specifier-argument-c8efbdc9",
@@ -7452,7 +8169,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=483",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): typeof-specifier-argument.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c typeof argument",
+        "c typeof expression"
+      ]
     },
     {
       "id": "c-grammar-unary-expression-8984a14f",
@@ -7490,7 +8211,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): unary-expression.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c unary expression",
+        "c unary operator syntax"
+      ]
     },
     {
       "id": "c-grammar-unary-operator-83218468",
@@ -7528,7 +8253,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=480",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): unary-operator.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c unary operator",
+        "c prefix operators"
+      ]
     },
     {
       "id": "c-grammar-universal-character-name-3cf6ab44",
@@ -7567,7 +8296,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=476",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): universal-character-name.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c universal character name",
+        "c unicode escape"
+      ]
     },
     {
       "id": "c-grammar-unlabeled-statement-4b50df32",
@@ -7605,7 +8338,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=485",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): unlabeled-statement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c unlabeled statement",
+        "c statement syntax"
+      ]
     },
     {
       "id": "c-grammar-unsigned-suffix-686f0bdc",
@@ -7643,7 +8380,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=477",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): unsigned-suffix.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c unsigned suffix",
+        "c unsigned literal"
+      ]
     },
     {
       "id": "c-grammar-va-opt-replacement-599ec0af",
@@ -7682,7 +8423,11 @@
       "removed_in": null,
       "source_url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf#page=488",
       "provenance": "WG14 N3096, Annex A (PDF pages 475–489): va-opt-replacement.",
-      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text."
+      "limitations": "Normalized grammar, not executable code. PDF line wraps and optional subscripts are normalized. Not the published ISO text.",
+      "search_phrases": [
+        "c va opt replacement",
+        "c variadic macro"
+      ]
     }
   ]
 }

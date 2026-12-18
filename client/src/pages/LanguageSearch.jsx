@@ -2,13 +2,15 @@ import React, { useMemo, useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 
-import { prepare, search } from './referenceSearch';
+import { enrich, prepare, search } from './referenceSearch';
 
-const PAGE_SIZE = 30;
+import { preferences } from '../preferences';
+import TopicIcon from '../TopicIcon';
 const EMPTY = [];
 const safeLink = url => typeof url === 'string' && url.startsWith('https://');
 
 export default function LanguageSearch() {
+    const pageSize = Number(preferences().batch);
     const { language } = useParams();
     const { setCurrentLanguage } = useAuth();
 
@@ -17,7 +19,11 @@ export default function LanguageSearch() {
     const [loadState, setLoadState] = useState({ language: null, loading: false, error: '' });
     const record = loadedRecord?.language === language ? loadedRecord.record : null;
     const langName = record?.payload?.langName || '';
-    const entries = record?.payload?.entries || EMPTY;
+    const sourceEntries = record?.payload?.entries || EMPTY;
+    const entries = useMemo(() => sourceEntries.map(item => ({
+        ...item,
+        tags: [...new Set([...(item.search_phrases ?? []), ...enrich(item, langKey), ...item.tags])],
+    })), [sourceEntries, langKey]);
     const languageMeta = record?.payload?.languageMeta || null;
     const loading = !record && !(loadState.language === language && loadState.error);
     const error = loadState.language === language ? loadState.error : '';
@@ -58,6 +64,7 @@ export default function LanguageSearch() {
     // Keyboard shortcuts: / or Ctrl+K to focus search input, Escape to clear
     useEffect(() => {
         const handleKeyDown = (e) => {
+            if (e.key === '/' && e.target.matches?.('input, textarea, select')) return;
             if ((e.key === '/' || (e.ctrlKey && e.key === 'k')) && document.activeElement !== searchInputRef.current) {
                 e.preventDefault();
                 searchInputRef.current?.focus();
@@ -90,13 +97,13 @@ export default function LanguageSearch() {
         searchInputRef.current?.focus();
     };
 
-    const rows = useMemo(() => prepare(entries), [entries]);
+    const rows = useMemo(() => prepare(entries, langKey), [entries, langKey]);
     const tags = useMemo(() => [...new Set(rows.flatMap(row => row.tags))].sort(), [rows]);
     const activeTag = tags.includes(tagText.toLowerCase()) ? tagText.toLowerCase() : '';
     const filteredEntries = useMemo(() => search(rows, searchQuery, difficulty, activeTag,
         pythonSyntaxOnly && langKey === 'python'), [rows, searchQuery, difficulty, activeTag, pythonSyntaxOnly, langKey]);
     const [page, setPage] = useState({});
-    const limit = page.results === filteredEntries ? page.limit : PAGE_SIZE;
+    const limit = page.results === filteredEntries ? page.limit : pageSize;
     const pythonSyntaxCount = entries.filter((item) =>
         ['grammar_production', 'operator_reference'].includes(item.record_type)
     ).length;
@@ -132,11 +139,11 @@ export default function LanguageSearch() {
     }
 
     return (
-        <div className="d-flex flex-column gap-4 my-2">
+        <div className="desk d-flex flex-column gap-4 my-2">
             {/* Header */}
             <div className="text-center">
                 <h1 className="h3 fw-bold text-dark mb-1">
-                    🔍 {langName} Learning Reference
+                    <TopicIcon id={langKey} /> {langName} notes
                 </h1>
                 <p className="text-secondary small mb-3">
                     Search syntax, examples, outputs and tags in this topic
@@ -406,7 +413,7 @@ export default function LanguageSearch() {
                 })}
 
                 {filteredEntries.length > limit && (
-                    <button type="button" className="btn btn-outline-success" onClick={() => setPage({ results: filteredEntries, limit: limit + PAGE_SIZE })}>
+                    <button type="button" className="btn btn-outline-success" onClick={() => setPage({ results: filteredEntries, limit: limit + pageSize })}>
                         Show more ({filteredEntries.length - limit} remaining)
                     </button>
                 )}

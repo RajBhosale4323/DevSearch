@@ -41,7 +41,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "build a dataframe a dataframe stores columns under names and aligns values by row index. import pandas as pd\ndf = pd.dataframe({\"city\": [\"pune\", \"delhi\"], \"aqi\": [42, 110]})\nprint(df.shape) dataframe columns (2, 2) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas create dataframe",
+        "build dataframe from dictionary"
+      ]
     },
     {
       "id": "pandas-002",
@@ -64,7 +68,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "filter rows safely use a boolean condition and .loc to select rows and columns explicitly. import pandas as pd\ndf = pd.dataframe({\"city\": [\"pune\", \"delhi\"], \"aqi\": [42, 110]})\nprint(df.loc[df[\"aqi\"] > 50, [\"city\", \"aqi\"]].to_dict(\"records\")) filter loc [{'city': 'delhi', 'aqi': 110}] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas filter rows",
+        "pandas dataframe filter"
+      ]
     },
     {
       "id": "pandas-003",
@@ -87,7 +95,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "count missing values isna identifies missing values; sum counts them by column. decide whether to drop or fill based on what missing means. import pandas as pd\ndf = pd.dataframe({\"age\": [20, none, 30]})\nprint(df.isna().sum().to_dict()) missing-values isna {'age': 1} practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas count missing",
+        "pandas isnull count"
+      ]
     },
     {
       "id": "pandas-004",
@@ -110,7 +122,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "group and aggregate groupby divides rows into groups, then an aggregation summarizes each group. import pandas as pd\ndf = pd.dataframe({\"team\": [\"a\", \"a\", \"b\"], \"points\": [2, 4, 5]})\nprint(df.groupby(\"team\")[\"points\"].mean().to_dict()) groupby mean {'a': 3.0, 'b': 5.0} practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas groupby aggregate",
+        "pandas group by"
+      ]
     },
     {
       "id": "pandas-005",
@@ -133,7 +149,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "join on a key merge combines rows using matching key values. choose how= to control unmatched rows. import pandas as pd\nleft = pd.dataframe({\"id\": [1, 2]})\nright = pd.dataframe({\"id\": [2], \"score\": [9]})\nprint(left.merge(right, on=\"id\", how=\"left\").to_dict(\"records\")) merge join [{'id': 1, 'score': nan}, {'id': 2, 'score': 9.0}] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas join dataframe",
+        "pandas merge dataframes"
+      ]
     },
     {
       "id": "pandas-006",
@@ -156,7 +176,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "melt then pivot melt makes columns into rows. pivot restores unique combinations; duplicate index/column pairs require pivot_table with an aggregation. import pandas as pd\ndf = pd.dataframe({\"place\": [\"x\"], \"rain\": [3], \"sun\": [8]})\nlong = df.melt(id_vars=\"place\", var_name=\"weather\", value_name=\"value\")\nwide = long.pivot(index=\"place\", columns=\"weather\", values=\"value\")\nprint(wide.loc[\"x\", \"sun\"]) melt pivot 8 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas melt pivot",
+        "pandas reshape dataframe"
+      ]
     },
     {
       "id": "pandas-007",
@@ -180,7 +204,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "troubleshoot missing column after pivot a misspelled or absent column name causes keyerror. inspect df.columns and keep the returned pivot dataframe in one variable; pivot does not mutate the original. import pandas as pd\ndf = pd.dataframe({\"place\": [\"x\"], \"rain\": [3], \"sun\": [8]})\nlong = df.melt(id_vars=\"place\", var_name=\"weather\", value_name=\"value\")\nwide = long.pivot(index=\"place\", columns=\"weather\", values=\"value\")\nprint(\"sun\" in wide.columns) keyerror pivot columns true practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas missing column",
+        "pandas pivot error"
+      ]
     },
     {
       "id": "pandas-008",
@@ -204,7 +232,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "build a series with labels a series is a one-dimensional labeled array. its values align by index labels during many operations. import pandas as pd\ns = pd.series([23, 24, 25], index=[\"a\", \"b\", \"c\"])\nprint(s[\"b\"], list(s.index)) series index labels 24 ['a', 'b', 'c'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas series labels",
+        "pandas series index"
+      ]
     },
     {
       "id": "pandas-009",
@@ -229,7 +261,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "vectorize series math and drop labels safely series operations align by index and run element-wise. drop returns a new series; it does not remove rows from the original object. import pandas as pd\na = pd.series([1, 2, 3])\nb = pd.series([4, 5, 6])\nsource = pd.series([1, 2, 3])\nprint((a + b).tolist(), source.drop(1).tolist(), source.tolist()) series vectorized-operations drop index [5, 7, 9] [1, 3] [1, 2, 3] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas vectorize math",
+        "pandas series math"
+      ]
     },
     {
       "id": "pandas-010",
@@ -253,7 +289,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "build a dataframe from a numpy array pass a two-dimensional array and column labels to build a table. the dataframe adds row/column labels around the array values. import pandas as pd\nimport numpy as np\nvalues = np.array([[1, 2], [3, 4]])\ndf = pd.dataframe(values, columns=[\"x\", \"y\"])\nprint(df.to_dict(\"records\")) dataframe ndarray columns [{'x': 1, 'y': 2}, {'x': 3, 'y': 4}] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe numpy",
+        "pandas from array"
+      ]
     },
     {
       "id": "pandas-011",
@@ -277,7 +317,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "build a dataframe from records a dataframe is a two-dimensional table; each column is a series and can hold a different dtype. import pandas as pd\ndf = pd.dataframe([[\"asha\", 91], [\"ravi\", 84]], columns=[\"name\", \"marks\"])\nprint(df.to_dict(\"records\")) dataframe list columns [{'name': 'asha', 'marks': 91}, {'name': 'ravi', 'marks': 84}] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe records",
+        "pandas from list"
+      ]
     },
     {
       "id": "pandas-012",
@@ -303,7 +347,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "read and write csv or json use read_csv/read_json to load tabular files. export with to_csv/to_json; choose index=false when row labels are not data. import pandas as pd\nimport io\ndf = pd.dataframe({\"name\": [\"asha\"], \"score\": [91]})\ncsv_text = df.to_csv(index=false)\njson_text = df.to_json(orient=\"records\")\nprint(pd.read_csv(io.stringio(csv_text)).shape)\nprint(pd.read_json(io.stringio(json_text)).shape) read_csv to_csv read_json to_json file-io (1, 2)\n(1, 2) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas read csv",
+        "pandas write csv"
+      ]
     },
     {
       "id": "pandas-013",
@@ -333,7 +381,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "inspect a dataframe quickly use head, tail, sample, info, describe, nunique, shape, columns, and dtypes to understand a dataset before changing it. import pandas as pd\ndf = pd.dataframe({\"age\": [20, 30, 40], \"city\": [\"a\", \"a\", \"b\"]})\nprint(df.shape, df[\"city\"].nunique(), list(df.columns)) head tail sample info describe nunique shape columns dtypes (3, 2) 2 ['age', 'city'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas inspect dataframe",
+        "pandas dataframe info"
+      ]
     },
     {
       "id": "pandas-014",
@@ -358,7 +410,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "select columns and rows use [] for columns, .loc for labels, and .iloc for integer positions. label slices with .loc include the end; positional slices exclude it. import pandas as pd\ndf = pd.dataframe({\"city\": [\"a\", \"b\"], \"aqi\": [40, 80]})\nprint(df.loc[0, \"city\"], df.iloc[1, 1]) loc iloc selection indexing a 80 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas select rows columns",
+        "pandas dataframe indexing"
+      ]
     },
     {
       "id": "pandas-015",
@@ -382,7 +438,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "select one cell with at or iat use .at for a scalar by row/column labels and .iat for a scalar by integer positions. import pandas as pd\ndf = pd.dataframe({\"city\": [\"a\", \"b\"], \"aqi\": [40, 80]})\nprint(df.at[1, \"city\"], df.iat[0, 1]) at iat scalar b 40 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas select cell at iat",
+        "pandas get single value"
+      ]
     },
     {
       "id": "pandas-016",
@@ -407,7 +467,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "filter rows with boolean conditions build boolean masks and combine multiple conditions with parenthesized &, |, and ~. import pandas as pd\ndf = pd.dataframe({\"city\": [\"a\", \"b\", \"c\"], \"aqi\": [40, 80, 120]})\nprint(df.loc[(df[\"aqi\"] > 50) & (df[\"aqi\"] < 100), \"city\"].tolist()) boolean-filter filter and or ['b'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas filter rows boolean",
+        "pandas boolean indexing"
+      ]
     },
     {
       "id": "pandas-017",
@@ -431,7 +495,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "query with a python variable dataframe.query offers string-based filtering. use @name to reference a python variable; quote column names containing spaces. import pandas as pd\ndf = pd.dataframe({\"country\": [\"in\", \"us\", \"in\"]})\ncountry = \"in\"\nprint(df.query(\"country == @country\").index.tolist()) query filter variable [0, 2] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas query python variable",
+        "pandas query with variable"
+      ]
     },
     {
       "id": "pandas-018",
@@ -458,7 +526,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "count and handle missing values isna/isnull detect missing entries. choose dropna, fillna, ffill, or bfill based on what a missing value means in the data. import pandas as pd\ndf = pd.dataframe({\"age\": [20, none, 30]})\nprint(df.isna().sum().to_dict())\nprint(df[\"age\"].fillna(0).tolist()) missing-values isna dropna fillna ffill bfill {'age': 1}\n[20.0, 0.0, 30.0] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas count missing values",
+        "pandas handle nan"
+      ]
     },
     {
       "id": "pandas-019",
@@ -482,7 +554,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "find and remove duplicate rows duplicated marks repeated rows; pass column names to identify duplicates by selected keys. drop_duplicates returns a deduplicated dataframe. import pandas as pd\ndf = pd.dataframe({\"city\": [\"a\", \"a\", \"b\"]})\nprint(df.duplicated().tolist(), len(df.drop_duplicates())) duplicated drop_duplicates cleaning [false, true, false] 2 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas remove duplicate rows",
+        "pandas drop duplicates"
+      ]
     },
     {
       "id": "pandas-020",
@@ -507,7 +583,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "convert types and parse dates use astype for explicit dtype conversion and to_datetime for date-like strings. validate invalid values rather than silently coercing them. import pandas as pd\ndates = pd.to_datetime(pd.series([\"2025-12-01\", \"2025-12-02\"]))\nprint(dates.dt.day.tolist(), dates.dt.strftime(\"%y-%m-%d\").tolist()) astype to_datetime datetime dtypes [1, 2] ['2025-12-01', '2025-12-02'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas convert types dates",
+        "pandas parse dates"
+      ]
     },
     {
       "id": "pandas-021",
@@ -534,7 +614,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "clean text with the string accessor use .str methods such as lower, upper, capitalize, strip, split, and contains for vectorized text cleanup. import pandas as pd\ns = pd.series([\"  solapur \", \"wit\"])\nprint(s.str.strip().str.lower().tolist()) str.lower str.upper str.capitalize str.strip str.split str.contains ['solapur', 'wit'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas clean text string",
+        "pandas string accessor"
+      ]
     },
     {
       "id": "pandas-022",
@@ -560,7 +644,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "transform values with apply, map, assign, replace apply runs a function, map remaps series values, assign creates columns, and replace substitutes selected values. import pandas as pd\ns = pd.series([\"delhi\", \"mumbai\"])\nmapped = s.map({\"delhi\": \"dl\", \"mumbai\": \"mb\"})\nshifted = pd.series([1, 2]).apply(lambda value: value + 10)\nassigned = pd.dataframe({\"n\": [1, 2]}).assign(double=lambda frame: frame[\"n\"] * 2)\nreplaced = s.replace({\"delhi\": \"new delhi\"})\nprint(mapped.tolist(), shifted.tolist(), assigned.to_dict(\"records\"), replaced.tolist()) apply map assign replace transform ['dl', 'mb'] [11, 12] [{'n': 1, 'double': 2}, {'n': 2, 'double': 4}] ['new delhi', 'mumbai'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas transform values",
+        "pandas apply map replace"
+      ]
     },
     {
       "id": "pandas-023",
@@ -585,7 +673,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "sort values and reset the index sort_values orders rows by data, sort_index orders index labels, and reset_index can restore integer labels after sorting. import pandas as pd\ndf = pd.dataframe({\"score\": [8, 10, 9]}, index=[\"c\", \"a\", \"b\"])\nresult = df.sort_values(\"score\", ascending=false).reset_index(drop=true)\nprint(result[\"score\"].tolist(), result.index.tolist()) sort_values sort_index reset_index index [10, 9, 8] [0, 1, 2] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas sort values reset index",
+        "pandas sort and reset"
+      ]
     },
     {
       "id": "pandas-024",
@@ -609,7 +701,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "rename and reorder columns use rename for selected labels or set columns in the desired full order. select only the columns you want to keep. import pandas as pd\ndf = pd.dataframe({\"a\": [1], \"b\": [2], \"c\": [3]})\nprint(df.rename(columns={\"a\": \"x\"})[[\"c\", \"x\", \"b\"]].columns.tolist()) rename reorder columns ['c', 'x', 'b'] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas rename reorder columns",
+        "pandas column manipulation"
+      ]
     },
     {
       "id": "pandas-025",
@@ -634,7 +730,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "sort values, reset index, and rank sort_values orders rows, sort_index orders labels, reset_index can discard old labels, and rank assigns ranks with a chosen tie method. import pandas as pd\ndf = pd.dataframe({\"score\": [8, 10, 10]})\ndf[\"rank\"] = df[\"score\"].rank(ascending=false, method=\"dense\")\nprint(df[\"rank\"].tolist()) sort_values sort_index reset_index rank [2.0, 1.0, 1.0] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas sort rank reset index",
+        "pandas sort and rank"
+      ]
     },
     {
       "id": "pandas-026",
@@ -662,7 +762,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "group and aggregate multiple columns groupby splits rows into groups; agg applies one or more summaries and can name the result columns. import pandas as pd\ndf = pd.dataframe({\"team\": [\"a\", \"a\", \"b\"], \"points\": [2, 4, 5]})\nprint(df.groupby(\"team\").agg(avg=(\"points\", \"mean\")).to_dict()) groupby agg aggregate mean min max count {'avg': {'a': 3.0, 'b': 5.0}} practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas group aggregate",
+        "pandas groupby multiple columns"
+      ]
     },
     {
       "id": "pandas-027",
@@ -686,7 +790,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "melt wide data into long data melt keeps identifier columns and turns selected measurement columns into variable/value rows; this tidy shape is useful for plotting. import pandas as pd\ndf = pd.dataframe({\"city\": [\"a\"], \"rain\": [3], \"sun\": [8]})\nprint(df.melt(id_vars=\"city\", var_name=\"weather\", value_name=\"value\").shape) melt wide-to-long reshape (2, 3) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas melt dataframe",
+        "pandas wide to long"
+      ]
     },
     {
       "id": "pandas-028",
@@ -711,7 +819,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "pivot long data into wide data pivot spreads unique column values into columns. the index/column pair must be unique; use pivot_table with an aggregation when duplicates exist. import pandas as pd\nlong = pd.dataframe({\"city\": [\"a\", \"a\"], \"kind\": [\"rain\", \"sun\"], \"value\": [3, 8]})\nwide = long.pivot(index=\"city\", columns=\"kind\", values=\"value\")\nprint(wide.loc[\"a\", \"sun\"]) pivot pivot_table long-to-wide reshape 8 practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas pivot dataframe",
+        "pandas long to wide"
+      ]
     },
     {
       "id": "pandas-029",
@@ -738,7 +850,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "merge dataframes with join types merge combines tables on matching keys. choose inner, left, right, or outer based on which unmatched rows should remain. import pandas as pd\nleft = pd.dataframe({\"id\": [1, 2]})\nright = pd.dataframe({\"id\": [2, 3]})\nprint([len(left.merge(right, on=\"id\", how=how)) for how in (\"inner\", \"left\", \"right\", \"outer\")]) merge join inner left right outer [1, 2, 2, 3] practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas merge dataframe",
+        "pandas join tables"
+      ]
     },
     {
       "id": "pandas-030",
@@ -762,7 +878,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "concatenate rows and columns concat stacks dataframes vertically by default or aligns them horizontally with axis=1. ignore_index=true creates a fresh row index. import pandas as pd\na = pd.dataframe({\"id\": [1]})\nb = pd.dataframe({\"id\": [2]})\nprint(pd.concat([a, b], ignore_index=true).shape, pd.concat([a, b], axis=1).shape) concat concatenate axis (2, 1) (1, 2) practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas concatenate",
+        "pandas concat dataframe"
+      ]
     },
     {
       "id": "pandas-031",
@@ -787,7 +907,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "plot directly from a dataframe pandas plotting methods provide quick charts; for full styling use matplotlib directly. this needs matplotlib installed. import pandas as pd\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"age\": [20, 30], \"income\": [40, 60]})\nfig, ax = plt.subplots()\ndf.plot(kind=\"scatter\", x=\"age\", y=\"income\", ax=ax)\nprint(ax.get_xlabel(), ax.get_ylabel()) plot hist scatter visualization age income practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas plot",
+        "pandas dataframe plot"
+      ]
     },
     {
       "id": "pandas-032",
@@ -811,7 +935,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "make a quick histogram a series histogram shows the distribution of one numeric column. use explicit bins and labels so the chart is interpretable. import pandas as pd\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"age\": [20, 20, 30, 40]})\nfig, ax = plt.subplots()\ndf[\"age\"].hist(bins=3, ax=ax)\nax.set_xlabel(\"age\")\nprint(ax.get_xlabel()) plot hist distribution age practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas histogram",
+        "pandas plot histogram"
+      ]
     },
     {
       "id": "pandas-033",
@@ -835,7 +963,11 @@
       "source_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "source_kind": "curated-notes-and-official-docs",
       "search_text": "avoid chained assignment a chained selection may be a copy and can make assignment ambiguous. use .loc on the original dataframe, or call .copy() before editing a derived table. import pandas as pd\ndf = pd.dataframe({\"score\": [40, 80]})\ndf.loc[df[\"score\"] > 50, \"passed\"] = true\nprint(df[\"passed\"].iloc[1]) settingwithcopywarning chained-assignment loc true practice: change one input in this example, predict the result, then run it and explain the difference.",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas chained assignment",
+        "pandas settingwithcopy warning"
+      ]
     },
     {
       "id": "pandas:api:module:pandas",
@@ -850,7 +982,11 @@
         "pandas"
       ],
       "doc_link": "https://pandas.pydata.org/docs/index.html#module-pandas",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas",
+        "pandas library"
+      ]
     },
     {
       "id": "pandas:api:class:pandas.ArrowDtype",
@@ -868,7 +1004,11 @@
         "pd.arrowdtype"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.ArrowDtype.html#pandas.ArrowDtype",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas arrow dtype",
+        "pandas pyarrow"
+      ]
     },
     {
       "id": "pandas:api:class:pandas.BooleanDtype",
@@ -886,7 +1026,11 @@
         "pd.booleandtype"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.BooleanDtype.html#pandas.BooleanDtype",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas boolean dtype",
+        "pandas boolean type"
+      ]
     },
     {
       "id": "pandas:api:class:pandas.Categorical",
@@ -904,7 +1048,11 @@
         "pd.categorical"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.html#pandas.Categorical",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical",
+        "create categorical data"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.__array__",
@@ -923,7 +1071,10 @@
         "pd.categorical.__array__"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.__array__.html#pandas.Categorical.__array__",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical array interface"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.add_categories",
@@ -943,7 +1094,10 @@
         "pd.categorical.add_categories"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.add_categories.html#pandas.Categorical.add_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical add categories"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.as_ordered",
@@ -963,7 +1117,10 @@
         "pd.categorical.as_ordered"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.as_ordered.html#pandas.Categorical.as_ordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical as ordered"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.as_unordered",
@@ -983,7 +1140,10 @@
         "unordered"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.as_unordered.html#pandas.Categorical.as_unordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical as unordered"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.Categorical.categories",
@@ -1002,7 +1162,10 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.categories.html#pandas.Categorical.categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical categories"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.Categorical.codes",
@@ -1021,7 +1184,10 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.codes.html#pandas.Categorical.codes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical codes"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.Categorical.dtype",
@@ -1040,7 +1206,10 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.dtype.html#pandas.Categorical.dtype",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical dtype"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.from_codes",
@@ -1060,7 +1229,10 @@
         "pd.categorical.from_codes"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.from_codes.html#pandas.Categorical.from_codes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical from codes"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.map",
@@ -1079,7 +1251,10 @@
         "pd.categorical.map"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.map.html#pandas.Categorical.map",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical map"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.Categorical.ordered",
@@ -1098,7 +1273,10 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.ordered.html#pandas.Categorical.ordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical ordered"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.remove_categories",
@@ -1118,7 +1296,10 @@
         "remove"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.remove_categories.html#pandas.Categorical.remove_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical remove categories"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.remove_unused_categories",
@@ -1139,7 +1320,11 @@
         "unused"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.remove_unused_categories.html#pandas.Categorical.remove_unused_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas remove unused categories",
+        "pandas categorical remove categories"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.rename_categories",
@@ -1159,7 +1344,11 @@
         "rename"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.rename_categories.html#pandas.Categorical.rename_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas rename categories",
+        "pandas categorical rename"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.reorder_categories",
@@ -1179,7 +1368,11 @@
         "reorder"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.reorder_categories.html#pandas.Categorical.reorder_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas reorder categories",
+        "pandas categorical reorder"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.Categorical.set_categories",
@@ -1199,7 +1392,11 @@
         "set"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.Categorical.set_categories.html#pandas.Categorical.set_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas set categories",
+        "pandas categorical set"
+      ]
     },
     {
       "id": "pandas:api:class:pandas.CategoricalDtype",
@@ -1217,7 +1414,11 @@
         "pd.categoricaldtype"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalDtype.html#pandas.CategoricalDtype",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical dtype",
+        "pandas categorical type"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.CategoricalDtype.categories",
@@ -1236,7 +1437,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalDtype.categories.html#pandas.CategoricalDtype.categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical categories",
+        "pandas categorical get categories"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.CategoricalDtype.ordered",
@@ -1255,7 +1460,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalDtype.ordered.html#pandas.CategoricalDtype.ordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical ordered",
+        "pandas categorical ordered property"
+      ]
     },
     {
       "id": "pandas:api:class:pandas.CategoricalIndex",
@@ -1273,7 +1482,11 @@
         "pd.categoricalindex"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.html#pandas.CategoricalIndex",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical index",
+        "pandas categorical index type"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.add_categories",
@@ -1293,7 +1506,11 @@
         "pd.categoricalindex.add_categories"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.add_categories.html#pandas.CategoricalIndex.add_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas add categories",
+        "pandas categorical add"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.append",
@@ -1312,7 +1529,11 @@
         "pd.categoricalindex.append"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.append.html#pandas.CategoricalIndex.append",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical append",
+        "pandas categorical append index"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.as_ordered",
@@ -1332,7 +1553,11 @@
         "pd.categoricalindex.as_ordered"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.as_ordered.html#pandas.CategoricalIndex.as_ordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas as ordered",
+        "pandas categorical as ordered"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.as_unordered",
@@ -1352,7 +1577,11 @@
         "unordered"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.as_unordered.html#pandas.CategoricalIndex.as_unordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas as unordered",
+        "pandas categorical as unordered"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.CategoricalIndex.categories",
@@ -1371,7 +1600,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.categories.html#pandas.CategoricalIndex.categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical categories",
+        "pandas categorical index categories"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.CategoricalIndex.codes",
@@ -1390,7 +1623,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.codes.html#pandas.CategoricalIndex.codes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical codes",
+        "pandas categorical index codes"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.equals",
@@ -1409,7 +1646,11 @@
         "pd.categoricalindex.equals"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.equals.html#pandas.CategoricalIndex.equals",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical equals",
+        "pandas compare categorical"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.map",
@@ -1428,7 +1669,11 @@
         "pd.categoricalindex.map"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.map.html#pandas.CategoricalIndex.map",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical map",
+        "pandas map categorical"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.CategoricalIndex.ordered",
@@ -1447,7 +1692,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.ordered.html#pandas.CategoricalIndex.ordered",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas categorical ordered",
+        "pandas check categorical order"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.remove_categories",
@@ -1467,7 +1716,11 @@
         "remove"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.remove_categories.html#pandas.CategoricalIndex.remove_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas remove categories",
+        "pandas categorical remove"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.remove_unused_categories",
@@ -1488,7 +1741,11 @@
         "unused"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.remove_unused_categories.html#pandas.CategoricalIndex.remove_unused_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas remove unused categories",
+        "pandas categorical cleanup"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.rename_categories",
@@ -1508,7 +1765,11 @@
         "rename"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.rename_categories.html#pandas.CategoricalIndex.rename_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas rename categories",
+        "pandas categorical rename"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.reorder_categories",
@@ -1528,7 +1789,11 @@
         "reorder"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.reorder_categories.html#pandas.CategoricalIndex.reorder_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas reorder categories",
+        "pandas categorical reorder"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.CategoricalIndex.set_categories",
@@ -1548,7 +1813,11 @@
         "set"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.CategoricalIndex.set_categories.html#pandas.CategoricalIndex.set_categories",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas set categories",
+        "pandas categorical set"
+      ]
     },
     {
       "id": "pandas:api:class:pandas.DataFrame",
@@ -1566,7 +1835,11 @@
         "pd.dataframe"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html#pandas.DataFrame",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe",
+        "pandas create dataframe"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.T",
@@ -1585,7 +1858,11 @@
         "t"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.T.html#pandas.DataFrame.T",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe transpose",
+        "pandas transpose"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.__add__",
@@ -1604,7 +1881,11 @@
         "pd.dataframe.__add__"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.__add__.html#pandas.DataFrame.__add__",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe add",
+        "pandas add operator"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.__dataframe__",
@@ -1622,7 +1903,11 @@
         "pd.dataframe.__dataframe__"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.__dataframe__.html#pandas.DataFrame.__dataframe__",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe protocol",
+        "pandas dataframe interface"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.__invert__",
@@ -1641,7 +1926,11 @@
         "pd.dataframe.__invert__"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.__invert__.html#pandas.DataFrame.__invert__",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe invert",
+        "pandas bitwise invert"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.__iter__",
@@ -1660,7 +1949,11 @@
         "pd.dataframe.__iter__"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.__iter__.html#pandas.DataFrame.__iter__",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe iter",
+        "pandas iterate dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.abs",
@@ -1679,7 +1972,11 @@
         "pd.dataframe.abs"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.abs.html#pandas.DataFrame.abs",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe abs",
+        "pandas absolute value"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.add",
@@ -1698,7 +1995,11 @@
         "pd.dataframe.add"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.add.html#pandas.DataFrame.add",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe add",
+        "pandas add method"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.add_prefix",
@@ -1718,7 +2019,11 @@
         "prefix"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.add_prefix.html#pandas.DataFrame.add_prefix",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas add prefix",
+        "pandas column prefix"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.add_suffix",
@@ -1738,7 +2043,11 @@
         "suffix"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.add_suffix.html#pandas.DataFrame.add_suffix",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas add suffix",
+        "pandas column suffix"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.agg",
@@ -1757,7 +2066,11 @@
         "pd.dataframe.agg"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.agg.html#pandas.DataFrame.agg",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas agg",
+        "pandas aggregation method"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.aggregate",
@@ -1776,7 +2089,11 @@
         "pd.dataframe.aggregate"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.aggregate.html#pandas.DataFrame.aggregate",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas aggregate",
+        "pandas aggregation method"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.align",
@@ -1795,7 +2112,11 @@
         "pd.dataframe.align"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.align.html#pandas.DataFrame.align",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas align",
+        "pandas align dataframes"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.all",
@@ -1814,7 +2135,11 @@
         "pd.dataframe.all"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.all.html#pandas.DataFrame.all",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe all",
+        "check if all values true"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.any",
@@ -1833,7 +2158,11 @@
         "pd.dataframe.any"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.any.html#pandas.DataFrame.any",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe any",
+        "check if any values true"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.apply",
@@ -1852,7 +2181,11 @@
         "pd.dataframe.apply"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.apply.html#pandas.DataFrame.apply",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe apply",
+        "pandas apply function to dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.asfreq",
@@ -1871,7 +2204,11 @@
         "pd.dataframe.asfreq"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.asfreq.html#pandas.DataFrame.asfreq",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe asfreq",
+        "pandas convert frequency"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.asof",
@@ -1890,7 +2227,11 @@
         "pd.dataframe.asof"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.asof.html#pandas.DataFrame.asof",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe asof",
+        "pandas merge asof"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.assign",
@@ -1909,7 +2250,11 @@
         "pd.dataframe.assign"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.assign.html#pandas.DataFrame.assign",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe assign",
+        "pandas add new column"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.astype",
@@ -1928,7 +2273,11 @@
         "pd.dataframe.astype"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.astype.html#pandas.DataFrame.astype",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe astype",
+        "pandas convert column type"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.at",
@@ -1947,7 +2296,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.at.html#pandas.DataFrame.at",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe at",
+        "pandas access single value"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.at_time",
@@ -1967,7 +2320,11 @@
         "time"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.at_time.html#pandas.DataFrame.at_time",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe at time",
+        "pandas select by time"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.attrs",
@@ -1986,7 +2343,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.attrs.html#pandas.DataFrame.attrs",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe attrs",
+        "pandas dataframe attributes"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.axes",
@@ -2005,7 +2366,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.axes.html#pandas.DataFrame.axes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe axes",
+        "pandas get dataframe axes"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.between_time",
@@ -2025,7 +2390,11 @@
         "time"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.between_time.html#pandas.DataFrame.between_time",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe between time",
+        "pandas filter by time"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.bfill",
@@ -2044,7 +2413,11 @@
         "pd.dataframe.bfill"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.bfill.html#pandas.DataFrame.bfill",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas bfill",
+        "pandas backward fill"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.boxplot",
@@ -2063,7 +2436,11 @@
         "pd.dataframe.boxplot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.boxplot.html#pandas.DataFrame.boxplot",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas boxplot",
+        "pandas dataframe boxplot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.clip",
@@ -2082,7 +2459,11 @@
         "pd.dataframe.clip"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.clip.html#pandas.DataFrame.clip",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe clip",
+        "pandas clip values"
+      ]
     },
     {
       "id": "pandas:api:attribute:pandas.DataFrame.columns",
@@ -2101,7 +2482,11 @@
         "pd.dataframe.columns"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.columns.html#pandas.DataFrame.columns",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe columns",
+        "pandas get columns"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.combine",
@@ -2120,7 +2505,11 @@
         "pd.dataframe.combine"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine.html#pandas.DataFrame.combine",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe combine",
+        "pandas combine dataframes"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.combine_first",
@@ -2140,7 +2529,11 @@
         "pd.dataframe.combine_first"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.combine_first.html#pandas.DataFrame.combine_first",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas combine first",
+        "pandas fill missing"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.compare",
@@ -2159,7 +2552,11 @@
         "pd.dataframe.compare"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.compare.html#pandas.DataFrame.compare",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe compare",
+        "pandas compare dataframes"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.convert_dtypes",
@@ -2179,7 +2576,11 @@
         "pd.dataframe.convert_dtypes"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.convert_dtypes.html#pandas.DataFrame.convert_dtypes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas convert dtypes",
+        "pandas data type conversion"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.copy",
@@ -2198,7 +2599,11 @@
         "pd.dataframe.copy"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.copy.html#pandas.DataFrame.copy",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe copy",
+        "pandas copy dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.corr",
@@ -2217,7 +2622,11 @@
         "pd.dataframe.corr"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corr.html#pandas.DataFrame.corr",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe corr",
+        "pandas correlation"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.corrwith",
@@ -2236,7 +2645,11 @@
         "pd.dataframe.corrwith"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.corrwith.html#pandas.DataFrame.corrwith",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe corrwith",
+        "pandas correlation"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.count",
@@ -2255,7 +2668,11 @@
         "pd.dataframe.count"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.count.html#pandas.DataFrame.count",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe count",
+        "pandas count values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.cov",
@@ -2274,7 +2691,10 @@
         "pd.dataframe.cov"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cov.html#pandas.DataFrame.cov",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe covariance"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.cummax",
@@ -2293,7 +2713,10 @@
         "pd.dataframe.cummax"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cummax.html#pandas.DataFrame.cummax",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe cumulative max"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.cummin",
@@ -2312,7 +2735,10 @@
         "pd.dataframe.cummin"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cummin.html#pandas.DataFrame.cummin",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe cumulative min"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.cumprod",
@@ -2331,7 +2757,10 @@
         "pd.dataframe.cumprod"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cumprod.html#pandas.DataFrame.cumprod",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe cumulative product"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.cumsum",
@@ -2350,7 +2779,10 @@
         "pd.dataframe.cumsum"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.cumsum.html#pandas.DataFrame.cumsum",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe cumulative sum"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.describe",
@@ -2369,7 +2801,10 @@
         "pd.dataframe.describe"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.describe.html#pandas.DataFrame.describe",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe describe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.diff",
@@ -2388,7 +2823,10 @@
         "pd.dataframe.diff"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.diff.html#pandas.DataFrame.diff",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe difference"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.div",
@@ -2407,7 +2845,10 @@
         "pd.dataframe.div"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.div.html#pandas.DataFrame.div",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe division"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.dot",
@@ -2426,7 +2867,10 @@
         "pd.dataframe.dot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dot.html#pandas.DataFrame.dot",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe dot product"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.drop",
@@ -2445,7 +2889,10 @@
         "pd.dataframe.drop"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop.html#pandas.DataFrame.drop",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe drop"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.drop_duplicates",
@@ -2465,7 +2912,10 @@
         "pd.dataframe.drop_duplicates"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html#pandas.DataFrame.drop_duplicates",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe drop duplicates"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.droplevel",
@@ -2484,7 +2934,10 @@
         "pd.dataframe.droplevel"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.droplevel.html#pandas.DataFrame.droplevel",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe drop level"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.dropna",
@@ -2503,7 +2956,11 @@
         "pd.dataframe.dropna"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dropna.html#pandas.DataFrame.dropna",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dropna",
+        "remove missing values"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.dtypes",
@@ -2522,7 +2979,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.dtypes.html#pandas.DataFrame.dtypes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dtypes",
+        "dataframe column types"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.duplicated",
@@ -2541,7 +3002,11 @@
         "pd.dataframe.duplicated"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.duplicated.html#pandas.DataFrame.duplicated",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas duplicated",
+        "find duplicate rows"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.empty",
@@ -2560,7 +3025,10 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.empty.html#pandas.DataFrame.empty",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe empty"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.eq",
@@ -2579,7 +3047,10 @@
         "pd.dataframe.eq"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.eq.html#pandas.DataFrame.eq",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe equals"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.equals",
@@ -2598,7 +3069,10 @@
         "pd.dataframe.equals"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.equals.html#pandas.DataFrame.equals",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe equals"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.eval",
@@ -2617,7 +3091,10 @@
         "pd.dataframe.eval"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.eval.html#pandas.DataFrame.eval",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe eval"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.ewm",
@@ -2636,7 +3113,11 @@
         "pd.dataframe.ewm"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.ewm.html#pandas.DataFrame.ewm",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas ewm",
+        "exponential weighted moving"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.expanding",
@@ -2655,7 +3136,10 @@
         "pd.dataframe.expanding"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.expanding.html#pandas.DataFrame.expanding",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas expanding window"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.explode",
@@ -2674,7 +3158,10 @@
         "pd.dataframe.explode"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.explode.html#pandas.DataFrame.explode",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe explode"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.ffill",
@@ -2693,7 +3180,11 @@
         "pd.dataframe.ffill"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.ffill.html#pandas.DataFrame.ffill",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas ffill",
+        "forward fill"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.fillna",
@@ -2712,7 +3203,11 @@
         "pd.dataframe.fillna"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.fillna.html#pandas.DataFrame.fillna",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas fillna",
+        "fill missing values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.filter",
@@ -2731,7 +3226,10 @@
         "pd.dataframe.filter"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.filter.html#pandas.DataFrame.filter",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe filter"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.first_valid_index",
@@ -2752,7 +3250,10 @@
         "valid"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.first_valid_index.html#pandas.DataFrame.first_valid_index",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas first valid index"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.floordiv",
@@ -2771,7 +3272,10 @@
         "pd.dataframe.floordiv"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.floordiv.html#pandas.DataFrame.floordiv",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe floordiv"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.from_arrow",
@@ -2791,7 +3295,10 @@
         "pd.dataframe.from_arrow"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_arrow.html#pandas.DataFrame.from_arrow",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe from arrow"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.from_dict",
@@ -2811,7 +3318,10 @@
         "pd.dataframe.from_dict"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_dict.html#pandas.DataFrame.from_dict",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe from dict"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.from_records",
@@ -2831,7 +3341,10 @@
         "records"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.from_records.html#pandas.DataFrame.from_records",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe from records"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.ge",
@@ -2850,7 +3363,10 @@
         "pd.dataframe.ge"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.ge.html#pandas.DataFrame.ge",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe greater equal"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.get",
@@ -2869,7 +3385,10 @@
         "pd.dataframe.get"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.get.html#pandas.DataFrame.get",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe get"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.groupby",
@@ -2888,7 +3407,10 @@
         "pd.dataframe.groupby"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.groupby.html#pandas.DataFrame.groupby",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe groupby"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.gt",
@@ -2907,7 +3429,10 @@
         "pd.dataframe.gt"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.gt.html#pandas.DataFrame.gt",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe greater than"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.head",
@@ -2926,7 +3451,10 @@
         "pd.dataframe.head"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.head.html#pandas.DataFrame.head",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe head"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.hist",
@@ -2945,7 +3473,10 @@
         "pd.dataframe.hist"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.hist.html#pandas.DataFrame.hist",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe hist"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.iat",
@@ -2964,7 +3495,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iat.html#pandas.DataFrame.iat",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe iat",
+        "pandas fast scalar access"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.idxmax",
@@ -2983,7 +3518,11 @@
         "pd.dataframe.idxmax"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.idxmax.html#pandas.DataFrame.idxmax",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe idxmax",
+        "pandas index of max value"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.idxmin",
@@ -3002,7 +3541,11 @@
         "pd.dataframe.idxmin"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.idxmin.html#pandas.DataFrame.idxmin",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe idxmin",
+        "pandas index of min value"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.iloc",
@@ -3021,7 +3564,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iloc.html#pandas.DataFrame.iloc",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe iloc",
+        "pandas integer location indexing"
+      ]
     },
     {
       "id": "pandas:api:attribute:pandas.DataFrame.index",
@@ -3040,7 +3587,11 @@
         "pd.dataframe.index"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.index.html#pandas.DataFrame.index",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe index",
+        "pandas index attribute"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.infer_objects",
@@ -3060,7 +3611,11 @@
         "pd.dataframe.infer_objects"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.infer_objects.html#pandas.DataFrame.infer_objects",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas infer objects",
+        "pandas type inference"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.info",
@@ -3079,7 +3634,11 @@
         "pd.dataframe.info"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.info.html#pandas.DataFrame.info",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe info",
+        "pandas dataframe summary"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.insert",
@@ -3098,7 +3657,11 @@
         "pd.dataframe.insert"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.insert.html#pandas.DataFrame.insert",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe insert",
+        "pandas insert column"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.interpolate",
@@ -3117,7 +3680,11 @@
         "pd.dataframe.interpolate"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.interpolate.html#pandas.DataFrame.interpolate",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe interpolate",
+        "pandas missing data interpolation"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.isetitem",
@@ -3136,7 +3703,11 @@
         "pd.dataframe.isetitem"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isetitem.html#pandas.DataFrame.isetitem",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe isetitem",
+        "pandas set item by index"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.isin",
@@ -3155,7 +3726,11 @@
         "pd.dataframe.isin"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isin.html#pandas.DataFrame.isin",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe isin",
+        "pandas filter by values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.isna",
@@ -3174,7 +3749,11 @@
         "pd.dataframe.isna"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isna.html#pandas.DataFrame.isna",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe isna",
+        "pandas check null"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.isnull",
@@ -3193,7 +3772,11 @@
         "pd.dataframe.isnull"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.isnull.html#pandas.DataFrame.isnull",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas isnull",
+        "check for null values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.items",
@@ -3212,7 +3795,11 @@
         "pd.dataframe.items"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.items.html#pandas.DataFrame.items",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe items",
+        "iterate dataframe items"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.iterrows",
@@ -3231,7 +3818,11 @@
         "pd.dataframe.iterrows"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iterrows.html#pandas.DataFrame.iterrows",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas iterrows",
+        "iterate dataframe rows"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.itertuples",
@@ -3250,7 +3841,11 @@
         "pd.dataframe.itertuples"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.itertuples.html#pandas.DataFrame.itertuples",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas itertuples",
+        "iterate dataframe tuples"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.join",
@@ -3269,7 +3864,11 @@
         "pd.dataframe.join"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.join.html#pandas.DataFrame.join",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe join",
+        "merge pandas dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.keys",
@@ -3288,7 +3887,11 @@
         "pd.dataframe.keys"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.keys.html#pandas.DataFrame.keys",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe keys",
+        "get dataframe keys"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.kurt",
@@ -3307,7 +3910,11 @@
         "pd.dataframe.kurt"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.kurt.html#pandas.DataFrame.kurt",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe kurtosis",
+        "calculate kurtosis"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.kurtosis",
@@ -3326,7 +3933,11 @@
         "pd.dataframe.kurtosis"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.kurtosis.html#pandas.DataFrame.kurtosis",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe kurtosis",
+        "pandas kurtosis"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.last_valid_index",
@@ -3347,7 +3958,11 @@
         "valid"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.last_valid_index.html#pandas.DataFrame.last_valid_index",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas last valid index",
+        "pandas last index"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.le",
@@ -3366,7 +3981,11 @@
         "pd.dataframe.le"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.le.html#pandas.DataFrame.le",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe less than",
+        "pandas less than"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.loc",
@@ -3385,7 +4004,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.loc.html#pandas.DataFrame.loc",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas loc",
+        "pandas dataframe loc"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.lt",
@@ -3404,7 +4027,11 @@
         "pd.dataframe.lt"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.lt.html#pandas.DataFrame.lt",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe less than",
+        "pandas less than"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.map",
@@ -3423,7 +4050,11 @@
         "pd.dataframe.map"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.map.html#pandas.DataFrame.map",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe map",
+        "apply function to dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.mask",
@@ -3442,7 +4073,11 @@
         "pd.dataframe.mask"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mask.html#pandas.DataFrame.mask",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe mask",
+        "pandas mask values condition"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.max",
@@ -3461,7 +4096,11 @@
         "pd.dataframe.max"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.max.html#pandas.DataFrame.max",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe max",
+        "get max value dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.mean",
@@ -3480,7 +4119,11 @@
         "pd.dataframe.mean"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mean.html#pandas.DataFrame.mean",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe mean",
+        "calculate dataframe mean"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.median",
@@ -3499,7 +4142,11 @@
         "pd.dataframe.median"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.median.html#pandas.DataFrame.median",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe median",
+        "calculate dataframe median"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.melt",
@@ -3518,7 +4165,11 @@
         "pd.dataframe.melt"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.melt.html#pandas.DataFrame.melt",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe melt",
+        "reshape dataframe melt"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.memory_usage",
@@ -3538,7 +4189,11 @@
         "usage"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.memory_usage.html#pandas.DataFrame.memory_usage",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe memory usage",
+        "check dataframe memory"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.merge",
@@ -3557,7 +4212,11 @@
         "pd.dataframe.merge"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.merge.html#pandas.DataFrame.merge",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe merge",
+        "join dataframes merge"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.min",
@@ -3576,7 +4235,11 @@
         "pd.dataframe.min"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.min.html#pandas.DataFrame.min",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe min",
+        "get min value dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.mod",
@@ -3595,7 +4258,11 @@
         "pd.dataframe.mod"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mod.html#pandas.DataFrame.mod",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe mod",
+        "dataframe modulo operation"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.mode",
@@ -3614,7 +4281,11 @@
         "pd.dataframe.mode"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mode.html#pandas.DataFrame.mode",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe mode",
+        "calculate dataframe mode"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.mul",
@@ -3633,7 +4304,11 @@
         "pd.dataframe.mul"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.mul.html#pandas.DataFrame.mul",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe mul",
+        "dataframe multiplication"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.ndim",
@@ -3652,7 +4327,11 @@
         "property"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.ndim.html#pandas.DataFrame.ndim",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe ndim",
+        "get dataframe dimensions"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.ne",
@@ -3671,7 +4350,11 @@
         "pd.dataframe.ne"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.ne.html#pandas.DataFrame.ne",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe not equal",
+        "pandas ne method"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.nlargest",
@@ -3690,7 +4373,10 @@
         "pd.dataframe.nlargest"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nlargest.html#pandas.DataFrame.nlargest",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe nlargest"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.notna",
@@ -3709,7 +4395,10 @@
         "pd.dataframe.notna"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.notna.html#pandas.DataFrame.notna",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe notna"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.notnull",
@@ -3728,7 +4417,10 @@
         "pd.dataframe.notnull"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.notnull.html#pandas.DataFrame.notnull",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe notnull"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.nsmallest",
@@ -3747,7 +4439,10 @@
         "pd.dataframe.nsmallest"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nsmallest.html#pandas.DataFrame.nsmallest",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe nsmallest"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.nunique",
@@ -3766,7 +4461,10 @@
         "pd.dataframe.nunique"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.nunique.html#pandas.DataFrame.nunique",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe nunique"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.pct_change",
@@ -3786,7 +4484,10 @@
         "pd.dataframe.pct_change"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pct_change.html#pandas.DataFrame.pct_change",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pct change"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.pipe",
@@ -3805,7 +4506,10 @@
         "pipe"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pipe.html#pandas.DataFrame.pipe",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pipe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.pivot",
@@ -3824,7 +4528,10 @@
         "pivot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pivot.html#pandas.DataFrame.pivot",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pivot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.pivot_table",
@@ -3844,7 +4551,10 @@
         "table"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pivot_table.html#pandas.DataFrame.pivot_table",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pivot table"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot",
@@ -3863,7 +4573,10 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.html#pandas.DataFrame.plot",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe plot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.area",
@@ -3883,7 +4596,10 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.area.html#pandas.DataFrame.plot.area",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe area plot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.bar",
@@ -3903,7 +4619,10 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.bar.html#pandas.DataFrame.plot.bar",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe bar plot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.barh",
@@ -3923,7 +4642,10 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.barh.html#pandas.DataFrame.plot.barh",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe barh plot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.box",
@@ -3943,7 +4665,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.box.html#pandas.DataFrame.plot.box",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe boxplot",
+        "pandas plot box"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.density",
@@ -3963,7 +4689,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.density.html#pandas.DataFrame.plot.density",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe density plot",
+        "pandas kde plot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.hexbin",
@@ -3983,7 +4713,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.hexbin.html#pandas.DataFrame.plot.hexbin",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe hexbin plot",
+        "pandas hexbin plot"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.hist",
@@ -4003,7 +4737,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.hist.html#pandas.DataFrame.plot.hist",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe histogram",
+        "pandas plot hist"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.kde",
@@ -4023,7 +4761,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.kde.html#pandas.DataFrame.plot.kde",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe kde plot",
+        "pandas kde density"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.line",
@@ -4043,7 +4785,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.line.html#pandas.DataFrame.plot.line",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe line plot",
+        "pandas plot line"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.pie",
@@ -4063,7 +4809,11 @@
         "plot"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.pie.html#pandas.DataFrame.plot.pie",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pie plot",
+        "pandas plot pie"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.plot.scatter",
@@ -4083,7 +4833,11 @@
         "scatter"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.scatter.html#pandas.DataFrame.plot.scatter",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe scatter plot",
+        "pandas plot scatter"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.pop",
@@ -4102,7 +4856,11 @@
         "pop"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pop.html#pandas.DataFrame.pop",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pop",
+        "pandas remove column"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.pow",
@@ -4121,7 +4879,11 @@
         "pow"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.pow.html#pandas.DataFrame.pow",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe pow",
+        "pandas power function"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.prod",
@@ -4140,7 +4902,11 @@
         "prod"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.prod.html#pandas.DataFrame.prod",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe prod",
+        "pandas product function"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.product",
@@ -4159,7 +4925,11 @@
         "product"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.product.html#pandas.DataFrame.product",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe product",
+        "pandas product method"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.quantile",
@@ -4178,7 +4948,11 @@
         "quantile"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.quantile.html#pandas.DataFrame.quantile",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe quantile",
+        "pandas quantile function"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.query",
@@ -4197,7 +4971,11 @@
         "query"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.query.html#pandas.DataFrame.query",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe query",
+        "filter dataframe rows"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.radd",
@@ -4216,7 +4994,11 @@
         "radd"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.radd.html#pandas.DataFrame.radd",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe radd",
+        "right add dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rank",
@@ -4235,7 +5017,11 @@
         "rank"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rank.html#pandas.DataFrame.rank",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rank",
+        "rank dataframe values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rdiv",
@@ -4254,7 +5040,11 @@
         "rdiv"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rdiv.html#pandas.DataFrame.rdiv",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rdiv",
+        "right divide dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.reindex",
@@ -4273,7 +5063,11 @@
         "reindex"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reindex.html#pandas.DataFrame.reindex",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe reindex",
+        "reindex dataframe labels"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.reindex_like",
@@ -4293,7 +5087,11 @@
         "reindex"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reindex_like.html#pandas.DataFrame.reindex_like",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe reindex like",
+        "reindex like dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rename",
@@ -4312,7 +5110,11 @@
         "rename"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename.html#pandas.DataFrame.rename",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rename",
+        "rename dataframe columns"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rename_axis",
@@ -4332,7 +5134,11 @@
         "rename"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rename_axis.html#pandas.DataFrame.rename_axis",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rename axis",
+        "rename axis labels"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.reorder_levels",
@@ -4352,7 +5158,11 @@
         "reorder"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reorder_levels.html#pandas.DataFrame.reorder_levels",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe reorder levels",
+        "reorder index levels"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.replace",
@@ -4371,7 +5181,11 @@
         "replace"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.replace.html#pandas.DataFrame.replace",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe replace",
+        "replace dataframe values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.resample",
@@ -4390,7 +5204,11 @@
         "resample"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.resample.html#pandas.DataFrame.resample",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe resample",
+        "resample time series"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.reset_index",
@@ -4410,7 +5228,11 @@
         "reset"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.reset_index.html#pandas.DataFrame.reset_index",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe reset index",
+        "reset dataframe index"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rfloordiv",
@@ -4429,7 +5251,11 @@
         "rfloordiv"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rfloordiv.html#pandas.DataFrame.rfloordiv",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rfloordiv",
+        "right floor divide"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rmod",
@@ -4448,7 +5274,11 @@
         "rmod"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rmod.html#pandas.DataFrame.rmod",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rmod",
+        "right modulo dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rmul",
@@ -4467,7 +5297,11 @@
         "rmul"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rmul.html#pandas.DataFrame.rmul",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rmul",
+        "right multiply dataframe"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rolling",
@@ -4486,7 +5320,11 @@
         "rolling"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rolling.html#pandas.DataFrame.rolling",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas rolling window",
+        "pandas rolling mean"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.round",
@@ -4505,7 +5343,11 @@
         "round"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.round.html#pandas.DataFrame.round",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe round",
+        "round dataframe values"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rpow",
@@ -4524,7 +5366,11 @@
         "rpow"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rpow.html#pandas.DataFrame.rpow",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rpow",
+        "dataframe reverse power"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rsub",
@@ -4543,7 +5389,11 @@
         "rsub"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rsub.html#pandas.DataFrame.rsub",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rsub",
+        "dataframe reverse subtraction"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.rtruediv",
@@ -4562,7 +5412,11 @@
         "rtruediv"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.rtruediv.html#pandas.DataFrame.rtruediv",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe rtruediv",
+        "dataframe reverse division"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.sample",
@@ -4581,7 +5435,11 @@
         "sample"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sample.html#pandas.DataFrame.sample",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe sample",
+        "get random dataframe rows"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.select",
@@ -4600,7 +5458,11 @@
         "select"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.select.html#pandas.DataFrame.select",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe select",
+        "select dataframe columns"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.select_dtypes",
@@ -4620,7 +5482,11 @@
         "select"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.select_dtypes.html#pandas.DataFrame.select_dtypes",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe select dtypes",
+        "filter dataframe by type"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.sem",
@@ -4639,7 +5505,11 @@
         "sem"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.sem.html#pandas.DataFrame.sem",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe sem",
+        "dataframe standard error"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.set_axis",
@@ -4659,7 +5529,11 @@
         "set"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_axis.html#pandas.DataFrame.set_axis",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe set axis",
+        "set dataframe axis labels"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.set_flags",
@@ -4679,7 +5553,11 @@
         "set"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_flags.html#pandas.DataFrame.set_flags",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe set flags",
+        "set dataframe flags"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.set_index",
@@ -4699,7 +5577,11 @@
         "set"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.set_index.html#pandas.DataFrame.set_index",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe set index",
+        "set dataframe index"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.shape",
@@ -4718,7 +5600,11 @@
         "shape"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shape.html#pandas.DataFrame.shape",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe shape",
+        "get dataframe dimensions"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.shift",
@@ -4737,7 +5623,11 @@
         "shift"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.shift.html#pandas.DataFrame.shift",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe shift",
+        "shift dataframe data"
+      ]
     },
     {
       "id": "pandas:api:property:pandas.DataFrame.size",
@@ -4756,7 +5646,11 @@
         "size"
       ],
       "doc_link": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.size.html#pandas.DataFrame.size",
-      "source_version": "3.1.2"
+      "source_version": "3.1.2",
+      "search_phrases": [
+        "pandas dataframe size",
+        "get dataframe size"
+      ]
     },
     {
       "id": "pandas:api:method:pandas.DataFrame.skew",
