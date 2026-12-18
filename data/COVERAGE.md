@@ -20,9 +20,9 @@ A symbol inventory is not proof of full syntax coverage. A checked release needs
 | swift | 6.4 beta | 399 | 601 | Needs source-to-syntax review |
 | php | 8.5.0 | 177 | 284 | Needs source-to-syntax review |
 | ruby | 3.4.0 | 237 | 361 | Needs source-to-syntax review |
-| javascript | ECMAScript 2025 | 2755 | 2443 | Needs source-to-syntax review |
+| javascript | ECMAScript 2025 + WHATWG snapshot 2026-12-18 | 2758 | 2446 | Needs source-to-syntax review |
 | typescript | 6.0.3 | 1000 | 651 | Needs source-to-syntax review |
-| html | Living Standard 18 December 2026 | 554 | 367 | Needs source-to-syntax review |
+| html | Living Standard 18 December 2026 | 555 | 367 | Needs source-to-syntax review |
 | css | @webref/css 8.8.4 | 1876 | 237 | Needs source-to-syntax review |
 | react | 19.3 | 1687 | 214 | Needs source-to-syntax review |
 | nodejs | 26.12.1 | 5436 | 316 | Needs source-to-syntax review |

@@ -1,5 +1,5 @@
 {
-  "version": "c26ca8a37dc05cb21ace",
+  "version": "2083cac0ac2ce447ab49",
   "languages": [
     {
       "id": "python",
@@ -301,19 +301,19 @@
       "name": "JavaScript",
       "docs_url": "https://tc39.es/ecma262/2025/",
       "docs_home": "https://tc39.es/ecma262/2025/",
-      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; browser and Intl APIs excluded.",
+      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; Intl and host APIs excluded except three supplementary WHATWG browser APIs.",
       "coverage_status": "versioned-official-reference-index",
-      "version": "ECMAScript 2025",
-      "source_snapshot": "javascript-sha256:c73de057954ccacfa56d",
+      "version": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
+      "source_snapshot": "javascript-sha256:69994cbfe598683d65e1",
       "aliases": [
         "ecmascript",
         "es2025",
         "js"
       ],
-      "count": 2755,
-      "version_label": "ECMAScript 2025",
-      "tag_count": 2443,
-      "sha256": "4382e4fd7d2d1e7e181a89e582148c0aad3cd496d51d39d670a054a1def75ffe"
+      "count": 2758,
+      "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
+      "tag_count": 2446,
+      "sha256": "8a92d79a071763f8317b92587ac58a669e2dab1a9c0de50ed3ec8b0ebd80e6f9"
     },
     {
       "id": "typescript",
@@ -340,14 +340,14 @@
       "scope_note": "WHATWG HTML index: conforming elements, attributes by target, handler attributes and events. Excludes obsolete markup, DOM interface members, HTTP and MIME inventories.",
       "coverage_status": "versioned-official-reference-index",
       "version": "Living Standard 18 December 2026",
-      "source_snapshot": "html-sha256:e2590d095c15a23bbf48",
+      "source_snapshot": "html-sha256:7eb686e54eaa369133be",
       "aliases": [
         "html5"
       ],
-      "count": 554,
+      "count": 555,
       "version_label": "Living Standard 18 December 2026",
       "tag_count": 367,
-      "sha256": "dc6998698f83342855e7768ee3aaa78cdf85fb16aec08b6d3780c7d8efc7db1d"
+      "sha256": "bb52f863b2ef38d612a15206a31f8db639aa1074da38c0545a5309f2bc18fc08"
     },
     {
       "id": "css",
@@ -437,7 +437,7 @@
       "count": 1616,
       "version_label": "PostgreSQL 18",
       "tag_count": 101,
-      "sha256": "01dcce04775cd4ef2d623bbd33b70f75034d0beef431ee90054246607dc47930"
+      "sha256": "9952513d8964c2bd02f2af3c095a0ffa808a09a09e9bfe9355d91fdc003e6542"
     }
   ],
   "topics": [
@@ -724,19 +724,19 @@
       "name": "JavaScript",
       "docs_url": "https://tc39.es/ecma262/2025/",
       "docs_home": "https://tc39.es/ecma262/2025/",
-      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; browser and Intl APIs excluded.",
+      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; Intl and host APIs excluded except three supplementary WHATWG browser APIs.",
       "coverage_status": "versioned-official-reference-index",
-      "version": "ECMAScript 2025",
-      "source_snapshot": "javascript-sha256:c73de057954ccacfa56d",
+      "version": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
+      "source_snapshot": "javascript-sha256:69994cbfe598683d65e1",
       "aliases": [
         "ecmascript",
         "es2025",
         "js"
       ],
-      "count": 2755,
-      "version_label": "ECMAScript 2025",
-      "tag_count": 2443,
-      "sha256": "4382e4fd7d2d1e7e181a89e582148c0aad3cd496d51d39d670a054a1def75ffe"
+      "count": 2758,
+      "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
+      "tag_count": 2446,
+      "sha256": "8a92d79a071763f8317b92587ac58a669e2dab1a9c0de50ed3ec8b0ebd80e6f9"
     },
     {
       "id": "typescript",
@@ -763,14 +763,14 @@
       "scope_note": "WHATWG HTML index: conforming elements, attributes by target, handler attributes and events. Excludes obsolete markup, DOM interface members, HTTP and MIME inventories.",
       "coverage_status": "versioned-official-reference-index",
       "version": "Living Standard 18 December 2026",
-      "source_snapshot": "html-sha256:e2590d095c15a23bbf48",
+      "source_snapshot": "html-sha256:7eb686e54eaa369133be",
       "aliases": [
         "html5"
       ],
-      "count": 554,
+      "count": 555,
       "version_label": "Living Standard 18 December 2026",
       "tag_count": 367,
-      "sha256": "dc6998698f83342855e7768ee3aaa78cdf85fb16aec08b6d3780c7d8efc7db1d"
+      "sha256": "bb52f863b2ef38d612a15206a31f8db639aa1074da38c0545a5309f2bc18fc08"
     },
     {
       "id": "css",
@@ -860,7 +860,7 @@
       "count": 1616,
       "version_label": "PostgreSQL 18",
       "tag_count": 101,
-      "sha256": "01dcce04775cd4ef2d623bbd33b70f75034d0beef431ee90054246607dc47930"
+      "sha256": "9952513d8964c2bd02f2af3c095a0ffa808a09a09e9bfe9355d91fdc003e6542"
     }
   ]
 }
