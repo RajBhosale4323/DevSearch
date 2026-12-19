@@ -10494,7 +10494,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.def.general#nt:named-namespace-definition",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): named-namespace-definition.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp named namespace definition",
+        "cpp namespace syntax"
+      ]
     },
     {
       "id": "cpp-grammar-named-universal-character-bdf9b70d",
@@ -10535,7 +10539,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.universal.char#nt:named-universal-character",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): named-universal-character.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp named universal character",
+        "cpp unicode character"
+      ]
     },
     {
       "id": "cpp-grammar-namespace-alias-ae649dec",
@@ -10575,7 +10583,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.alias#nt:namespace-alias",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): namespace-alias.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp namespace alias",
+        "cpp alias namespace"
+      ]
     },
     {
       "id": "cpp-grammar-namespace-alias-definition-3e2f0ba4",
@@ -10616,7 +10628,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.alias#nt:namespace-alias-definition",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): namespace-alias-definition.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp namespace alias definition",
+        "cpp define namespace alias"
+      ]
     },
     {
       "id": "cpp-grammar-namespace-body-9d9915a0",
@@ -10656,7 +10672,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.def.general#nt:namespace-body",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): namespace-body.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp namespace body",
+        "cpp namespace content"
+      ]
     },
     {
       "id": "cpp-grammar-namespace-definition-9e2b3b5a",
@@ -10696,7 +10716,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.def.general#nt:namespace-definition",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): namespace-definition.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp namespace definition",
+        "cpp define namespace"
+      ]
     },
     {
       "id": "cpp-grammar-namespace-name-caab2bef",
@@ -10736,7 +10760,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.def.general#nt:namespace-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): namespace-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp namespace name",
+        "cpp namespace identifier"
+      ]
     },
     {
       "id": "cpp-grammar-nested-name-specifier-685366dd",
@@ -10777,7 +10805,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.id.qual#nt:nested-name-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nested-name-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp nested name specifier",
+        "cpp scope resolution"
+      ]
     },
     {
       "id": "cpp-grammar-nested-namespace-definition-07a6a341",
@@ -10818,7 +10850,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.def.general#nt:nested-namespace-definition",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nested-namespace-definition.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp nested namespace definition",
+        "cpp nested namespace"
+      ]
     },
     {
       "id": "cpp-grammar-nested-requirement-5c61fab1",
@@ -10858,7 +10894,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.nested#nt:nested-requirement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nested-requirement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp nested requirement",
+        "cpp concepts nested requirement"
+      ]
     },
     {
       "id": "cpp-grammar-new-declarator-e73c2f48",
@@ -10898,7 +10938,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.new#nt:new-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): new-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp new declarator",
+        "cpp new operator syntax"
+      ]
     },
     {
       "id": "cpp-grammar-new-expression-7156ccd3",
@@ -10938,7 +10982,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.new#nt:new-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): new-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp new expression",
+        "cpp new operator"
+      ]
     },
     {
       "id": "cpp-grammar-new-initializer-6837673f",
@@ -10978,7 +11026,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.new#nt:new-initializer",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): new-initializer.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp new initializer",
+        "cpp new operator init"
+      ]
     },
     {
       "id": "cpp-grammar-new-line-73282de4",
@@ -11018,7 +11070,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:new-line",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): new-line.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp new line",
+        "cpp newline character"
+      ]
     },
     {
       "id": "cpp-grammar-new-placement-3540b3d1",
@@ -11058,7 +11114,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.new#nt:new-placement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): new-placement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp new placement",
+        "cpp new placement syntax"
+      ]
     },
     {
       "id": "cpp-grammar-new-type-id-43727267",
@@ -11099,7 +11159,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.new#nt:new-type-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): new-type-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp new type id",
+        "cpp new type syntax"
+      ]
     },
     {
       "id": "cpp-grammar-nodeclspec-function-declaration-6143c10a",
@@ -11140,7 +11204,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:nodeclspec-function-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nodeclspec-function-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp function declaration",
+        "cpp nodeclspec function syntax"
+      ]
     },
     {
       "id": "cpp-grammar-noexcept-expression-b1ddbb7c",
@@ -11180,7 +11248,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.unary.noexcept#nt:noexcept-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noexcept-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp noexcept expression",
+        "cpp check noexcept"
+      ]
     },
     {
       "id": "cpp-grammar-noexcept-specifier-be07048d",
@@ -11220,7 +11292,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/except.spec#nt:noexcept-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noexcept-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp noexcept specifier",
+        "cpp function noexcept"
+      ]
     },
     {
       "id": "cpp-grammar-nofun-declarator-497abc01",
@@ -11260,7 +11336,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:nofun-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nofun-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp function declarator",
+        "cpp declarator syntax"
+      ]
     },
     {
       "id": "cpp-grammar-nofun-type-id-725979c0",
@@ -11301,7 +11381,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:nofun-type-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nofun-type-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type id",
+        "cpp type declaration"
+      ]
     },
     {
       "id": "cpp-grammar-nondigit-51e4029e",
@@ -11339,7 +11423,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.name#nt:nondigit",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nondigit.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp nondigit character",
+        "cpp identifier character"
+      ]
     },
     {
       "id": "cpp-grammar-nonzero-digit-0f7663df",
@@ -11379,7 +11467,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:nonzero-digit",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): nonzero-digit.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp nonzero digit",
+        "cpp integer digit"
+      ]
     },
     {
       "id": "cpp-grammar-noptr-abstract-declarator-068e8dad",
@@ -11420,7 +11512,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:noptr-abstract-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noptr-abstract-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp abstract declarator",
+        "cpp type declarator"
+      ]
     },
     {
       "id": "cpp-grammar-noptr-abstract-pack-declarator-1f7da8ef",
@@ -11462,7 +11558,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:noptr-abstract-pack-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noptr-abstract-pack-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp abstract pack declarator",
+        "cpp variadic template"
+      ]
     },
     {
       "id": "cpp-grammar-noptr-declarator-41afc969",
@@ -11502,7 +11602,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.decl.general#nt:noptr-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noptr-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp noptr declarator",
+        "cpp declarator syntax"
+      ]
     },
     {
       "id": "cpp-grammar-noptr-new-declarator-48d43683",
@@ -11543,7 +11647,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.new#nt:noptr-new-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noptr-new-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp noptr new declarator",
+        "cpp new expression"
+      ]
     },
     {
       "id": "cpp-grammar-noptr-nofun-declarator-64192d0c",
@@ -11584,7 +11692,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:noptr-nofun-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): noptr-nofun-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp noptr nofun declarator",
+        "cpp declarator syntax"
+      ]
     },
     {
       "id": "cpp-grammar-numeric-escape-sequence-753215e5",
@@ -11625,7 +11737,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ccon#nt:numeric-escape-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): numeric-escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp numeric escape",
+        "cpp escape sequence"
+      ]
     },
     {
       "id": "cpp-grammar-octal-digit-519a8f49",
@@ -11665,7 +11781,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:octal-digit",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): octal-digit.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal digit",
+        "cpp octal syntax"
+      ]
     },
     {
       "id": "cpp-grammar-octal-digit-sequence-005a4384",
@@ -11706,7 +11826,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:octal-digit-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): octal-digit-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal digit sequence",
+        "cpp octal number"
+      ]
     },
     {
       "id": "cpp-grammar-octal-escape-sequence-1479d1da",
@@ -11747,7 +11871,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ccon#nt:octal-escape-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): octal-escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal escape sequence",
+        "c++ octal character literal"
+      ]
     },
     {
       "id": "cpp-grammar-octal-literal-ee793033",
@@ -11787,7 +11915,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:octal-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): octal-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal literal",
+        "c++ octal number"
+      ]
     },
     {
       "id": "cpp-grammar-octal-prefix-67996088",
@@ -11827,7 +11959,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:octal-prefix",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): octal-prefix.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal prefix",
+        "c++ octal literal prefix"
+      ]
     },
     {
       "id": "cpp-grammar-opaque-enum-declaration-5e185cf5",
@@ -11868,7 +12004,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.enum#nt:opaque-enum-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): opaque-enum-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp opaque enum declaration",
+        "c++ forward declare enum"
+      ]
     },
     {
       "id": "cpp-grammar-operator-06e55b63",
@@ -11906,7 +12046,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/over.oper.general#nt:operator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): operator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp operator overloading",
+        "c++ operator list"
+      ]
     },
     {
       "id": "cpp-grammar-operator-function-id-a5e9da8c",
@@ -11947,7 +12091,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/over.oper.general#nt:operator-function-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): operator-function-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp operator function id",
+        "c++ operator function"
+      ]
     },
     {
       "id": "cpp-grammar-operator-or-punctuator-e0a621c3",
@@ -11988,7 +12136,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.operators#nt:operator-or-punctuator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): operator-or-punctuator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp operator punctuator",
+        "c++ operators and punctuators"
+      ]
     },
     {
       "id": "cpp-grammar-pack-index-expression-49a51095",
@@ -12029,7 +12181,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.pack.index#nt:pack-index-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pack-index-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pack index expression",
+        "c++ parameter pack index"
+      ]
     },
     {
       "id": "cpp-grammar-pack-index-specifier-51039e99",
@@ -12070,7 +12226,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.type.pack.index#nt:pack-index-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pack-index-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pack index specifier",
+        "c++ pack index"
+      ]
     },
     {
       "id": "cpp-grammar-pack-index-template-name-04fa536c",
@@ -12112,7 +12272,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:pack-index-template-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pack-index-template-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pack index template name",
+        "c++ template pack index"
+      ]
     },
     {
       "id": "cpp-grammar-parameter-declaration-d77e49d5",
@@ -12152,7 +12316,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.fct#nt:parameter-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): parameter-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp parameter declaration",
+        "c++ function parameter"
+      ]
     },
     {
       "id": "cpp-grammar-parameter-declaration-clause-c10e9201",
@@ -12193,7 +12361,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.fct#nt:parameter-declaration-clause",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): parameter-declaration-clause.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp parameter declaration clause",
+        "c++ function parameters"
+      ]
     },
     {
       "id": "cpp-grammar-parameter-declaration-list-2aba1c5f",
@@ -12234,7 +12406,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.fct#nt:parameter-declaration-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): parameter-declaration-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp parameter declaration list",
+        "c++ function parameter list"
+      ]
     },
     {
       "id": "cpp-grammar-parameters-and-qualifiers-fac4f439",
@@ -12275,7 +12451,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.decl.general#nt:parameters-and-qualifiers",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): parameters-and-qualifiers.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp parameters and qualifiers",
+        "c++ function qualifiers"
+      ]
     },
     {
       "id": "cpp-grammar-placeholder-type-specifier-0fcbdd48",
@@ -12316,7 +12496,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.spec.auto.general#nt:placeholder-type-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): placeholder-type-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp placeholder type specifier",
+        "c++ auto type"
+      ]
     },
     {
       "id": "cpp-grammar-plain-string-literal-7248c078",
@@ -12357,7 +12541,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:plain-string-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): plain-string-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp plain string literal",
+        "c++ string literal"
+      ]
     },
     {
       "id": "cpp-grammar-pm-expression-330ffb25",
@@ -12397,7 +12585,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.mptr.oper#nt:pm-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pm-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pointer to member",
+        "cpp pm expression"
+      ]
     },
     {
       "id": "cpp-grammar-pointer-literal-be1ab863",
@@ -12437,7 +12629,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.nullptr#nt:pointer-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pointer-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp null pointer literal",
+        "cpp nullptr"
+      ]
     },
     {
       "id": "cpp-grammar-postcondition-specifier-6ea2976a",
@@ -12477,7 +12673,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.contract.func#nt:postcondition-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): postcondition-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp postcondition specifier",
+        "cpp contract postcondition"
+      ]
     },
     {
       "id": "cpp-grammar-postfix-expression-149bbf8b",
@@ -12517,7 +12717,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.post.general#nt:postfix-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): postfix-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp postfix expression",
+        "cpp expression syntax"
+      ]
     },
     {
       "id": "cpp-grammar-pp-balanced-token-3aeaa0d7",
@@ -12558,7 +12762,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:pp-balanced-token",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-balanced-token.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp balanced token",
+        "cpp macro token"
+      ]
     },
     {
       "id": "cpp-grammar-pp-balanced-token-seq-e24bf02b",
@@ -12600,7 +12808,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:pp-balanced-token-seq",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-balanced-token-seq.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp token sequence",
+        "cpp preprocessing tokens"
+      ]
     },
     {
       "id": "cpp-grammar-pp-global-module-fragment-c7276bc1",
@@ -12642,7 +12854,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:pp-global-module-fragment",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-global-module-fragment.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp global module",
+        "cpp module fragment"
+      ]
     },
     {
       "id": "cpp-grammar-pp-import-8616a08e",
@@ -12682,7 +12898,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.import#nt:pp-import",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-import.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp import header",
+        "cpp import module"
+      ]
     },
     {
       "id": "cpp-grammar-pp-module-7d2990aa",
@@ -12722,7 +12942,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.module#nt:pp-module",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-module.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp module declaration",
+        "cpp module file"
+      ]
     },
     {
       "id": "cpp-grammar-pp-number-ed15214e",
@@ -12762,7 +12986,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ppnumber#nt:pp-number",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-number.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp preprocessing number",
+        "cpp number token"
+      ]
     },
     {
       "id": "cpp-grammar-pp-private-module-fragment-e9c10417",
@@ -12804,7 +13032,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:pp-private-module-fragment",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-private-module-fragment.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp private module",
+        "cpp module private"
+      ]
     },
     {
       "id": "cpp-grammar-pp-tokens-7991bf3f",
@@ -12844,7 +13076,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:pp-tokens",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pp-tokens.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp tokens",
+        "cpp preprocessing tokens"
+      ]
     },
     {
       "id": "cpp-grammar-precondition-specifier-aacf576a",
@@ -12884,7 +13120,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.contract.func#nt:precondition-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): precondition-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp precondition specifier",
+        "cpp contract precondition"
+      ]
     },
     {
       "id": "cpp-grammar-prefixed-octal-literal-53c7e4e4",
@@ -12925,7 +13165,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:prefixed-octal-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): prefixed-octal-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal literal",
+        "cpp octal number"
+      ]
     },
     {
       "id": "cpp-grammar-preprocessing-file-2f108de1",
@@ -12965,7 +13209,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:preprocessing-file",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): preprocessing-file.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp preprocessing file",
+        "cpp source file"
+      ]
     },
     {
       "id": "cpp-grammar-preprocessing-op-or-punc-dd8f60fa",
@@ -13007,7 +13255,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.operators#nt:preprocessing-op-or-punc",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): preprocessing-op-or-punc.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp operator",
+        "cpp operator punctuation"
+      ]
     },
     {
       "id": "cpp-grammar-preprocessing-operator-6354a48a",
@@ -13047,7 +13299,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.operators#nt:preprocessing-operator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): preprocessing-operator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp preprocessing operator",
+        "cpp preprocessor symbols"
+      ]
     },
     {
       "id": "cpp-grammar-preprocessing-token-00b37bdf",
@@ -13087,7 +13343,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.pptoken#nt:preprocessing-token",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): preprocessing-token.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp preprocessing token",
+        "cpp tokenization"
+      ]
     },
     {
       "id": "cpp-grammar-primary-expression-b1f5a441",
@@ -13127,7 +13387,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.grammar#nt:primary-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): primary-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp primary expression",
+        "cpp expression syntax"
+      ]
     },
     {
       "id": "cpp-grammar-private-module-fragment-8dd3f9b8",
@@ -13168,7 +13432,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/module.private.frag#nt:private-module-fragment",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): private-module-fragment.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp private module",
+        "cpp module fragment"
+      ]
     },
     {
       "id": "cpp-grammar-ptr-abstract-declarator-b3be044c",
@@ -13209,7 +13477,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:ptr-abstract-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): ptr-abstract-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pointer declarator",
+        "cpp pointer syntax"
+      ]
     },
     {
       "id": "cpp-grammar-ptr-declarator-569650e1",
@@ -13249,7 +13521,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.decl.general#nt:ptr-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): ptr-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pointer declarator",
+        "cpp pointer syntax"
+      ]
     },
     {
       "id": "cpp-grammar-ptr-nofun-declarator-e99f7412",
@@ -13290,7 +13566,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:ptr-nofun-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): ptr-nofun-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pointer declarator",
+        "cpp pointer syntax"
+      ]
     },
     {
       "id": "cpp-grammar-ptr-operator-76c19573",
@@ -13330,7 +13610,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.decl.general#nt:ptr-operator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): ptr-operator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pointer operator",
+        "cpp pointer syntax"
+      ]
     },
     {
       "id": "cpp-grammar-pure-specifier-88733da2",
@@ -13370,7 +13654,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/class.mem.general#nt:pure-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): pure-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp pure specifier",
+        "cpp pure virtual"
+      ]
     },
     {
       "id": "cpp-grammar-q-char-5acdf3f1",
@@ -13410,7 +13698,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.header#nt:q-char",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): q-char.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp q-char",
+        "cpp header name"
+      ]
     },
     {
       "id": "cpp-grammar-q-char-sequence-ba9ebf3d",
@@ -13451,7 +13743,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.header#nt:q-char-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): q-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp q-char-sequence",
+        "cpp header name"
+      ]
     },
     {
       "id": "cpp-grammar-qualified-id-e029079c",
@@ -13491,7 +13787,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.id.qual#nt:qualified-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): qualified-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp qualified id",
+        "cpp scope resolution"
+      ]
     },
     {
       "id": "cpp-grammar-qualified-namespace-specifier-a84f4e77",
@@ -13532,7 +13832,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.alias#nt:qualified-namespace-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): qualified-namespace-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp qualified namespace",
+        "cpp namespace scope"
+      ]
     },
     {
       "id": "cpp-grammar-r-char-eafe8f8f",
@@ -13572,7 +13876,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:r-char",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): r-char.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp r-char",
+        "cpp raw string"
+      ]
     },
     {
       "id": "cpp-grammar-r-char-sequence-4e9a6489",
@@ -13613,7 +13921,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:r-char-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): r-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp r-char-sequence",
+        "cpp raw string"
+      ]
     },
     {
       "id": "cpp-grammar-raw-string-67760172",
@@ -13653,7 +13965,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:raw-string",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): raw-string.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp raw string literal",
+        "c++ raw string syntax"
+      ]
     },
     {
       "id": "cpp-grammar-ref-qualifier-bf9286c4",
@@ -13693,7 +14009,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.decl.general#nt:ref-qualifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): ref-qualifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp ref qualifier",
+        "c++ reference qualifier syntax"
+      ]
     },
     {
       "id": "cpp-grammar-reflect-expression-26d68f97",
@@ -13733,7 +14053,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.reflect#nt:reflect-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): reflect-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp reflect expression",
+        "c++ reflection syntax"
+      ]
     },
     {
       "id": "cpp-grammar-reflection-name-9b67c020",
@@ -13773,7 +14097,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.reflect#nt:reflection-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): reflection-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp reflection name",
+        "c++ reflection identifier"
+      ]
     },
     {
       "id": "cpp-grammar-relational-expression-b032f541",
@@ -13813,7 +14141,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.rel#nt:relational-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): relational-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp relational expression",
+        "c++ comparison operators"
+      ]
     },
     {
       "id": "cpp-grammar-replacement-list-becfebe1",
@@ -13853,7 +14185,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:replacement-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): replacement-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp replacement list",
+        "c++ preprocessor replacement"
+      ]
     },
     {
       "id": "cpp-grammar-requirement-f8dcb7a1",
@@ -13891,7 +14227,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.general#nt:requirement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): requirement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp requirement",
+        "c++ concept requirement"
+      ]
     },
     {
       "id": "cpp-grammar-requirement-body-92a4a320",
@@ -13931,7 +14271,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.general#nt:requirement-body",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): requirement-body.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp requirement body",
+        "c++ concept body"
+      ]
     },
     {
       "id": "cpp-grammar-requirement-parameter-list-6266996c",
@@ -13972,7 +14316,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.general#nt:requirement-parameter-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): requirement-parameter-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp requirement parameter list",
+        "c++ concept parameters"
+      ]
     },
     {
       "id": "cpp-grammar-requirement-seq-bfb4c5b9",
@@ -14012,7 +14360,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.general#nt:requirement-seq",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): requirement-seq.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp requirement seq",
+        "c++ requirement sequence"
+      ]
     },
     {
       "id": "cpp-grammar-requires-clause-4db2c4cc",
@@ -14052,7 +14404,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.pre#nt:requires-clause",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): requires-clause.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp requires clause",
+        "c++ requires constraint"
+      ]
     },
     {
       "id": "cpp-grammar-requires-expression-828ea52b",
@@ -14092,7 +14448,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.general#nt:requires-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): requires-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp requires expression",
+        "c++ requires expression"
+      ]
     },
     {
       "id": "cpp-grammar-result-name-introducer-ba7c37af",
@@ -14133,7 +14493,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.contract.res#nt:result-name-introducer",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): result-name-introducer.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp result name introducer",
+        "c++ result name"
+      ]
     },
     {
       "id": "cpp-grammar-return-type-requirement-5d43c841",
@@ -14174,7 +14538,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.compound#nt:return-type-requirement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): return-type-requirement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp return type requirement",
+        "c++ return type constraint"
+      ]
     },
     {
       "id": "cpp-grammar-s-char-645b2a0b",
@@ -14214,7 +14582,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:s-char",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): s-char.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp s char",
+        "c++ string character"
+      ]
     },
     {
       "id": "cpp-grammar-s-char-sequence-014e964b",
@@ -14255,7 +14627,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:s-char-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): s-char-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp s char sequence",
+        "c++ string sequence"
+      ]
     },
     {
       "id": "cpp-grammar-sb-identifier-79dcacd7",
@@ -14295,7 +14671,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:sb-identifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): sb-identifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp sb identifier",
+        "c++ identifier"
+      ]
     },
     {
       "id": "cpp-grammar-sb-identifier-list-2aca4a27",
@@ -14336,7 +14716,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:sb-identifier-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): sb-identifier-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp identifier list",
+        "identifier sequence"
+      ]
     },
     {
       "id": "cpp-grammar-selection-statement-db63056d",
@@ -14376,7 +14760,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/stmt.select.general#nt:selection-statement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): selection-statement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp selection statement",
+        "if constexpr"
+      ]
     },
     {
       "id": "cpp-grammar-shift-expression-69e017d8",
@@ -14416,7 +14804,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.shift#nt:shift-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): shift-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp shift expression",
+        "bitwise shift"
+      ]
     },
     {
       "id": "cpp-grammar-sign-0b6f395c",
@@ -14454,7 +14846,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.fcon#nt:sign",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): sign.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp sign",
+        "plus minus sign"
+      ]
     },
     {
       "id": "cpp-grammar-simple-capture-2ca050f2",
@@ -14494,7 +14890,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.lambda.capture#nt:simple-capture",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-capture.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple capture",
+        "lambda capture"
+      ]
     },
     {
       "id": "cpp-grammar-simple-declaration-b0a074fd",
@@ -14534,7 +14934,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:simple-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple declaration",
+        "variable declaration"
+      ]
     },
     {
       "id": "cpp-grammar-simple-escape-sequence-c491d82a",
@@ -14575,7 +14979,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ccon#nt:simple-escape-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-escape-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple escape",
+        "escape sequence"
+      ]
     },
     {
       "id": "cpp-grammar-simple-escape-sequence-char-d0e4364d",
@@ -14617,7 +15025,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ccon#nt:simple-escape-sequence-char",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-escape-sequence-char.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp escape char",
+        "escape character"
+      ]
     },
     {
       "id": "cpp-grammar-simple-hexadecimal-digit-sequence-1fd12d06",
@@ -14659,7 +15071,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.universal.char#nt:simple-hexadecimal-digit-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-hexadecimal-digit-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp hex digit sequence",
+        "hex sequence"
+      ]
     },
     {
       "id": "cpp-grammar-simple-octal-digit-sequence-6cf13ce3",
@@ -14701,7 +15117,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ccon#nt:simple-octal-digit-sequence",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-octal-digit-sequence.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal digit sequence",
+        "octal sequence"
+      ]
     },
     {
       "id": "cpp-grammar-simple-requirement-954a91c5",
@@ -14741,7 +15161,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.simple#nt:simple-requirement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-requirement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple requirement",
+        "concept requirement"
+      ]
     },
     {
       "id": "cpp-grammar-simple-template-id-5d712fdc",
@@ -14782,7 +15206,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:simple-template-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-template-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple template id",
+        "template id"
+      ]
     },
     {
       "id": "cpp-grammar-simple-template-name-b12bc563",
@@ -14823,7 +15251,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:simple-template-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-template-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple template name",
+        "template name"
+      ]
     },
     {
       "id": "cpp-grammar-simple-type-specifier-68d19870",
@@ -14864,7 +15296,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.type.simple#nt:simple-type-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): simple-type-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp simple type specifier",
+        "type specifier"
+      ]
     },
     {
       "id": "cpp-grammar-size-suffix-41afa741",
@@ -14904,7 +15340,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:size-suffix",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): size-suffix.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp size suffix",
+        "size suffix"
+      ]
     },
     {
       "id": "cpp-grammar-special-declaration-f3df61a4",
@@ -14944,7 +15384,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:special-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): special-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp special declaration",
+        "special declaration"
+      ]
     },
     {
       "id": "cpp-grammar-splice-expression-0ab1e703",
@@ -14984,7 +15428,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.splice#nt:splice-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): splice-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp splice expression",
+        "splice expression"
+      ]
     },
     {
       "id": "cpp-grammar-splice-scope-specifier-322f6e44",
@@ -15025,7 +15473,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.id.qual#nt:splice-scope-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): splice-scope-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp splice scope",
+        "splice scope"
+      ]
     },
     {
       "id": "cpp-grammar-splice-specialization-specifier-6bcb519b",
@@ -15066,7 +15518,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/basic.splice#nt:splice-specialization-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): splice-specialization-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template specialization",
+        "cpp splice specialization"
+      ]
     },
     {
       "id": "cpp-grammar-splice-specifier-4a3b90b1",
@@ -15106,7 +15562,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/basic.splice#nt:splice-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): splice-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp splice specifier",
+        "cpp constant expression"
+      ]
     },
     {
       "id": "cpp-grammar-splice-type-specifier-e8adbd3d",
@@ -15147,7 +15607,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.type.splice#nt:splice-type-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): splice-type-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp splice type specifier",
+        "cpp type specifier"
+      ]
     },
     {
       "id": "cpp-grammar-statement-b111c6e1",
@@ -15185,7 +15649,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/stmt.pre#nt:statement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): statement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp statement",
+        "cpp language statement"
+      ]
     },
     {
       "id": "cpp-grammar-statement-seq-b74e92f2",
@@ -15225,7 +15693,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/stmt.block#nt:statement-seq",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): statement-seq.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp statement sequence",
+        "cpp statement block"
+      ]
     },
     {
       "id": "cpp-grammar-static-assert-declaration-2bf63d64",
@@ -15266,7 +15738,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:static_assert-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): static_assert-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp static assert",
+        "compile time assertion"
+      ]
     },
     {
       "id": "cpp-grammar-static-assert-message-8e6e454b",
@@ -15307,7 +15783,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:static_assert-message",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): static_assert-message.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp static assert message",
+        "static assert error message"
+      ]
     },
     {
       "id": "cpp-grammar-storage-class-specifier-8107aa25",
@@ -15348,7 +15828,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.stc#nt:storage-class-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): storage-class-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp storage class",
+        "static thread local extern"
+      ]
     },
     {
       "id": "cpp-grammar-string-literal-d074d4b9",
@@ -15388,7 +15872,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string#nt:string-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): string-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp string literal",
+        "cpp string constant"
+      ]
     },
     {
       "id": "cpp-grammar-structured-binding-declaration-25873171",
@@ -15429,7 +15917,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.pre#nt:structured-binding-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): structured-binding-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp structured binding",
+        "structured binding declaration"
+      ]
     },
     {
       "id": "cpp-grammar-template-argument-a7eb5730",
@@ -15469,7 +15961,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:template-argument",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-argument.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template argument",
+        "template argument"
+      ]
     },
     {
       "id": "cpp-grammar-template-argument-list-f4b7307f",
@@ -15510,7 +16006,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:template-argument-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-argument-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template argument list",
+        "template argument list"
+      ]
     },
     {
       "id": "cpp-grammar-template-argument-name-3cc40dbd",
@@ -15551,7 +16051,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:template-argument-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-argument-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template argument name",
+        "template argument name"
+      ]
     },
     {
       "id": "cpp-grammar-template-declaration-53adc491",
@@ -15591,7 +16095,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.pre#nt:template-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template declaration",
+        "template declaration"
+      ]
     },
     {
       "id": "cpp-grammar-template-head-41236e9f",
@@ -15631,7 +16139,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.pre#nt:template-head",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-head.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template head",
+        "template head"
+      ]
     },
     {
       "id": "cpp-grammar-template-id-f845a15c",
@@ -15671,7 +16183,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:template-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template id",
+        "template id"
+      ]
     },
     {
       "id": "cpp-grammar-template-name-18c82322",
@@ -15711,7 +16227,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.names#nt:template-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template name",
+        "template name"
+      ]
     },
     {
       "id": "cpp-grammar-template-parameter-d42585a8",
@@ -15751,7 +16271,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:template-parameter",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-parameter.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template parameter",
+        "template parameter"
+      ]
     },
     {
       "id": "cpp-grammar-template-parameter-list-f3784f38",
@@ -15792,7 +16316,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.pre#nt:template-parameter-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): template-parameter-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template parameter list",
+        "template parameter list"
+      ]
     },
     {
       "id": "cpp-grammar-text-line-2f60d838",
@@ -15832,7 +16360,10 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.pre#nt:text-line",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): text-line.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp text line"
+      ]
     },
     {
       "id": "cpp-grammar-throw-expression-e894f598",
@@ -15872,7 +16403,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.throw#nt:throw-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): throw-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp throw exception",
+        "c++ throw expression"
+      ]
     },
     {
       "id": "cpp-grammar-token-3c469e9d",
@@ -15910,7 +16445,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.token#nt:token",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): token.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp token definition",
+        "c++ lexical tokens"
+      ]
     },
     {
       "id": "cpp-grammar-trailing-return-type-7bad6843",
@@ -15951,7 +16490,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.decl.general#nt:trailing-return-type",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): trailing-return-type.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp trailing return type",
+        "c++ function return type"
+      ]
     },
     {
       "id": "cpp-grammar-translation-unit-edadd696",
@@ -15991,7 +16534,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/basic.link#nt:translation-unit",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): translation-unit.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp translation unit",
+        "c++ compilation unit"
+      ]
     },
     {
       "id": "cpp-grammar-try-block-070e00b0",
@@ -16031,7 +16578,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/except.pre#nt:try-block",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): try-block.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp try block",
+        "c++ exception handling"
+      ]
     },
     {
       "id": "cpp-grammar-type-constraint-5a7c20f4",
@@ -16071,7 +16622,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:type-constraint",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-constraint.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type constraint",
+        "c++ concept constraint"
+      ]
     },
     {
       "id": "cpp-grammar-type-id-82d28a6b",
@@ -16111,7 +16666,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.name#nt:type-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type id",
+        "c++ type identifier"
+      ]
     },
     {
       "id": "cpp-grammar-type-name-2a141cdd",
@@ -16151,7 +16710,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.type.simple#nt:type-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type name",
+        "c++ type name lookup"
+      ]
     },
     {
       "id": "cpp-grammar-type-parameter-1b60a110",
@@ -16191,7 +16754,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:type-parameter",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-parameter.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type parameter",
+        "c++ template type parameter"
+      ]
     },
     {
       "id": "cpp-grammar-type-parameter-key-0ddadd33",
@@ -16232,7 +16799,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:type-parameter-key",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-parameter-key.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type parameter key",
+        "c++ template parameter key"
+      ]
     },
     {
       "id": "cpp-grammar-type-requirement-ff4b40fb",
@@ -16272,7 +16843,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.req.type#nt:type-requirement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-requirement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type requirement",
+        "c++ concept requirement"
+      ]
     },
     {
       "id": "cpp-grammar-type-specifier-5808fc4a",
@@ -16312,7 +16887,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.type.general#nt:type-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type specifier",
+        "c++ type specifier"
+      ]
     },
     {
       "id": "cpp-grammar-type-specifier-seq-8dbf7ed5",
@@ -16353,7 +16932,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.type.general#nt:type-specifier-seq",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-specifier-seq.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp type specifier seq",
+        "c++ type specifier sequence"
+      ]
     },
     {
       "id": "cpp-grammar-type-tt-parameter-ff053466",
@@ -16394,7 +16977,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:type-tt-parameter",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-tt-parameter.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template template parameter",
+        "c++ template parameter"
+      ]
     },
     {
       "id": "cpp-grammar-type-tt-parameter-default-1fc774e6",
@@ -16436,7 +17023,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:type-tt-parameter-default",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): type-tt-parameter-default.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template parameter default",
+        "c++ template default"
+      ]
     },
     {
       "id": "cpp-grammar-typedef-name-542a5872",
@@ -16476,7 +17067,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/dcl.typedef#nt:typedef-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): typedef-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp typedef name",
+        "c++ typedef identifier"
+      ]
     },
     {
       "id": "cpp-grammar-typename-specifier-5006fa83",
@@ -16516,7 +17111,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.res.general#nt:typename-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): typename-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp typename specifier",
+        "c++ typename keyword"
+      ]
     },
     {
       "id": "cpp-grammar-ud-suffix-e4acdc11",
@@ -16556,7 +17155,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ext#nt:ud-suffix",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): ud-suffix.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp ud suffix",
+        "c++ user defined literal"
+      ]
     },
     {
       "id": "cpp-grammar-unary-expression-8984a14f",
@@ -16596,7 +17199,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.unary.general#nt:unary-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unary-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp unary expression",
+        "c++ unary operator"
+      ]
     },
     {
       "id": "cpp-grammar-unary-operator-83218468",
@@ -16636,7 +17243,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.unary.general#nt:unary-operator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unary-operator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp unary operator",
+        "c++ unary operators"
+      ]
     },
     {
       "id": "cpp-grammar-unevaluated-string-b7a43ffc",
@@ -16676,7 +17287,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.string.uneval#nt:unevaluated-string",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unevaluated-string.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp unevaluated string",
+        "c++ unevaluated string literal"
+      ]
     },
     {
       "id": "cpp-grammar-universal-character-name-3cf6ab44",
@@ -16717,7 +17332,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.universal.char#nt:universal-character-name",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): universal-character-name.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp universal character name",
+        "c++ unicode escape sequence"
+      ]
     },
     {
       "id": "cpp-grammar-unnamed-namespace-definition-7a92e0dc",
@@ -16758,7 +17377,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.def.general#nt:unnamed-namespace-definition",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unnamed-namespace-definition.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp unnamed namespace",
+        "c++ anonymous namespace"
+      ]
     },
     {
       "id": "cpp-grammar-unprefixed-octal-literal-86e5f26e",
@@ -16799,7 +17422,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:unprefixed-octal-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unprefixed-octal-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp octal literal",
+        "c++ unprefixed octal"
+      ]
     },
     {
       "id": "cpp-grammar-unqualified-id-c5801cd7",
@@ -16839,7 +17466,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.prim.id.unqual#nt:unqualified-id",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unqualified-id.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp unqualified id",
+        "c++ unqualified identifier"
+      ]
     },
     {
       "id": "cpp-grammar-unsigned-suffix-686f0bdc",
@@ -16879,7 +17510,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.icon#nt:unsigned-suffix",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): unsigned-suffix.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp unsigned suffix",
+        "c++ unsigned literal suffix"
+      ]
     },
     {
       "id": "cpp-grammar-user-defined-character-literal-70dbd0e5",
@@ -16921,7 +17556,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ext#nt:user-defined-character-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): user-defined-character-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp user defined character",
+        "c++ custom character literal"
+      ]
     },
     {
       "id": "cpp-grammar-user-defined-floating-point-literal-19b7c424",
@@ -16964,7 +17603,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ext#nt:user-defined-floating-point-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): user-defined-floating-point-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp user defined float",
+        "c++ custom float literal"
+      ]
     },
     {
       "id": "cpp-grammar-user-defined-integer-literal-8c5de784",
@@ -17006,7 +17649,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ext#nt:user-defined-integer-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): user-defined-integer-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp user defined integer",
+        "c++ custom integer literal"
+      ]
     },
     {
       "id": "cpp-grammar-user-defined-literal-c06e871e",
@@ -17047,7 +17694,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ext#nt:user-defined-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): user-defined-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp user defined literal",
+        "c++ custom literal"
+      ]
     },
     {
       "id": "cpp-grammar-user-defined-string-literal-b1033057",
@@ -17089,7 +17740,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/lex.ext#nt:user-defined-string-literal",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): user-defined-string-literal.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp user defined string",
+        "c++ custom string literal"
+      ]
     },
     {
       "id": "cpp-grammar-using-declaration-23780411",
@@ -17129,7 +17784,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.udecl#nt:using-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): using-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp using declaration",
+        "c++ using declaration"
+      ]
     },
     {
       "id": "cpp-grammar-using-declarator-d4fed357",
@@ -17169,7 +17828,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.udecl#nt:using-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): using-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp using declarator",
+        "c++ using declarator"
+      ]
     },
     {
       "id": "cpp-grammar-using-declarator-list-cfc207e8",
@@ -17210,7 +17873,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.udecl#nt:using-declarator-list",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): using-declarator-list.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp using declarator list",
+        "c++ using declarator list"
+      ]
     },
     {
       "id": "cpp-grammar-using-directive-4354e750",
@@ -17250,7 +17917,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/namespace.udir#nt:using-directive",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): using-directive.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp using directive",
+        "c++ using namespace directive"
+      ]
     },
     {
       "id": "cpp-grammar-using-enum-declaration-bd04dc8d",
@@ -17291,7 +17962,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/enum.udecl#nt:using-enum-declaration",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): using-enum-declaration.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp using enum",
+        "c++ using enum declaration"
+      ]
     },
     {
       "id": "cpp-grammar-using-enum-declarator-5397bde2",
@@ -17332,7 +18007,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/enum.udecl#nt:using-enum-declarator",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): using-enum-declarator.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp using enum declarator",
+        "c++ using enum declarator"
+      ]
     },
     {
       "id": "cpp-grammar-va-opt-replacement-599ec0af",
@@ -17373,7 +18052,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/cpp.subst#nt:va-opt-replacement",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): va-opt-replacement.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp va_opt",
+        "c++ variadic macro va_opt"
+      ]
     },
     {
       "id": "cpp-grammar-variable-tt-parameter-977e21c1",
@@ -17414,7 +18097,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/temp.param#nt:variable-tt-parameter",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): variable-tt-parameter.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp template parameter",
+        "c++ template parameter"
+      ]
     },
     {
       "id": "cpp-grammar-virt-specifier-832c4f4e",
@@ -17454,7 +18141,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/class.mem.general#nt:virt-specifier",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): virt-specifier.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp virt specifier",
+        "c++ override final"
+      ]
     },
     {
       "id": "cpp-grammar-virt-specifier-seq-a5328dbe",
@@ -17495,7 +18186,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/class.mem.general#nt:virt-specifier-seq",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): virt-specifier-seq.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp virt specifier seq",
+        "c++ virt specifier sequence"
+      ]
     },
     {
       "id": "cpp-grammar-yield-expression-74914fb5",
@@ -17535,7 +18230,11 @@
       "removed_in": null,
       "source_url": "https://eel.is/c++draft/expr.yield#nt:yield-expression",
       "provenance": "WG21 working draft, Annex A (eel.is rendering): yield-expression.",
-      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed."
+      "limitations": "Normalized grammar, not executable code. Not a published standard. Keyword tables and prose constraints outside the BNF are not indexed.",
+      "search_phrases": [
+        "cpp yield expression",
+        "c++ co_yield syntax"
+      ]
     }
   ]
 }

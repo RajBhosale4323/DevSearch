@@ -10283,7 +10283,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RESERVED_TOKEN",
       "provenance": "Rust Reference grammar summary: RESERVED_TOKEN.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reserved token",
+        "rust syntax reserved"
+      ]
     },
     {
       "id": "rust-grammar-reserved-token-double-quote-9d28165e",
@@ -10324,7 +10328,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RESERVED_TOKEN_DOUBLE_QUOTE",
       "provenance": "Rust Reference grammar summary: RESERVED_TOKEN_DOUBLE_QUOTE.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reserved token double quote",
+        "rust string literal token"
+      ]
     },
     {
       "id": "rust-grammar-reserved-token-lifetime-6c059e29",
@@ -10364,7 +10372,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RESERVED_TOKEN_LIFETIME",
       "provenance": "Rust Reference grammar summary: RESERVED_TOKEN_LIFETIME.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reserved token lifetime",
+        "rust lifetime token"
+      ]
     },
     {
       "id": "rust-grammar-reserved-token-pound-b0294e18",
@@ -10404,7 +10416,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RESERVED_TOKEN_POUND",
       "provenance": "Rust Reference grammar summary: RESERVED_TOKEN_POUND.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reserved token pound",
+        "rust pound token"
+      ]
     },
     {
       "id": "rust-grammar-reserved-token-single-quote-482f9deb",
@@ -10445,7 +10461,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RESERVED_TOKEN_SINGLE_QUOTE",
       "provenance": "Rust Reference grammar summary: RESERVED_TOKEN_SINGLE_QUOTE.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reserved token single quote",
+        "rust single quote token"
+      ]
     },
     {
       "id": "rust-grammar-rangeexclusivepattern-d9e56359",
@@ -10485,7 +10505,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeExclusivePattern",
       "provenance": "Rust Reference grammar summary: RangeExclusivePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range exclusive pattern",
+        "rust range pattern"
+      ]
     },
     {
       "id": "rust-grammar-rangeexpr-aa9b32e3",
@@ -10524,7 +10548,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeExpr",
       "provenance": "Rust Reference grammar summary: RangeExpr.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range expression",
+        "rust range syntax"
+      ]
     },
     {
       "id": "rust-grammar-rangeexpression-1b034409",
@@ -10563,7 +10591,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeExpression",
       "provenance": "Rust Reference grammar summary: RangeExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range expression",
+        "rust range types"
+      ]
     },
     {
       "id": "rust-grammar-rangefromexpr-b3819957",
@@ -10603,7 +10635,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeFromExpr",
       "provenance": "Rust Reference grammar summary: RangeFromExpr.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range from expression",
+        "rust range from"
+      ]
     },
     {
       "id": "rust-grammar-rangefrompattern-3dd260cc",
@@ -10643,7 +10679,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeFromPattern",
       "provenance": "Rust Reference grammar summary: RangeFromPattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range from pattern",
+        "rust range pattern from"
+      ]
     },
     {
       "id": "rust-grammar-rangefullexpr-bbdab2b8",
@@ -10683,7 +10723,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeFullExpr",
       "provenance": "Rust Reference grammar summary: RangeFullExpr.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range full expression",
+        "rust range full"
+      ]
     },
     {
       "id": "rust-grammar-rangeinclusiveexpr-0600fc93",
@@ -10723,7 +10767,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeInclusiveExpr",
       "provenance": "Rust Reference grammar summary: RangeInclusiveExpr.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range inclusive expression",
+        "rust range inclusive"
+      ]
     },
     {
       "id": "rust-grammar-rangeinclusivepattern-e4fe7e47",
@@ -10763,7 +10811,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeInclusivePattern",
       "provenance": "Rust Reference grammar summary: RangeInclusivePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range inclusive pattern",
+        "rust range pattern inclusive"
+      ]
     },
     {
       "id": "rust-grammar-rangepattern-5aec263d",
@@ -10802,7 +10854,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangePattern",
       "provenance": "Rust Reference grammar summary: RangePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range pattern",
+        "rust range pattern syntax"
+      ]
     },
     {
       "id": "rust-grammar-rangepatternbound-4a1e0d78",
@@ -10842,7 +10898,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangePatternBound",
       "provenance": "Rust Reference grammar summary: RangePatternBound.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range pattern bound",
+        "rust range bound"
+      ]
     },
     {
       "id": "rust-grammar-rangetoexclusivepattern-ec7abeed",
@@ -10883,7 +10943,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeToExclusivePattern",
       "provenance": "Rust Reference grammar summary: RangeToExclusivePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range pattern",
+        "rust exclusive range syntax"
+      ]
     },
     {
       "id": "rust-grammar-rangetoexpr-2e39dadf",
@@ -10923,7 +10987,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeToExpr",
       "provenance": "Rust Reference grammar summary: RangeToExpr.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range to expression",
+        "rust range syntax"
+      ]
     },
     {
       "id": "rust-grammar-rangetoinclusiveexpr-ac736867",
@@ -10964,7 +11032,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeToInclusiveExpr",
       "provenance": "Rust Reference grammar summary: RangeToInclusiveExpr.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust inclusive range",
+        "rust range to inclusive"
+      ]
     },
     {
       "id": "rust-grammar-rangetoinclusivepattern-84b45ceb",
@@ -11005,7 +11077,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RangeToInclusivePattern",
       "provenance": "Rust Reference grammar summary: RangeToInclusivePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust range pattern inclusive",
+        "rust pattern range"
+      ]
     },
     {
       "id": "rust-grammar-rawpointertype-e98f5383",
@@ -11045,7 +11121,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RawPointerType",
       "provenance": "Rust Reference grammar summary: RawPointerType.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust raw pointer type",
+        "rust pointer syntax"
+      ]
     },
     {
       "id": "rust-grammar-referencepattern-ce24ebbf",
@@ -11084,7 +11164,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-ReferencePattern",
       "provenance": "Rust Reference grammar summary: ReferencePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reference pattern",
+        "rust pattern matching reference"
+      ]
     },
     {
       "id": "rust-grammar-referencetype-229cdecb",
@@ -11123,7 +11207,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-ReferenceType",
       "provenance": "Rust Reference grammar summary: ReferenceType.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust reference type",
+        "rust reference syntax"
+      ]
     },
     {
       "id": "rust-grammar-regoperand-82f8bea8",
@@ -11162,7 +11250,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RegOperand",
       "provenance": "Rust Reference grammar summary: RegOperand.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust register operand",
+        "rust assembly operand"
+      ]
     },
     {
       "id": "rust-grammar-regspec-d72d5f8a",
@@ -11201,7 +11293,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RegSpec",
       "provenance": "Rust Reference grammar summary: RegSpec.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust register spec",
+        "rust assembly register"
+      ]
     },
     {
       "id": "rust-grammar-registerclass-df001b5e",
@@ -11240,7 +11336,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RegisterClass",
       "provenance": "Rust Reference grammar summary: RegisterClass.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust register class",
+        "rust assembly register class"
+      ]
     },
     {
       "id": "rust-grammar-restpattern-15a7d5da",
@@ -11279,7 +11379,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-RestPattern",
       "provenance": "Rust Reference grammar summary: RestPattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust rest pattern",
+        "rust pattern syntax"
+      ]
     },
     {
       "id": "rust-grammar-returnexpression-5cd69c51",
@@ -11318,7 +11422,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-ReturnExpression",
       "provenance": "Rust Reference grammar summary: ReturnExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust return expression",
+        "rust return value"
+      ]
     },
     {
       "id": "rust-grammar-string-continue-ff05a095",
@@ -11357,7 +11465,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-STRING_CONTINUE",
       "provenance": "Rust Reference grammar summary: STRING_CONTINUE.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust string continue",
+        "rust string newline"
+      ]
     },
     {
       "id": "rust-grammar-string-literal-74826e03",
@@ -11396,7 +11508,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-STRING_LITERAL",
       "provenance": "Rust Reference grammar summary: STRING_LITERAL.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust string literal",
+        "rust string syntax"
+      ]
     },
     {
       "id": "rust-grammar-suffix-837aaa33",
@@ -11433,7 +11549,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SUFFIX",
       "provenance": "Rust Reference grammar summary: SUFFIX.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust suffix",
+        "rust identifier suffix"
+      ]
     },
     {
       "id": "rust-grammar-suffix-no-e-6943fce3",
@@ -11473,7 +11593,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SUFFIX_NO_E",
       "provenance": "Rust Reference grammar summary: SUFFIX_NO_E.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust suffix no e",
+        "rust identifier suffix"
+      ]
     },
     {
       "id": "rust-grammar-scrutinee-58163a32",
@@ -11510,7 +11634,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Scrutinee",
       "provenance": "Rust Reference grammar summary: Scrutinee.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust scrutinee expression",
+        "rust match scrutinee"
+      ]
     },
     {
       "id": "rust-grammar-selfparam-ff957ece",
@@ -11549,7 +11677,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SelfParam",
       "provenance": "Rust Reference grammar summary: SelfParam.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust self parameter",
+        "rust self syntax"
+      ]
     },
     {
       "id": "rust-grammar-shorthandself-ec508090",
@@ -11588,7 +11720,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-ShorthandSelf",
       "provenance": "Rust Reference grammar summary: ShorthandSelf.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust shorthand self",
+        "rust self parameter syntax"
+      ]
     },
     {
       "id": "rust-grammar-simplepath-7e26dc6d",
@@ -11627,7 +11763,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SimplePath",
       "provenance": "Rust Reference grammar summary: SimplePath.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust simple path",
+        "rust path syntax"
+      ]
     },
     {
       "id": "rust-grammar-simplepathsegment-90b4ccd2",
@@ -11667,7 +11807,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SimplePathSegment",
       "provenance": "Rust Reference grammar summary: SimplePathSegment.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust simple path segment",
+        "rust path segment"
+      ]
     },
     {
       "id": "rust-grammar-slicepattern-d5553a79",
@@ -11706,7 +11850,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SlicePattern",
       "provenance": "Rust Reference grammar summary: SlicePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust slice pattern",
+        "rust slice matching"
+      ]
     },
     {
       "id": "rust-grammar-slicepatternitems-4f738d9a",
@@ -11746,7 +11894,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SlicePatternItems",
       "provenance": "Rust Reference grammar summary: SlicePatternItems.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust slice pattern items",
+        "rust slice pattern syntax"
+      ]
     },
     {
       "id": "rust-grammar-slicetype-2b8d2260",
@@ -11785,7 +11937,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-SliceType",
       "provenance": "Rust Reference grammar summary: SliceType.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust slice type",
+        "rust slice type syntax"
+      ]
     },
     {
       "id": "rust-grammar-statement-6171b2a4",
@@ -11822,7 +11978,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Statement",
       "provenance": "Rust Reference grammar summary: Statement.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust statement",
+        "rust statement syntax"
+      ]
     },
     {
       "id": "rust-grammar-statements-85f86d38",
@@ -11859,7 +12019,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Statements",
       "provenance": "Rust Reference grammar summary: Statements.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust statements",
+        "rust block statements"
+      ]
     },
     {
       "id": "rust-grammar-staticitem-ebfdda96",
@@ -11898,7 +12062,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StaticItem",
       "provenance": "Rust Reference grammar summary: StaticItem.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust static item",
+        "rust static variable"
+      ]
     },
     {
       "id": "rust-grammar-struct-5e95797a",
@@ -11935,7 +12103,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Struct",
       "provenance": "Rust Reference grammar summary: Struct.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct",
+        "rust struct definition"
+      ]
     },
     {
       "id": "rust-grammar-structbase-0e55aad5",
@@ -11974,7 +12146,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructBase",
       "provenance": "Rust Reference grammar summary: StructBase.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct base",
+        "rust struct update syntax"
+      ]
     },
     {
       "id": "rust-grammar-structexprfield-6cdeba8e",
@@ -12014,7 +12190,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructExprField",
       "provenance": "Rust Reference grammar summary: StructExprField.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct expr field",
+        "rust struct field"
+      ]
     },
     {
       "id": "rust-grammar-structexprfields-8df53266",
@@ -12054,7 +12234,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructExprFields",
       "provenance": "Rust Reference grammar summary: StructExprFields.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct expr fields",
+        "rust struct initialization"
+      ]
     },
     {
       "id": "rust-grammar-structexpression-e7ee0912",
@@ -12093,7 +12277,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructExpression",
       "provenance": "Rust Reference grammar summary: StructExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct expression",
+        "rust struct initialization"
+      ]
     },
     {
       "id": "rust-grammar-structfield-d78914e9",
@@ -12132,7 +12320,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructField",
       "provenance": "Rust Reference grammar summary: StructField.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct field syntax",
+        "define rust struct field"
+      ]
     },
     {
       "id": "rust-grammar-structfields-c725cc17",
@@ -12171,7 +12363,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructFields",
       "provenance": "Rust Reference grammar summary: StructFields.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct fields",
+        "rust multiple struct fields"
+      ]
     },
     {
       "id": "rust-grammar-structpattern-aa6e74f8",
@@ -12210,7 +12406,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructPattern",
       "provenance": "Rust Reference grammar summary: StructPattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct pattern",
+        "rust pattern matching struct"
+      ]
     },
     {
       "id": "rust-grammar-structpatternelements-a96ddbb0",
@@ -12250,7 +12450,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructPatternElements",
       "provenance": "Rust Reference grammar summary: StructPatternElements.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct pattern elements",
+        "rust struct match fields"
+      ]
     },
     {
       "id": "rust-grammar-structpatternetcetera-7c7e5120",
@@ -12291,7 +12495,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructPatternEtCetera",
       "provenance": "Rust Reference grammar summary: StructPatternEtCetera.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct pattern rest",
+        "rust struct match rest"
+      ]
     },
     {
       "id": "rust-grammar-structpatternfield-11d842be",
@@ -12331,7 +12539,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructPatternField",
       "provenance": "Rust Reference grammar summary: StructPatternField.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct pattern field",
+        "rust match struct field"
+      ]
     },
     {
       "id": "rust-grammar-structpatternfields-f83bc96b",
@@ -12371,7 +12583,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructPatternFields",
       "provenance": "Rust Reference grammar summary: StructPatternFields.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct pattern fields",
+        "rust match multiple fields"
+      ]
     },
     {
       "id": "rust-grammar-structstruct-685039fa",
@@ -12409,7 +12625,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-StructStruct",
       "provenance": "Rust Reference grammar summary: StructStruct.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust struct definition",
+        "define rust struct"
+      ]
     },
     {
       "id": "rust-grammar-tab-125fd55e",
@@ -12446,7 +12666,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TAB",
       "provenance": "Rust Reference grammar summary: TAB.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tab character",
+        "rust whitespace"
+      ]
     },
     {
       "id": "rust-grammar-tuple-index-384ea345",
@@ -12485,7 +12709,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TUPLE_INDEX",
       "provenance": "Rust Reference grammar summary: TUPLE_INDEX.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple index",
+        "rust tuple access"
+      ]
     },
     {
       "id": "rust-grammar-token-d2089be6",
@@ -12522,7 +12750,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Token",
       "provenance": "Rust Reference grammar summary: Token.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust token",
+        "rust lexer token"
+      ]
     },
     {
       "id": "rust-grammar-tokentree-c2e0ff9d",
@@ -12561,7 +12793,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TokenTree",
       "provenance": "Rust Reference grammar summary: TokenTree.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust token tree",
+        "rust macro tokens"
+      ]
     },
     {
       "id": "rust-grammar-trait-28e3e479",
@@ -12598,7 +12834,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Trait",
       "provenance": "Rust Reference grammar summary: Trait.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust trait definition",
+        "define rust trait"
+      ]
     },
     {
       "id": "rust-grammar-traitbound-95ee1e71",
@@ -12637,7 +12877,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TraitBound",
       "provenance": "Rust Reference grammar summary: TraitBound.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust trait bound",
+        "rust generic bounds"
+      ]
     },
     {
       "id": "rust-grammar-traitimpl-0b410cf0",
@@ -12676,7 +12920,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TraitImpl",
       "provenance": "Rust Reference grammar summary: TraitImpl.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust trait implementation",
+        "implement rust trait"
+      ]
     },
     {
       "id": "rust-grammar-traitobjecttype-eb444b1c",
@@ -12716,7 +12964,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TraitObjectType",
       "provenance": "Rust Reference grammar summary: TraitObjectType.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust trait object",
+        "rust dyn trait"
+      ]
     },
     {
       "id": "rust-grammar-traitobjecttypeonebound-1445e466",
@@ -12758,7 +13010,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TraitObjectTypeOneBound",
       "provenance": "Rust Reference grammar summary: TraitObjectTypeOneBound.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust trait object",
+        "rust dyn trait"
+      ]
     },
     {
       "id": "rust-grammar-trypropagationexpression-cb2bc37f",
@@ -12798,7 +13054,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TryPropagationExpression",
       "provenance": "Rust Reference grammar summary: TryPropagationExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust try propagation",
+        "rust question mark operator"
+      ]
     },
     {
       "id": "rust-grammar-tupleelements-2b1a5832",
@@ -12837,7 +13097,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleElements",
       "provenance": "Rust Reference grammar summary: TupleElements.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple elements",
+        "rust tuple syntax"
+      ]
     },
     {
       "id": "rust-grammar-tupleexpression-c0c20e60",
@@ -12876,7 +13140,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleExpression",
       "provenance": "Rust Reference grammar summary: TupleExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple expression",
+        "rust tuple creation"
+      ]
     },
     {
       "id": "rust-grammar-tuplefield-5e97bf75",
@@ -12915,7 +13183,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleField",
       "provenance": "Rust Reference grammar summary: TupleField.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple field",
+        "rust tuple struct field"
+      ]
     },
     {
       "id": "rust-grammar-tuplefields-fa1b3a26",
@@ -12954,7 +13226,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleFields",
       "provenance": "Rust Reference grammar summary: TupleFields.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple fields",
+        "rust tuple struct"
+      ]
     },
     {
       "id": "rust-grammar-tupleindexingexpression-12a22e05",
@@ -12994,7 +13270,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleIndexingExpression",
       "provenance": "Rust Reference grammar summary: TupleIndexingExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple indexing",
+        "rust tuple access"
+      ]
     },
     {
       "id": "rust-grammar-tuplepattern-199117be",
@@ -13033,7 +13313,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TuplePattern",
       "provenance": "Rust Reference grammar summary: TuplePattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple pattern",
+        "rust pattern matching"
+      ]
     },
     {
       "id": "rust-grammar-tuplepatternitems-78cebeca",
@@ -13073,7 +13357,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TuplePatternItems",
       "provenance": "Rust Reference grammar summary: TuplePatternItems.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple pattern",
+        "rust pattern matching"
+      ]
     },
     {
       "id": "rust-grammar-tuplestruct-55c50aa9",
@@ -13112,7 +13400,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleStruct",
       "provenance": "Rust Reference grammar summary: TupleStruct.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple struct",
+        "rust tuple struct definition"
+      ]
     },
     {
       "id": "rust-grammar-tuplestructitems-36127bd5",
@@ -13152,7 +13444,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleStructItems",
       "provenance": "Rust Reference grammar summary: TupleStructItems.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple struct items",
+        "rust tuple struct"
+      ]
     },
     {
       "id": "rust-grammar-tuplestructpattern-b466d3eb",
@@ -13192,7 +13488,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleStructPattern",
       "provenance": "Rust Reference grammar summary: TupleStructPattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple struct pattern",
+        "rust pattern matching"
+      ]
     },
     {
       "id": "rust-grammar-tupletype-66b5b3b7",
@@ -13231,7 +13531,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TupleType",
       "provenance": "Rust Reference grammar summary: TupleType.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust tuple type",
+        "rust tuple definition"
+      ]
     },
     {
       "id": "rust-grammar-type-baaddf70",
@@ -13268,7 +13572,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Type",
       "provenance": "Rust Reference grammar summary: Type.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type",
+        "rust type system"
+      ]
     },
     {
       "id": "rust-grammar-typealias-6b9d6554",
@@ -13307,7 +13615,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeAlias",
       "provenance": "Rust Reference grammar summary: TypeAlias.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type alias",
+        "rust type definition"
+      ]
     },
     {
       "id": "rust-grammar-typeboundwhereclauseitem-7757f73e",
@@ -13349,7 +13661,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeBoundWhereClauseItem",
       "provenance": "Rust Reference grammar summary: TypeBoundWhereClauseItem.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type bound where clause",
+        "rust where clause syntax"
+      ]
     },
     {
       "id": "rust-grammar-typecastexpression-dadc8a98",
@@ -13389,7 +13705,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeCastExpression",
       "provenance": "Rust Reference grammar summary: TypeCastExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type cast expression",
+        "rust as keyword cast"
+      ]
     },
     {
       "id": "rust-grammar-typenobounds-de4ef7e5",
@@ -13429,7 +13749,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeNoBounds",
       "provenance": "Rust Reference grammar summary: TypeNoBounds.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type no bounds",
+        "rust type syntax"
+      ]
     },
     {
       "id": "rust-grammar-typeparam-807561a2",
@@ -13468,7 +13792,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeParam",
       "provenance": "Rust Reference grammar summary: TypeParam.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type param",
+        "rust generic type parameter"
+      ]
     },
     {
       "id": "rust-grammar-typeparambound-13e0056b",
@@ -13508,7 +13836,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeParamBound",
       "provenance": "Rust Reference grammar summary: TypeParamBound.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type param bound",
+        "rust generic trait bound"
+      ]
     },
     {
       "id": "rust-grammar-typeparambounds-7b08cce6",
@@ -13548,7 +13880,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypeParamBounds",
       "provenance": "Rust Reference grammar summary: TypeParamBounds.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type param bounds",
+        "rust multiple trait bounds"
+      ]
     },
     {
       "id": "rust-grammar-typepath-03e6411e",
@@ -13587,7 +13923,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypePath",
       "provenance": "Rust Reference grammar summary: TypePath.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type path",
+        "rust path syntax"
+      ]
     },
     {
       "id": "rust-grammar-typepathfn-72362c9c",
@@ -13627,7 +13967,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypePathFn",
       "provenance": "Rust Reference grammar summary: TypePathFn.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type path fn",
+        "rust function type path"
+      ]
     },
     {
       "id": "rust-grammar-typepathfninputs-62336ad2",
@@ -13668,7 +14012,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypePathFnInputs",
       "provenance": "Rust Reference grammar summary: TypePathFnInputs.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type path fn inputs",
+        "rust function type inputs"
+      ]
     },
     {
       "id": "rust-grammar-typepathsegment-3d5f4e57",
@@ -13708,7 +14056,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypePathSegment",
       "provenance": "Rust Reference grammar summary: TypePathSegment.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust type path segment",
+        "rust path segment"
+      ]
     },
     {
       "id": "rust-grammar-typedself-9441faf7",
@@ -13747,7 +14099,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-TypedSelf",
       "provenance": "Rust Reference grammar summary: TypedSelf.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust typed self",
+        "rust self type"
+      ]
     },
     {
       "id": "rust-grammar-unicode-escape-cb4c8e2f",
@@ -13786,7 +14142,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UNICODE_ESCAPE",
       "provenance": "Rust Reference grammar summary: UNICODE_ESCAPE.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust unicode escape",
+        "rust unicode escape sequence"
+      ]
     },
     {
       "id": "rust-grammar-underscoreexpression-3e41596e",
@@ -13825,7 +14185,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UnderscoreExpression",
       "provenance": "Rust Reference grammar summary: UnderscoreExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust underscore expression",
+        "rust underscore placeholder"
+      ]
     },
     {
       "id": "rust-grammar-union-22b99db1",
@@ -13862,7 +14226,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Union",
       "provenance": "Rust Reference grammar summary: Union.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust union",
+        "rust union type"
+      ]
     },
     {
       "id": "rust-grammar-unsafeblockexpression-5fd104fa",
@@ -13902,7 +14270,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UnsafeBlockExpression",
       "provenance": "Rust Reference grammar summary: UnsafeBlockExpression.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust unsafe block",
+        "rust unsafe code"
+      ]
     },
     {
       "id": "rust-grammar-usebound-08afd648",
@@ -13941,7 +14313,10 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UseBound",
       "provenance": "Rust Reference grammar summary: UseBound.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust use bound"
+      ]
     },
     {
       "id": "rust-grammar-useboundgenericarg-4148695e",
@@ -13982,7 +14357,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UseBoundGenericArg",
       "provenance": "Rust Reference grammar summary: UseBoundGenericArg.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust use bound generic arg",
+        "rust generic argument"
+      ]
     },
     {
       "id": "rust-grammar-useboundgenericargs-5b3e5f3b",
@@ -14023,7 +14402,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UseBoundGenericArgs",
       "provenance": "Rust Reference grammar summary: UseBoundGenericArgs.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust generic args",
+        "bound generic arguments"
+      ]
     },
     {
       "id": "rust-grammar-usedeclaration-46f72d62",
@@ -14062,7 +14445,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UseDeclaration",
       "provenance": "Rust Reference grammar summary: UseDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust use declaration",
+        "import module"
+      ]
     },
     {
       "id": "rust-grammar-usetree-415055c4",
@@ -14101,7 +14488,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-UseTree",
       "provenance": "Rust Reference grammar summary: UseTree.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust use tree",
+        "nested imports"
+      ]
     },
     {
       "id": "rust-grammar-visitem-d33539b8",
@@ -14140,7 +14531,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-VisItem",
       "provenance": "Rust Reference grammar summary: VisItem.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust vis item",
+        "visibility item"
+      ]
     },
     {
       "id": "rust-grammar-visibility-7448611d",
@@ -14177,7 +14572,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-Visibility",
       "provenance": "Rust Reference grammar summary: Visibility.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust visibility",
+        "pub keyword"
+      ]
     },
     {
       "id": "rust-grammar-whitespace-64b453f2",
@@ -14214,7 +14613,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-WHITESPACE",
       "provenance": "Rust Reference grammar summary: WHITESPACE.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust whitespace",
+        "whitespace characters"
+      ]
     },
     {
       "id": "rust-grammar-whereclause-81205a93",
@@ -14253,7 +14656,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-WhereClause",
       "provenance": "Rust Reference grammar summary: WhereClause.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust where clause",
+        "where clause"
+      ]
     },
     {
       "id": "rust-grammar-whereclauseitem-410b6350",
@@ -14293,7 +14700,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-WhereClauseItem",
       "provenance": "Rust Reference grammar summary: WhereClauseItem.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust where clause item",
+        "where clause item"
+      ]
     },
     {
       "id": "rust-grammar-wildcardpattern-089c906a",
@@ -14332,7 +14743,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-WildcardPattern",
       "provenance": "Rust Reference grammar summary: WildcardPattern.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust wildcard pattern",
+        "underscore pattern"
+      ]
     },
     {
       "id": "rust-grammar-xid-continue-9be89230",
@@ -14371,7 +14786,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-XID_Continue",
       "provenance": "Rust Reference grammar summary: XID_Continue.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust xid continue",
+        "unicode identifier"
+      ]
     },
     {
       "id": "rust-grammar-xid-start-76f2f4ab",
@@ -14410,7 +14829,11 @@
       "removed_in": null,
       "source_url": "https://doc.rust-lang.org/1.95.0/reference/grammar.html#grammar-summary-XID_Start",
       "provenance": "Rust Reference grammar summary: XID_Start.",
-      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints."
+      "limitations": "Normalized grammar, not executable code. Does not distinguish edition-specific behavior, railroad annotations or macro expansion constraints.",
+      "search_phrases": [
+        "rust xid start",
+        "unicode identifier start"
+      ]
     }
   ]
 }

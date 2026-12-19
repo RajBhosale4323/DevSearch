@@ -5636,7 +5636,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous element",
+        "bs4 find previous tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_previous_sibling",
@@ -5657,7 +5661,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous sibling",
+        "bs4 find previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.find_previous_siblings",
@@ -5678,7 +5686,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup find previous siblings",
+        "bs4 find all previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.format_string",
@@ -5698,7 +5710,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup format string",
+        "bs4 string formatter"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.formatter_for_name",
@@ -5719,7 +5735,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup formatter for name",
+        "bs4 formatter name"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.get",
@@ -5738,7 +5758,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag get",
+        "bs4 get attribute"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.getText",
@@ -5757,7 +5781,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text",
+        "bs4 get text content"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.get_attribute_list",
@@ -5778,7 +5806,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get attribute list",
+        "bs4 get attribute list"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.get_text",
@@ -5798,7 +5830,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get text",
+        "bs4 get text"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.has_attr",
@@ -5818,7 +5854,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup has attr",
+        "bs4 check attribute"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.has_key",
@@ -5838,7 +5878,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup has key",
+        "bs4 check key"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.hidden",
@@ -5857,7 +5901,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag hidden",
+        "bs4 hidden attribute"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.insert_after",
@@ -5877,7 +5925,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup insert after",
+        "bs4 insert after tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.insert_before",
@@ -5897,7 +5949,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup insert before",
+        "bs4 insert before tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.isSelfClosing",
@@ -5916,7 +5972,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup is self closing",
+        "bs4 check self closing"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.is_empty_element",
@@ -5937,7 +5997,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup is empty element",
+        "bs4 check empty element"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.known_xml",
@@ -5957,7 +6021,11 @@
         "xml"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag known xml",
+        "bs4 xml tag check"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.new_string",
@@ -5977,7 +6045,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag new string",
+        "bs4 create new string"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.new_tag",
@@ -5996,7 +6068,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag new tag",
+        "bs4 create new element"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.next",
@@ -6015,7 +6091,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag next",
+        "bs4 next element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.nextGenerator",
@@ -6034,7 +6114,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag next generator",
+        "bs4 next element iterator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.nextSibling",
@@ -6053,7 +6137,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag next sibling",
+        "bs4 next sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.nextSiblingGenerator",
@@ -6072,7 +6160,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag next sibling generator",
+        "bs4 sibling iterator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.next_elements",
@@ -6092,7 +6184,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag next elements",
+        "bs4 next elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.next_siblings",
@@ -6112,7 +6208,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag next siblings",
+        "bs4 next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.parentGenerator",
@@ -6131,7 +6231,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag parent generator",
+        "bs4 parent iterator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.parents",
@@ -6150,7 +6254,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag parents",
+        "bs4 get parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.parserClass",
@@ -6169,7 +6277,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag parser class",
+        "bs4 parser class"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.prettify",
@@ -6188,7 +6300,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag prettify",
+        "bs4 format html"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.previous",
@@ -6207,7 +6323,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag previous",
+        "bs4 previous element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.previousGenerator",
@@ -6226,7 +6346,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag previous generator",
+        "bs4 previous iterator"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.previousSibling",
@@ -6245,7 +6369,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag previous sibling",
+        "bs4 previous sibling"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.previousSiblingGenerator",
@@ -6264,7 +6392,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous sibling generator",
+        "bs4 iterate previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.previous_elements",
@@ -6284,7 +6416,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous elements",
+        "bs4 get previous elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.previous_siblings",
@@ -6304,7 +6440,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous siblings",
+        "bs4 get previous siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.recursiveChildGenerator",
@@ -6323,7 +6463,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup recursive child generator",
+        "bs4 iterate children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.renderContents",
@@ -6342,7 +6486,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup render contents",
+        "bs4 get tag contents"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.replaceWith",
@@ -6361,7 +6509,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with",
+        "bs4 replace tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.replaceWithChildren",
@@ -6380,7 +6532,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with children",
+        "bs4 replace tag children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.replace_with",
@@ -6400,7 +6556,11 @@
         "with"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with",
+        "bs4 replace element"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.replace_with_children",
@@ -6421,7 +6581,11 @@
         "with"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup replace with children",
+        "bs4 replace children"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.select",
@@ -6440,7 +6604,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup select",
+        "bs4 css selector"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.select_one",
@@ -6460,7 +6628,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup select one",
+        "bs4 find css selector"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.self_and_descendants",
@@ -6481,7 +6653,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and descendants",
+        "bs4 get descendants"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.self_and_next_elements",
@@ -6503,7 +6679,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and next elements",
+        "bs4 get next elements"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.self_and_next_siblings",
@@ -6525,7 +6705,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and next siblings",
+        "bs4 get next siblings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.self_and_parents",
@@ -6546,7 +6730,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup self and parents",
+        "bs4 get parents"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.self_and_previous_elements",
@@ -6568,7 +6756,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup get previous elements",
+        "bs4 previous tags"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.self_and_previous_siblings",
@@ -6590,7 +6782,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup previous siblings",
+        "bs4 get siblings"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.setup",
@@ -6609,7 +6805,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag setup",
+        "bs4 initialize tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.smooth",
@@ -6628,7 +6828,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup smooth tag",
+        "bs4 clean tag"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.string",
@@ -6647,7 +6851,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag string",
+        "bs4 get text"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.strings",
@@ -6666,7 +6874,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag strings",
+        "bs4 get all strings"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.stripped_strings",
@@ -6686,7 +6898,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup stripped strings",
+        "bs4 get clean text"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:bs4.Tag.text",
@@ -6705,7 +6921,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup tag text",
+        "bs4 get tag text"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.unwrap",
@@ -6724,7 +6944,11 @@
         "web-scraping"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup unwrap tag",
+        "bs4 remove tag"
+      ]
     },
     {
       "id": "web-scraping:api:method:bs4.Tag.wrap",
@@ -6743,7 +6967,11 @@
         "wrap"
       ],
       "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "beautifulsoup wrap tag",
+        "bs4 wrap element"
+      ]
     },
     {
       "id": "web-scraping:api:module:requests",
@@ -6759,7 +6987,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#module-requests",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests library",
+        "python http requests"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.ConnectTimeout",
@@ -6777,7 +7009,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.ConnectTimeout",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests connect timeout",
+        "http connection timeout"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.ConnectionError",
@@ -6795,7 +7031,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.ConnectionError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests connection error",
+        "http connection error"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.HTTPError",
@@ -6813,7 +7053,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.HTTPError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests http error",
+        "http request error"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.JSONDecodeError",
@@ -6831,7 +7075,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.JSONDecodeError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests json error",
+        "http json decode error"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.PreparedRequest",
@@ -6849,7 +7097,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepared request",
+        "http prepared request"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.PreparedRequest.body",
@@ -6868,7 +7120,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.body",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest body",
+        "python requests request body"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.deregister_hook",
@@ -6888,7 +7144,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.deregister_hook",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests deregister hook",
+        "python requests hooks"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.PreparedRequest.headers",
@@ -6907,7 +7167,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest headers",
+        "python requests headers"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.PreparedRequest.hooks",
@@ -6926,7 +7190,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.hooks",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest hooks",
+        "python requests hooks"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.PreparedRequest.method",
@@ -6945,7 +7213,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.method",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest method",
+        "python requests method"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.PreparedRequest.path_url",
@@ -6965,7 +7237,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.path_url",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest path_url",
+        "python requests url"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare",
@@ -6984,7 +7260,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest prepare",
+        "python requests prepare"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_auth",
@@ -7004,7 +7284,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_auth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_auth",
+        "python requests auth"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_body",
@@ -7024,7 +7308,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_body",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_body",
+        "python requests body"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_content_length",
@@ -7045,7 +7333,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_content_length",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_content_length",
+        "python requests headers"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_cookies",
@@ -7065,7 +7357,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_cookies",
+        "python requests cookies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_headers",
@@ -7085,7 +7381,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_headers",
+        "python requests headers"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_hooks",
@@ -7105,7 +7405,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_hooks",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_hooks",
+        "python requests hooks"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_method",
@@ -7124,7 +7428,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_method",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_method",
+        "python requests method"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.prepare_url",
@@ -7144,7 +7452,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.prepare_url",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare_url",
+        "python requests url"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.PreparedRequest.register_hook",
@@ -7164,7 +7476,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.register_hook",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests register hook",
+        "add request hook"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.PreparedRequest.url",
@@ -7183,7 +7499,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest.url",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests preparedrequest url",
+        "get request url"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.ReadTimeout",
@@ -7201,7 +7521,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.ReadTimeout",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests readtimeout",
+        "requests timeout exception"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.Request",
@@ -7219,7 +7543,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Request",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request object",
+        "python requests request class"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Request.deregister_hook",
@@ -7239,7 +7567,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Request.deregister_hook",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests deregister hook",
+        "remove request hook"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Request.prepare",
@@ -7258,7 +7590,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Request.prepare",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request prepare",
+        "prepare requests request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Request.register_hook",
@@ -7278,7 +7614,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Request.register_hook",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests register hook",
+        "add request hook"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.RequestException",
@@ -7296,7 +7636,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.RequestException",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request exception",
+        "requests error handling"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.Response",
@@ -7314,7 +7658,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response object",
+        "python requests response"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.apparent_encoding",
@@ -7334,7 +7682,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.apparent_encoding",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests apparent encoding",
+        "requests detect encoding"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Response.close",
@@ -7353,7 +7705,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.close",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response close",
+        "close requests response"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.content",
@@ -7372,7 +7728,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.content",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response content",
+        "requests get content"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.cookies",
@@ -7391,7 +7751,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response cookies",
+        "requests get cookies"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.elapsed",
@@ -7410,7 +7774,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.elapsed",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response elapsed",
+        "requests response time"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.encoding",
@@ -7429,7 +7797,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.encoding",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response encoding",
+        "requests get encoding"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.headers",
@@ -7448,7 +7820,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response headers",
+        "requests get headers"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.history",
@@ -7467,7 +7843,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.history",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response history",
+        "requests redirect history"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.is_redirect",
@@ -7487,7 +7867,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.is_redirect",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests is redirect",
+        "check if redirect"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Response.iter_content",
@@ -7507,7 +7891,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.iter_content",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests iter content",
+        "stream response content"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Response.iter_lines",
@@ -7527,7 +7915,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.iter_lines",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests iter lines",
+        "read response lines"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Response.json",
@@ -7546,7 +7938,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.json",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests json",
+        "parse json response"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.links",
@@ -7565,7 +7961,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.links",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests links",
+        "parse response links"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.next",
@@ -7584,7 +7984,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.next",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests next",
+        "next response"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.ok",
@@ -7603,7 +8007,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.ok",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests ok",
+        "check status ok"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Response.raise_for_status",
@@ -7624,7 +8032,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.raise_for_status",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests raise for status",
+        "raise http error"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.raw",
@@ -7643,7 +8055,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.raw",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests raw",
+        "raw response"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.reason",
@@ -7662,7 +8078,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.reason",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests reason",
+        "response reason"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.request",
@@ -7681,7 +8101,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.request",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request",
+        "response request"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.status_code",
@@ -7701,7 +8125,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.status_code",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests status code",
+        "http status code"
+      ]
     },
     {
       "id": "web-scraping:api:property:requests.Response.text",
@@ -7720,7 +8148,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.text",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests text",
+        "response text"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Response.url",
@@ -7739,7 +8171,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response.url",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests url",
+        "response url"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.Session",
@@ -7757,7 +8193,10 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.auth",
@@ -7776,7 +8215,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.auth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session auth",
+        "session auth"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.cert",
@@ -7795,7 +8238,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.cert",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session cert",
+        "session cert"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.close",
@@ -7814,7 +8261,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.close",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session close",
+        "close session"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.cookies",
@@ -7833,7 +8284,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session cookies",
+        "get session cookies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.delete",
@@ -7852,7 +8307,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.delete",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session delete",
+        "send delete request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.get",
@@ -7871,7 +8330,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.get",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session get",
+        "send get request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.get_adapter",
@@ -7891,7 +8354,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.get_adapter",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session adapter",
+        "get request adapter"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.get_redirect_target",
@@ -7912,7 +8379,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.get_redirect_target",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests redirect target",
+        "get redirect url"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.head",
@@ -7931,7 +8402,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.head",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session head",
+        "send head request"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.headers",
@@ -7950,7 +8425,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session headers",
+        "get session headers"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.hooks",
@@ -7969,7 +8448,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.hooks",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session hooks",
+        "session request hooks"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.max_redirects",
@@ -7989,7 +8472,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.max_redirects",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests max redirects",
+        "set max redirects"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.merge_environment_settings",
@@ -8010,7 +8497,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.merge_environment_settings",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests merge settings",
+        "merge environment settings"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.mount",
@@ -8029,7 +8520,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.mount",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session mount",
+        "mount adapter to session"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.options",
@@ -8048,7 +8543,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.options",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session options",
+        "send options request"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.params",
@@ -8067,7 +8566,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.params",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session params",
+        "session default params"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.patch",
@@ -8086,7 +8589,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.patch",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session patch",
+        "send patch request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.post",
@@ -8105,7 +8612,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.post",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session post",
+        "send post request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.prepare_request",
@@ -8125,7 +8636,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.prepare_request",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepare request",
+        "prepare request object"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.proxies",
@@ -8144,7 +8659,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.proxies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session proxies",
+        "session proxies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.put",
@@ -8163,7 +8682,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.put",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session put",
+        "send put request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.rebuild_auth",
@@ -8183,7 +8706,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.rebuild_auth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests rebuild auth",
+        "rebuild session auth"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.rebuild_method",
@@ -8202,7 +8729,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.rebuild_method",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests rebuild method",
+        "rebuild request method"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.rebuild_proxies",
@@ -8222,7 +8753,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.rebuild_proxies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session rebuild proxies",
+        "update session proxy settings"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.request",
@@ -8241,7 +8776,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.request",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session request",
+        "make custom http request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.resolve_redirects",
@@ -8261,7 +8800,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.resolve_redirects",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests resolve redirects",
+        "handle http redirects"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.send",
@@ -8280,7 +8823,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.send",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session send",
+        "send prepared request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.Session.should_strip_auth",
@@ -8301,7 +8848,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.should_strip_auth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests strip auth",
+        "remove auth on redirect"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.stream",
@@ -8320,7 +8871,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.stream",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session stream",
+        "stream http response"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.trust_env",
@@ -8340,7 +8895,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.trust_env",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests trust env",
+        "use environment proxies"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.Session.verify",
@@ -8359,7 +8918,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session.verify",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests verify ssl",
+        "disable ssl verification"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.Timeout",
@@ -8377,7 +8940,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Timeout",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests timeout",
+        "set request timeout"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.TooManyRedirects",
@@ -8395,7 +8962,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.TooManyRedirects",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests too many redirects",
+        "handle redirect limit"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.adapters.BaseAdapter",
@@ -8414,7 +8985,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.BaseAdapter",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests base adapter",
+        "custom requests adapter"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.BaseAdapter.close",
@@ -8434,7 +9009,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.BaseAdapter.close",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter close",
+        "close http adapter"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.BaseAdapter.send",
@@ -8454,7 +9033,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.BaseAdapter.send",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter send",
+        "send request via adapter"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.adapters.HTTPAdapter",
@@ -8473,7 +9056,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests http adapter",
+        "requests connection pool"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.add_headers",
@@ -8494,7 +9081,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.add_headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter add headers",
+        "add headers to request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.build_connection_pool_key_attributes",
@@ -8518,7 +9109,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.build_connection_pool_key_attributes",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter pool key",
+        "build connection pool key"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.build_response",
@@ -8539,7 +9134,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.build_response",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter build response",
+        "create response from adapter"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.cert_verify",
@@ -8560,7 +9159,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.cert_verify",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter cert verify",
+        "verify ssl cert"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.close",
@@ -8580,7 +9183,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.close",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter close",
+        "close requests adapter"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.get_connection",
@@ -8601,7 +9208,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.get_connection",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests adapter get connection",
+        "get connection from pool"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.get_connection_with_tls_context",
@@ -8625,7 +9236,11 @@
         "with"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.get_connection_with_tls_context",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests tls connection",
+        "httpadapter tls context"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.init_poolmanager",
@@ -8646,7 +9261,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.init_poolmanager",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests init poolmanager",
+        "httpadapter pool manager"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.proxy_headers",
@@ -8667,7 +9286,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.proxy_headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests proxy headers",
+        "httpadapter proxy headers"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.proxy_manager_for",
@@ -8689,7 +9312,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.proxy_manager_for",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests proxy manager",
+        "httpadapter proxy manager"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.request_url",
@@ -8710,7 +9337,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.request_url",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request url",
+        "httpadapter request url"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.adapters.HTTPAdapter.send",
@@ -8730,7 +9361,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.adapters.HTTPAdapter.send",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests send request",
+        "httpadapter send method"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.auth.AuthBase",
@@ -8749,7 +9384,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.auth.AuthBase",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests authbase",
+        "requests authentication base class"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.auth.HTTPBasicAuth",
@@ -8768,7 +9407,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.auth.HTTPBasicAuth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests httpbasicauth",
+        "requests basic authentication"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.auth.HTTPDigestAuth",
@@ -8787,7 +9430,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.auth.HTTPDigestAuth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests httpdigestauth",
+        "requests digest authentication"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.auth.HTTPProxyAuth",
@@ -8806,7 +9453,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.auth.HTTPProxyAuth",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests httpproxyauth",
+        "requests proxy authentication"
+      ]
     },
     {
       "id": "web-scraping:api:attribute:requests.codes",
@@ -8824,7 +9475,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.codes",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests status codes",
+        "requests response codes"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.cookies.CookieConflictError",
@@ -8843,7 +9498,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.CookieConflictError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookieconflicterror",
+        "requests cookie conflict error"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.CookieConflictError.add_note",
@@ -8864,7 +9523,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.CookieConflictError.add_note",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookieconflicterror add_note",
+        "add note to cookie error"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.CookieConflictError.with_traceback",
@@ -8885,7 +9548,11 @@
         "with"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.CookieConflictError.with_traceback",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookieconflicterror traceback",
+        "cookie error traceback"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.cookies.RequestsCookieJar",
@@ -8904,7 +9571,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests requestscookiejar",
+        "requests cookie jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.add_cookie_header",
@@ -8926,7 +9597,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.add_cookie_header",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests add_cookie_header",
+        "add cookie header to request"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.clear",
@@ -8946,7 +9621,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.clear",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookiejar clear",
+        "clear cookies from jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.clear_expired_cookies",
@@ -8967,7 +9646,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.clear_expired_cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests clear_expired_cookies",
+        "clear expired cookies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.clear_session_cookies",
@@ -8988,7 +9671,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.clear_session_cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests clear_session_cookies",
+        "clear session cookies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.copy",
@@ -9008,7 +9695,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.copy",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookiejar copy",
+        "copy cookie jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.extract_cookies",
@@ -9028,7 +9719,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.extract_cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests extract_cookies",
+        "extract cookies from response"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.get",
@@ -9048,7 +9743,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.get",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar get",
+        "get cookie value requests"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.get_dict",
@@ -9069,7 +9768,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.get_dict",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar get_dict",
+        "convert cookies to dict"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.get_policy",
@@ -9090,7 +9793,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.get_policy",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar get_policy",
+        "get requests cookie policy"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.items",
@@ -9110,7 +9817,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.items",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar items",
+        "iterate requests cookies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.iteritems",
@@ -9130,7 +9841,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.iteritems",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar iteritems",
+        "iterate requests cookie items"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.iterkeys",
@@ -9150,7 +9865,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.iterkeys",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar iterkeys",
+        "iterate requests cookie keys"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.itervalues",
@@ -9170,7 +9889,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.itervalues",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar itervalues",
+        "iterate requests cookie values"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.keys",
@@ -9190,7 +9913,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.keys",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar keys",
+        "get requests cookie keys"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.list_domains",
@@ -9211,7 +9938,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.list_domains",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar list_domains",
+        "list cookie domains"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.list_paths",
@@ -9232,7 +9963,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.list_paths",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar list_paths",
+        "list cookie paths"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.make_cookies",
@@ -9252,7 +9987,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.make_cookies",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar make_cookies",
+        "create cookies from response"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.multiple_domains",
@@ -9273,7 +10012,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.multiple_domains",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar multiple_domains",
+        "check multiple domains cookies"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.pop",
@@ -9293,7 +10036,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.pop",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar pop",
+        "remove cookie from jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.popitem",
@@ -9313,7 +10060,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.popitem",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar popitem",
+        "remove last cookie"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.set",
@@ -9333,7 +10084,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.set",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar set",
+        "set cookie in jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.set_cookie",
@@ -9354,7 +10109,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.set_cookie",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar set_cookie",
+        "add cookie object to jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.set_cookie_if_ok",
@@ -9377,7 +10136,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.set_cookie_if_ok",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar set_cookie_if_ok",
+        "set cookie if valid"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.setdefault",
@@ -9397,7 +10160,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.setdefault",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar setdefault",
+        "set default cookie value"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.update",
@@ -9417,7 +10184,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.update",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar update",
+        "update cookie jar"
+      ]
     },
     {
       "id": "web-scraping:api:method:requests.cookies.RequestsCookieJar.values",
@@ -9437,7 +10208,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.RequestsCookieJar.values",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookie jar values",
+        "get cookie values"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.cookies.cookiejar_from_dict",
@@ -9458,7 +10233,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.cookies.cookiejar_from_dict",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests cookiejar_from_dict",
+        "create cookie jar from dict"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.delete",
@@ -9476,7 +10255,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.delete",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests delete",
+        "requests delete request"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.ConnectTimeout",
@@ -9495,7 +10278,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.ConnectTimeout",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests connecttimeout",
+        "requests connection timeout error"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.ConnectionError",
@@ -9514,7 +10301,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.ConnectionError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests connection error",
+        "http connection failed"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.HTTPError",
@@ -9533,7 +10324,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.HTTPError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests http error",
+        "http request failed"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.JSONDecodeError",
@@ -9552,7 +10347,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.JSONDecodeError",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests json decode error",
+        "json parsing error requests"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.ReadTimeout",
@@ -9571,7 +10370,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.ReadTimeout",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests read timeout",
+        "http read timeout"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.RequestException",
@@ -9590,7 +10393,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.RequestException",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request exception",
+        "base requests exception"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.Timeout",
@@ -9609,7 +10416,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Timeout",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests timeout",
+        "http request timeout"
+      ]
     },
     {
       "id": "web-scraping:api:exception:requests.exceptions.TooManyRedirects",
@@ -9628,7 +10439,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.TooManyRedirects",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests too many redirects",
+        "too many redirects error"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.get",
@@ -9646,7 +10461,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.get",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests get",
+        "http get request"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.head",
@@ -9664,7 +10483,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.head",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests head",
+        "http head request"
+      ]
     },
     {
       "id": "web-scraping:api:module:requests.models",
@@ -9682,7 +10505,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/user/quickstart/#module-requests.models",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests models",
+        "requests internal models"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.models.PreparedRequest",
@@ -9701,7 +10528,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.PreparedRequest",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests prepared request",
+        "prepared http request"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.models.Request",
@@ -9720,7 +10551,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Request",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request object",
+        "create request object"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.models.Response",
@@ -9739,7 +10574,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Response",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests response object",
+        "http response object"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.patch",
@@ -9757,7 +10596,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.patch",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests patch",
+        "http patch request"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.post",
@@ -9775,7 +10618,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.post",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests post",
+        "http post request"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.put",
@@ -9793,7 +10640,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.put",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests put",
+        "http put request"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.request",
@@ -9811,7 +10662,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.request",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests request",
+        "generic http request"
+      ]
     },
     {
       "id": "web-scraping:api:class:requests.sessions.Session",
@@ -9830,7 +10685,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.Session",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests session",
+        "http session object"
+      ]
     },
     {
       "id": "web-scraping:api:module:requests.status_codes",
@@ -9849,7 +10708,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#module-requests.status_codes",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests status codes",
+        "http status codes"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.utils.add_dict_to_cookiejar",
@@ -9871,7 +10734,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.utils.add_dict_to_cookiejar",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests add cookie",
+        "add cookie to jar"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.utils.dict_from_cookiejar",
@@ -9892,7 +10759,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.utils.dict_from_cookiejar",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests dict from cookiejar",
+        "convert cookiejar to dict"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.utils.get_encoding_from_headers",
@@ -9914,7 +10785,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.utils.get_encoding_from_headers",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests get encoding",
+        "get encoding from headers"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.utils.get_encodings_from_content",
@@ -9936,7 +10811,11 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.utils.get_encodings_from_content",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "requests get encodings",
+        "get encoding from content"
+      ]
     },
     {
       "id": "web-scraping:api:function:requests.utils.get_unicode_from_response",
@@ -9958,7 +10837,10 @@
         "web-scraping"
       ],
       "doc_link": "https://requests.readthedocs.io/en/latest/api/#requests.utils.get_unicode_from_response",
-      "source_version": "2.34.2 + Beautiful Soup 4.15.0"
+      "source_version": "2.34.2 + Beautiful Soup 4.15.0",
+      "search_phrases": [
+        "python requests get_unicode_from_response"
+      ]
     }
   ]
 }

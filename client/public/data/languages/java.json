@@ -10048,7 +10048,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-ReservedKeyword",
       "provenance": "Oracle JLS chapters 3 and 19: ReservedKeyword.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java reserved keywords list",
+        "java language keywords"
+      ]
     },
     {
       "id": "java-grammar-resource-eb7a842f",
@@ -10084,7 +10088,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: Resource.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java resource declaration",
+        "java try with resources"
+      ]
     },
     {
       "id": "java-grammar-resourcelist-20f3ab17",
@@ -10122,7 +10130,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: ResourceList.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java resource list",
+        "java try with resources list"
+      ]
     },
     {
       "id": "java-grammar-resourcespecification-8c7b652a",
@@ -10160,7 +10172,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: ResourceSpecification.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java resource specification",
+        "java try with resources spec"
+      ]
     },
     {
       "id": "java-grammar-result-6e7d50e8",
@@ -10196,7 +10212,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: Result.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java method result type",
+        "java return type"
+      ]
     },
     {
       "id": "java-grammar-returnstatement-2b858b0e",
@@ -10234,7 +10254,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: ReturnStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java return statement",
+        "java return syntax"
+      ]
     },
     {
       "id": "java-grammar-separator-be237eda",
@@ -10270,7 +10294,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-Separator",
       "provenance": "Oracle JLS chapters 3 and 19: Separator.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java separator characters",
+        "java syntax separators"
+      ]
     },
     {
       "id": "java-grammar-shiftexpression-0bcd5d86",
@@ -10308,7 +10336,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-15",
       "provenance": "Oracle JLS chapters 3 and 19: ShiftExpression.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java shift expression",
+        "java bitwise shift"
+      ]
     },
     {
       "id": "java-grammar-sign-0c9618e9",
@@ -10344,7 +10376,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-Sign",
       "provenance": "Oracle JLS chapters 3 and 19: Sign.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java sign character",
+        "java plus minus sign"
+      ]
     },
     {
       "id": "java-grammar-signedinteger-04d93523",
@@ -10382,7 +10418,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-SignedInteger",
       "provenance": "Oracle JLS chapters 3 and 19: SignedInteger.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java signed integer",
+        "java integer syntax"
+      ]
     },
     {
       "id": "java-grammar-simpletypename-6099bd28",
@@ -10421,7 +10461,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: SimpleTypeName.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java simple type name",
+        "java type name"
+      ]
     },
     {
       "id": "java-grammar-singlecharacter-d305f960",
@@ -10459,7 +10503,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-SingleCharacter",
       "provenance": "Oracle JLS chapters 3 and 19: SingleCharacter.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java single character",
+        "java char literal"
+      ]
     },
     {
       "id": "java-grammar-singleelementannotation-428fe257",
@@ -10498,7 +10546,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-9",
       "provenance": "Oracle JLS chapters 3 and 19: SingleElementAnnotation.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java single element annotation",
+        "java annotation syntax"
+      ]
     },
     {
       "id": "java-grammar-singlestaticimportdeclaration-aec0186d",
@@ -10538,7 +10590,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-7",
       "provenance": "Oracle JLS chapters 3 and 19: SingleStaticImportDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java single static import",
+        "java static import"
+      ]
     },
     {
       "id": "java-grammar-singletypeimportdeclaration-44a42a76",
@@ -10578,7 +10634,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-7",
       "provenance": "Oracle JLS chapters 3 and 19: SingleTypeImportDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java single type import",
+        "java import type"
+      ]
     },
     {
       "id": "java-grammar-statement-6171b2a4",
@@ -10614,7 +10674,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: Statement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java statement syntax",
+        "java code block structure"
+      ]
     },
     {
       "id": "java-grammar-statementexpression-874818e9",
@@ -10652,7 +10716,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: StatementExpression.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java statement expression",
+        "java expression statement list"
+      ]
     },
     {
       "id": "java-grammar-statementexpressionlist-d69186ab",
@@ -10691,7 +10759,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: StatementExpressionList.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java statement expression list",
+        "java multiple expressions"
+      ]
     },
     {
       "id": "java-grammar-statementnoshortif-5767561a",
@@ -10731,7 +10803,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: StatementNoShortIf.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java statement no short if",
+        "java if statement grammar"
+      ]
     },
     {
       "id": "java-grammar-statementwithouttrailingsubstatement-341acec6",
@@ -10771,7 +10847,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: StatementWithoutTrailingSubstatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java statement without trailing",
+        "java block statement"
+      ]
     },
     {
       "id": "java-grammar-staticimportondemanddeclaration-f3510674",
@@ -10812,7 +10892,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-7",
       "provenance": "Oracle JLS chapters 3 and 19: StaticImportOnDemandDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java static import",
+        "java import static members"
+      ]
     },
     {
       "id": "java-grammar-staticinitializer-cfbcfd98",
@@ -10850,7 +10934,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: StaticInitializer.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java static initializer",
+        "java static block"
+      ]
     },
     {
       "id": "java-grammar-stringcharacter-2e4774d7",
@@ -10888,7 +10976,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-StringCharacter",
       "provenance": "Oracle JLS chapters 3 and 19: StringCharacter.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java string character",
+        "java string literal char"
+      ]
     },
     {
       "id": "java-grammar-stringliteral-10c8b90b",
@@ -10926,7 +11018,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-StringLiteral",
       "provenance": "Oracle JLS chapters 3 and 19: StringLiteral.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java string literal",
+        "java string syntax"
+      ]
     },
     {
       "id": "java-grammar-sub-21c1eb89",
@@ -10962,7 +11058,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-Sub",
       "provenance": "Oracle JLS chapters 3 and 19: Sub.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java sub character",
+        "java control z"
+      ]
     },
     {
       "id": "java-grammar-switchblock-239ea0c4",
@@ -11000,7 +11100,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: SwitchBlock.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java switch block",
+        "java switch statement"
+      ]
     },
     {
       "id": "java-grammar-switchblockstatementgroup-65b63341",
@@ -11040,7 +11144,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: SwitchBlockStatementGroup.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java switch block group",
+        "java switch case"
+      ]
     },
     {
       "id": "java-grammar-switchexpression-5bee31b7",
@@ -11078,7 +11186,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-15",
       "provenance": "Oracle JLS chapters 3 and 19: SwitchExpression.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java switch expression",
+        "java switch return value"
+      ]
     },
     {
       "id": "java-grammar-switchlabel-6fad630e",
@@ -11116,7 +11228,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: SwitchLabel.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java switch label",
+        "java switch case"
+      ]
     },
     {
       "id": "java-grammar-switchrule-db2c4ee6",
@@ -11154,7 +11270,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: SwitchRule.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java switch rule",
+        "java switch arrow"
+      ]
     },
     {
       "id": "java-grammar-switchstatement-9f414de0",
@@ -11192,7 +11312,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: SwitchStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java switch statement",
+        "java switch syntax"
+      ]
     },
     {
       "id": "java-grammar-synchronizedstatement-87e63b80",
@@ -11230,7 +11354,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: SynchronizedStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java synchronized statement",
+        "java thread synchronization block"
+      ]
     },
     {
       "id": "java-grammar-textblock-f7b69997",
@@ -11268,7 +11396,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-TextBlock",
       "provenance": "Oracle JLS chapters 3 and 19: TextBlock.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java text block",
+        "java multiline string"
+      ]
     },
     {
       "id": "java-grammar-textblockcharacter-d02ac2c8",
@@ -11307,7 +11439,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-TextBlockCharacter",
       "provenance": "Oracle JLS chapters 3 and 19: TextBlockCharacter.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java text block character",
+        "java text block content"
+      ]
     },
     {
       "id": "java-grammar-textblockwhitespace-ed0f6119",
@@ -11347,7 +11483,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-TextBlockWhiteSpace",
       "provenance": "Oracle JLS chapters 3 and 19: TextBlockWhiteSpace.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java text block whitespace",
+        "java text block formatting"
+      ]
     },
     {
       "id": "java-grammar-throwstatement-6a91dcc2",
@@ -11385,7 +11525,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: ThrowStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java throw statement",
+        "java throw exception"
+      ]
     },
     {
       "id": "java-grammar-throws-fe0508c2",
@@ -11421,7 +11565,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: Throws.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java throws clause",
+        "java method throws exception"
+      ]
     },
     {
       "id": "java-grammar-token-d2089be6",
@@ -11457,7 +11605,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-Token",
       "provenance": "Oracle JLS chapters 3 and 19: Token.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java token",
+        "java lexical token"
+      ]
     },
     {
       "id": "java-grammar-toplevelclassorinterfacedeclaration-3a351bcb",
@@ -11499,7 +11651,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-7",
       "provenance": "Oracle JLS chapters 3 and 19: TopLevelClassOrInterfaceDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java top level class",
+        "java class declaration"
+      ]
     },
     {
       "id": "java-grammar-traditionalcomment-de5ab614",
@@ -11537,7 +11693,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-TraditionalComment",
       "provenance": "Oracle JLS chapters 3 and 19: TraditionalComment.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java traditional comment",
+        "java block comment"
+      ]
     },
     {
       "id": "java-grammar-trystatement-718ee5bb",
@@ -11575,7 +11735,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: TryStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java try statement",
+        "java try catch block"
+      ]
     },
     {
       "id": "java-grammar-trywithresourcesstatement-37efd893",
@@ -11615,7 +11779,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: TryWithResourcesStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java try with resources",
+        "java try with resources block"
+      ]
     },
     {
       "id": "java-grammar-type-baaddf70",
@@ -11651,7 +11819,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: Type.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type",
+        "java type system"
+      ]
     },
     {
       "id": "java-grammar-typeargument-c077b4f4",
@@ -11689,7 +11861,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeArgument.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type argument",
+        "java generics type argument"
+      ]
     },
     {
       "id": "java-grammar-typeargumentlist-88eaf4d3",
@@ -11728,7 +11904,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeArgumentList.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type argument list",
+        "java generics list"
+      ]
     },
     {
       "id": "java-grammar-typearguments-eb41db44",
@@ -11766,7 +11946,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeArguments.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type arguments",
+        "java generics"
+      ]
     },
     {
       "id": "java-grammar-typeargumentsordiamond-e242779a",
@@ -11806,7 +11990,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-15",
       "provenance": "Oracle JLS chapters 3 and 19: TypeArgumentsOrDiamond.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type arguments or diamond",
+        "java diamond operator"
+      ]
     },
     {
       "id": "java-grammar-typebound-6d14db1a",
@@ -11844,7 +12032,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeBound.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type bound",
+        "java generics bounds"
+      ]
     },
     {
       "id": "java-grammar-typeidentifier-9ae5ff57",
@@ -11882,7 +12074,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-TypeIdentifier",
       "provenance": "Oracle JLS chapters 3 and 19: TypeIdentifier.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type identifier",
+        "java identifier rules"
+      ]
     },
     {
       "id": "java-grammar-typeimportondemanddeclaration-04c8f889",
@@ -11923,7 +12119,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-7",
       "provenance": "Oracle JLS chapters 3 and 19: TypeImportOnDemandDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java import on demand",
+        "java wildcard import"
+      ]
     },
     {
       "id": "java-grammar-typename-552a5f99",
@@ -11961,7 +12161,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-6",
       "provenance": "Oracle JLS chapters 3 and 19: TypeName.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type name",
+        "java class name"
+      ]
     },
     {
       "id": "java-grammar-typeparameter-25a90bb1",
@@ -11999,7 +12203,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeParameter.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type parameter",
+        "java generic parameter"
+      ]
     },
     {
       "id": "java-grammar-typeparameterlist-0754c4c2",
@@ -12038,7 +12246,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: TypeParameterList.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type parameter list",
+        "java generics list"
+      ]
     },
     {
       "id": "java-grammar-typeparametermodifier-c0f2b84a",
@@ -12077,7 +12289,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeParameterModifier.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type parameter modifier",
+        "java annotation generics"
+      ]
     },
     {
       "id": "java-grammar-typeparameters-4ea9768a",
@@ -12115,7 +12331,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: TypeParameters.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type parameters",
+        "java generic declaration"
+      ]
     },
     {
       "id": "java-grammar-typepattern-7f7ee834",
@@ -12153,7 +12373,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: TypePattern.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type pattern",
+        "java pattern matching"
+      ]
     },
     {
       "id": "java-grammar-typevariable-898609c7",
@@ -12191,7 +12415,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: TypeVariable.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java type variable",
+        "java generic variable"
+      ]
     },
     {
       "id": "java-grammar-unannarraytype-400b08c5",
@@ -12230,7 +12458,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannArrayType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java array type",
+        "java array declaration"
+      ]
     },
     {
       "id": "java-grammar-unannclassorinterfacetype-89da2cb8",
@@ -12271,7 +12503,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannClassOrInterfaceType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java class interface type",
+        "java type reference"
+      ]
     },
     {
       "id": "java-grammar-unannclasstype-20652f77",
@@ -12310,7 +12546,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannClassType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java class type",
+        "java class reference"
+      ]
     },
     {
       "id": "java-grammar-unanninterfacetype-7e3af8ea",
@@ -12349,7 +12589,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannInterfaceType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java interface type",
+        "java interface reference"
+      ]
     },
     {
       "id": "java-grammar-unannprimitivetype-05a022b9",
@@ -12388,7 +12632,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannPrimitiveType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java primitive type",
+        "java basic types"
+      ]
     },
     {
       "id": "java-grammar-unannreferencetype-80a0d241",
@@ -12427,7 +12675,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannReferenceType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java reference type",
+        "java object reference"
+      ]
     },
     {
       "id": "java-grammar-unanntype-ebe1715b",
@@ -12465,7 +12717,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannType.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unann type",
+        "java unannotated type"
+      ]
     },
     {
       "id": "java-grammar-unanntypevariable-6b5b5675",
@@ -12504,7 +12760,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: UnannTypeVariable.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unann type variable",
+        "java type variable"
+      ]
     },
     {
       "id": "java-grammar-unaryexpression-d107fe6f",
@@ -12542,7 +12802,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-15",
       "provenance": "Oracle JLS chapters 3 and 19: UnaryExpression.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unary expression",
+        "java unary operators"
+      ]
     },
     {
       "id": "java-grammar-unaryexpressionnotplusminus-bba7365e",
@@ -12583,7 +12847,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-15",
       "provenance": "Oracle JLS chapters 3 and 19: UnaryExpressionNotPlusMinus.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unary expression not plus minus",
+        "java unary operators"
+      ]
     },
     {
       "id": "java-grammar-underscores-d51ce3a1",
@@ -12619,7 +12887,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-Underscores",
       "provenance": "Oracle JLS chapters 3 and 19: Underscores.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java underscores",
+        "java numeric underscores"
+      ]
     },
     {
       "id": "java-grammar-unicodeescape-7dc02c90",
@@ -12657,7 +12929,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-UnicodeEscape",
       "provenance": "Oracle JLS chapters 3 and 19: UnicodeEscape.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unicode escape",
+        "java unicode character"
+      ]
     },
     {
       "id": "java-grammar-unicodeinputcharacter-0d067834",
@@ -12696,7 +12972,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-UnicodeInputCharacter",
       "provenance": "Oracle JLS chapters 3 and 19: UnicodeInputCharacter.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unicode input",
+        "java unicode character"
+      ]
     },
     {
       "id": "java-grammar-unicodemarker-03811716",
@@ -12734,7 +13014,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-UnicodeMarker",
       "provenance": "Oracle JLS chapters 3 and 19: UnicodeMarker.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java unicode marker",
+        "java unicode escape"
+      ]
     },
     {
       "id": "java-grammar-unqualifiedclassinstancecreationexpression-518737ff",
@@ -12775,7 +13059,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-15",
       "provenance": "Oracle JLS chapters 3 and 19: UnqualifiedClassInstanceCreationExpression.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java class instance",
+        "java new object"
+      ]
     },
     {
       "id": "java-grammar-unqualifiedmethodidentifier-e41841ab",
@@ -12814,7 +13102,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-UnqualifiedMethodIdentifier",
       "provenance": "Oracle JLS chapters 3 and 19: UnqualifiedMethodIdentifier.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java method identifier",
+        "java method name"
+      ]
     },
     {
       "id": "java-grammar-variableaccess-e364cafe",
@@ -12852,7 +13144,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: VariableAccess.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable access",
+        "java variable reference"
+      ]
     },
     {
       "id": "java-grammar-variablearityparameter-83b90e6a",
@@ -12891,7 +13187,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableArityParameter.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable arity",
+        "java varargs"
+      ]
     },
     {
       "id": "java-grammar-variablearityrecordcomponent-651fd0d6",
@@ -12931,7 +13231,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableArityRecordComponent.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable arity",
+        "java varargs"
+      ]
     },
     {
       "id": "java-grammar-variabledeclarator-4fa952e6",
@@ -12969,7 +13273,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableDeclarator.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable declarator",
+        "java variable declaration"
+      ]
     },
     {
       "id": "java-grammar-variabledeclaratorid-1c923ba3",
@@ -13008,7 +13316,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableDeclaratorId.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable declarator id",
+        "java variable name"
+      ]
     },
     {
       "id": "java-grammar-variabledeclaratorlist-4077ecf0",
@@ -13047,7 +13359,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableDeclaratorList.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable declarator list",
+        "java multiple variable declaration"
+      ]
     },
     {
       "id": "java-grammar-variableinitializer-903d6984",
@@ -13085,7 +13401,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableInitializer.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable initializer",
+        "java initialize variable"
+      ]
     },
     {
       "id": "java-grammar-variableinitializerlist-4b47063a",
@@ -13124,7 +13444,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-10",
       "provenance": "Oracle JLS chapters 3 and 19: VariableInitializerList.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable initializer list",
+        "java multiple initializers"
+      ]
     },
     {
       "id": "java-grammar-variablemodifier-420a4384",
@@ -13162,7 +13486,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-8",
       "provenance": "Oracle JLS chapters 3 and 19: VariableModifier.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java variable modifier",
+        "java variable access modifiers"
+      ]
     },
     {
       "id": "java-grammar-whilestatement-7137c859",
@@ -13200,7 +13528,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: WhileStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java while statement",
+        "java while loop"
+      ]
     },
     {
       "id": "java-grammar-whilestatementnoshortif-fbb5a9dc",
@@ -13241,7 +13573,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: WhileStatementNoShortIf.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java while statement no short if",
+        "java while loop syntax"
+      ]
     },
     {
       "id": "java-grammar-whitespace-1502cca4",
@@ -13279,7 +13615,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-WhiteSpace",
       "provenance": "Oracle JLS chapters 3 and 19: WhiteSpace.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java whitespace",
+        "java whitespace characters"
+      ]
     },
     {
       "id": "java-grammar-wildcard-d073b0d3",
@@ -13315,7 +13655,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: Wildcard.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java wildcard",
+        "java generic wildcard"
+      ]
     },
     {
       "id": "java-grammar-wildcardbounds-d992e8fe",
@@ -13353,7 +13697,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-4",
       "provenance": "Oracle JLS chapters 3 and 19: WildcardBounds.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java wildcard bounds",
+        "java generic bounds"
+      ]
     },
     {
       "id": "java-grammar-yieldstatement-db5882c6",
@@ -13391,7 +13739,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html#jls-19-14",
       "provenance": "Oracle JLS chapters 3 and 19: YieldStatement.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java yield statement",
+        "java switch yield"
+      ]
     },
     {
       "id": "java-grammar-zerotothree-ab1652c4",
@@ -13430,7 +13782,11 @@
       "removed_in": null,
       "source_url": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html#jls-ZeroToThree",
       "provenance": "Oracle JLS chapters 3 and 19: ZeroToThree.",
-      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters."
+      "limitations": "Normalized grammar, not executable code. Excludes preview specifications and semantic constraints from other chapters.",
+      "search_phrases": [
+        "java zero to three",
+        "java digit syntax"
+      ]
     }
   ]
 }

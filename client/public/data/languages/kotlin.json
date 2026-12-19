@@ -9998,7 +9998,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-functionTypeParameters",
       "provenance": "Kotlin language specification, Syntax and grammar: functionTypeParameters.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin function type parameters",
+        "kotlin function parameters syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-functionvalueparameter-c2284bf2",
@@ -10038,7 +10042,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-functionValueParameter",
       "provenance": "Kotlin language specification, Syntax and grammar: functionValueParameter.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin function value parameter",
+        "kotlin parameter syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-functionvalueparameterwithoptionaltype-5a2ca3e0",
@@ -10081,7 +10089,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-functionValueParameterWithOptionalType",
       "provenance": "Kotlin language specification, Syntax and grammar: functionValueParameterWithOptionalType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin function parameter optional type",
+        "kotlin parameter type syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-functionvalueparameters-d9b1d704",
@@ -10121,7 +10133,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-functionValueParameters",
       "provenance": "Kotlin language specification, Syntax and grammar: functionValueParameters.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin function value parameters",
+        "kotlin function parameters"
+      ]
     },
     {
       "id": "kotlin-grammar-genericcalllikecomparison-e2cf64e8",
@@ -10162,7 +10178,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-genericCallLikeComparison",
       "provenance": "Kotlin language specification, Syntax and grammar: genericCallLikeComparison.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin generic call comparison",
+        "kotlin generic call syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-getter-d665a09c",
@@ -10199,7 +10219,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-getter",
       "provenance": "Kotlin language specification, Syntax and grammar: getter.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin getter",
+        "kotlin property getter"
+      ]
     },
     {
       "id": "kotlin-grammar-identifier-285437db",
@@ -10236,7 +10260,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-identifier",
       "provenance": "Kotlin language specification, Syntax and grammar: identifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin identifier",
+        "kotlin identifier syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-ifexpression-1a35dc37",
@@ -10275,7 +10303,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-ifExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: ifExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin if expression",
+        "kotlin if syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-importalias-9f4a4bbf",
@@ -10314,7 +10346,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-importAlias",
       "provenance": "Kotlin language specification, Syntax and grammar: importAlias.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin import alias",
+        "kotlin import as"
+      ]
     },
     {
       "id": "kotlin-grammar-importheader-b217b212",
@@ -10353,7 +10389,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-importHeader",
       "provenance": "Kotlin language specification, Syntax and grammar: importHeader.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin import header",
+        "kotlin import syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-importlist-7c10f87f",
@@ -10392,7 +10432,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-importList",
       "provenance": "Kotlin language specification, Syntax and grammar: importList.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin import list",
+        "kotlin imports"
+      ]
     },
     {
       "id": "kotlin-grammar-inoperator-355a381c",
@@ -10431,7 +10475,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-inOperator",
       "provenance": "Kotlin language specification, Syntax and grammar: inOperator.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin in operator",
+        "kotlin in check"
+      ]
     },
     {
       "id": "kotlin-grammar-indexingsuffix-55222669",
@@ -10470,7 +10518,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-indexingSuffix",
       "provenance": "Kotlin language specification, Syntax and grammar: indexingSuffix.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin indexing suffix",
+        "kotlin array indexing"
+      ]
     },
     {
       "id": "kotlin-grammar-infixfunctioncall-2d9653b5",
@@ -10510,7 +10562,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-infixFunctionCall",
       "provenance": "Kotlin language specification, Syntax and grammar: infixFunctionCall.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin infix function call",
+        "kotlin infix call"
+      ]
     },
     {
       "id": "kotlin-grammar-infixoperation-a3822d43",
@@ -10549,7 +10605,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-infixOperation",
       "provenance": "Kotlin language specification, Syntax and grammar: infixOperation.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin infix operation",
+        "kotlin infix operator"
+      ]
     },
     {
       "id": "kotlin-grammar-inheritancemodifier-3c32d52a",
@@ -10588,7 +10648,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-inheritanceModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: inheritanceModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin inheritance modifiers",
+        "kotlin open abstract final"
+      ]
     },
     {
       "id": "kotlin-grammar-isoperator-2f0502a0",
@@ -10627,7 +10691,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-isOperator",
       "provenance": "Kotlin language specification, Syntax and grammar: isOperator.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin is operator",
+        "kotlin type check operator"
+      ]
     },
     {
       "id": "kotlin-grammar-jumpexpression-ccd8cdc3",
@@ -10666,7 +10734,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-jumpExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: jumpExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin jump expression",
+        "kotlin return throw continue"
+      ]
     },
     {
       "id": "kotlin-grammar-kotlinfile-72b39bd7",
@@ -10704,7 +10776,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-kotlinFile",
       "provenance": "Kotlin language specification, Syntax and grammar: kotlinFile.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin file structure",
+        "kotlin source file syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-label-1aca80e8",
@@ -10741,7 +10817,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-label",
       "provenance": "Kotlin language specification, Syntax and grammar: label.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin label syntax",
+        "kotlin loop label"
+      ]
     },
     {
       "id": "kotlin-grammar-lambdaliteral-4ac1c2a4",
@@ -10780,7 +10860,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-lambdaLiteral",
       "provenance": "Kotlin language specification, Syntax and grammar: lambdaLiteral.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin lambda literal",
+        "kotlin lambda syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-lambdaparameter-43140b72",
@@ -10819,7 +10903,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-lambdaParameter",
       "provenance": "Kotlin language specification, Syntax and grammar: lambdaParameter.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin lambda parameter",
+        "kotlin lambda argument"
+      ]
     },
     {
       "id": "kotlin-grammar-lambdaparameters-07fd1549",
@@ -10858,7 +10946,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-lambdaParameters",
       "provenance": "Kotlin language specification, Syntax and grammar: lambdaParameters.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin lambda parameters",
+        "kotlin lambda arguments"
+      ]
     },
     {
       "id": "kotlin-grammar-linestringcontent-bfbc73cb",
@@ -10898,7 +10990,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-lineStringContent",
       "provenance": "Kotlin language specification, Syntax and grammar: lineStringContent.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin line string content",
+        "kotlin string template"
+      ]
     },
     {
       "id": "kotlin-grammar-linestringexpression-f6fb7f2a",
@@ -10938,7 +11034,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-lineStringExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: lineStringExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin line string expression",
+        "kotlin string interpolation"
+      ]
     },
     {
       "id": "kotlin-grammar-linestringliteral-a3bb803d",
@@ -10978,7 +11078,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-lineStringLiteral",
       "provenance": "Kotlin language specification, Syntax and grammar: lineStringLiteral.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin line string literal",
+        "kotlin multiline string"
+      ]
     },
     {
       "id": "kotlin-grammar-literalconstant-d8e27395",
@@ -11017,7 +11121,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-literalConstant",
       "provenance": "Kotlin language specification, Syntax and grammar: literalConstant.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin literal constant",
+        "kotlin constant syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-loopstatement-eee3a6a7",
@@ -11056,7 +11164,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-loopStatement",
       "provenance": "Kotlin language specification, Syntax and grammar: loopStatement.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin loop statement",
+        "kotlin for while loop"
+      ]
     },
     {
       "id": "kotlin-grammar-memberaccessoperator-0f0512b7",
@@ -11096,7 +11208,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-memberAccessOperator",
       "provenance": "Kotlin language specification, Syntax and grammar: memberAccessOperator.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin member access",
+        "kotlin dot operator"
+      ]
     },
     {
       "id": "kotlin-grammar-membermodifier-24f79d6d",
@@ -11135,7 +11251,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-memberModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: memberModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin member modifier",
+        "kotlin override lateinit"
+      ]
     },
     {
       "id": "kotlin-grammar-modifier-c7061026",
@@ -11172,7 +11292,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-modifier",
       "provenance": "Kotlin language specification, Syntax and grammar: modifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin modifier",
+        "kotlin class member modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-modifiers-8527867b",
@@ -11209,7 +11333,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-modifiers",
       "provenance": "Kotlin language specification, Syntax and grammar: modifiers.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin annotation modifiers",
+        "kotlin modifier syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-multiannotation-7e827960",
@@ -11248,7 +11376,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiAnnotation",
       "provenance": "Kotlin language specification, Syntax and grammar: multiAnnotation.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multi annotation",
+        "kotlin multiple annotations"
+      ]
     },
     {
       "id": "kotlin-grammar-multilinestringcontent-9a5e82fb",
@@ -11289,7 +11421,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiLineStringContent",
       "provenance": "Kotlin language specification, Syntax and grammar: multiLineStringContent.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multiline string content",
+        "kotlin raw string content"
+      ]
     },
     {
       "id": "kotlin-grammar-multilinestringexpression-1c46e98f",
@@ -11330,7 +11466,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiLineStringExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: multiLineStringExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multiline string expression",
+        "kotlin string template"
+      ]
     },
     {
       "id": "kotlin-grammar-multilinestringliteral-f70ee4c1",
@@ -11371,7 +11511,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiLineStringLiteral",
       "provenance": "Kotlin language specification, Syntax and grammar: multiLineStringLiteral.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multiline string literal",
+        "kotlin triple quoted string"
+      ]
     },
     {
       "id": "kotlin-grammar-multivariabledeclaration-6febd44a",
@@ -11411,7 +11555,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiVariableDeclaration",
       "provenance": "Kotlin language specification, Syntax and grammar: multiVariableDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multivariable declaration",
+        "kotlin destructuring declaration"
+      ]
     },
     {
       "id": "kotlin-grammar-multiplicativeexpression-936a6956",
@@ -11450,7 +11598,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiplicativeExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: multiplicativeExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multiplicative expression",
+        "kotlin math expression"
+      ]
     },
     {
       "id": "kotlin-grammar-multiplicativeoperator-033d6f53",
@@ -11489,7 +11641,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-multiplicativeOperator",
       "provenance": "Kotlin language specification, Syntax and grammar: multiplicativeOperator.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin multiplicative operator",
+        "kotlin math operators"
+      ]
     },
     {
       "id": "kotlin-grammar-navigationsuffix-553ae6e4",
@@ -11528,7 +11684,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-navigationSuffix",
       "provenance": "Kotlin language specification, Syntax and grammar: navigationSuffix.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin navigation suffix",
+        "kotlin member access"
+      ]
     },
     {
       "id": "kotlin-grammar-nullabletype-cdf9e94a",
@@ -11567,7 +11727,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-nullableType",
       "provenance": "Kotlin language specification, Syntax and grammar: nullableType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin nullable type",
+        "kotlin nullable syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-objectdeclaration-1938d39c",
@@ -11606,7 +11770,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-objectDeclaration",
       "provenance": "Kotlin language specification, Syntax and grammar: objectDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin object declaration",
+        "kotlin singleton object"
+      ]
     },
     {
       "id": "kotlin-grammar-objectliteral-7df1e3da",
@@ -11645,7 +11813,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-objectLiteral",
       "provenance": "Kotlin language specification, Syntax and grammar: objectLiteral.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin object literal",
+        "kotlin anonymous object"
+      ]
     },
     {
       "id": "kotlin-grammar-packageheader-89c8bdf0",
@@ -11684,7 +11856,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-packageHeader",
       "provenance": "Kotlin language specification, Syntax and grammar: packageHeader.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin package header",
+        "kotlin package declaration"
+      ]
     },
     {
       "id": "kotlin-grammar-parameter-6390361d",
@@ -11721,7 +11897,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parameter",
       "provenance": "Kotlin language specification, Syntax and grammar: parameter.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parameter",
+        "kotlin function parameter"
+      ]
     },
     {
       "id": "kotlin-grammar-parametermodifier-3d9d2be1",
@@ -11760,7 +11940,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parameterModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: parameterModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parameter modifier",
+        "kotlin parameter modifiers"
+      ]
     },
     {
       "id": "kotlin-grammar-parametermodifiers-9905c97b",
@@ -11799,7 +11983,10 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parameterModifiers",
       "provenance": "Kotlin language specification, Syntax and grammar: parameterModifiers.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parameter modifiers"
+      ]
     },
     {
       "id": "kotlin-grammar-parameterwithoptionaltype-b26043e0",
@@ -11840,7 +12027,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parameterWithOptionalType",
       "provenance": "Kotlin language specification, Syntax and grammar: parameterWithOptionalType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parameter type",
+        "kotlin function parameter syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-parameterswithoptionaltype-129b5c10",
@@ -11881,7 +12072,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parametersWithOptionalType",
       "provenance": "Kotlin language specification, Syntax and grammar: parametersWithOptionalType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin function parameters",
+        "kotlin parameter list"
+      ]
     },
     {
       "id": "kotlin-grammar-parenthesizedassignableexpression-bc1d2730",
@@ -11921,7 +12116,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parenthesizedAssignableExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: parenthesizedAssignableExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin assignable expression",
+        "kotlin parenthesized expression"
+      ]
     },
     {
       "id": "kotlin-grammar-parenthesizeddirectlyassignableexpression-421021b8",
@@ -11962,7 +12161,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parenthesizedDirectlyAssignableExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: parenthesizedDirectlyAssignableExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin assignable expression",
+        "kotlin parenthesized assignable"
+      ]
     },
     {
       "id": "kotlin-grammar-parenthesizedexpression-6906e24a",
@@ -12001,7 +12204,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parenthesizedExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: parenthesizedExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parenthesized expression",
+        "kotlin expression grouping"
+      ]
     },
     {
       "id": "kotlin-grammar-parenthesizedtype-85b7e08b",
@@ -12040,7 +12247,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parenthesizedType",
       "provenance": "Kotlin language specification, Syntax and grammar: parenthesizedType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parenthesized type",
+        "kotlin type grouping"
+      ]
     },
     {
       "id": "kotlin-grammar-parenthesizedusertype-8b9a24f3",
@@ -12080,7 +12291,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-parenthesizedUserType",
       "provenance": "Kotlin language specification, Syntax and grammar: parenthesizedUserType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin parenthesized user type",
+        "kotlin type grouping"
+      ]
     },
     {
       "id": "kotlin-grammar-platformmodifier-e51de5a5",
@@ -12119,7 +12334,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-platformModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: platformModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin platform modifier",
+        "kotlin expect actual"
+      ]
     },
     {
       "id": "kotlin-grammar-postfixunaryexpression-921f5c60",
@@ -12159,7 +12378,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-postfixUnaryExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: postfixUnaryExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin postfix expression",
+        "kotlin postfix syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-postfixunaryoperator-9b23fb9b",
@@ -12199,7 +12422,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-postfixUnaryOperator",
       "provenance": "Kotlin language specification, Syntax and grammar: postfixUnaryOperator.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin postfix operator",
+        "kotlin increment decrement"
+      ]
     },
     {
       "id": "kotlin-grammar-postfixunarysuffix-9827b964",
@@ -12239,7 +12466,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-postfixUnarySuffix",
       "provenance": "Kotlin language specification, Syntax and grammar: postfixUnarySuffix.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin postfix suffix",
+        "kotlin postfix syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-prefixunaryexpression-eb496910",
@@ -12279,7 +12510,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-prefixUnaryExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: prefixUnaryExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin prefix expression",
+        "kotlin prefix syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-prefixunaryoperator-ca421ea0",
@@ -12319,7 +12554,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-prefixUnaryOperator",
       "provenance": "Kotlin language specification, Syntax and grammar: prefixUnaryOperator.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin prefix operator",
+        "kotlin unary operator"
+      ]
     },
     {
       "id": "kotlin-grammar-primaryconstructor-d031d589",
@@ -12358,7 +12597,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-primaryConstructor",
       "provenance": "Kotlin language specification, Syntax and grammar: primaryConstructor.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin primary constructor",
+        "kotlin class constructor"
+      ]
     },
     {
       "id": "kotlin-grammar-primaryexpression-447d64b4",
@@ -12397,7 +12640,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-primaryExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: primaryExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin primary expression",
+        "kotlin expression syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-propertydeclaration-474a26c8",
@@ -12436,7 +12683,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-propertyDeclaration",
       "provenance": "Kotlin language specification, Syntax and grammar: propertyDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin property declaration",
+        "kotlin variable declaration"
+      ]
     },
     {
       "id": "kotlin-grammar-propertydelegate-24f60933",
@@ -12475,7 +12726,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-propertyDelegate",
       "provenance": "Kotlin language specification, Syntax and grammar: propertyDelegate.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin property delegate",
+        "kotlin by keyword"
+      ]
     },
     {
       "id": "kotlin-grammar-propertymodifier-4a30fb24",
@@ -12514,7 +12769,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-propertyModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: propertyModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin property modifier",
+        "kotlin const modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-quest-ac1a1c71",
@@ -12551,7 +12810,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-quest",
       "provenance": "Kotlin language specification, Syntax and grammar: quest.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin quest",
+        "kotlin question mark"
+      ]
     },
     {
       "id": "kotlin-grammar-rangeexpression-4c7c1067",
@@ -12590,7 +12853,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-rangeExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: rangeExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin range expression",
+        "kotlin range operator"
+      ]
     },
     {
       "id": "kotlin-grammar-rangetest-a62bb311",
@@ -12629,7 +12896,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-rangeTest",
       "provenance": "Kotlin language specification, Syntax and grammar: rangeTest.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin range test",
+        "kotlin in operator"
+      ]
     },
     {
       "id": "kotlin-grammar-receivertype-a3e02f15",
@@ -12668,7 +12939,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-receiverType",
       "provenance": "Kotlin language specification, Syntax and grammar: receiverType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin receiver type",
+        "kotlin extension receiver"
+      ]
     },
     {
       "id": "kotlin-grammar-reificationmodifier-1bf61f94",
@@ -12707,7 +12982,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-reificationModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: reificationModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin reified",
+        "kotlin reified type"
+      ]
     },
     {
       "id": "kotlin-grammar-safenav-6d7c1ceb",
@@ -12746,7 +13025,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-safeNav",
       "provenance": "Kotlin language specification, Syntax and grammar: safeNav.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin safe navigation",
+        "kotlin safe call"
+      ]
     },
     {
       "id": "kotlin-grammar-script-21a0270b",
@@ -12783,7 +13066,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-script",
       "provenance": "Kotlin language specification, Syntax and grammar: script.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin script",
+        "kotlin script file"
+      ]
     },
     {
       "id": "kotlin-grammar-secondaryconstructor-2d052cb1",
@@ -12822,7 +13109,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-secondaryConstructor",
       "provenance": "Kotlin language specification, Syntax and grammar: secondaryConstructor.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin secondary constructor",
+        "kotlin constructor"
+      ]
     },
     {
       "id": "kotlin-grammar-semi-8fbbd06a",
@@ -12859,7 +13150,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-semi",
       "provenance": "Kotlin language specification, Syntax and grammar: semi.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin semi",
+        "kotlin semicolon"
+      ]
     },
     {
       "id": "kotlin-grammar-semis-0786d1f0",
@@ -12896,7 +13191,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-semis",
       "provenance": "Kotlin language specification, Syntax and grammar: semis.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin semis",
+        "kotlin semicolons"
+      ]
     },
     {
       "id": "kotlin-grammar-setter-bab6f4cd",
@@ -12933,7 +13232,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-setter",
       "provenance": "Kotlin language specification, Syntax and grammar: setter.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin setter",
+        "kotlin property setter"
+      ]
     },
     {
       "id": "kotlin-grammar-shebangline-2bab939e",
@@ -12972,7 +13275,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-shebangLine",
       "provenance": "Kotlin language specification, Syntax and grammar: shebangLine.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin shebang",
+        "kotlin script shebang"
+      ]
     },
     {
       "id": "kotlin-grammar-simpleidentifier-82f3899f",
@@ -13011,7 +13318,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-simpleIdentifier",
       "provenance": "Kotlin language specification, Syntax and grammar: simpleIdentifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin simple identifier",
+        "kotlin identifier"
+      ]
     },
     {
       "id": "kotlin-grammar-simpleusertype-a260c6ae",
@@ -13051,7 +13362,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-simpleUserType",
       "provenance": "Kotlin language specification, Syntax and grammar: simpleUserType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin simple user type",
+        "kotlin type reference syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-singleannotation-98d22e55",
@@ -13090,7 +13405,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-singleAnnotation",
       "provenance": "Kotlin language specification, Syntax and grammar: singleAnnotation.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin single annotation",
+        "kotlin annotation syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-statement-b111c6e1",
@@ -13127,7 +13446,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-statement",
       "provenance": "Kotlin language specification, Syntax and grammar: statement.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin statement syntax",
+        "kotlin statement grammar"
+      ]
     },
     {
       "id": "kotlin-grammar-statements-55a81cf2",
@@ -13164,7 +13487,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-statements",
       "provenance": "Kotlin language specification, Syntax and grammar: statements.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin statements",
+        "kotlin statement block"
+      ]
     },
     {
       "id": "kotlin-grammar-stringliteral-a97de0d1",
@@ -13203,7 +13530,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-stringLiteral",
       "provenance": "Kotlin language specification, Syntax and grammar: stringLiteral.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin string literal",
+        "kotlin string syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-superexpression-929cc6a7",
@@ -13242,7 +13573,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-superExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: superExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin super expression",
+        "kotlin super keyword"
+      ]
     },
     {
       "id": "kotlin-grammar-thisexpression-4e253379",
@@ -13281,7 +13616,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-thisExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: thisExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin this expression",
+        "kotlin this keyword"
+      ]
     },
     {
       "id": "kotlin-grammar-toplevelobject-ae6a057f",
@@ -13321,7 +13660,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-topLevelObject",
       "provenance": "Kotlin language specification, Syntax and grammar: topLevelObject.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin top level object",
+        "kotlin top level declaration"
+      ]
     },
     {
       "id": "kotlin-grammar-tryexpression-e31a71df",
@@ -13360,7 +13703,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-tryExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: tryExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin try expression",
+        "kotlin try catch block"
+      ]
     },
     {
       "id": "kotlin-grammar-type-1303c06b",
@@ -13397,7 +13744,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-type",
       "provenance": "Kotlin language specification, Syntax and grammar: type.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type",
+        "kotlin type syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-typealias-70a649be",
@@ -13436,7 +13787,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeAlias",
       "provenance": "Kotlin language specification, Syntax and grammar: typeAlias.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin typealias",
+        "kotlin type alias"
+      ]
     },
     {
       "id": "kotlin-grammar-typearguments-f02dce75",
@@ -13475,7 +13830,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeArguments",
       "provenance": "Kotlin language specification, Syntax and grammar: typeArguments.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type arguments",
+        "kotlin generic type arguments"
+      ]
     },
     {
       "id": "kotlin-grammar-typeconstraint-24793d2a",
@@ -13514,7 +13873,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeConstraint",
       "provenance": "Kotlin language specification, Syntax and grammar: typeConstraint.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type constraint",
+        "kotlin generic constraint"
+      ]
     },
     {
       "id": "kotlin-grammar-typeconstraints-cd2e65c6",
@@ -13553,7 +13916,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeConstraints",
       "provenance": "Kotlin language specification, Syntax and grammar: typeConstraints.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type constraints",
+        "kotlin where clause"
+      ]
     },
     {
       "id": "kotlin-grammar-typemodifier-7a8ae627",
@@ -13592,7 +13959,10 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: typeModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-typemodifiers-250bf887",
@@ -13631,7 +14001,10 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeModifiers",
       "provenance": "Kotlin language specification, Syntax and grammar: typeModifiers.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type modifiers"
+      ]
     },
     {
       "id": "kotlin-grammar-typeparameter-3250d160",
@@ -13670,7 +14043,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeParameter",
       "provenance": "Kotlin language specification, Syntax and grammar: typeParameter.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type parameter",
+        "kotlin generic parameter"
+      ]
     },
     {
       "id": "kotlin-grammar-typeparametermodifier-d2a7322d",
@@ -13710,7 +14087,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeParameterModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: typeParameterModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type parameter modifier",
+        "variance modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-typeparametermodifiers-1b2735eb",
@@ -13750,7 +14131,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeParameterModifiers",
       "provenance": "Kotlin language specification, Syntax and grammar: typeParameterModifiers.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type parameter modifiers",
+        "multiple type modifiers"
+      ]
     },
     {
       "id": "kotlin-grammar-typeparameters-899f803d",
@@ -13789,7 +14174,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeParameters",
       "provenance": "Kotlin language specification, Syntax and grammar: typeParameters.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type parameters",
+        "generic type parameters"
+      ]
     },
     {
       "id": "kotlin-grammar-typeprojection-c05aba1f",
@@ -13828,7 +14217,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeProjection",
       "provenance": "Kotlin language specification, Syntax and grammar: typeProjection.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type projection",
+        "type projection"
+      ]
     },
     {
       "id": "kotlin-grammar-typeprojectionmodifier-402dd03c",
@@ -13868,7 +14261,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeProjectionModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: typeProjectionModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type projection modifier",
+        "variance modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-typeprojectionmodifiers-75faf4ae",
@@ -13908,7 +14305,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeProjectionModifiers",
       "provenance": "Kotlin language specification, Syntax and grammar: typeProjectionModifiers.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type projection modifiers",
+        "multiple projection modifiers"
+      ]
     },
     {
       "id": "kotlin-grammar-typereference-f1eddbbc",
@@ -13947,7 +14348,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeReference",
       "provenance": "Kotlin language specification, Syntax and grammar: typeReference.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type reference",
+        "type reference"
+      ]
     },
     {
       "id": "kotlin-grammar-typetest-695608a2",
@@ -13986,7 +14391,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-typeTest",
       "provenance": "Kotlin language specification, Syntax and grammar: typeTest.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin type test",
+        "is operator"
+      ]
     },
     {
       "id": "kotlin-grammar-unaryprefix-e899970d",
@@ -14025,7 +14434,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-unaryPrefix",
       "provenance": "Kotlin language specification, Syntax and grammar: unaryPrefix.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin unary prefix",
+        "unary operator"
+      ]
     },
     {
       "id": "kotlin-grammar-unescapedannotation-3df269d6",
@@ -14064,7 +14477,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-unescapedAnnotation",
       "provenance": "Kotlin language specification, Syntax and grammar: unescapedAnnotation.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin unescaped annotation",
+        "annotation syntax"
+      ]
     },
     {
       "id": "kotlin-grammar-usertype-f72c5ecd",
@@ -14103,7 +14520,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-userType",
       "provenance": "Kotlin language specification, Syntax and grammar: userType.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin user type",
+        "user type"
+      ]
     },
     {
       "id": "kotlin-grammar-valueargument-3a2c86d0",
@@ -14142,7 +14563,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-valueArgument",
       "provenance": "Kotlin language specification, Syntax and grammar: valueArgument.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin value argument",
+        "function argument"
+      ]
     },
     {
       "id": "kotlin-grammar-valuearguments-1b90d986",
@@ -14181,7 +14606,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-valueArguments",
       "provenance": "Kotlin language specification, Syntax and grammar: valueArguments.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin value arguments",
+        "argument list"
+      ]
     },
     {
       "id": "kotlin-grammar-variabledeclaration-6836f538",
@@ -14220,7 +14649,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-variableDeclaration",
       "provenance": "Kotlin language specification, Syntax and grammar: variableDeclaration.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin variable declaration",
+        "variable declaration"
+      ]
     },
     {
       "id": "kotlin-grammar-variancemodifier-43480017",
@@ -14259,7 +14692,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-varianceModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: varianceModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin variance modifier",
+        "variance modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-visibilitymodifier-2bf079fe",
@@ -14298,7 +14735,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-visibilityModifier",
       "provenance": "Kotlin language specification, Syntax and grammar: visibilityModifier.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin visibility modifier",
+        "visibility modifier"
+      ]
     },
     {
       "id": "kotlin-grammar-whencondition-507c0d9b",
@@ -14337,7 +14778,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-whenCondition",
       "provenance": "Kotlin language specification, Syntax and grammar: whenCondition.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin when condition",
+        "when condition"
+      ]
     },
     {
       "id": "kotlin-grammar-whenentry-d7fe50c3",
@@ -14376,7 +14821,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-whenEntry",
       "provenance": "Kotlin language specification, Syntax and grammar: whenEntry.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin when entry",
+        "when entry"
+      ]
     },
     {
       "id": "kotlin-grammar-whenexpression-7e352cbb",
@@ -14415,7 +14864,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-whenExpression",
       "provenance": "Kotlin language specification, Syntax and grammar: whenExpression.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin when expression",
+        "kotlin switch statement"
+      ]
     },
     {
       "id": "kotlin-grammar-whensubject-130aec32",
@@ -14454,7 +14907,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-whenSubject",
       "provenance": "Kotlin language specification, Syntax and grammar: whenSubject.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin when subject",
+        "kotlin when expression subject"
+      ]
     },
     {
       "id": "kotlin-grammar-whilestatement-68c64d57",
@@ -14493,7 +14950,11 @@
       "removed_in": null,
       "source_url": "https://kotlinlang.org/spec/syntax-and-grammar.html#grammar-rule-whileStatement",
       "provenance": "Kotlin language specification, Syntax and grammar: whileStatement.",
-      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded."
+      "limitations": "Normalized grammar, not executable code. Not the current compiler grammar. Platform-specific extensions and prose constraints excluded.",
+      "search_phrases": [
+        "kotlin while loop",
+        "kotlin while statement"
+      ]
     }
   ]
 }
