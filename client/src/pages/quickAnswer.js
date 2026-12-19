@@ -1,6 +1,15 @@
 // Small, reviewed examples for common tasks. Never execute queries or render HTML.
 // Keys must match a top-ranked, filtered catalogue record.
 const recipes = {
+    'python-built-in-type-int': ['Parse a decimal string as an integer.', 'text = "42"\nnumber = int(text)  # 42'],
+    'python-built-in-type-str': ['Convert an integer to text.', 'number = 42\ntext = str(number)  # "42"'],
+    'python-built-in-type-member-dict-fromkeys': ['Keep the first occurrence of each hashable item in its original order.', 'items = [3, 1, 3, 2, 1]\nunique = list(dict.fromkeys(items))  # [3, 1, 2]'],
+    'react-api-usestate-initialstate-df2f8dc1e7f8': ['Use the setter with the previous count when the next value depends on it.', `import { useState } from 'react';
+
+function Counter() {
+    const [count, setCount] = useState(0);
+    return <button onClick={() => setCount(prev => prev + 1)}>{count}</button>;
+}`],
     'javascript-browser-api-console-log-edcbca834154': ['Write a message to the console.', 'console.log("Hello!");'],
     'javascript-specification-clause-set-iterable-5971c75a0b29': ['Keep one copy of each value in insertion order.', 'const items = [2, 1, 2];\nconst unique = [...new Set(items)];'],
     'nodejs-api-fs-readfile-path-options-callback-726b8f16c67a': ['Read an existing UTF-8 text file in Node.js (ES module).', "import { readFile } from 'node:fs/promises';\nconst text = await readFile('notes.txt', 'utf8');"],
@@ -32,6 +41,17 @@ export function quickAnswer(item, query) {
     if (!item?.strongMatch || !query.trim()) return null;
     const q = query.toLowerCase();
     let recipe = recipes[item.id];
+    if (item.id === 'sql-sql-section-the-group-by-and-having-clauses-004fed9e179d' && /\bduplicates?\b/.test(q)) {
+        recipe = ['Group by all columns that define a duplicate. This example checks name and email.',
+            'SELECT name, email, COUNT(*) AS copies\nFROM contacts\nGROUP BY name, email\nHAVING COUNT(*) > 1;'];
+    }
+    if (item.id === 'pandas:api:method:pandas.DataFrame.drop' && /\bcolumns?\b/.test(q)) {
+        recipe = ['Return a new DataFrame without the named column.', 'result = df.drop(columns=["age"])'];
+    }
+    if (item.id === 'pandas:api:method:pandas.DataFrame.head') {
+        const count = Number(q.match(/\b(?:first|top)\s+(\d{1,9})\s+rows?\b/)?.[1] ?? 5);
+        recipe = ['Preview rows from the start of your DataFrame.', `preview = df.head(${count})`];
+    }
     if (item.id === 'pandas:api:property:pandas.DataFrame.shape') {
         const rows = /\brows?\b/.test(q), columns = /\bcolumns?\b/.test(q);
         recipe = rows === columns ? ['Read both dimensions of your DataFrame.', 'rows, columns = df.shape']

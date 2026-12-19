@@ -21,12 +21,30 @@ export function savedLanguages() {
     return [];
 }
 
+export class CatalogueError extends Error {
+    constructor(kind, message) {
+        super(message);
+        this.kind = kind;
+    }
+}
+
+async function download(url, label) {
+    try {
+        const response = await fetch(url, { signal: AbortSignal.timeout(30000) });
+        if (!response.ok) throw new CatalogueError('download', `Failed to load ${label} (HTTP ${response.status}).`);
+        return await response.json();
+    } catch (error) {
+        if (error instanceof CatalogueError) throw error;
+        if (error instanceof SyntaxError) throw new CatalogueError('invalid', `Invalid ${label} data.`);
+        if (error.name === 'TimeoutError') throw new CatalogueError('timeout', 'Download timed out. Please retry.');
+        throw new CatalogueError('network', 'Could not reach the catalogue. Check your connection.');
+    }
+}
+
 async function fetchIndex() {
-    const response = await fetch('/data/index.json');
-    if (!response.ok) throw new Error('Failed to load topics.');
-    const { version, languages } = await response.json();
+    const { version, languages } = await download('/data/index.json', 'topics') ?? {};
     if (typeof version !== 'string' || !validLanguages(languages)) {
-        throw new Error('Invalid topic index.');
+        throw new CatalogueError('invalid', 'Invalid topic index.');
     }
     try {
         window.localStorage.setItem(storageKey, JSON.stringify({ schema: 2, version, languages }));
@@ -51,10 +69,12 @@ export function loadIndex() {
 let lastTopic;
 
 async function fetchEntries(url, id) {
-    const response = await fetch(url);
-    if (!response.ok) throw new Error('Could not load reference.');
-    const data = await response.json();
-    if (data.language?.id !== id || !Array.isArray(data.results)) throw new Error('Invalid topic data.');
+    const data = await download(url, 'reference');
+    if (data?.language?.id !== id || !Array.isArray(data.results) || !data.results.every(row =>
+        typeof row?.id === 'string' && typeof row.title === 'string' && Array.isArray(row.tags) &&
+        row.tags.every(tag => typeof tag === 'string'))) {
+        throw new CatalogueError('invalid', 'Invalid topic data.');
+    }
     return data.results;
 }
 
@@ -62,7 +82,7 @@ export async function loadTopic(id, signal) {
     const index = await loadIndex();
     signal?.throwIfAborted();
     const meta = index.languages.find(topic => topic.id === id);
-    if (!meta) throw new Error('Topic not found.');
+    if (!meta) throw new CatalogueError('missing', 'Topic not found.');
     const version = encodeURIComponent(meta.sha256 || index.version);
     const url = `/data/languages/${id}.json?v=${version}`;
     if (lastTopic?.url !== url) {

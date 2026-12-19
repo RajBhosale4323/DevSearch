@@ -14,6 +14,7 @@ const Languages = lazy(() => import('./pages/Languages'));
 const LanguageSearch = lazy(() => import('./pages/LanguageSearch'));
 const Profile = lazy(() => import('./pages/Profile'));
 const Settings = lazy(() => import('./pages/Settings'));
+const Study = lazy(() => import('./pages/Study'));
 const MLTools = lazy(() => import('./pages/MLTools'));
 
 export default function App() {
@@ -33,6 +34,7 @@ export default function App() {
                                     <Route path="/languages" element={<Languages />} />
                                     <Route path="/profile" element={<Profile />} />
                                     <Route path="/settings" element={<Settings />} />
+                                    <Route path="/study" element={<Study />} />
                                     <Route path="/tools" element={<MLTools />} />
                                     <Route path="/:language" element={<LanguageSearch />} />
                                 </Route>

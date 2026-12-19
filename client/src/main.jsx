@@ -5,6 +5,7 @@ import '@fontsource/kalam/latin-400.css'
 import '@fontsource/kalam/latin-700.css'
 import './index.css'
 import './notebook.css'
+import './motion.css'
 import { apply, preferences } from './preferences.js'
 apply(preferences())
 import App from './App.jsx'

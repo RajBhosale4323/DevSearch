@@ -126,10 +126,15 @@ function phrase(query, topic) {
         if (q.endsWith(` in ${name}`)) q = q.slice(0, -name.length - 4);
     }
     q = q.replace(/([\w.!])\(\)$/, '$1');
-    return q.replace(/ (?:a|an|the) (?=[a-z])/g, ' ')
+    q = q.replace(/ (?:a|an|the) (?=[a-z])/g, ' ')
         .replace(/^how many (rows|columns) (?:are in|does) (?:my |the )?(?:dataframe|data frame|df)(?: have)?$/, 'count $1 dataframe')
         .replace(/^convert (.+) into /, 'convert $1 to ')
         .trim() || query;
+    // Only parameterize row counts in a complete preview request. Other numbers stay literal.
+    if (topic === 'pandas' && /^(?:(?:select|show|get|display|view) )?(?:first|top) (?:\d{1,9}|five) rows?(?: (?:of|from|in) (?:dataframe|df))?$/.test(q)) {
+        return 'select first n rows';
+    }
+    return q;
 }
 
 function rank(row, query, q, tokens) {

@@ -1,0 +1,105 @@
+/* Keep results at their final positions, even while the index is being filtered. */
+.topic-slip:is(:hover, :focus-visible), .syntax-card:focus-within {
+    border-color: var(--ink-blue);
+    box-shadow: 1px 5px 12px #20324321 !important;
+}
+
+/* A tapered pen line; retain the active marker without motion, too. */
+.book-nav a.active, main h1, .slip-body strong { position: relative; }
+.book-nav a.active::after, main h1::after, .slip-body strong::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    left: 0;
+    bottom: -2px;
+    width: min(100%, 5em);
+    height: 4px;
+    background: var(--ink-blue);
+    clip-path: polygon(0 43%, 36% 9%, 83% 0, 100% 34%, 97% 61%, 52% 68%, 2% 100%);
+    transform-origin: left;
+}
+.text-center h1::after { left: 50%; translate: -50% 0; }
+.book-nav a.active::after { bottom: 2px; left: 10%; width: 80%; background: currentColor; }
+.slip-body strong::after { background: var(--tape); transform: scaleX(0); }
+.topic-slip:is(:hover, :focus-visible) strong::after { transform: scaleX(1); }
+
+/* The optional launch sheet follows the speed chosen in Settings. */
+.language-launch-overlay {
+    background: linear-gradient(90deg, #2032431c, transparent 6%), var(--sheet-lines), var(--paper);
+    color: var(--ink-blue);
+    box-shadow: 8px 0 24px #20324333;
+    transform-origin: left center;
+    opacity: 0;
+}
+.language-launch-overlay.is-expanded { opacity: 1; }
+.language-launch-overlay.is-exiting { opacity: 0; }
+
+@keyframes write-line { from { transform: scaleX(0); } }
+@keyframes open-sheet {
+    from { transform: perspective(1600px) rotateY(7deg); }
+}
+@keyframes turn-leaf {
+    from { transform: perspective(1800px) rotateY(74deg); opacity: .45; }
+}
+@keyframes settle-tape {
+    from { transform: translateY(-4px) rotate(-12deg) scaleX(.85); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    [data-motion=System] {
+        --settle: cubic-bezier(.2,.8,.25,1);
+
+        & main h1::after, & .book-nav a.active::after {
+            animation: write-line 340ms var(--settle);
+        }
+        /* Never transform the long search page or an ancestor of the fixed overlay. */
+        & main > :is(.settings-desk, .ml-tools, .row), & .topic-index:not(:has(.language-launch-overlay)) > .desk-head {
+            transform-origin: left top;
+            animation: open-sheet 280ms var(--settle);
+        }
+        & .language-launch-overlay {
+            animation: turn-leaf var(--launch-duration, 460ms) var(--settle);
+            transition: opacity 160ms ease;
+        }
+        & .topic-slip::after {
+            transform-origin: left;
+            animation: settle-tape 210ms var(--settle);
+        }
+        & .topic-slip, & .topic-tabs button, & .paper-btn, & .btn {
+            transition: transform 180ms var(--settle), box-shadow 180ms ease,
+                border-color 140ms ease, background-color 140ms ease, color 140ms ease;
+        }
+        & .topic-icon, & .turn-arrow, & .slip-body strong::after {
+            transition: transform 220ms var(--settle);
+        }
+        & .topic-finder, & .syntax-card {
+            transition: border-color 160ms ease, box-shadow 160ms ease;
+        }
+        @media (hover: hover) and (pointer: fine) {
+            & .topic-slip:enabled:hover { transform: translateY(-3px) rotate(-.45deg); }
+            & .topic-slip:enabled:hover .topic-icon { transform: rotate(-6deg) scale(1.06); }
+            & .topic-slip:enabled:hover .turn-arrow { transform: translate(2px,-2px); }
+            & :is(.topic-tabs button, .paper-btn, .btn-success):hover { transform: translateY(-1px); }
+            & .syntax-card:hover { box-shadow: 2px 5px 12px #2032431c !important; }
+        }
+        & :is(.topic-slip, .topic-tabs button, .paper-btn, .btn):enabled:active {
+            transform: translateY(1px) scale(.99);
+            transition-duration: 65ms;
+            box-shadow: inset 0 2px 3px #20324322;
+        }
+    }
+}
+
+/* Include Bootstrap transitions, pseudo-elements and root smooth scrolling. */
+[data-motion=Off], [data-motion=Off] *, [data-motion=Off] *::before, [data-motion=Off] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
