@@ -1,3 +1,4 @@
+import { quickAnswer } from './quickAnswer.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { enrich, prepare, search } from './referenceSearch.js';
@@ -104,4 +105,69 @@ test('mathematical log retains its meaning', () => {
         assert.equal(search(index, 'logarithm')[0]?.title, title);
     }
     assert.equal(search(loadTopic('javascript'), 'Math.log')[0]?.title, 'Math.log ( x )');
+});
+const prompt = 'how to find size for array/list/vector';
+test('sentence queries rank size operations in the active topic', () => {
+    const targets = { python: 'len', numpy: 'numpy.size', javascript: 'length', sql: 'cardinality', cpp: 'postfix-expression' };
+    for (const [topic, expected] of Object.entries(targets)) {
+        const [best] = search(loadTopic(topic), prompt);
+        assert.equal(best?.title, expected, topic);
+        if (topic === 'javascript') assert.match(best.doc_link, /array-instances-length$/);
+        if (topic === 'cpp') assert.match(best.example, /values\.size\(\)/);
+    }
+    const python = loadTopic('python');
+    for (const q of ['How do I get the length of a list in Python?', 'find size of an array, list or vector', 'how many items are in my list?', 'how to find size for array / list / vector?']) {
+        assert.equal(search(python, q)[0]?.title, 'len', q);
+    }
+});
+
+test('longer consecutive matches beat scattered words and partial hits', () => {
+    const index = prepare([
+        { title: 'array', tags: ['collection'] },
+        { title: 'array sorted by size', tags: ['collection'] },
+        { title: 'array size', tags: ['collection'] },
+        { title: 'list size', tags: ['sequence'] },
+        { title: 'unrelated', tags: ['other'] },
+    ]);
+    assert.deepEqual(search(index, 'how to check array/list size quickly').map(x => x.title),
+        ['array size', 'list size', 'array sorted by size', 'array']);
+    assert.deepEqual(search(index, 'array/list size', 'all', 'sequence').map(x => x.title), ['list size']);
+    assert.deepEqual(search(index, 'this does not exist xyz'), []);
+});
+
+test('sentence matching does not split literal operators or paths', () => {
+    const index = prepare([{ title: 'division', syntax: 'a // b', tags: [] }, { title: 'route', syntax: '/api/users', tags: [] }]);
+    assert.equal(search(index, '//')[0].title, 'division');
+    assert.equal(search(index, '/api/users')[0].title, 'route');
+    assert.deepEqual(search(index, '/api/missing'), []);
+});
+test('specific task direction, counts and non-mutating operations', () => {
+    const examples = [
+        ['javascript', 'how do I convert a JSON string to an object?', 'JSON.parse ( text [ , reviver ] )'],
+        ['javascript', 'convert an object to a JSON string', 'JSON.stringify ( value [ , replacer [ , space ] ] )'],
+        ['pandas', 'how many rows are in my dataframe', 'pandas.DataFrame.shape'],
+        ['pandas', 'how many columns does my dataframe have?', 'pandas.DataFrame.shape'],
+        ['numpy', 'what is the shape of my array?', 'numpy.shape'],
+        ['python', 'how to reverse a list without modifying it', 'reversed'],
+        ['python', 'reverse list in place', 'sequence.reverse'],
+        ['matplotlib', 'change the size of a figure', 'matplotlib.figure.Figure.set_size_inches'],
+    ];
+    for (const [topic, query, expected] of examples) {
+        assert.equal(search(loadTopic(topic), query)[0]?.title, expected, query);
+    }
+});
+test('quick answers respect the prompt, filtered winner and confidence', () => {
+    const python = loadTopic('python');
+    const pandas = loadTopic('pandas');
+    const answer = (index, query, tag = '') => quickAnswer(search(index, query, 'all', tag)[0], query);
+    assert.match(answer(python, prompt)?.code ?? '', /len\(items\)/);
+    assert.match(answer(pandas, 'how many rows are in my dataframe').code, /shape\[0\]/);
+    assert.match(answer(pandas, 'how many columns does my dataframe have?').code, /shape\[1\]/);
+    assert.equal(answer(python, prompt, 'does-not-exist'), null);
+    assert.equal(answer(python, 'list of impossible moon rocks'), null);
+    assert.equal(answer(python, ''), null);
+    assert.equal(answer(python, 'python'), null);
+    assert.match(answer(python, 'how can I count the items in a list?').code, /len\(items\)/);
+    assert.match(answer(pandas, 'how can I get rid of rows with missing values?').code, /dropna/);
+    assert.match(answer(pandas, 'replace all missing values with zero').code, /fillna\(0\)/);
 });

@@ -1,3 +1,4 @@
+import { compileSentence, matchSentence } from './sentenceSearch.js';
 import { intents } from './referenceSearchIntents.js';
 
 function words(name) {
@@ -6,9 +7,21 @@ function words(name) {
         .replace(/[_.-]+/g, ' ').trim().toLowerCase();
 }
 
+// Scope by stable identity: the JS catalogue also has function and string length cards.
+const sizeTerms = ['size array', 'array size', 'length array', 'array length', 'number of elements', 'count elements'];
+const collectionSizes = {
+    'python-built-in-function-len': [...sizeTerms, 'size list', 'list size', 'count list', 'length list', 'list length', 'size vector'],
+    'javascript-specification-clause-length-36be443fbc87': [...sizeTerms, 'array.length', 'size list'],
+    'numpy:api:function:numpy.size': [...sizeTerms, 'size vector', 'size list', 'total elements'],
+    'sql-function-or-operator-cardinality-7d581127ca30': [...sizeTerms, 'total elements'],
+    'cpp-grammar-postfix-expression-149bbf8b': ['vector.size', 'vector size', 'size vector', 'length vector', 'list size', 'size list'],
+};
+
 function intentTags(item, topic) {
+    const extra = collectionSizes[item.id];
     const tags = intents[topic]?.[item.title];
-    return Array.isArray(tags) ? tags : [];
+    const base = Array.isArray(tags) ? tags : [];
+    return Array.isArray(extra) ? [...base, ...extra] : base;
 }
 
 // Expand action phrases, never raw operators or words buried in example code.
@@ -69,7 +82,11 @@ export function enrich(item, topicId = item.technology_id) {
 }
 
 export function prepare(entries, topicId) {
-    return entries.map(item => {
+    return entries.map(source => {
+        // A short usage example for the member-call grammar, not a new library entry.
+        const item = source.id === 'cpp-grammar-postfix-expression-149bbf8b' && !source.example
+            ? { ...source, example: '#include <vector>\nint main() {\n    std::vector<int> values{3, 5, 8};\n    auto count = values.size(); // 3 elements\n}' }
+            : source;
         const topic = topicId ?? item.technology_id;
         const title = item.title.toLowerCase();
         const tags = [...new Set([...enrich(item, topic), ...(item.tags ?? []).map(tag => tag.toLowerCase())])];
@@ -78,13 +95,21 @@ export function prepare(entries, topicId) {
         const text = [title, ...tags, ...aliases, item.syntax, item.description, item.example,
             item.output, item.search_text, item.practice_prompt, item.dialect,
             item.record_type, item.source_version].join(' ').toLowerCase();
-        return { item: { ...item, tags }, title, tags, text, aliases, topic, intent: intentTags(item, topic) };
+        const intent = intentTags(item, topic);
+        // Fields are ordered by relevance. Newlines prevent matches spanning two tags.
+        const fields = ['', item.description?.toLowerCase(), item.syntax?.toLowerCase(),
+            tags.join('\n'), title, intent.join('\n')];
+        return { item: { ...item, tags }, title, tags, text, aliases, topic, intent, fields };
     });
 }
 
 // Preserve literal operators and programming keywords (notably "for", "in", "if").
 function phrase(query, topic) {
     let q = query.replace(/^how (?:to|do i|can i) /, '').replace(/([a-z0-9])\?$/, '$1');
+    q = q.replace(/^(?:get rid of|take out) /, 'remove ')
+        .replace(/^count (?:the )?(?:items|elements|values) (?:in|of) (?:my |a |the )?/, 'count ')
+        .replace(/^add (?:a |an )?new item /, 'add item ')
+        .replace(/^replace all missing values /, 'replace missing values ');
     const names = [topic, { javascript: 'js', typescript: 'ts', nodejs: 'node', cpp: 'c++', csharp: 'c#' }[topic]];
     for (const name of names) {
         if (!name) continue;
@@ -92,7 +117,10 @@ function phrase(query, topic) {
         if (q.endsWith(` in ${name}`)) q = q.slice(0, -name.length - 4);
     }
     q = q.replace(/([\w.!])\(\)$/, '$1');
-    return q.replace(/ (?:a|an|the) (?=[a-z])/g, ' ').trim() || query;
+    return q.replace(/ (?:a|an|the) (?=[a-z])/g, ' ')
+        .replace(/^how many (rows|columns) (?:are in|does) (?:my |the )?(?:dataframe|data frame|df)(?: have)?$/, 'count $1 dataframe')
+        .replace(/^convert (.+) into /, 'convert $1 to ')
+        .trim() || query;
 }
 
 function rank(row, query, q, tokens) {
@@ -111,8 +139,9 @@ function rank(row, query, q, tokens) {
 }
 
 export function search(rows, query, difficulty = 'all', tag = '', syntaxOnly = false) {
-    const raw = query.trim().toLowerCase().replace(/\s+/g, ' ');
+    const raw = query.slice(0, 320).trim().toLowerCase().replace(/\s+/g, ' ');
     const filter = tag.trim().toLowerCase().replace(/^#(?=\w)/, '');
+    if (!raw && !filter && difficulty === 'all' && !syntaxOnly) return rows.map(row => row.item);
     const matches = [];
     const phrases = new Map();
     for (const row of rows) {
@@ -121,19 +150,42 @@ export function search(rows, query, difficulty = 'all', tag = '', syntaxOnly = f
         if (difficulty !== 'all' && item.difficulty?.toLowerCase() !== difficulty) continue;
         if (filter && !tags.includes(filter)) continue;
         let score = 0;
+        let sentence = null;
         if (raw) {
             if (!phrases.has(topic)) {
                 const q = phrase(raw, topic);
-                phrases.set(topic, { q, tokens: q.split(' ') });
+                phrases.set(topic, { q, tokens: q.split(' '), plan: compileSentence(q) });
             }
-            const { q, tokens } = phrases.get(topic);
-            if (!tokens.every(token => text.includes(token))) continue;
+            const { q, tokens, plan } = phrases.get(topic);
+            const full = tokens.every(token => text.includes(token));
+            if (!full && (!plan || !plan.groups.some(group => group.some(word => text.includes(word))))) continue;
             // Exclude unrelated substrings such as logical, catalog and dialog.
             if (q === 'log' && !/\blog(?:\b|[0-9]|arithm|ging|ger)/.test(text)) continue;
-            score = rank(row, raw, q, tokens);
+            const literal = full ? rank(row, raw, q, tokens) : 0;
+            // Exact titles and aliases take precedence over any partial result.
+            score = literal;
+            if (plan && literal < 90) {
+                sentence = matchSentence(row, plan);
+                if (!sentence && !literal) continue;
+            }
         }
-        matches.push({ item, score });
+        matches.push({ item, score, sentence });
     }
-    if (raw) matches.sort((a, b) => b.score - a.score);
-    return matches.map(match => match.item);
+    if (raw) matches.sort(compareMatches);
+    const unambiguous = matches.length < 2 || compareMatches(matches[0], matches[1]) !== 0;
+    return matches.map(({ item, sentence, score }, index) => {
+        const strongMatch = index === 0 && unambiguous && (score >= 90 || (sentence && sentence.hits === sentence.total
+            && sentence.quality >= 3 * sentence.total && sentence.total > 1));
+        if (!sentence && !strongMatch) return item;
+        return { ...item, matchedTerms: sentence?.terms, termCount: sentence?.total, strongMatch: Boolean(strongMatch) };
+    });
+}
+
+// Ties retain the order of the source catalogue. Longer spans break coverage ties.
+function compareMatches(a, b) {
+    if (a.score >= 90 || b.score >= 90) return b.score - a.score;
+    return (b.sentence?.hits ?? 0) - (a.sentence?.hits ?? 0)
+        || (b.sentence?.consecutive ?? 0) - (a.sentence?.consecutive ?? 0)
+        || (b.sentence?.quality ?? 0) - (a.sentence?.quality ?? 0)
+        || b.score - a.score;
 }

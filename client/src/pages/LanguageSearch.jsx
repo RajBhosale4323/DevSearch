@@ -1,9 +1,10 @@
-import React, { useMemo, useState, useEffect, useRef } from 'react';
+import React, { useTransition, useMemo, useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 
 import { prepare, search } from './referenceSearch';
 
+import { quickAnswer } from './quickAnswer';
 import { preferences } from '../preferences';
 import TopicIcon from '../TopicIcon';
 const EMPTY = [];
@@ -25,6 +26,7 @@ export default function LanguageSearch() {
     const error = loadState.language === language ? loadState.error : '';
 
     const [searchQuery, setSearchQuery] = useState('');
+    const [pending, startTransition] = useTransition();
     const [difficulty, setDifficulty] = useState('all');
     const [expandedTags, setExpandedTags] = useState(null);
     const [tagText, setActiveTag] = useState('');
@@ -32,6 +34,10 @@ export default function LanguageSearch() {
     const [copiedMap, setCopiedMap] = useState({});
 
     const searchInputRef = useRef(null);
+    function updateField(text) {
+        if (searchInputRef.current) searchInputRef.current.value = text;
+        setSearchQuery(text);
+    }
 
     useEffect(() => {
         const controller = new AbortController();
@@ -66,7 +72,7 @@ export default function LanguageSearch() {
                 e.preventDefault();
                 searchInputRef.current?.focus();
             } else if (e.key === 'Escape' && document.activeElement === searchInputRef.current) {
-                setSearchQuery('');
+                updateField('');
                 searchInputRef.current?.blur();
             }
         };
@@ -87,7 +93,7 @@ export default function LanguageSearch() {
     };
 
     const resetAllFilters = () => {
-        setSearchQuery('');
+        updateField('');
         setDifficulty('all');
         setActiveTag('');
         setPythonSyntaxOnly(false);
@@ -106,11 +112,12 @@ export default function LanguageSearch() {
     }, [tags, typedTag]);
     const filteredEntries = useMemo(() => search(rows, searchQuery, difficulty, activeTag,
         pythonSyntaxOnly && langKey === 'python'), [rows, searchQuery, difficulty, activeTag, pythonSyntaxOnly, langKey]);
+    const answer = quickAnswer(filteredEntries[0], searchQuery);
     const [page, setPage] = useState({});
     const limit = page.results === filteredEntries ? page.limit : pageSize;
-    const pythonSyntaxCount = entries.filter((item) =>
+    const pythonSyntaxCount = useMemo(() => langKey !== 'python' ? 0 : entries.filter(item =>
         ['grammar_production', 'operator_reference'].includes(item.record_type)
-    ).length;
+    ).length, [entries, langKey]);
 
     if (loading) {
         return (
@@ -166,9 +173,15 @@ export default function LanguageSearch() {
                                 <input
                                     ref={searchInputRef}
                                     type="text"
-                                    value={searchQuery}
-                                    onChange={(e) => setSearchQuery(e.target.value)}
-                                    placeholder={langKey === 'python' ? 'Try log, console.log, push to list or for loop…' : 'Search syntax, examples, or describe what you want to do…'}
+                                    aria-label="Search this topic"
+                                    maxLength={320}
+                                    defaultValue={searchQuery}
+                                    onChange={event => {
+                                        // Let the browser display keystrokes before rendering the ranked cards.
+                                        const text = event.currentTarget.value;
+                                        startTransition(() => setSearchQuery(text));
+                                    }}
+                                    placeholder={langKey === 'python' ? 'How to find size for array/list/vector?' : 'Ask a question or search for syntax…'}
                                     autoComplete="off"
                                     className="form-control border-start-0 py-2"
                                 />
@@ -177,7 +190,7 @@ export default function LanguageSearch() {
                                         type="button"
                                         className="btn btn-outline-secondary border-start-0 bg-white"
                                         onClick={() => {
-                                            setSearchQuery('');
+                                            updateField('');
                                             searchInputRef.current?.focus();
                                         }}
                                         title="Clear search"
@@ -189,6 +202,22 @@ export default function LanguageSearch() {
                         </div>
                     </div>
 
+                    <p className="small text-secondary mt-2 mb-0">
+                        Best matches first. Use a slash for alternatives, like <code>array/list/vector</code>.
+                    </p>
+                    {answer && !pending && (
+                        <section className="quick-answer card p-3 mt-2" aria-label="Quick answer">
+                            <span className="folio">{answer.label}</span>
+                            <p className="my-2">{answer.explanation}</p>
+                            <div className="code-block-wrapper">
+                                <pre className="m-0"><code>{answer.code}</code></pre>
+                                <button type="button" className="copy-code-btn"
+                                    onClick={() => handleCopy(`answer-${answer.code}`, answer.code)}>
+                                    {copiedMap[`answer-${answer.code}`] ? 'Copied!' : 'Copy'}
+                                </button>
+                            </div>
+                        </section>
+                    )}
                     {languageMeta?.id === 'python' && (
                         <div className="d-flex flex-wrap align-items-center gap-2 mt-3" role="group" aria-label="Python reference sections">
                             <span className="small text-secondary fw-bold">Browse:</span>
@@ -248,7 +277,7 @@ export default function LanguageSearch() {
                         Search by tag ({tags.length})
                         <input key={langKey} className="form-control form-control-sm" list="topic-tags"
                             placeholder="Choose a tag or press Enter to search" value={tagText} onChange={event => setActiveTag(event.target.value)}
-                            onKeyDown={event => { if (event.key === 'Enter' && !activeTag) { setSearchQuery(typedTag); setActiveTag(''); } }} />
+                            onKeyDown={event => { if (event.key === 'Enter' && !activeTag) { updateField(typedTag); setActiveTag(''); } }} />
                         <datalist id="topic-tags">{suggestedTags.map(tag => <option key={tag} value={tag} />)}</datalist>
                     </label>
                     {activeTag && (
@@ -272,7 +301,7 @@ export default function LanguageSearch() {
             </div>
 
             {/* Search Results / Cheatsheet Cards */}
-            <div className="d-flex flex-column gap-4" id="cards-container">
+            <div className="d-flex flex-column gap-4" id="cards-container" aria-busy={pending}>
                 {filteredEntries.slice(0, limit).map((item, index) => {
                     const expanded = expandedTags === item.id;
                     const match = activeTag || searchQuery.trim().toLowerCase();
@@ -305,6 +334,11 @@ export default function LanguageSearch() {
                                             </span>
                                         )}
                                     </div>
+                                    {item.matchedTerms && (
+                                        <p className="small text-secondary mb-2">
+                                            {item.matchedTerms.length < item.termCount ? 'Partial match' : 'Matched'}: {item.matchedTerms.join(' · ')}
+                                        </p>
+                                    )}
                                     {item.description && (
                                         <p className="text-secondary small m-0">{item.description}</p>
                                     )}
