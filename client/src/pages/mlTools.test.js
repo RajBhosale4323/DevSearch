@@ -71,3 +71,11 @@ test('larger numeric datasets trigger different baselines', () => {
     assert.equal(suggestModel(rows, 'classification', 2).model, 'Random forest classifier');
     assert.equal(suggestModel(rows, 'clustering').model, 'MiniBatch K-means');
 });
+
+test('only varying features count, including late changes and missing values', () => {
+    const rows = [['', '42', '1', 'no'], ['x', '42', '2', 'yes'], ['x', '42', 'other', 'no'], ['y', '42', '', 'yes']];
+    const guide = suggestModel(rows, 'classification', 3);
+    assert.match(guide.profile, /0 numeric and 2 text/);
+    assert.ok(guide.notes.some(note => note.includes('missing features')));
+    assert.match(suggestModel(rows, 'classification', 4).error, /target column/);
+});

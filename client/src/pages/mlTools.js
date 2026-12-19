@@ -93,7 +93,8 @@ export function cleanRows(rows, options) {
     let missing = 0;
     for (const source of rows) {
         const row = options.trim ? source.map(value => value.trim()) : source;
-        const blanks = row.filter(blank).length;
+        let blanks = 0;
+        for (const cell of row) if (blank(cell)) blanks++;
         if (options.dropMissing && blanks) continue;
         if (options.dropEmpty && blanks === row.length) continue;
         if (options.dedupe) {
@@ -118,10 +119,31 @@ export function spreadsheetCsv(headers, rows) {
     return [headers, ...rows].map(row => row.map(spreadsheetCell).join(',')).join('\r\n');
 }
 
+// Only variation matters here. Avoid allocating a column and a set of all its values.
+function describeFeature(rows, index) {
+    let firstValue;
+    let varies = false;
+    let missing = false;
+    let allNumeric = true;
+    for (const row of rows) {
+        const value = row[index];
+        if (blank(value)) {
+            missing = true;
+            continue;
+        }
+        firstValue ??= value;
+        if (value !== firstValue) varies = true;
+        if (allNumeric && !numeric(value.trim())) allNumeric = false;
+    }
+    return { varies, missing, allNumeric };
+}
+
 export function suggestModel(rows, task, target) {
     const cluster = task === 'clustering';
     if (!rows.length) return { error: 'No rows left. Relax the cleaning options.' };
-    if (!cluster && !Number.isInteger(target)) return { error: 'Choose a target column to predict.' };
+    if (!cluster && (!Number.isInteger(target) || target < 0 || target >= rows[0].length)) {
+        return { error: 'Choose a target column to predict.' };
+    }
     const data = cluster ? rows : rows.filter(row => !blank(row[target]));
     if (data.length < 2) return { error: 'Need at least two usable rows. Check for missing targets.' };
     const notes = [];
@@ -145,10 +167,10 @@ export function suggestModel(rows, task, target) {
     let gaps = false;
     data[0].forEach((_, index) => {
         if (!cluster && index === target) return;
-        const values = data.map(row => row[index]).filter(value => !blank(value));
-        if (new Set(values).size < 2) return;
-        if (values.length < data.length) gaps = true;
-        if (values.every(value => numeric(value.trim()))) numbers++;
+        const feature = describeFeature(data, index);
+        if (!feature.varies) return;
+        if (feature.missing) gaps = true;
+        if (feature.allNumeric) numbers++;
         else text++;
     });
     if (!numbers && !text) return { error: 'Add a feature that varies across usable rows.' };

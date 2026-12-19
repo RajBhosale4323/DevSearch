@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from 'react';
+import { accountRequest, accountMessage } from '../accountApi';
+import { useEffect, useState } from 'react';
 import { useAuth } from '../context/useAuth';
 
 export default function Profile() {
@@ -6,19 +7,15 @@ export default function Profile() {
     const [profile, setProfile] = useState(null);
     const [loading, setLoading] = useState(true);
 
+    const [error, setError] = useState('');
     useEffect(() => {
-        fetch('/api/user/profile', {
-            credentials: 'include'
-        })
-            .then(res => res.json())
-            .then(data => {
-                setProfile(data);
-                setLoading(false);
-            })
-            .catch(err => {
-                console.error(err);
-                setLoading(false);
-            });
+        const controller = new AbortController();
+        const { signal } = controller;
+        accountRequest('user/profile', { signal })
+            .then(data => { if (!signal.aborted) setProfile(data); })
+            .catch(error => { if (!signal.aborted) setError(accountMessage(error)); })
+            .finally(() => { if (!signal.aborted) setLoading(false); });
+        return () => controller.abort();
     }, []);
 
     if (loading) {
@@ -38,6 +35,7 @@ export default function Profile() {
                         <span className="text-secondary small text-uppercase fw-bold d-block">Username</span>
                         <span className="fs-5">{profile?.username || user}</span>
                     </div>
+                    {error && <p role="alert">{error}</p>}
                     {profile?.email && (
                         <div className="mb-3">
                             <span className="text-secondary small text-uppercase fw-bold d-block">Email</span>

@@ -19,25 +19,28 @@ require('../utils/email').sendEmailAsync = async (to, subject, text) => {
     return to === 'new@example.invalid';
 };
 const password = 'fixture-password';
-const account = { username: 'Alice', email: 'alice@example.invalid', password_hash: hashPassword(password) };
+const account = { username: 'Alice', email: 'alice@example.invalid', password_hash: null };
 const calls = [];
 const originalFetch = global.fetch;
 global.fetch = async (url, options) => {
     const { origin, pathname, searchParams } = new URL(url);
-    calls.push({ origin, pathname, options });
+    const select = searchParams.get('select');
+    calls.push({ origin, pathname, options, select });
     if (options.method === 'POST') return new Response(null, { status: 201 });
     // The account table has no created_at column. Reject unsupported projections.
-    if (searchParams.get('select') !== 'username,email,password_hash') {
+    if (!['username,email,password_hash', 'username,email'].includes(select)) {
         return new Response(null, { status: 400 });
     }
     const identifier = searchParams.get('username') || searchParams.get('email');
     if (identifier === 'ilike.offline') return new Response(null, { status: 503 });
     const found = ['ilike.alice', 'ilike.alice@example.invalid'].includes(identifier.toLowerCase());
-    return Response.json(found ? [account] : []);
+    const projected = Object.fromEntries(select.split(',').map(key => [key, account[key]]));
+    return Response.json(found ? [projected] : []);
 };
 
 let server;
 before(async () => {
+    account.password_hash = await hashPassword(password);
     server = require('../server').listen(0, '127.0.0.1');
     await once(server, 'listening');
 });
@@ -112,6 +115,7 @@ test('profile requires a signed session, excludes credentials and cannot be cach
     const me = await request('/api/auth/me', null, login.cookie);
     assert.deepEqual(JSON.parse(me.text), { authenticated: true, user: 'Alice' });
     const profile = await request('/api/user/profile', null, login.cookie);
+    assert.equal(calls.at(-1).select, 'username,email');
     assert.equal(profile.headers['cache-control'], 'private, no-store');
     assert.deepEqual(JSON.parse(profile.text), { username: 'Alice', email: account.email, created_at: null });
     const logout = await request('/api/auth/logout', {}, login.cookie);
@@ -135,13 +139,15 @@ test('invalid input and unavailable storage do not start sessions', async () => 
         assert.equal(result.status, status);
         assert.equal(result.cookie, '');
     }
-    assert.equal(verifyPassword(password, password), false);
+    assert.equal(await verifyPassword(password, password), false);
 });
 
 test('registration keeps verification data opaque and only creates an account after verification', async () => {
     const body = { username: 'New', email: 'new@example.invalid', password };
+    const start = calls.length;
     const registration = await request('/api/auth/register', body);
     assert.equal(registration.status, 200);
+    assert.deepEqual(calls.slice(start).map(call => call.select), ['username,email', 'username,email']);
     const payload = Buffer.from(registration.cookie.split(';')[0].slice('session='.length), 'base64').toString();
     assert.deepEqual(Object.keys(JSON.parse(payload)), ['pending']);
     assert.doesNotMatch(payload, /@|password_hash|scrypt:|otp"/);
@@ -156,5 +162,53 @@ test('registration keeps verification data opaque and only creates an account af
     const created = JSON.parse(calls.at(-1).options.body);
     assert.equal(created.email_verified, true);
     assert.equal(created.email, body.email);
-    assert.ok(verifyPassword(password, created.password_hash));
+    assert.ok(await verifyPassword(password, created.password_hash));
+});
+
+test('only matching topic revisions get a long cache lifetime', async () => {
+    const index = await request('/data/index.json');
+    const { id, sha256 } = JSON.parse(index.text).languages[0];
+    const url = `/data/languages/${id}.json`;
+    const versioned = await request(`${url}?v=${sha256}`);
+    assert.equal(versioned.status, 200);
+    assert.match(versioned.headers['cache-control'], /max-age=31536000, immutable/);
+    assert.equal((await request(`${url}?v=old`)).headers['cache-control'], 'public, no-cache');
+    assert.equal(index.headers['cache-control'], 'public, no-cache');
+});
+
+test('public data supports gzip and revalidation, unlike private API responses', async () => {
+    const headers = { 'Accept-Encoding': 'gzip' };
+    const route = '/data/languages/python.json';
+    const result = await request(route, null, '', headers);
+    assert.equal(result.headers['content-encoding'], 'gzip');
+    assert.match(result.headers.vary, /Accept-Encoding/);
+    const conditional = await request(route, null, '', { ...headers, 'If-None-Match': result.headers.etag });
+    assert.equal(conditional.status, 304);
+    assert.equal(conditional.text, '');
+    const me = await request('/api/auth/me', null, '', headers);
+    assert.equal(me.headers['content-encoding'], undefined);
+    assert.equal(me.headers['cache-control'], 'private, no-store');
+});
+
+test('browser writes require a trusted origin, but same-origin and local clients still work', async () => {
+    const post = headers => request('/api/auth/logout', {}, '', headers);
+    const blocked = await post({ Origin: 'https://untrusted.invalid' });
+    assert.equal(blocked.status, 403);
+    assert.equal(blocked.cookie, '');
+    assert.equal(blocked.headers['cache-control'], 'private, no-store');
+    assert.equal((await post({ 'Sec-Fetch-Site': 'cross-site' })).status, 403);
+    assert.equal((await post({ Origin: `http://127.0.0.1:${server.address().port}` })).status, 200);
+    const allowed = await post({ Origin: 'http://localhost:5173' });
+    assert.equal(allowed.status, 200);
+    assert.equal(allowed.headers['access-control-allow-origin'], 'http://localhost:5173');
+    assert.equal((await post({})).status, 200);
+});
+
+test('browser protections cover the API and the static catalogue', async () => {
+    for (const url of ['/api/auth/me', '/data/index.json']) {
+        const { headers } = await request(url);
+        assert.equal(headers['x-powered-by'], undefined);
+        assert.match(headers['content-security-policy'], /script-src 'self'/);
+        assert.equal(headers['x-content-type-options'], 'nosniff');
+    }
 });

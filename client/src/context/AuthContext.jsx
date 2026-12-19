@@ -1,115 +1,53 @@
-import React, { useState, useEffect } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { accountRequest } from '../accountApi';
 import { AuthContext } from './useAuth';
 
 export function AuthProvider({ children }) {
-    const [user, setUser] = useState(null);
-    const [isAdmin, setIsAdmin] = useState(false);
+    const [account, setAccount] = useState(null);
     const [currentLanguage, setCurrentLanguage] = useState(null);
     const [loading, setLoading] = useState(true);
+    const activeCheck = useRef(null);
 
-    const checkAuth = async () => {
-        try {
-            const res = await fetch('/api/auth/me', {
-                credentials: 'include'
+    // A slow initial check must not overwrite a more recent login or logout.
+    const checkAuth = useCallback(() => {
+        activeCheck.current?.abort();
+        const controller = new AbortController();
+        activeCheck.current = controller;
+        const { signal } = controller;
+        return accountRequest('auth/me', { signal })
+            .catch(() => null)
+            .then(data => {
+                if (signal.aborted) return;
+                const session = data?.authenticated ? data : null;
+                setAccount(session);
+                setCurrentLanguage(session?.currentLanguage ?? null);
+                setLoading(false);
             });
-            if (res.ok) {
-                const data = await res.json();
-                if (data.authenticated) {
-                    setUser(data.user);
-                    setIsAdmin(data.isAdmin || false);
-                    setCurrentLanguage(data.currentLanguage || null);
-                } else {
-                    setUser(null);
-                    setIsAdmin(false);
-                }
-            } else {
-                setUser(null);
-                setIsAdmin(false);
-            }
-        } catch (err) {
-            console.error('Failed to check auth state:', err);
-            setUser(null);
-            setIsAdmin(false);
-        } finally {
-            setLoading(false);
-        }
-    };
-
-    useEffect(() => {
-        let isMounted = true;
-
-        const initAuth = async () => {
-            try {
-                const res = await fetch('/api/auth/me', {
-                    credentials: 'include'
-                });
-                if (!isMounted) return;
-                if (res.ok) {
-                    const data = await res.json();
-                    if (!isMounted) return;
-                    if (data.authenticated) {
-                        setUser(data.user);
-                        setIsAdmin(data.isAdmin || false);
-                        setCurrentLanguage(data.currentLanguage || null);
-                    } else {
-                        setUser(null);
-                        setIsAdmin(false);
-                    }
-                } else {
-                    setUser(null);
-                    setIsAdmin(false);
-                }
-            } catch (err) {
-                if (isMounted) {
-                    console.error('Failed to check auth state:', err);
-                    setUser(null);
-                    setIsAdmin(false);
-                }
-            } finally {
-                if (isMounted) {
-                    setLoading(false);
-                }
-            }
-        };
-
-        initAuth();
-
-        return () => {
-            isMounted = false;
-        };
     }, []);
 
-    const login = (username, isUserAdmin) => {
-        setUser(username);
-        setIsAdmin(!!isUserAdmin);
-    };
+    useEffect(() => {
+        checkAuth();
+        return () => activeCheck.current?.abort();
+    }, [checkAuth]);
 
-    const logout = async () => {
-        try {
-            await fetch('/api/auth/logout', {
-                method: 'POST',
-                credentials: 'include'
-            });
-        } catch (err) {
-            console.error('Error during logout:', err);
-        } finally {
-            setUser(null);
-            setIsAdmin(false);
-            setCurrentLanguage(null);
-        }
-    };
+    function login(user, isAdmin = false) {
+        activeCheck.current?.abort();
+        setAccount({ user, isAdmin });
+        setLoading(false);
+    }
 
+    async function logout() {
+        await accountRequest('auth/logout', { body: {} });
+        activeCheck.current?.abort();
+        setAccount(null);
+        setCurrentLanguage(null);
+        setLoading(false);
+    }
+
+    const user = account?.user ?? null;
+    const isAdmin = Boolean(account?.isAdmin);
     return (
-        <AuthContext.Provider value={{
-            user,
-            isAdmin,
-            currentLanguage,
-            setCurrentLanguage,
-            loading,
-            login,
-            logout,
-            checkAuth
-        }}>
+        <AuthContext.Provider value={{ user, isAdmin, currentLanguage, setCurrentLanguage, loading, login, logout, checkAuth }}>
             {children}
         </AuthContext.Provider>
     );

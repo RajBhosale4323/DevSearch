@@ -11,13 +11,13 @@ function supabaseAuthHeaders() {
 
 const usersUrl = `${AUTH_URL}/rest/v1/users`;
 
-async function findAccount(field, value) {
+async function findAccount(field, value, select = 'username,email') {
     if (!AUTH_URL || !AUTH_KEY) throw new Error('Account storage is not configured');
     const clean = value.trim();
     const filter = clean.replace(/[\\%_*]/g, '\\$&');
     const query = new URLSearchParams({
         [field]: `ilike.${filter}`,
-        select: 'username,email,password_hash',
+        select,
         limit: '1'
     });
     const response = await fetch(`${usersUrl}?${query}`, {
@@ -28,6 +28,14 @@ async function findAccount(field, value) {
     const [account] = await response.json();
     // Never accept a pattern match as an account identity.
     return account?.[field]?.toLowerCase() === clean.toLowerCase() ? account : null;
+}
+
+// Password hashes are only needed for login. Preserve username-first lookup for legacy accounts.
+async function getLoginAccount(identifier) {
+    const fields = 'username,email,password_hash';
+    const account = await findAccount('username', identifier, fields);
+    if (account || !identifier.includes('@')) return account;
+    return findAccount('email', identifier, fields);
 }
 
 const getUser = username => findAccount('username', username);
@@ -50,10 +58,10 @@ async function createUser(username, email, passwordHash) {
             signal: AbortSignal.timeout(10000)
         });
         return res.status === 200 || res.status === 201;
-    } catch (err) {
-        console.error('Error creating user:', err.message);
+    } catch {
+        console.error('Account creation failed.');
         return false;
     }
 }
 
-module.exports = { getUser, getEmail, createUser };
+module.exports = { getLoginAccount, getUser, getEmail, createUser };

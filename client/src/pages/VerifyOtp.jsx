@@ -1,4 +1,5 @@
-import React, { useState, useRef, useEffect } from 'react';
+import { accountMessage, accountRequest } from '../accountApi';
+import { useState, useRef, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import LoadingOverlay from '../components/LoadingOverlay';
@@ -64,59 +65,37 @@ export default function VerifyOtp() {
     };
 
     const submitOtp = async (codeToSubmit) => {
+        if (loading || resending) return;
         setError('');
         setInfoMsg('');
         setLoading(true);
         try {
-            const res = await fetch('/api/auth/verify_otp', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                credentials: 'include',
-                body: JSON.stringify({ otp: codeToSubmit })
-            });
-
-            const data = await res.json();
-            if (res.ok && data.success) {
-                login(data.user, false);
-                navigate('/languages');
-            } else {
-                setOtp(['', '', '', '', '', '']);
-                setError(data.error || 'Invalid verification code.');
-            }
-        } catch (err) {
-            console.error('OTP error:', err);
+            const data = await accountRequest('auth/verify_otp', { body: { otp: codeToSubmit } });
+            login(data.user, false);
+            navigate('/languages');
+        } catch (error) {
             setOtp(['', '', '', '', '', '']);
-            setError('Verification failed. Please try again.');
+            setError(accountMessage(error));
         } finally {
             setLoading(false);
         }
     };
 
     const handleResend = async () => {
-        if (countdown > 0 || resending) return;
+        if (countdown > 0 || resending || loading) return;
 
         setError('');
         setInfoMsg('');
         setResending(true);
 
         try {
-            const res = await fetch('/api/auth/resend_otp', {
-                method: 'POST',
-                credentials: 'include'
-            });
-
-            const data = await res.json();
-            if (res.ok && data.success) {
-                setInfoMsg(data.message || 'A new code has been sent to your email.');
-                setCountdown(30);
-                setOtp(['', '', '', '', '', '']);
-                inputRefs.current[0]?.focus();
-            } else {
-                setError(data.error || 'Failed to resend code.');
-            }
-        } catch (err) {
-            console.error('Resend error:', err);
-            setError('Network error. Failed to resend code.');
+            const data = await accountRequest('auth/resend_otp', { body: {} });
+            setInfoMsg(data.message || 'A new code has been sent to your email.');
+            setCountdown(30);
+            setOtp(['', '', '', '', '', '']);
+            inputRefs.current[0]?.focus();
+        } catch (error) {
+            setError(accountMessage(error));
         } finally {
             setResending(false);
         }
@@ -174,6 +153,7 @@ export default function VerifyOtp() {
                                         key={index}
                                         ref={(el) => (inputRefs.current[index] = el)}
                                         type="text"
+                                        aria-label={`Verification digit ${index + 1}`}
                                         inputMode="numeric"
                                         pattern="[0-9]*"
                                         maxLength={1}
@@ -196,7 +176,7 @@ export default function VerifyOtp() {
                             <button
                                 type="submit"
                                 className="btn btn-primary w-100 py-2 mb-3"
-                                disabled={loading}
+                                disabled={loading || resending}
                             >
                                 {loading ? 'Verifying...' : 'Verify & Join'}
                             </button>
@@ -212,7 +192,7 @@ export default function VerifyOtp() {
                                         type="button"
                                         className="btn btn-link text-primary p-0 small fw-bold text-decoration-none"
                                         onClick={handleResend}
-                                        disabled={resending}
+                                        disabled={resending || loading}
                                     >
                                         {resending ? 'Sending...' : 'Resend Code'}
                                     </button>

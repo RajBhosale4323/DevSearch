@@ -12,6 +12,12 @@ if (SMTP_HOST && SMTP_USER && SMTP_PASSWORD) {
         host: SMTP_HOST,
         port: SMTP_PORT,
         secure: SMTP_PORT === 465,
+        requireTLS: process.env.NODE_ENV === 'production' && SMTP_PORT !== 465,
+        connectionTimeout: 10000,
+        greetingTimeout: 10000,
+        socketTimeout: 20000,
+        disableFileAccess: true,
+        disableUrlAccess: true,
         auth: {
             user: SMTP_USER,
             pass: SMTP_PASSWORD
@@ -21,7 +27,7 @@ if (SMTP_HOST && SMTP_USER && SMTP_PASSWORD) {
 
 async function sendEmailAsync(to, subject, text) {
     if (!transporter) {
-        console.warn('SMTP transporter not configured. Email not sent to:', to);
+        console.warn('Verification email is not configured.');
         return false;
     }
 
@@ -32,10 +38,9 @@ async function sendEmailAsync(to, subject, text) {
             subject,
             text
         });
-        console.log(`Email successfully sent to ${to}`);
         return true;
-    } catch (err) {
-        console.error(`Failed to send email to ${to}:`, err.message);
+    } catch {
+        console.error('Verification email could not be sent.');
         return false;
     }
 }

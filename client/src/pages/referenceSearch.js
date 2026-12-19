@@ -44,16 +44,25 @@ function addPhrase(set, value) {
     const term = value.trim().toLowerCase().replace(/\s+/g, ' ');
     if (!term || term.length > 90) return;
     set.add(term);
-    const [verb, ...rest] = term.split(' ');
-    if (rest.length) for (const alt of actions.get(verb) ?? []) set.add([alt, ...rest].join(' '));
+    const space = term.indexOf(' ');
+    if (space < 0) return;
+    const alternatives = actions.get(term.slice(0, space));
+    if (alternatives) {
+        for (const verb of alternatives) set.add(verb + term.slice(space));
+    }
+}
+
+function aliasesFor(item) {
+    if (Array.isArray(item.aliases)) return item.aliases;
+    return typeof item.aliases === 'string' ? [item.aliases] : [];
 }
 
 // Return only additions so the same enrichment can be materialized offline.
 export function enrich(item, topicId = item.technology_id) {
     const additions = new Set();
-    for (const term of [...intentTags(item, topicId), ...(item.search_phrases ?? []), ...[item.aliases ?? []].flat()]) {
-        addPhrase(additions, term);
-    }
+    for (const term of intentTags(item, topicId)) addPhrase(additions, term);
+    for (const term of item.search_phrases ?? []) addPhrase(additions, term);
+    for (const term of aliasesFor(item)) addPhrase(additions, term);
     addPhrase(additions, item.title);
     if (topicId === 'nodejs' && item.record_type === 'module_section') {
         addPhrase(additions, `node ${item.title}`);
@@ -90,7 +99,7 @@ export function prepare(entries, topicId) {
         const topic = topicId ?? item.technology_id;
         const title = item.title.toLowerCase();
         const tags = [...new Set([...enrich(item, topic), ...(item.tags ?? []).map(tag => tag.toLowerCase())])];
-        const aliases = [item.aliases ?? []].flat().filter(alias => typeof alias === 'string')
+        const aliases = aliasesFor(item).filter(alias => typeof alias === 'string')
             .map(alias => alias.toLowerCase());
         const text = [title, ...tags, ...aliases, item.syntax, item.description, item.example,
             item.output, item.search_text, item.practice_prompt, item.dialect,
@@ -128,7 +137,7 @@ function rank(row, query, q, tokens) {
     if (title === query) return 120;
     if (title === q) return 110;
     if (intent.includes(q)) return 100;
-    if (aliases.includes(q) || tags.includes(q)) return 90;
+    if (aliases.includes(q) || tags.includes(q)) return exactScore;
     if (title.startsWith(q)) return 80;
     if (title.includes(q)) return 70;
     if (intent.some(tag => tag.includes(q))) return 60;
@@ -138,52 +147,71 @@ function rank(row, query, q, tokens) {
     return 10;
 }
 
+const exactScore = 90;
+
+function compileQuery(raw, topic) {
+    const q = phrase(raw, topic);
+    const plan = compileSentence(q);
+    // Compile the alternatives once, instead of checking nested groups for every card.
+    const alternatives = plan ? [...plan.positions.keys()] : [];
+    return { raw, q, tokens: q.split(' '), plan, alternatives };
+}
+
+function matchRow(row, { raw, q, tokens, plan, alternatives }) {
+    const { item, text } = row;
+    const full = tokens.every(token => text.includes(token));
+    if (!full && !alternatives.some(word => text.includes(word))) return null;
+    // Exclude unrelated substrings such as logical, catalog and dialog.
+    if (q === 'log' && !/\blog(?:\b|[0-9]|arithm|ging|ger)/.test(text)) return null;
+
+    const score = full ? rank(row, raw, q, tokens) : 0;
+    const sentence = plan && score < exactScore ? matchSentence(row, plan) : null;
+    return score || sentence ? { item, score, sentence } : null;
+}
+
+function isStrongMatch({ score, sentence }) {
+    if (score >= exactScore) return true;
+    if (!sentence || sentence.total <= 1) return false;
+    return sentence.hits === sentence.total && sentence.quality >= 3 * sentence.total;
+}
+
 export function search(rows, query, difficulty = 'all', tag = '', syntaxOnly = false) {
     const raw = query.slice(0, 320).trim().toLowerCase().replace(/\s+/g, ' ');
     const filter = tag.trim().toLowerCase().replace(/^#(?=\w)/, '');
-    if (!raw && !filter && difficulty === 'all' && !syntaxOnly) return rows.map(row => row.item);
     const matches = [];
-    const phrases = new Map();
+    const queries = new Map();
     for (const row of rows) {
-        const { item, tags, text, topic } = row;
+        const { item, tags, topic } = row;
         if (syntaxOnly && !['grammar_production', 'operator_reference'].includes(item.record_type)) continue;
         if (difficulty !== 'all' && item.difficulty?.toLowerCase() !== difficulty) continue;
         if (filter && !tags.includes(filter)) continue;
-        let score = 0;
-        let sentence = null;
-        if (raw) {
-            if (!phrases.has(topic)) {
-                const q = phrase(raw, topic);
-                phrases.set(topic, { q, tokens: q.split(' '), plan: compileSentence(q) });
-            }
-            const { q, tokens, plan } = phrases.get(topic);
-            const full = tokens.every(token => text.includes(token));
-            if (!full && (!plan || !plan.groups.some(group => group.some(word => text.includes(word))))) continue;
-            // Exclude unrelated substrings such as logical, catalog and dialog.
-            if (q === 'log' && !/\blog(?:\b|[0-9]|arithm|ging|ger)/.test(text)) continue;
-            const literal = full ? rank(row, raw, q, tokens) : 0;
-            // Exact titles and aliases take precedence over any partial result.
-            score = literal;
-            if (plan && literal < 90) {
-                sentence = matchSentence(row, plan);
-                if (!sentence && !literal) continue;
-            }
+        if (!raw) {
+            matches.push(item);
+            continue;
         }
-        matches.push({ item, score, sentence });
+        let compiled = queries.get(topic);
+        if (!compiled) {
+            compiled = compileQuery(raw, topic);
+            queries.set(topic, compiled);
+        }
+        const match = matchRow(row, compiled);
+        if (match) matches.push(match);
     }
-    if (raw) matches.sort(compareMatches);
-    const unambiguous = matches.length < 2 || compareMatches(matches[0], matches[1]) !== 0;
-    return matches.map(({ item, sentence, score }, index) => {
-        const strongMatch = index === 0 && unambiguous && (score >= 90 || (sentence && sentence.hits === sentence.total
-            && sentence.quality >= 3 * sentence.total && sentence.total > 1));
+    // Browsing with filters alone needs neither scores nor a sort.
+    if (!raw) return matches;
+    matches.sort(compareMatches);
+    const clearWinner = matches.length < 2 || compareMatches(matches[0], matches[1]) !== 0;
+    return matches.map((match, index) => {
+        const { item, sentence } = match;
+        const strongMatch = index === 0 && clearWinner && isStrongMatch(match);
         if (!sentence && !strongMatch) return item;
-        return { ...item, matchedTerms: sentence?.terms, termCount: sentence?.total, strongMatch: Boolean(strongMatch) };
+        return { ...item, matchedTerms: sentence?.terms, termCount: sentence?.total, strongMatch };
     });
 }
 
 // Ties retain the order of the source catalogue. Longer spans break coverage ties.
 function compareMatches(a, b) {
-    if (a.score >= 90 || b.score >= 90) return b.score - a.score;
+    if (a.score >= exactScore || b.score >= exactScore) return b.score - a.score;
     return (b.sentence?.hits ?? 0) - (a.sentence?.hits ?? 0)
         || (b.sentence?.consecutive ?? 0) - (a.sentence?.consecutive ?? 0)
         || (b.sentence?.quality ?? 0) - (a.sentence?.quality ?? 0)

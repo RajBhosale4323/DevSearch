@@ -18,23 +18,60 @@ export default function Settings() {
         const stored = save(values);
         setSaved(writeLaunchSpeed(launch) && stored);
     }
-    return <section className="desk settings-desk">
-        <header><span className="folio">Notebook / Preferences</span><h1>Make it yours</h1>
-            <p role="status">{saved === false ? 'Storage unavailable. Some changes may not persist.' : saved ? 'Saved in this browser.' : 'Changes apply immediately in this browser.'}</p>
-        </header>
-        <aside className="sample-sheet"><span className="folio">Live preview</span><h2>Python · Lists</h2>
-            <p>Keep the first three items.</p><pre><code>first_three = items[:3]</code></pre>
-            <button className="paper-btn" onClick={() => update(normalize(), DEFAULT_LAUNCH_SPEED)}>Restore defaults</button>
-        </aside>
-        <div>{Object.entries(groups).map(([title, fields]) => <fieldset key={title}>
-            <legend>{title}</legend>
-            {fields.map(name => <label key={name}>{settings[name][0]}
-                <select aria-label={settings[name][0]} value={prefs[name]} onChange={e => update({ ...prefs, [name]: e.target.value })}>
-                    {settings[name].slice(1).map(value => <option key={value}>{value}</option>)}
-                </select></label>)}
-            {title === 'Motion' && <><label>Opening speed<select disabled={prefs.motion === 'Off'} value={speed} onChange={e => update(prefs, e.target.value)}>
-                {LAUNCH_SPEEDS.map(s => <option key={s.value} value={s.value}>{s.label} · {s.description}</option>)}
-            </select></label><small>Reduced motion on your device always takes priority.</small></>}
-        </fieldset>)}</div>
-    </section>;
+
+    let status = 'Changes apply immediately in this browser.';
+    if (saved === true) status = 'Saved in this browser.';
+    if (saved === false) status = 'Storage unavailable. Some changes may not persist.';
+
+    return (
+        <section className="desk settings-desk">
+            <header>
+                <span className="folio">Notebook / Preferences</span>
+                <h1>Make it yours</h1>
+                <p role="status">{status}</p>
+            </header>
+            <aside className="sample-sheet">
+                <span className="folio">Live preview</span>
+                <h2>Python · Lists</h2>
+                <p>Keep the first three items.</p>
+                <pre><code>first_three = items[:3]</code></pre>
+                <button className="paper-btn" onClick={() => update(normalize(), DEFAULT_LAUNCH_SPEED)}>
+                    Restore defaults
+                </button>
+            </aside>
+            <div>
+                {Object.entries(groups).map(([title, fields]) => (
+                    <fieldset key={title}>
+                        <legend>{title}</legend>
+                        {fields.map(name => {
+                            const [label, ...options] = settings[name];
+                            return (
+                                <label key={name}>
+                                    {label}
+                                    <select aria-label={label} value={prefs[name]}
+                                        onChange={event => update({ ...prefs, [name]: event.target.value })}>
+                                        {options.map(value => <option key={value}>{value}</option>)}
+                                    </select>
+                                </label>
+                            );
+                        })}
+                        {title === 'Motion' && (
+                            <>
+                                <label>
+                                    Opening speed
+                                    <select disabled={prefs.motion === 'Off'} value={speed}
+                                        onChange={event => update(prefs, event.target.value)}>
+                                        {LAUNCH_SPEEDS.map(({ value, label, description }) => (
+                                            <option key={value} value={value}>{label} · {description}</option>
+                                        ))}
+                                    </select>
+                                </label>
+                                <small>Reduced motion on your device always takes priority.</small>
+                            </>
+                        )}
+                    </fieldset>
+                ))}
+            </div>
+        </section>
+    );
 }
