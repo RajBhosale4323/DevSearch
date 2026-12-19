@@ -1,5 +1,5 @@
 {
-  "version": "e22a2d5863af086088f4",
+  "version": "64d702fde49b583275d0",
   "languages": [
     {
       "id": "python",
@@ -38,7 +38,7 @@
       "api_symbols": 2535,
       "unresolved_signatures": 7,
       "tag_count": 6262,
-      "sha256": "3b228dddabef9a982d6c3bc00ec6c0defa6bbc15fcd2f1f0469f14013d4c40e2"
+      "sha256": "6db33c667c0bda81f15a6ee6c711fd4bb6d4861719088e8c9092cd2e23a1a0de"
     },
     {
       "id": "pandas",
@@ -46,7 +46,7 @@
       "docs_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "scope_note": "Python tools for labeled tabular data using Series and DataFrame objects.",
       "coverage_status": "inventory",
-      "coverage_note": "1795 API symbols plus curated lessons. 114 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "1795 API symbols plus curated lessons. 47 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "dataframes",
@@ -58,9 +58,9 @@
       "inventory_sha256": "2df2f1c6e698abe5c2535e3aee2cef891b89257214fdc660264c586b4f580a8a",
       "inventory_url": "https://pandas.pydata.org/docs/objects.inv",
       "api_symbols": 1795,
-      "unresolved_signatures": 114,
+      "unresolved_signatures": 47,
       "tag_count": 4447,
-      "sha256": "bf54f405ec5da90f89f8e1bb4da22c5ba852d8a97eed2d55285f90a242ff8826"
+      "sha256": "4ce3d6d8cb42eb3053d980c22fdf00c421bdb41087feb149ac0ae6557c0a4819"
     },
     {
       "id": "web-scraping",
@@ -84,7 +84,7 @@
       "api_symbols": 447,
       "unresolved_signatures": 2,
       "tag_count": 717,
-      "sha256": "7a211e51ca4cf437021fe618d48958ef6b485823d4a1984cd0c739c6066d5436"
+      "sha256": "a938092aba64922c9c14e5c176eb3ac24ae93c46ac556c38638de6beb0b1778d"
     },
     {
       "id": "matplotlib",
@@ -92,7 +92,7 @@
       "docs_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "scope_note": "Python plotting library for charts, figures, axes, labels and saved images.",
       "coverage_status": "inventory",
-      "coverage_note": "7162 API symbols plus curated lessons. 286 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "7162 API symbols plus curated lessons. 37 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "plotting",
@@ -105,9 +105,9 @@
       "inventory_sha256": "1f9b5ee2fcdc39a726003084cdda9f10c7c54c47e01a4ad2ffa57502dec79b82",
       "inventory_url": "https://matplotlib.org/stable/objects.inv",
       "api_symbols": 7162,
-      "unresolved_signatures": 286,
+      "unresolved_signatures": 37,
       "tag_count": 9369,
-      "sha256": "3c4fa0334fa37cf2cb43e091d1031a83ced87ab97f775c4a6ba9fc8be620fb65"
+      "sha256": "ebf05f197df731a24979c9dc6507807d69e4a83b64f81f4d817e71809fd0142c"
     },
     {
       "id": "seaborn",
@@ -129,7 +129,7 @@
       "api_symbols": 197,
       "unresolved_signatures": 0,
       "tag_count": 546,
-      "sha256": "611478959b7908f4dfd05461dc639c0a23a38c21dda5e812cc7be30c151fc058"
+      "sha256": "fd0e93828f19fdad15f35e5848354b53a4d32705843ee6ca9081876a61393d83"
     },
     {
       "id": "c",
@@ -461,7 +461,7 @@
       "api_symbols": 2535,
       "unresolved_signatures": 7,
       "tag_count": 6262,
-      "sha256": "3b228dddabef9a982d6c3bc00ec6c0defa6bbc15fcd2f1f0469f14013d4c40e2"
+      "sha256": "6db33c667c0bda81f15a6ee6c711fd4bb6d4861719088e8c9092cd2e23a1a0de"
     },
     {
       "id": "pandas",
@@ -469,7 +469,7 @@
       "docs_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "scope_note": "Python tools for labeled tabular data using Series and DataFrame objects.",
       "coverage_status": "inventory",
-      "coverage_note": "1795 API symbols plus curated lessons. 114 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "1795 API symbols plus curated lessons. 47 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "dataframes",
@@ -481,9 +481,9 @@
       "inventory_sha256": "2df2f1c6e698abe5c2535e3aee2cef891b89257214fdc660264c586b4f580a8a",
       "inventory_url": "https://pandas.pydata.org/docs/objects.inv",
       "api_symbols": 1795,
-      "unresolved_signatures": 114,
+      "unresolved_signatures": 47,
       "tag_count": 4447,
-      "sha256": "bf54f405ec5da90f89f8e1bb4da22c5ba852d8a97eed2d55285f90a242ff8826"
+      "sha256": "4ce3d6d8cb42eb3053d980c22fdf00c421bdb41087feb149ac0ae6557c0a4819"
     },
     {
       "id": "web-scraping",
@@ -507,7 +507,7 @@
       "api_symbols": 447,
       "unresolved_signatures": 2,
       "tag_count": 717,
-      "sha256": "7a211e51ca4cf437021fe618d48958ef6b485823d4a1984cd0c739c6066d5436"
+      "sha256": "a938092aba64922c9c14e5c176eb3ac24ae93c46ac556c38638de6beb0b1778d"
     },
     {
       "id": "matplotlib",
@@ -515,7 +515,7 @@
       "docs_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "scope_note": "Python plotting library for charts, figures, axes, labels and saved images.",
       "coverage_status": "inventory",
-      "coverage_note": "7162 API symbols plus curated lessons. 286 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "7162 API symbols plus curated lessons. 37 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "plotting",
@@ -528,9 +528,9 @@
       "inventory_sha256": "1f9b5ee2fcdc39a726003084cdda9f10c7c54c47e01a4ad2ffa57502dec79b82",
       "inventory_url": "https://matplotlib.org/stable/objects.inv",
       "api_symbols": 7162,
-      "unresolved_signatures": 286,
+      "unresolved_signatures": 37,
       "tag_count": 9369,
-      "sha256": "3c4fa0334fa37cf2cb43e091d1031a83ced87ab97f775c4a6ba9fc8be620fb65"
+      "sha256": "ebf05f197df731a24979c9dc6507807d69e4a83b64f81f4d817e71809fd0142c"
     },
     {
       "id": "seaborn",
@@ -552,7 +552,7 @@
       "api_symbols": 197,
       "unresolved_signatures": 0,
       "tag_count": 546,
-      "sha256": "611478959b7908f4dfd05461dc639c0a23a38c21dda5e812cc7be30c151fc058"
+      "sha256": "fd0e93828f19fdad15f35e5848354b53a4d32705843ee6ca9081876a61393d83"
     },
     {
       "id": "c",

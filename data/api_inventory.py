@@ -1,5 +1,7 @@
 """Index official Sphinx symbols; obtain call signatures from pinned packages."""
 
+import ast
+from functools import lru_cache
 import hashlib
 from pathlib import Path
 import os
@@ -16,6 +18,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot
 
+# Initialize the selected backend before inspecting pyplot's dynamic wrappers.
+matplotlib.pyplot.switch_backend("Agg")
+
 # Explicit imports make lazy modules discoverable without executing names from downloaded inventories.
 import matplotlib.animation
 import matplotlib.patheffects
@@ -24,6 +29,16 @@ import matplotlib._type1font
 import matplotlib.backends.backend_svg
 import matplotlib.backends.backend_pdf
 import matplotlib.backends.backend_ps
+import matplotlib.backends.backend_webagg_core
+import matplotlib.backends.backend_pgf
+import matplotlib.backends.backend_template
+import matplotlib.testing.compare
+import matplotlib.testing.decorators
+import matplotlib.testing.exceptions
+import mpl_toolkits.axisartist.angle_helper
+import mpl_toolkits.axes_grid1.anchored_artists
+import mpl_toolkits.axes_grid1.axes_rgb
+import mpl_toolkits.axes_grid1.inset_locator
 import mpl_toolkits.axisartist
 import mpl_toolkits.axes_grid1
 import numpy
@@ -101,7 +116,90 @@ def resolve(name):
             return obj
 
 
+# Parse only fixed files shipped with the pinned distributions. Optional GUI,
+# notebook and Sphinx dependencies need not be installed or executed.
+MPL_SOURCE = {
+    "matplotlib." + mod: Path(matplotlib.__file__).parent / (mod.replace(".", "/") + ".py")
+    for mod in (
+        "backends.backend_cairo", "backends.backend_webagg", "backends.backend_nbagg",
+        "backends.backend_tkagg", "backends.backend_tkcairo", "testing.conftest",
+        "sphinxext.plot_directive", "sphinxext.figmpl_directive", "sphinxext.roles",
+        "sphinxext.mathmpl",
+    )
+}
+
+
+@lru_cache(None)
+def declarations(path):
+    return ast.parse(path.read_text(encoding="utf-8")).body
+
+
+def declared_args(path, parts, constructor):
+    body = declarations(path)
+    for part in parts:
+        matches = [n for n in body if isinstance(n, ast.ClassDef) and n.name == part]
+        if len(matches) != 1 or matches[0].decorator_list or matches[0].keywords:
+            return None
+        body = matches[0].body
+    if constructor and any(getattr(n, "name", None) == "__new__" for n in body):
+        return None
+    return body
+
+
+def source_parameters(path, parts, constructor):
+    body = declared_args(path, parts[:-1], constructor)
+    methods = [n for n in body or [] if isinstance(n, ast.FunctionDef) and n.name == parts[-1]]
+    if len(methods) != 1 or any(
+        not isinstance(d, ast.Name) or d.id not in ("classmethod", "staticmethod")
+        for d in methods[0].decorator_list
+    ):
+        return None
+    args = methods[0].args
+    if constructor:
+        if args.posonlyargs or not args.args or args.args[0].arg != "self":
+            return None
+        args = ast.arguments(**{**vars(args), "args": args.args[1:]})
+    return "(" + ast.unparse(args) + ")"
+
+
+def local_signature(name, kind, obj):
+    if kind == "class" and isinstance(obj, type) and name.startswith("pandas."):
+        # Match the actual constructor owner, including re-exports and inherited
+        # offsets. Never treat stub ellipses as concrete default values.
+        owner = next(c for c in obj.__mro__ if "__init__" in vars(c))
+        libs = Path(pandas.__file__).parent / "_libs"
+        if obj is pandas.Interval:
+            path = libs / "interval.pyi"
+        elif owner.__module__ == "pandas._libs.tslibs.offsets":
+            path = libs / "tslibs/offsets.pyi"
+        else:
+            return None
+        params = source_parameters(path, [owner.__name__, "__init__"], True)
+        if params:
+            return name + params, "stub-signature"
+    if kind == "class" and name.startswith("matplotlib.ft2font.") and obj is not None:
+        first = (inspect.getdoc(obj.__init__) or "").splitlines()[:1]
+        if first and first[0].startswith(f"__init__(self: {name}") and first[0].endswith(") -> None"):
+            args = first[0].removeprefix(f"__init__(self: {name}").removesuffix(") -> None")
+            if not args or args.startswith(", "):
+                return name + "(" + args.removeprefix(", ") + ")", "doc-signature"
+    for module, path in MPL_SOURCE.items():
+        if name.startswith(module + ".") and path.is_file():
+            parts = name.removeprefix(module + ".").split(".")
+            if kind == "class":
+                parts.append("__init__")
+            params = source_parameters(path, parts, kind == "class")
+            if params:
+                return name + params, "source-signature"
+    return None
+
+
 def signature(name, kind):
+    # The runtime repr of sys.stdout depends on the test runner's capture stream.
+    if name == "matplotlib.cbook.print_cycles":
+        path = Path(matplotlib.__file__).parent / "cbook.py"
+        params = source_parameters(path, ["print_cycles"], False) if path.is_file() else None
+        return (name + params, "source-signature") if params else (name, "link-only")
     if kind not in {
         "function",
         "class",
@@ -124,6 +222,13 @@ def signature(name, kind):
         text = str(
             sig.replace(parameters=params, return_annotation=inspect.Signature.empty)
         )
+        # Replace address-bearing function reprs only when their qualified
+        # names resolve back to the very same callable. Skip anonymous defaults.
+        for p in params:
+            if inspect.isfunction(p.default) or p.default is numpy.mean:
+                qualified = f"{p.default.__module__}.{p.default.__qualname__}"
+                if resolve(qualified) is p.default:
+                    text = text.replace(repr(p.default), qualified)
         if not re.search(r"0x[0-9a-f]+", text):
             return name + text, "signature"
     except (TypeError, ValueError):
@@ -132,7 +237,7 @@ def signature(name, kind):
         first = (inspect.getdoc(obj) or "").split("\n")[0]
         if first.startswith(name.split(".")[-1] + "(") and ")" in first:
             return name + first[first.index("(") :], "doc-signature"
-    return name, "link-only"
+    return local_signature(name, kind, obj) or (name, "link-only")
 
 
 def documentation_signatures(slug, base, digest, items):
@@ -219,6 +324,8 @@ def append_api(slug, dataset):
         )
         if status == "link-only":
             description += " See linked documentation for parameters."
+        elif status == "stub-signature":
+            description += " From the pandas type stub; ... marks an unspecified default."
         records.append(
             dict(
                 id=f"{slug}:api:{kind}:{name}",

@@ -5,7 +5,7 @@ import { isSourceLink } from '../pages/catalogue';
 const tagLimit = 6;
 const difficultyColors = { beginner: 'success', intermediate: 'warning', advanced: 'danger' };
 
-function ReferenceCard({ item, index, match, activeTag, setActiveTag, expanded, setExpandedTags }) {
+function ReferenceCard({ item, saved, toggleSaved, match, activeTag, setActiveTag, expanded, setExpandedTags }) {
     const color = difficultyColors[item.difficulty] || 'danger';
     const source = item.doc_link || item.docs_url;
     const visibleTags = expanded ? item.tags : item.tags.slice(0, tagLimit);
@@ -16,7 +16,6 @@ function ReferenceCard({ item, index, match, activeTag, setActiveTag, expanded, 
     return (
         <div
             className="card syntax-card p-4 shadow-sm"
-            style={{ animationDelay: `${Math.min(index * 25, 200)}ms` }}
         >
             <div className="d-flex justify-content-between align-items-start mb-3">
                 <div>
@@ -58,6 +57,11 @@ function ReferenceCard({ item, index, match, activeTag, setActiveTag, expanded, 
                     </a>
                 )}
             </div>
+
+            <button type="button" className="btn btn-sm btn-outline-success align-self-start mb-3"
+                aria-pressed={saved} aria-label={`Bookmark ${item.title}`} onClick={() => toggleSaved(item.id)}>
+                {saved ? '★ Saved' : '☆ Save'}
+            </button>
 
             {/* Syntax */}
             {item.syntax && (

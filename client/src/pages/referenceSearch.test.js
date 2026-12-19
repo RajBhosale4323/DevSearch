@@ -156,6 +156,47 @@ test('specific task direction, counts and non-mutating operations', () => {
         assert.equal(search(loadTopic(topic), query)[0]?.title, expected, query);
     }
 });
+const tasks = {
+    python: [
+        ['convert string to integer', 'int', /int\(text\)/],
+        ['How do I convert a string into an int in Python?', 'int', /int\(text\)/],
+        ['convert integer to string', 'str', /str\(number\)/],
+        ['remove duplicates from a list while preserving order', 'dict.fromkeys', /list\(dict\.fromkeys\(items\)\)/],
+        ['remove duplicates without changing order', 'dict.fromkeys', /dict\.fromkeys/],
+        ['remove duplicates from a list while keeping order', 'dict.fromkeys', /dict\.fromkeys/],
+        ['remove duplicates from list without losing order', 'dict.fromkeys', /dict\.fromkeys/],
+        ['order-preserving dedup', 'dict.fromkeys', /dict\.fromkeys/],
+        ['remove duplicates from list', 'set', /dict\.fromkeys/],
+    ],
+    pandas: [
+        ['delete column', 'pandas.DataFrame.drop', /df\.drop\(columns=/],
+        ['remove a column from a dataframe', 'pandas.DataFrame.drop', /df\.drop\(columns=/],
+        ['drop columns with missing values', 'pandas.DataFrame.dropna', /dropna\(axis=1\)/],
+        ['select first 5 rows', 'pandas.DataFrame.head', /df\.head\(5\)/],
+        ['How do I show the first 12 rows in pandas?', 'pandas.DataFrame.head', /df\.head\(12\)/],
+    ],
+    react: [['how to update state', 'useState(initialState)', /setCount\(prev => prev \+ 1\)/]],
+    sql: [
+        ['find duplicate rows', 'The GROUP BY and HAVING Clauses', /GROUP BY .*\nHAVING COUNT\(\*\) > 1/],
+        ['remove duplicates', 'DISTINCT'],
+        ['remove duplicate rows', 'DISTINCT'],
+    ],
+};
+for (const [topic, cases] of Object.entries(tasks)) {
+    test(`${topic}: common tasks return the intended card and example`, () => {
+        const index = loadTopic(topic);
+        for (const [query, title, code] of cases) {
+            const [best] = search(index, query);
+            assert.equal(best?.title, title, query);
+            if (code) assert.match(quickAnswer(best, query)?.code ?? '', code, query);
+        }
+        if (topic === 'pandas') {
+            assert.notEqual(search(index, 'show last 12 rows')[0]?.title, 'pandas.DataFrame.head');
+            assert.equal(search(index, '', 'all', 'delete column')[0]?.title, 'pandas.DataFrame.drop');
+        }
+    });
+}
+
 test('quick answers respect the prompt, filtered winner and confidence', () => {
     const python = loadTopic('python');
     const pandas = loadTopic('pandas');

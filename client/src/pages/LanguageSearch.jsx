@@ -8,6 +8,8 @@ import { useSearchShortcuts } from './useSearchShortcuts';
 import { prepare, search } from './referenceSearch';
 import { quickAnswer } from './quickAnswer';
 import { preferences } from '../preferences';
+import NotebookTools from './NotebookTools';
+import { useBookmarks } from './useNotebook';
 import TopicIcon from '../TopicIcon';
 
 const difficulties = [
@@ -20,10 +22,11 @@ const difficulties = [
 export default function LanguageSearch() {
     const { language } = useParams();
     const langKey = language.toLowerCase();
-    const { setCurrentLanguage } = useAuth();
+    const { user, setCurrentLanguage } = useAuth();
     const [topic, setTopic] = useState(null);
     const [failure, setFailure] = useState(null);
-    const error = failure?.id === langKey ? failure.message : '';
+    const [attempt, retry] = useState(0);
+    const error = failure?.id === langKey ? failure : null;
 
     useEffect(() => {
         const controller = new AbortController();
@@ -36,10 +39,10 @@ export default function LanguageSearch() {
                 setTopic(result);
             })
             .catch(err => {
-                if (!signal.aborted) setFailure({ id: langKey, message: err.message });
+                if (!signal.aborted) setFailure({ id: langKey, message: err.message, kind: err.kind });
             });
         return () => controller.abort();
-    }, [langKey, setCurrentLanguage]);
+    }, [langKey, setCurrentLanguage, attempt]);
 
     if (!error && topic?.meta.id !== langKey) {
         return (
@@ -57,9 +60,16 @@ export default function LanguageSearch() {
             <div className="row justify-content-center my-5">
                 <div className="col-md-7 text-center">
                     <div className="card p-5 shadow-sm">
-                        <span className="display-1 text-danger mb-3 d-block">404</span>
-                        <h1 className="h3 fw-bold text-dark mb-2">Language Not Found</h1>
-                        <p className="text-secondary mb-4">{error}</p>
+                        <h1 className="h3 fw-bold text-dark mb-2">
+                            {error.kind === 'missing' ? '404 · Topic not found' : 'Could not open this topic'}
+                        </h1>
+                        <p role="alert" className="text-secondary mb-4">{error.message}</p>
+                        {error.kind !== 'missing' && (
+                            <button className="btn btn-success align-self-center mb-3" onClick={() => {
+                                setFailure(null);
+                                retry(n => n + 1);
+                            }}>Retry</button>
+                        )}
                         <div>
                             <Link to="/languages" className="btn btn-success px-4 py-2">
                                 &larr; Return to Topics
@@ -71,7 +81,8 @@ export default function LanguageSearch() {
         );
     }
 
-    return <TopicSearch key={langKey} languageMeta={topic.meta} entries={topic.entries} />;
+    const scope = `devsearch:notes:${encodeURIComponent(user)}:${langKey}`;
+    return <TopicSearch key={scope} scope={scope} languageMeta={topic.meta} entries={topic.entries} />;
 }
 
 const preparedTopics = new WeakMap();
@@ -85,7 +96,8 @@ function topicIndex(entries, langKey) {
     return preparedTopics.get(entries);
 }
 
-function TopicSearch({ languageMeta, entries }) {
+function TopicSearch({ scope, languageMeta, entries }) {
+    const bookmarks = useBookmarks(scope);
     const { name: langName, id: langKey } = languageMeta;
     const pageSize = Number(preferences().batch);
     const [searchQuery, setSearchQuery] = useState('');
@@ -103,6 +115,7 @@ function TopicSearch({ languageMeta, entries }) {
 
     const resetAllFilters = () => {
         updateField('');
+        bookmarks.setOnlySaved(false);
         setDifficulty('all');
         setActiveTag('');
         setPythonSyntaxOnly(false);
@@ -113,8 +126,13 @@ function TopicSearch({ languageMeta, entries }) {
     const typedTag = tagText.trim().toLowerCase().replace(/^#(?=\w)/, '');
     const activeTag = tags.includes(typedTag) ? typedTag : '';
     const suggestedTags = useMemo(() => suggestTags(tags, typedTag), [tags, typedTag]);
-    const filteredEntries = useMemo(() => search(rows, searchQuery, difficulty, activeTag,
-        pythonSyntaxOnly && langKey === 'python'), [rows, searchQuery, difficulty, activeTag, pythonSyntaxOnly, langKey]);
+    const candidates = useMemo(() => {
+        if (!bookmarks.onlySaved) return rows;
+        const saved = new Set(bookmarks.ids);
+        return rows.filter(row => saved.has(row.item.id));
+    }, [rows, bookmarks.onlySaved, bookmarks.ids]);
+    const filteredEntries = useMemo(() => search(candidates, searchQuery, difficulty, activeTag,
+        pythonSyntaxOnly && langKey === 'python'), [candidates, searchQuery, difficulty, activeTag, pythonSyntaxOnly, langKey]);
     const answer = quickAnswer(filteredEntries[0], searchQuery);
     const [page, setPage] = useState({});
     const limit = page.results === filteredEntries ? page.limit : pageSize;
@@ -180,6 +198,8 @@ function TopicSearch({ languageMeta, entries }) {
                     <p className="small text-secondary mt-2 mb-0">
                         Best matches first. Use a slash for alternatives, like <code>array/list/vector</code>.
                     </p>
+                    <NotebookTools topic={langKey} scope={scope} bookmarks={bookmarks}
+                        query={searchQuery} onSearch={updateField} />
                     {answer && !pending && (
                         <section className="quick-answer card p-3 mt-2" aria-label="Quick answer">
                             <span className="folio">{answer.label}</span>
@@ -250,8 +270,9 @@ function TopicSearch({ languageMeta, entries }) {
 
             {/* Search Results / Cheatsheet Cards */}
             <div className="d-flex flex-column gap-4" id="cards-container" aria-busy={pending}>
-                {filteredEntries.slice(0, limit).map((item, index) => (
-                    <ReferenceCard key={item.id} item={item} index={index} match={match}
+                {filteredEntries.slice(0, limit).map(item => (
+                    <ReferenceCard key={item.id} item={item} match={match}
+                        saved={bookmarks.ids.includes(item.id)} toggleSaved={bookmarks.toggle}
                         activeTag={activeTag} setActiveTag={setActiveTag}
                         expanded={expandedTags === item.id} setExpandedTags={setExpandedTags} />
                 ))}
@@ -284,7 +305,7 @@ function TopicSearch({ languageMeta, entries }) {
                     <div className="card p-5 text-center shadow-sm">
                         <p className="h5 text-dark mb-2">No matching syntax entries</p>
                         <p className="text-secondary small mb-3">
-                            Try adjusting your search terms or resetting the difficulty/tag filters.
+                            {bookmarks.onlySaved ? 'Turn off Saved only to see all cards. Use Save on any card to bookmark it.' : 'Try adjusting your search terms or resetting the difficulty/tag filters.'}
                         </p>
                         <div>
                             <button

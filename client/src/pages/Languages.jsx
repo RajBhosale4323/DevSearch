@@ -3,7 +3,7 @@ import { preferences } from '../preferences';
 import { loadIndex, loadTopic, savedLanguages } from './catalogue';
 import { useSearchShortcuts } from './useSearchShortcuts';
 import { useState, useEffect, useRef } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import { DEFAULT_LAUNCH_SPEED, getLaunchDuration, LAUNCH_EXIT_DURATION, readLaunchSpeed, shouldSkipLaunchAnimation } from './languageLaunchSettings.js';
 
@@ -20,6 +20,7 @@ export default function Languages() {
     const { order, motion } = preferences();
     const [filterQuery, setFilterQuery] = useState('');
     const [loading, setLoading] = useState(languages.length === 0);
+    const [attempt, retry] = useState(0);
     const [error, setError] = useState('');
     const [launchingLanguage, setLaunchingLanguage] = useState(null);
     const [launchPhase, setLaunchPhase] = useState('');
@@ -39,7 +40,7 @@ export default function Languages() {
             .catch(error => { if (isMounted) setError(error.message); })
             .finally(() => { if (isMounted) setLoading(false); });
         return () => { isMounted = false; };
-    }, []);
+    }, [attempt]);
 
     useEffect(() => () => {
         window.clearTimeout(launchTimerRef.current);
@@ -70,6 +71,12 @@ export default function Languages() {
             launchTimerRef.current = window.setTimeout(() => navigate(`/${lang.id}`), LAUNCH_EXIT_DURATION);
         }, duration);
     };
+
+    function retryIndex() {
+        setError('');
+        setLoading(languages.length === 0);
+        retry(n => n + 1);
+    }
 
     function clearFilters() {
         setFilterQuery('');
@@ -103,6 +110,7 @@ export default function Languages() {
         return (
             <div className="alert alert-danger my-5 text-center" role="alert">
                 {error}
+                <button className="btn btn-outline-dark ms-2" onClick={retryIndex}>Retry</button>
             </div>
         );
     }
@@ -110,7 +118,9 @@ export default function Languages() {
     return (
         <section className="desk topic-index">
             <header className="desk-head">
-                <div><span className="folio">DevSearch / Index</span><h1>My code notebook</h1></div>
+                <div><span className="folio">DevSearch / Index</span><h1>My code notebook</h1>
+                    <Link to="/study" className="btn btn-sm btn-outline-success">Compare syntax &amp; understand errors →</Link>
+                </div>
                 <label className="topic-finder">
                     <span className="visually-hidden">Find a topic</span>
                     <input type="search" ref={searchInputRef} placeholder="Find a topic or library…"
@@ -126,7 +136,9 @@ export default function Languages() {
                 ))}
                 <small aria-live="polite">{filteredLanguages.length} of {languages.length} topics</small>
             </div>
-            {error && <p role="alert">Using saved topics. {error}</p>}
+            {error && <p role="alert">Using saved topics. {error}
+                <button className="btn btn-outline-dark ms-2" onClick={retryIndex}>Retry</button>
+            </p>}
             <div className="topic-grid">
                 {filteredLanguages.map((lang, index) => (
                     <button key={lang.id} type="button" className="topic-slip" style={{ '--i': Math.min(index, 10) }}

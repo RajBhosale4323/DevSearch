@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT.parent / "client/public/data"
@@ -26,25 +27,68 @@ ALIASES = {
 }
 
 
+INVENTORIES = {"numpy", "pandas", "web-scraping", "matplotlib", "seaborn"}
+NON_CALLABLE = {"attribute", "property", "module", "data", "type"}
+CALLABLE = {"function", "class", "method", "classmethod", "staticmethod", "exception", "decorator"}
+
+
+def https_source(value):
+    return (isinstance(value, str) and value.startswith("https://")
+            and bool(urlsplit(value).hostname))
+
+
+def check_api(row, slug):
+    kind, title = row["record_type"], row["title"]
+    status, syntax = row.get("signature_status"), row.get("syntax")
+    if row["id"] != f"{slug}:api:{kind}:{title}" or not https_source(row.get("doc_link")):
+        raise ValueError(f"{slug}: invalid API identity or link for {title}")
+    if kind in NON_CALLABLE:
+        valid = status == "symbol" and syntax == title
+    elif status == "link-only":
+        valid = kind in CALLABLE and syntax == title
+    else:
+        valid = (
+            kind in CALLABLE
+            and status in {"signature", "doc-signature", "stub-signature", "source-signature"}
+            and isinstance(syntax, str) and syntax.startswith(title + "(")
+            and syntax.count("(") == syntax.count(")") and " at 0x" not in syntax
+        )
+    if not valid:
+        raise ValueError(f"{slug}: inconsistent signature for {title}")
+
+
 def check_records(slug, rows):
     ids = set()
     tags = set()
     for row in rows:
         key = row["id"]
         if (
-            not key
+            not isinstance(key, str) or not key.strip()
             or key in ids
-            or not row.get("title")
+            or not isinstance(row.get("title"), str) or not row["title"].strip()
+            or not isinstance(row.get("tags"), list)
             or not row.get("tags")
             or not all(isinstance(t, str) and t.strip() for t in row["tags"])
         ):
             raise ValueError(f"{slug}: bad id/title/tags: {key}")
         ids.add(key)
         tags.update(t.lower() for t in row["tags"])
-        for field in ("doc_link", "docs_url", "source_url", "doc_url"):
-            if row.get(field) and not row[field].startswith("https://"):
-                raise ValueError(f"{slug}: non-HTTPS source for {key}")
+        links = [row[f] for f in ("doc_link", "docs_url", "source_url", "doc_url") if row.get(f)]
+        if not links or not all(map(https_source, links)):
+            raise ValueError(f"{slug}: missing or invalid HTTPS source for {key}")
+        if slug in INVENTORIES and (key.startswith(f"{slug}:api:") or "signature_status" in row):
+            check_api(row, slug)
     return len(tags)
+
+
+def check_inventory(meta, rows):
+    api = [r for r in rows if "signature_status" in r]
+    missing = sum(r["signature_status"] == "link-only" for r in api)
+    if (not api or len(api) != meta.get("api_symbols")
+            or missing != meta.get("unresolved_signatures")
+            or any(r.get("source_version") != meta["version_label"] for r in api)):
+        raise ValueError(f"{meta['id']}: stale inventory counts or versions")
+    return missing
 
 
 def catalogue():
@@ -58,6 +102,7 @@ def catalogue():
         "| Topic | Version / scope | Cards | Distinct tags | Release check |",
         "|---|---|---:|---:|---|",
     ]
+    gaps = []
     for slug in TOPICS:
         path = PUBLIC / "languages" / f"{slug}.json"
         if not path.is_file():
@@ -92,28 +137,39 @@ def catalogue():
             aliases=sorted(set(meta.get("aliases", []) + ALIASES.get(slug, []))),
         )
         languages.append(meta)
-        missing = meta.get("unresolved_signatures", 0)
+        missing = (check_inventory(meta, rows) if slug in INVENTORIES
+                   else meta.get("unresolved_signatures", 0))
         status = (
             f"{missing} signatures unresolved"
             if missing
             else "Needs source-to-syntax review"
         )
+        if missing:
+            gaps.append((slug, [r["title"] for r in rows if r.get("signature_status") == "link-only"]))
         review = ROOT / "reviews" / f"{slug}.json"
         if review.exists():
             evidence = json.loads(review.read_text())
             if (
                 not missing
                 and evidence.get("full_syntax_verified") is True
-                and evidence.get("source_url", "").startswith("https://")
+                and version != "Unverified version"
+                and https_source(evidence.get("source_url"))
                 and evidence.get("version") == str(version)
                 and evidence.get("sha256") == meta["sha256"]
-                and evidence.get("expected_ids")
+                and isinstance(evidence.get("expected_ids"), list)
+                and len(evidence["expected_ids"]) == len(rows)
                 and set(evidence["expected_ids"]) == {r["id"] for r in rows}
             ):
                 status = "Reviewed"
         if status != "Reviewed":
             issues.append(slug)
         checks.append(f"| {slug} | {version} | {len(rows)} | {tags} | {status} |")
+    if gaps:
+        total = sum(len(names) for _, names in gaps)
+        checks.extend(["", f"## Link-only callables ({total})", "",
+                       "These also require source-to-syntax review. See [verification notes](VERIFICATION.md)."])
+        for slug, names in gaps:
+            checks.extend(["", f"### {slug}", "", *(f"- `{name}`" for name in names)])
     version = hashlib.sha256(
         json.dumps(languages, sort_keys=True).encode()
     ).hexdigest()[:20]

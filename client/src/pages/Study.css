@@ -1,0 +1,38 @@
+.study { overflow-wrap: anywhere; }
+.study label { display: block; min-width: 0; font-weight: 600; }
+.study :is(select, input) { margin-top: 5px; min-height: 42px; }
+.study .paper-btn { min-height: 42px; }
+.study-task { max-width: 30rem; }
+.study-controls { display: flex; align-items: end; flex-wrap: wrap; gap: 12px; margin: var(--gap) 0; }
+.study-controls label { flex: 1 1 12rem; }
+.study-controls label:has(input) { flex-grow: 3; }
+.study-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.study-note {
+    background: #fff; border: 1px solid #b7c4d0; border-radius: 5px 10px 6px 4px;
+    padding: var(--pad); box-shadow: 1px 3px 4px #21394c12; min-width: 0;
+}
+.study article { border-top: 5px solid #a8c3f5; }
+.study article + article { border-top-color: #86d6c5; }
+.study h2 { margin: 0; font-size: 1.5rem; font-weight: 700; color: var(--ink-blue); }
+.study pre { margin: 12px 0; padding: 12px; font-size: .9rem; line-height: 1.65; }
+.study p:last-child, .study details pre { margin-bottom: 0; }
+.study-output {
+    display: flex; align-items: baseline; gap: 1.25rem; margin-top: var(--gap); padding: 12px var(--pad);
+    background: #fff2ae; box-shadow: 1px 3px 5px #21394c17; border-left: 4px solid #e1b946;
+}
+.study-output strong { font: 700 1.18rem var(--hand); }
+.study-output samp { white-space: pre; }
+.study details { margin-top: 12px; padding-block: 14px; }
+.study summary { font-weight: 600; }
+.study summary::marker { color: var(--ink-blue); }
+.study summary span { color: var(--ink-blue); display: inline-block; margin-right: 8px; font: 700 1.1rem var(--hand); }
+.study summary + p { margin-top: 14px; }
+.study details .study-pair > div { min-width: 0; }
+.study details .study-pair strong { color: #973f36; }
+.study details .study-pair div + div strong { color: #146452; }
+@media (max-width: 760px) {
+    .study-pair { grid-template-columns: minmax(0, 1fr); }
+    .study-controls label { flex-basis: 100%; }
+    .study-controls { gap: 8px; }
+    .study-note { padding: 12px; }
+}

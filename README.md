@@ -4,6 +4,15 @@ DevSearch is a searchable notebook for programming. Pick a topic, type a questio
 
 Try `how to find size for array/list/vector` in Python, then switch to JavaScript and try `log`. Use `/` or `Ctrl+K` to focus search and `Escape` to clear it. You can combine a tag with a difficulty filter, browse Python syntax, and change the page size, appearance or motion in Settings.
 
+## Notebook tools
+
+- **Compare & debug** (`/study`) shows side-by-side examples for Python, JavaScript, Java and C++, plus searchable error explanations. Examples are displayed, not executed.
+- **Save** bookmarks a card. **Saved only** combines with your current filters. History is off by default: opt in on a topic to keep the last six paused searches. Clear history also turns recording off. These lists stay in this browser under your username and topic, not in Supabase. Logging out does not erase browser storage. Avoid sensitive searches on shared devices.
+- **Local intent lab** is an optional nearest-centroid experiment for Python, pandas and JavaScript. It uses a small set of labeled phrases, not a language model. It suggests a search without changing normal ranking or sending text to an external service.
+- Page turns follow the launch setting. System reduced motion and Motion Off override animation. Results appear without a stagger.
+
+For the catalogue evidence and outstanding release requirements, see [verification notes](data/VERIFICATION.md).
+
 ## Run locally
 
 Use Node.js 22.12 or newer with npm. You do not need Python or SQLite to run the app. In a new directory, clone the repository once:
