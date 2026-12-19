@@ -5,8 +5,17 @@ const condition = ['if else', 'conditional statement'];
 const iteration = ['for loop', 'while loop', 'do while loop'];
 const duplicates = ['remove duplicates', 'deduplicate', 'unique values'];
 
+// Attach output terms only to a real output API or a card with an output example.
+// Do not alias logging libraries, file logging, or the mathematical log function.
+const output = ['log', 'console.log', 'print', 'console log', 'stdout', 'show output',
+    'display output', 'print to console', 'print to terminal', 'console output',
+    'log message', 'log value', 'debug print', 'print text', 'hello world',
+    'display text', 'print variable', 'write to stdout', 'print line', 'println', 'echo'];
+const logarithm = ['logarithm', 'log function'];
+
 export const intents = {
     c: {
+        'postfix-expression': [...output, 'printf'],
         'iteration-statement': iteration,
         'selection-statement': [...condition, 'switch case'],
         'function-definition': fn,
@@ -14,17 +23,20 @@ export const intents = {
         'array-declarator': ['declare array'],
     },
     cpp: {
+        'shift-expression': [...output, 'std::cout'],
         'iteration-statement': [...iteration, 'range based for loop'],
         'function-definition': fn,
         'class-specifier': ['define class', 'create class'],
         'lambda-expression': ['anonymous function'],
     },
     csharp: {
+        'invocation_expression': [...output, 'console.writeline'],
         for_statement: ['for loop'], foreach_statement: [...loop, 'foreach loop'],
         while_statement: ['while loop'], method_declaration: ['define method', 'create method'],
         array_creation_expression: ['create array'],
     },
     css: {
+        'log()': ['log', ...logarithm],
         'place-items': ['center div', 'center element', 'center horizontally and vertically', 'grid centering'],
         'align-items': ['center div vertically', 'flexbox cross axis'],
         'justify-content': ['center div horizontally', 'flexbox main axis', 'space between'],
@@ -39,21 +51,28 @@ export const intents = {
         'express.json()': ['parse json request body'],
     },
     go: {
+        'Arguments': [...output, 'fmt.println'],
         ForStmt: [...loop, 'while loop'], RangeClause: ['range loop', 'iterate map', 'loop over slice'],
         FunctionDecl: fn, GoStmt: ['start goroutine', 'run concurrently'],
         StructType: ['define struct'], IfStmt: condition,
     },
     html: {
+        output: ['display calculation result', 'form result'],
         img: ['add image', 'insert image', 'display picture'], a: ['create link', 'hyperlink', 'anchor tag'],
         form: ['create form', 'submit form'], video: ['embed video'],
         table: ['create table'], button: ['create button'],
     },
     java: {
+        'MethodInvocation': [...output, 'system.out.println'],
         ForStatement: ['for loop'], EnhancedForStatement: [...loop, 'for each loop', 'iterate array'],
         MethodDeclaration: ['define method', 'create method'],
         ClassDeclaration: ['define class'], ArrayCreationExpression: ['create array'],
     },
     javascript: {
+        Statements: ['statement grammar'], Tokens: ['lexical tokens'],
+        type: ['data type'], undefined: ['undefined value'],
+        'Math.log ( x )': [...logarithm, 'math.log', 'natural log'],
+        'console.log()': [...output, 'console.log'],
         'Set ( [ iterable ] )': [...duplicates, 'new set', 'dedupe array', 'remove duplicate elements from array', 'remove duplicates from array'],
         'Array.prototype.filter()': ['filter array', 'keep matching elements'],
         'Array.prototype.map()': ['transform array', 'map array'],
@@ -67,19 +86,25 @@ export const intents = {
         'fetch()': ['http request', 'fetch data from api'], 'setTimeout()': ['delay execution', 'run later'],
         ForStatement: ['for loop'], ForInOfStatement: ['for of loop', 'for in loop', 'iterate array'],
     },
-    kotlin: { forStatement: loop, whileStatement: ['while loop'], functionDeclaration: fn, ifExpression: condition },
+    kotlin: {
+        'callSuffix': [...output, 'println'],
+        forStatement: loop, whileStatement: ['while loop'], functionDeclaration: fn, ifExpression: condition },
     matplotlib: {
+        pylab: ['pylab module'],
+        'matplotlib.pyplot.show': ['display chart', 'show graph', 'display plot'],
         'Line chart with labels': ['plot line', 'line graph', 'axis labels'],
         'Save a figure': ['save plot', 'export image', 'save chart as png'],
         Subplots: ['multiple plots', 'side by side charts'],
         'matplotlib.pyplot.scatter': ['scatter plot'], 'matplotlib.pyplot.hist': ['histogram'],
     },
     nodejs: {
+        'console.log([data][, ...args])': [...output, 'console.log'],
         'fs.readFile(path[, options], callback)': ['read file', 'load text file', 'async file read'],
         'fs.writeFile(file, data[, options], callback)': ['write file', 'save text file'],
         'http.createServer([options][, requestListener])': ['create http server', 'start web server'],
     },
     numpy: {
+        'numpy.log': ['log', ...logarithm, 'natural log', 'ln'], 'numpy.log10': ['base 10 log'],
         'numpy.mean': ['average array', 'calculate mean'], 'numpy.unique': [...duplicates, 'dedupe array'],
         'numpy.reshape': ['reshape array', 'change array dimensions'],
         'numpy.concatenate': ['join arrays', 'combine two arrays', 'merge arrays'],
@@ -98,26 +123,49 @@ export const intents = {
         'Group and aggregate': ['group by column', 'groupby aggregation'],
     },
     php: {
+        'echo_expr_list': [...output, 'echo'],
         for_statement: ['for loop'], foreach_statement: [...loop, 'foreach loop', 'iterate array'],
         while_statement: ['while loop'], function_declaration_statement: fn, if_stmt: condition,
     },
     python: {
+        input: ['prompt user', 'read input', 'get user input', 'read from keyboard', 'stdin', 'read line'],
+        'sequence.append': ['push', 'push to list', 'list.append', 'add item to list', 'append to list'],
+        'sequence.extend': ['list.extend', 'merge lists', 'combine lists', 'append multiple items'],
+        'sequence.pop': ['list.pop', 'remove last item', 'pop from list'],
+        'sequence.remove': ['list.remove', 'delete item by value', 'remove item from list'],
+        'sequence.index': ['list.index', 'find index', 'position of item'],
+        'sequence.reverse': ['list.reverse', 'reverse list'],
+        'dict.get': ['lookup key', 'get default value', 'dictionary lookup'],
+        'dict.items': ['iterate dictionary', 'key value pairs'],
+        'str.split': ['split string', 'string to list', 'split text into words'],
+        'str.join': ['combine strings', 'list to string', 'join list'],
+        'str.strip': ['trim', 'trim whitespace', 'remove surrounding spaces'],
+        'str.replace': ['find and replace', 'replace text'],
+        'str.lower': ['lowercase', 'convert to lowercase'], 'str.upper': ['uppercase', 'convert to uppercase'],
+        type: ['typeof', 'check data type'], int: ['parseint', 'string to integer'],
+        sum: ['total', 'add numbers'], min: ['smallest value'], max: ['largest value'],
+        'print': [...output, 'printf'],
         'Grammar: for_stmt': [...loop, 'iterate over sequence', 'loop through list', 'iterate over list', 'for in loop'],
         'Grammar: while_stmt': ['while loop'], 'Grammar: if_stmt': condition,
         'Grammar: function_def': fn, 'Grammar: listcomp': ['list comprehension'],
         'Grammar: try_stmt': ['handle exceptions', 'try except', 'catch error'],
         enumerate: ['loop with index', 'iterate list with index'], range: ['sequence of numbers', 'for loop range'],
         set: [...duplicates, 'remove duplicates from list'], sorted: ['sort list'],
-        open: ['open file', 'read file', 'write file'], len: ['list length', 'string length'],
+        open: ['open file', 'read file', 'write file'], len: ['list length', 'string length', 'size', 'length', 'count elements'],
     },
     react: {
+        'useContext(SomeContext)': ['read context', 'access shared state'],
         'useState(initialState)': ['manage state', 'update component state', 'state hook'],
         'useEffect(setup, dependencies?)': ['side effects', 'effect cleanup', 'run after render'],
         'useRef(initialValue)': ['dom reference', 'store mutable value'],
         'useMemo(calculateValue, dependencies)': ['cache calculation', 'memoize value'],
     },
-    ruby: { lambda: ['anonymous function'], defn_head: ['define method'], method_call: ['call method'] },
+    ruby: {
+        none: ['empty production', 'epsilon rule'],
+        'command': [...output, 'puts'],
+        lambda: ['anonymous function'], defn_head: ['define method'], method_call: ['call method'] },
     rust: {
+        'MacroInvocation': [...output, 'println!'],
         IteratorLoopExpression: loop, PredicateLoopExpression: ['while loop'],
         InfiniteLoopExpression: ['infinite loop'], Function: fn, MatchExpression: ['pattern matching'],
         Struct: ['define struct'], ClosureExpression: ['anonymous function'],
@@ -129,6 +177,7 @@ export const intents = {
         'Scatterplot from a DataFrame': ['scatter plot', 'plot two columns'],
     },
     sql: {
+        log: logarithm,
         'Joined Tables': ['join', 'combine tables', 'combine rows from two tables', 'join two tables', 'merge two tables', 'join multiple tables', 'inner join', 'left join', 'outer join'],
         DISTINCT: ['remove duplicates', 'unique rows'], 'The WHERE Clause': ['filter rows'],
         'Sorting Rows (ORDER BY)': ['sort rows', 'sort results', 'order by'],
@@ -137,6 +186,7 @@ export const intents = {
         INSERT: ['add row'], UPDATE: ['modify rows'], DELETE: ['remove rows'],
     },
     swift: {
+        'function-call-expression': [...output, 'print'],
         'for-in-statement': loop, 'while-statement': ['while loop'], 'function-declaration': fn,
         'if-statement': condition, 'closure-expression': ['anonymous function'],
     },

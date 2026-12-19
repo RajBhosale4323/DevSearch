@@ -2,7 +2,7 @@ import React, { useMemo, useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 
-import { enrich, prepare, search } from './referenceSearch';
+import { prepare, search } from './referenceSearch';
 
 import { preferences } from '../preferences';
 import TopicIcon from '../TopicIcon';
@@ -19,17 +19,14 @@ export default function LanguageSearch() {
     const [loadState, setLoadState] = useState({ language: null, loading: false, error: '' });
     const record = loadedRecord?.language === language ? loadedRecord.record : null;
     const langName = record?.payload?.langName || '';
-    const sourceEntries = record?.payload?.entries || EMPTY;
-    const entries = useMemo(() => sourceEntries.map(item => ({
-        ...item,
-        tags: [...new Set([...(item.search_phrases ?? []), ...enrich(item, langKey), ...item.tags])],
-    })), [sourceEntries, langKey]);
+    const entries = record?.payload?.entries || EMPTY;
     const languageMeta = record?.payload?.languageMeta || null;
     const loading = !record && !(loadState.language === language && loadState.error);
     const error = loadState.language === language ? loadState.error : '';
 
     const [searchQuery, setSearchQuery] = useState('');
     const [difficulty, setDifficulty] = useState('all');
+    const [expandedTags, setExpandedTags] = useState(null);
     const [tagText, setActiveTag] = useState('');
     const [pythonSyntaxOnly, setPythonSyntaxOnly] = useState(false);
     const [copiedMap, setCopiedMap] = useState({});
@@ -99,7 +96,14 @@ export default function LanguageSearch() {
 
     const rows = useMemo(() => prepare(entries, langKey), [entries, langKey]);
     const tags = useMemo(() => [...new Set(rows.flatMap(row => row.tags))].sort(), [rows]);
-    const activeTag = tags.includes(tagText.toLowerCase()) ? tagText.toLowerCase() : '';
+    const typedTag = tagText.trim().toLowerCase().replace(/^#(?=\w)/, '');
+    const activeTag = tags.includes(typedTag) ? typedTag : '';
+    const suggestedTags = useMemo(() => {
+        if (!typedTag) return tags.slice(0, 100);
+        const matching = tags.filter(tag => tag.includes(typedTag));
+        return [...matching.filter(tag => tag.startsWith(typedTag)),
+            ...matching.filter(tag => !tag.startsWith(typedTag))].slice(0, 100);
+    }, [tags, typedTag]);
     const filteredEntries = useMemo(() => search(rows, searchQuery, difficulty, activeTag,
         pythonSyntaxOnly && langKey === 'python'), [rows, searchQuery, difficulty, activeTag, pythonSyntaxOnly, langKey]);
     const [page, setPage] = useState({});
@@ -164,7 +168,7 @@ export default function LanguageSearch() {
                                     type="text"
                                     value={searchQuery}
                                     onChange={(e) => setSearchQuery(e.target.value)}
-                                    placeholder="Search syntax, concepts, examples, or tags (e.g. comprehension, broadcasting, pivot)..."
+                                    placeholder={langKey === 'python' ? 'Try log, console.log, push to list or for loop…' : 'Search syntax, examples, or describe what you want to do…'}
                                     autoComplete="off"
                                     className="form-control border-start-0 py-2"
                                 />
@@ -243,9 +247,9 @@ export default function LanguageSearch() {
                     <label className="mt-2 small text-secondary">
                         Search by tag ({tags.length})
                         <input key={langKey} className="form-control form-control-sm" list="topic-tags"
-                            placeholder="Choose a tag" value={tagText} onChange={event => setActiveTag(event.target.value)}
-                            onKeyDown={event => { if (event.key === 'Enter' && !activeTag) { setSearchQuery(tagText); setActiveTag(''); } }} />
-                        <datalist id="topic-tags">{tags.filter(tag => tag.includes(tagText.toLowerCase())).slice(0, 100).map(tag => <option key={tag} value={tag} />)}</datalist>
+                            placeholder="Choose a tag or press Enter to search" value={tagText} onChange={event => setActiveTag(event.target.value)}
+                            onKeyDown={event => { if (event.key === 'Enter' && !activeTag) { setSearchQuery(typedTag); setActiveTag(''); } }} />
+                        <datalist id="topic-tags">{suggestedTags.map(tag => <option key={tag} value={tag} />)}</datalist>
                     </label>
                     {activeTag && (
                         <div className="mt-2">
@@ -270,6 +274,10 @@ export default function LanguageSearch() {
             {/* Search Results / Cheatsheet Cards */}
             <div className="d-flex flex-column gap-4" id="cards-container">
                 {filteredEntries.slice(0, limit).map((item, index) => {
+                    const expanded = expandedTags === item.id;
+                    const match = activeTag || searchQuery.trim().toLowerCase();
+                    const visibleTags = expanded ? item.tags : item.tags.slice(0, 6);
+                    if (!expanded && item.tags.includes(match) && !visibleTags.includes(match)) visibleTags.unshift(match);
                     const syntaxCopyKey = `syntax-${item.id}`;
                     const exampleCopyKey = `example-${item.id}`;
 
@@ -396,16 +404,22 @@ export default function LanguageSearch() {
                                     <span className="small text-muted me-1 font-monospace" style={{ fontSize: '0.75rem' }}>
                                         Tags:
                                     </span>
-                                    {item.tags.map((tag, idx) => (
-                                        <span
+                                    {visibleTags.map((tag, idx) => (
+                                        <button type="button"
                                             key={idx}
-                                            role="button"
+                                            aria-pressed={activeTag === tag}
                                             className={`badge tag-pill font-monospace px-2 py-1 ${activeTag.toLowerCase() === tag.toLowerCase() ? 'active' : ''}`}
-                                            onClick={() => setActiveTag(tag.toLowerCase())}
+                                            onClick={() => setActiveTag(activeTag === tag ? '' : tag)}
                                         >
                                             #{tag}
-                                        </span>
+                                        </button>
                                     ))}
+                                    {item.tags.length > 6 && (
+                                        <button type="button" className="btn btn-link btn-sm p-1" aria-expanded={expanded}
+                                            onClick={() => setExpandedTags(expanded ? null : item.id)}>
+                                            {expanded ? 'Fewer tags' : `All ${item.tags.length} tags`}
+                                        </button>
+                                    )}
                                 </div>
                             )}
                         </div>

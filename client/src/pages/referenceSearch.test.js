@@ -66,3 +66,42 @@ for (const file of readdirSync(data).filter(name => name.endsWith('.json'))) {
         }
     });
 }
+const consoleTargets = {
+    python: 'print', javascript: 'console.log()', nodejs: 'console.log([data][, ...args])',
+    c: 'postfix-expression', cpp: 'shift-expression', csharp: 'invocation_expression',
+    go: 'Arguments', java: 'MethodInvocation', kotlin: 'callSuffix', php: 'echo_expr_list',
+    ruby: 'command', rust: 'MacroInvocation', swift: 'function-call-expression',
+};
+
+function loadTopic(topic) {
+    return prepare(JSON.parse(readFileSync(new URL(`${topic}.json`, data), 'utf8')).results, topic);
+}
+
+test('log finds the relevant output syntax and works as a tag', () => {
+    for (const [topic, title] of Object.entries(consoleTargets)) {
+        const index = loadTopic(topic);
+        assert.equal(search(index, 'log')[0]?.title, title, topic);
+        assert.ok(search(index, '', 'all', 'LOG').some(item => item.title === title), topic);
+    }
+});
+
+test('beginner phrasing, programming idioms and tag filters', () => {
+    const python = loadTopic('python');
+    for (const q of ['log', 'console.log()', 'Console Log', 'how do I log a message in Python?', 'stdout', 'echo', 'println', 'show output', 'print to terminal', 'log()']) {
+        assert.equal(search(python, q)[0]?.title, 'print', q);
+    }
+    assert.equal(search(python, 'push to list')[0]?.title, 'sequence.append');
+    assert.equal(search(python, 'prompt user')[0]?.title, 'input');
+    assert.equal(search(python, 'log', 'all', 'function')[0]?.title, 'print');
+    assert.equal(search(python, 'log', 'all', '', true).some(item => item.title === 'print'), false);
+    assert.equal(search(python, 'logging to file').some(item => item.title === 'print'), false);
+});
+
+test('mathematical log retains its meaning', () => {
+    for (const [topic, title] of [['numpy','numpy.log'], ['sql','log'], ['css','log()']]) {
+        const index = loadTopic(topic);
+        assert.equal(search(index, 'log')[0]?.title, title);
+        assert.equal(search(index, 'logarithm')[0]?.title, title);
+    }
+    assert.equal(search(loadTopic('javascript'), 'Math.log')[0]?.title, 'Math.log ( x )');
+});
