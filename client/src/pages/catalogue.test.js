@@ -25,3 +25,18 @@ test('failed index requests can retry, concurrent readers share it and only the 
     assert.equal(python.entries.length, python.meta.count);
     assert.deepEqual(files.slice(2), [`/data/languages/python.json?v=${python.meta.sha256}`]);
 });
+
+test('repeat opens share the pending and parsed topic; failures can retry', async t => {
+    const { loadTopic } = await import('./catalogue.js?repeat');
+    let requests = 0;
+    t.mock.method(globalThis, 'fetch', async url => {
+        if (url.includes('/languages/') && ++requests === 1) return new Response(null, { status: 503 });
+        return new Response(await readFile(new URL(`../../public${url}`, import.meta.url)));
+    });
+    await assert.rejects(loadTopic('pandas'), /load reference/);
+    const [first, second] = await Promise.all([loadTopic('pandas'), loadTopic('pandas')]);
+    assert.equal(requests, 2);
+    assert.equal(first.entries, second.entries);
+    assert.equal((await loadTopic('pandas')).entries, first.entries);
+    assert.equal(requests, 2);
+});

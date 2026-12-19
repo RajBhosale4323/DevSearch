@@ -1,5 +1,5 @@
 export const LAUNCH_SPEED_KEY = 'devsearch_launch_speed_v1';
-export const DEFAULT_LAUNCH_SPEED = '1x';
+export const DEFAULT_LAUNCH_SPEED = 'none';
 export const LAUNCH_EXIT_DURATION = 160;
 export const LAUNCH_SPEEDS = [
     { value: 'none', label: 'No animation', description: 'Opens immediately', duration: 0 },

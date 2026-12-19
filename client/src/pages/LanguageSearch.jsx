@@ -74,6 +74,17 @@ export default function LanguageSearch() {
     return <TopicSearch key={langKey} languageMeta={topic.meta} entries={topic.entries} />;
 }
 
+const preparedTopics = new WeakMap();
+
+function topicIndex(entries, langKey) {
+    if (!preparedTopics.has(entries)) {
+        const rows = prepare(entries, langKey);
+        const tags = [...new Set(rows.flatMap(row => row.tags))].sort();
+        preparedTopics.set(entries, { rows, tags });
+    }
+    return preparedTopics.get(entries);
+}
+
 function TopicSearch({ languageMeta, entries }) {
     const { name: langName, id: langKey } = languageMeta;
     const pageSize = Number(preferences().batch);
@@ -98,8 +109,7 @@ function TopicSearch({ languageMeta, entries }) {
         searchInputRef.current?.focus();
     };
 
-    const rows = useMemo(() => prepare(entries, langKey), [entries, langKey]);
-    const tags = useMemo(() => [...new Set(rows.flatMap(row => row.tags))].sort(), [rows]);
+    const { rows, tags } = topicIndex(entries, langKey);
     const typedTag = tagText.trim().toLowerCase().replace(/^#(?=\w)/, '');
     const activeTag = tags.includes(typedTag) ? typedTag : '';
     const suggestedTags = useMemo(() => suggestTags(tags, typedTag), [tags, typedTag]);

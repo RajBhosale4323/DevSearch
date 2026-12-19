@@ -1,6 +1,6 @@
 import TopicIcon from '../TopicIcon';
 import { preferences } from '../preferences';
-import { loadIndex, savedLanguages } from './catalogue';
+import { loadIndex, loadTopic, savedLanguages } from './catalogue';
 import { useSearchShortcuts } from './useSearchShortcuts';
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
@@ -48,6 +48,10 @@ export default function Languages() {
 
     const handleLanguageClick = (lang) => {
         if (launchingRef.current) return;
+        // Start both requests on selection, not after the launch animation.
+        // The route owns the error UI and can retry a failed preload.
+        void loadTopic(lang.id).catch(() => {});
+        void import('./LanguageSearch').catch(() => {});
         setCurrentLanguage(lang.id);
         let reducedMotion = false;
         try { reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { /* Fall through to the configured animation. */ }

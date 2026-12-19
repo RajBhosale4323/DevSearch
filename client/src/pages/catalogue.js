@@ -46,17 +46,35 @@ export function loadIndex() {
     return indexRequest;
 }
 
+// Only retain the last selected public topic. One reader leaving must not
+// cancel a download shared by the grid and the search route.
+let lastTopic;
+
+async function fetchEntries(url, id) {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error('Could not load reference.');
+    const data = await response.json();
+    if (data.language?.id !== id || !Array.isArray(data.results)) throw new Error('Invalid topic data.');
+    return data.results;
+}
+
 export async function loadTopic(id, signal) {
     const index = await loadIndex();
     signal?.throwIfAborted();
     const meta = index.languages.find(topic => topic.id === id);
     if (!meta) throw new Error('Topic not found.');
     const version = encodeURIComponent(meta.sha256 || index.version);
-    const response = await fetch(`/data/languages/${id}.json?v=${version}`, { signal });
-    if (!response.ok) throw new Error('Could not load reference.');
-    const data = await response.json();
-    if (data.language?.id !== id || !Array.isArray(data.results)) throw new Error('Invalid topic data.');
-    return { meta, entries: data.results };
+    const url = `/data/languages/${id}.json?v=${version}`;
+    if (lastTopic?.url !== url) {
+        const pending = fetchEntries(url, id).catch(error => {
+            if (lastTopic?.pending === pending) lastTopic = null;
+            throw error;
+        });
+        lastTopic = { url, pending };
+    }
+    const entries = await lastTopic.pending;
+    signal?.throwIfAborted();
+    return { meta, entries };
 }
 
 export function suggestTags(tags, query, limit = 100) {
