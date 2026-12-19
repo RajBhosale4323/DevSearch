@@ -1,0 +1,14 @@
+{
+  "c":"https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3096.pdf",
+  "cpp":"https://eel.is/c++draft/gram",
+  "csharp":"https://raw.githubusercontent.com/dotnet/csharpstandard/draft-v8/standard/grammar.md",
+  "java":"https://docs.oracle.com/javase/specs/jls/se25/html/jls-19.html",
+  "java-lex":"https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html",
+  "go":"https://go.dev/ref/spec",
+  "rust":"https://doc.rust-lang.org/1.95.0/reference/grammar.html",
+  "kotlin":"https://kotlinlang.org/spec/syntax-and-grammar.html",
+  "swift":"https://docs.swift.org/swift-book/data/documentation/the-swift-programming-language/summaryofthegrammar.json",
+  "swift-version":"https://docs.swift.org/swift-book/data/documentation/the-swift-programming-language.json",
+  "php":"https://raw.githubusercontent.com/php/php-src/php-8.5.0/Zend/zend_language_parser.y",
+  "ruby":"https://raw.githubusercontent.com/ruby/ruby/v3_4_0/parse.y"
+}

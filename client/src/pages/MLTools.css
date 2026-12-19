@@ -1,0 +1,46 @@
+.ml-tools {
+    max-width: 960px;
+    margin-inline: auto;
+    overflow-wrap: anywhere;
+}
+
+.ml-tools .card,
+.ml-tools .card:hover {
+    transform: none;
+}
+
+.ml-tools input[type="file"] {
+    flex: 1 1 18rem;
+    min-width: 0;
+}
+
+.ml-tools .ml-summary {
+    color: var(--ink-blue);
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.ml-tools .table-responsive {
+    max-height: 24rem;
+    overflow: auto;
+}
+
+.ml-tools :is(th, td) {
+    font: 0.85rem/1.5 'JetBrains Mono', monospace;
+    min-width: 7rem;
+    max-width: 22rem;
+    white-space: pre-wrap;
+}
+
+.ml-tools th {
+    position: sticky;
+    top: 0;
+    background: var(--sticky-blue);
+    font-weight: bold;
+}
+
+.ml-tools .ml-note {
+    padding: 1rem;
+    background: #fff9cf;
+    border-left: 5px solid var(--sticky-yellow);
+}

@@ -1,0 +1,306 @@
+{
+  "c": {
+    "declaration": [
+      "Declare and initialize an integer variable.",
+      "int count = 0;"
+    ],
+    "function-definition": [
+      "Define a function with typed parameters and a body.",
+      "int twice(int x) { return x * 2; }"
+    ],
+    "selection-statement": [
+      "Choose a branch with if, else or switch.",
+      "if (ready) { start(); } else { wait_for_input(); }"
+    ],
+    "iteration-statement": [
+      "Repeat a statement using for, while or do while.",
+      "for (int i = 0; i < 4; ++i) { total += i; }"
+    ],
+    "generic-selection": [
+      "Select an expression by the type of the controlling expression.",
+      "_Generic(x, int: 1, default: 0)"
+    ],
+    "struct-or-union-specifier": [
+      "Describe a structure or union and its members.",
+      "struct Point { int x; int y; };"
+    ],
+    "postfix-expression": [
+      "Call a function with arguments, here using printf from <stdio.h>.",
+      "printf(\"Hello, World!\\n\");"
+    ]
+  },
+  "cpp": {
+    "function-definition": [
+      "Define a function with a body.",
+      "int twice(int x) { return x * 2; }"
+    ],
+    "lambda-expression": [
+      "Create an anonymous callable with a capture list.",
+      "auto twice = [](int x) { return x * 2; };"
+    ],
+    "template-declaration": [
+      "Parameterize a declaration with a type or value.",
+      "template<class T> T twice(T x) { return x + x; }"
+    ],
+    "concept-definition": [
+      "Name a constraint for use in a template.",
+      "template<class T> concept Addable = requires(T x) { x + x; };"
+    ],
+    "iteration-statement": [
+      "Repeat a body, for example once per element of a range.",
+      "for (auto x : values) { total += x; }"
+    ],
+    "selection-statement": [
+      "Choose between branches using if or switch.",
+      "if (ready) { start(); }"
+    ],
+    "shift-expression": [
+      "The << operator can be overloaded for stream output, as with std::cout.",
+      "std::cout << \"Hello, World!\" << std::endl;"
+    ],
+    "simple-template-id": [
+      "Supply a type argument to a class template such as std::vector.",
+      "std::vector<int> values;"
+    ]
+  },
+  "csharp": {
+    "method_declaration": [
+      "Declare a method with a return type and parameters.",
+      "static int Twice(int x) => x * 2;"
+    ],
+    "lambda_expression": [
+      "Use an anonymous function as a delegate.",
+      "System.Func<int, int> twice = x => x * 2;"
+    ],
+    "switch_expression": [
+      "Map patterns to values with switch arms.",
+      "var sign = n switch { 0 => 0, _ when n > 0 => 1, _ => -1 };"
+    ],
+    "foreach_statement": [
+      "Visit elements of a collection.",
+      "foreach (var x in values) { total += x; }"
+    ],
+    "if_statement": [
+      "Run a statement when a Boolean expression is true.",
+      "if (ready) { Start(); }"
+    ],
+    "local_variable_declaration": [
+      "Declare a local variable with an explicit or inferred type.",
+      "var count = 0;"
+    ],
+    "invocation_expression": [
+      "Invoke a method and supply arguments in parentheses.",
+      "System.Console.WriteLine(\"Hello, World!\");"
+    ]
+  },
+  "java": {
+    "MethodDeclaration": [
+      "Define a method inside a class.",
+      "static int twice(int x) { return x * 2; }"
+    ],
+    "RecordDeclaration": [
+      "Declare a record with named components.",
+      "record Point(int x, int y) {}"
+    ],
+    "EnhancedForStatement": [
+      "Iterate over an array or Iterable.",
+      "for (int x : values) { total += x; }"
+    ],
+    "IfThenStatement": [
+      "Execute a statement if its condition holds.",
+      "if (ready) { start(); }"
+    ],
+    "LambdaExpression": [
+      "Supply an implementation of a functional interface.",
+      "Runnable task = () -> work();"
+    ],
+    "SwitchExpression": [
+      "Compute a value by selecting a switch arm.",
+      "int size = switch (n) { case 0 -> 0; default -> 1; };"
+    ],
+    "MethodInvocation": [
+      "Call a method on an object, such as the standard output stream.",
+      "System.out.println(\"Hello, World!\");"
+    ]
+  },
+  "go": {
+    "FunctionDecl": [
+      "Declare a named function and its signature.",
+      "func twice(x int) int { return x * 2 }"
+    ],
+    "ShortVarDecl": [
+      "Declare a local variable with an inferred type.",
+      "count := 0"
+    ],
+    "GoStmt": [
+      "Start a function call in a new goroutine.",
+      "go process(job)"
+    ],
+    "DeferStmt": [
+      "Schedule a call for when the surrounding function returns.",
+      "defer file.Close()"
+    ],
+    "ForStmt": [
+      "Repeat a block with a condition, for clause or range clause.",
+      "for _, x := range values { total += x }"
+    ],
+    "IfStmt": [
+      "Optionally initialize a local before testing a condition.",
+      "if err := save(); err != nil { return err }"
+    ],
+    "Arguments": [
+      "Supply comma-separated arguments to a function call.",
+      "fmt.Println(\"Hello, World!\")"
+    ]
+  },
+  "rust": {
+    "Function": [
+      "Define a function with typed parameters and an optional return type.",
+      "fn twice(x: i32) -> i32 { x * 2 }"
+    ],
+    "LetStatement": [
+      "Bind a pattern to a value.",
+      "let (x, y) = (1, 2);"
+    ],
+    "Struct": [
+      "Define a structure with named or positional fields.",
+      "struct Point { x: i32, y: i32 }"
+    ],
+    "MatchExpression": [
+      "Choose an arm by matching a value against patterns.",
+      "match value { Some(n) => n, None => 0 }"
+    ],
+    "IteratorLoopExpression": [
+      "Bind a pattern to each item in an iterator.",
+      "for x in values { total += x; }"
+    ],
+    "ClosureExpression": [
+      "Define an anonymous callable that can capture its environment.",
+      "let twice = |x: i32| x * 2;"
+    ],
+    "MacroInvocation": [
+      "Invoke a macro with ! and a delimited token tree.",
+      "println!(\"Hello, World!\");"
+    ]
+  },
+  "kotlin": {
+    "functionDeclaration": [
+      "Declare a function with a block or expression body.",
+      "fun twice(x: Int): Int = x * 2"
+    ],
+    "propertyDeclaration": [
+      "Use val for a read-only property or var for a mutable one.",
+      "val count = 0"
+    ],
+    "forStatement": [
+      "Iterate over a collection or range.",
+      "for (i in 1..3) { total += i }"
+    ],
+    "whenExpression": [
+      "Select a branch by matching a subject or testing conditions.",
+      "when (n) { 0 -> false; else -> true }"
+    ],
+    "lambdaLiteral": [
+      "Write a function literal with parameters before an arrow.",
+      "{ x: Int -> x * 2 }"
+    ],
+    "classDeclaration": [
+      "Declare a class and its primary constructor.",
+      "data class Point(val x: Int, val y: Int)"
+    ],
+    "callSuffix": [
+      "Supply arguments after a function name.",
+      "println(\"Hello, World!\")"
+    ]
+  },
+  "swift": {
+    "function-declaration": [
+      "Declare a function with parameter labels and a result type.",
+      "func twice(_ x: Int) -> Int { return x * 2 }"
+    ],
+    "constant-declaration": [
+      "Bind a value to a constant with let.",
+      "let count = 0"
+    ],
+    "guard-statement": [
+      "Require a condition or leave the enclosing scope.",
+      "guard let name = candidate else { return }"
+    ],
+    "for-in-statement": [
+      "Visit the elements of a sequence.",
+      "for x in values { total += x }"
+    ],
+    "closure-expression": [
+      "Define a closure with parameters and an expression body.",
+      "{ (x: Int) in x * 2 }"
+    ],
+    "struct-declaration": [
+      "Declare a value type with stored properties.",
+      "struct Point { let x: Int; let y: Int }"
+    ],
+    "function-call-expression": [
+      "Call a function with an argument in parentheses.",
+      "print(\"Hello, World!\")"
+    ]
+  },
+  "php": {
+    "function_declaration_statement": [
+      "Declare a function with parameter and return types.",
+      "function twice(int $x): int { return $x * 2; }"
+    ],
+    "match": [
+      "Select a value using strict comparisons in match arms.",
+      "match ($n) { 0 => false, default => true }"
+    ],
+    "inline_function": [
+      "Define an anonymous function or arrow function.",
+      "fn(int $x): int => $x * 2"
+    ],
+    "statement": [
+      "A statement can iterate over key and value pairs with foreach.",
+      "foreach ($items as $key => $value) { echo $value; }"
+    ],
+    "if_stmt": [
+      "Choose between statements based on a condition.",
+      "if ($ready) { start(); } else { stop(); }"
+    ],
+    "class_declaration_statement": [
+      "Declare a class and its members.",
+      "class Point { public int $x = 0; }"
+    ],
+    "echo_expr_list": [
+      "Give echo one or more expressions. Unlike print, echo accepts a comma-separated list.",
+      "echo \"Hello\", \", World!\";"
+    ]
+  },
+  "ruby": {
+    "defn_head": [
+      "Start an instance method definition with def and a method name.",
+      "def twice(x) = x * 2"
+    ],
+    "lambda": [
+      "Use the arrow form to construct a lambda.",
+      "->(x) { x * 2 }"
+    ],
+    "do_block": [
+      "Pass a block to a method using do and end.",
+      "values.each do |x| puts x end"
+    ],
+    "k_if": [
+      "Introduce a conditional branch with if.",
+      "if ready then start_work end"
+    ],
+    "k_class": [
+      "Introduce a class definition.",
+      "class Point; attr_reader :x, :y; end"
+    ],
+    "k_yield": [
+      "Invoke the block supplied to the current method.",
+      "def pass(x); yield x; end"
+    ],
+    "command": [
+      "Call a method without parentheses around its arguments.",
+      "puts \"Hello, World!\""
+    ]
+  }
+}

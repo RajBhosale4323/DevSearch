@@ -1,46 +1,76 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
+import { settings, preferences, normalize, save } from '../preferences';
+import { DEFAULT_LAUNCH_SPEED, LAUNCH_SPEEDS, readLaunchSpeed, writeLaunchSpeed } from './languageLaunchSettings';
 
-import { LAUNCH_SPEEDS, readLaunchSpeed, writeLaunchSpeed } from './languageLaunchSettings.js';
+const groups = {
+    'Paper & ink': ['paper', 'tone', 'ink', 'type', 'scale'],
+    'Reading & search': ['layout', 'order', 'density', 'batch', 'wrap'],
+    'Motion': ['motion'],
+};
 
 export default function Settings() {
-    const [launchSpeed, setLaunchSpeed] = useState(() => readLaunchSpeed());
+    const [prefs, setPrefs] = useState(preferences);
+    const [speed, setSpeed] = useState(readLaunchSpeed);
+    const [saved, setSaved] = useState(null);
+    function update(values, launch = speed) {
+        setPrefs(values);
+        setSpeed(launch);
+        const stored = save(values);
+        setSaved(writeLaunchSpeed(launch) && stored);
+    }
 
-    const updateLaunchSpeed = (value) => {
-        setLaunchSpeed(value);
-        writeLaunchSpeed(value);
-    };
+    let status = 'Changes apply immediately in this browser.';
+    if (saved === true) status = 'Saved in this browser.';
+    if (saved === false) status = 'Storage unavailable. Some changes may not persist.';
 
     return (
-        <section className="row justify-content-center my-4">
-            <div className="col-lg-8">
-                <h1 className="display-5 fw-bold text-dark mb-2">Settings</h1>
-                <p className="text-secondary mb-4">Personalize how DevSearch feels.</p>
-                <div className="card p-4">
-                    <h2 className="h4 fw-bold text-dark">Language launch animation</h2>
-                    <p id="launch-speed-help" className="text-secondary">Choose how quickly the language-opening transition completes.</p>
-                    <fieldset className="border-0 p-0 m-0">
-                        <legend className="visually-hidden">Animation speed</legend>
-                        <div className="d-flex flex-wrap gap-3" role="radiogroup" aria-describedby="launch-speed-help">
-                            {LAUNCH_SPEEDS.map((speed) => (
-                                <label className={`settings-speed-option${launchSpeed === speed.value ? ' is-selected' : ''}`} key={speed.value}>
-                                    <input
-                                        className="form-check-input me-2"
-                                        type="radio"
-                                        name="launch-speed"
-                                        value={speed.value}
-                                        checked={launchSpeed === speed.value}
-                                        onChange={() => updateLaunchSpeed(speed.value)}
-                                    />
-                                    <span className="fw-bold">{speed.label}</span>
-                                    <span className="d-block small text-secondary">{speed.description}</span>
+        <section className="desk settings-desk">
+            <header>
+                <span className="folio">Notebook / Preferences</span>
+                <h1>Make it yours</h1>
+                <p role="status">{status}</p>
+            </header>
+            <aside className="sample-sheet">
+                <span className="folio">Live preview</span>
+                <h2>Python · Lists</h2>
+                <p>Keep the first three items.</p>
+                <pre><code>first_three = items[:3]</code></pre>
+                <button className="paper-btn" onClick={() => update(normalize(), DEFAULT_LAUNCH_SPEED)}>
+                    Restore defaults
+                </button>
+            </aside>
+            <div>
+                {Object.entries(groups).map(([title, fields]) => (
+                    <fieldset key={title}>
+                        <legend>{title}</legend>
+                        {fields.map(name => {
+                            const [label, ...options] = settings[name];
+                            return (
+                                <label key={name}>
+                                    {label}
+                                    <select aria-label={label} value={prefs[name]}
+                                        onChange={event => update({ ...prefs, [name]: event.target.value })}>
+                                        {options.map(value => <option key={value}>{value}</option>)}
+                                    </select>
                                 </label>
-                            ))}
-                        </div>
+                            );
+                        })}
+                        {title === 'Motion' && (
+                            <>
+                                <label>
+                                    Opening speed
+                                    <select disabled={prefs.motion === 'Off'} value={speed}
+                                        onChange={event => update(prefs, event.target.value)}>
+                                        {LAUNCH_SPEEDS.map(({ value, label, description }) => (
+                                            <option key={value} value={value}>{label} · {description}</option>
+                                        ))}
+                                    </select>
+                                </label>
+                                <small>Reduced motion on your device always takes priority.</small>
+                            </>
+                        )}
                     </fieldset>
-                    <p className="small text-secondary mt-3 mb-0" role="status" aria-live="polite">
-                        Selected: {LAUNCH_SPEEDS.find((speed) => speed.value === launchSpeed)?.label}
-                    </p>
-                </div>
+                ))}
             </div>
         </section>
     );

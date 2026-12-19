@@ -1,63 +1,37 @@
-const crypto = require('crypto');
+const crypto = require('node:crypto');
+const { promisify } = require('node:util');
 const bcrypt = require('bcryptjs');
 
-/**
- * Verify a password against Werkzeug scrypt, bcrypt, or plain hash
- * Werkzeug scrypt format: scrypt:32768:8:1$salt$digest
- */
-function verifyPassword(password, storedHash) {
-    if (!storedHash || !password) return false;
+// Async scrypt uses the worker pool. Don't block unrelated HTTP requests during login.
+const scrypt = promisify(crypto.scrypt);
+const maxmem = 128 * 1024 * 1024;
+const params = { N: 32768, r: 8, p: 1 };
 
+async function hashPassword(password) {
+    const salt = crypto.randomBytes(16).toString('hex');
+    const derived = await scrypt(password, salt, 64, { ...params, maxmem });
+    const { N, r, p } = params;
+    return `scrypt:${N}:${r}:${p}$${salt}$${derived.toString('hex')}`;
+}
+
+// Keep existing Werkzeug scrypt and bcrypt accounts usable without migrating them.
+async function verifyPassword(password, storedHash) {
+    if (!password || typeof storedHash !== 'string') return false;
     try {
-        if (storedHash.startsWith('scrypt:')) {
-            const parts = storedHash.split('$');
-            if (parts.length !== 3) return false;
-            
-            const [method, salt, hash] = parts;
-            const [_, N, r, p] = method.split(':').map(Number);
-            
-            const hashBuffer = Buffer.from(hash, 'hex');
-            const derived = crypto.scryptSync(password, salt, hashBuffer.length, {
-                N: N || 32768,
-                r: r || 8,
-                p: p || 1,
-                maxmem: 128 * 1024 * 1024
-            });
-
-            return crypto.timingSafeEqual(derived, hashBuffer);
-        }
-
         if (storedHash.startsWith('$2a$') || storedHash.startsWith('$2b$')) {
-            return bcrypt.compareSync(password, storedHash);
+            return await bcrypt.compare(password, storedHash);
         }
-
-        // Generic fallback or direct match (if ever unhashed)
-        return password === storedHash;
-    } catch (err) {
-        console.error('Password verification error:', err);
+        const parts = storedHash.split('$');
+        if (parts.length !== 3 || !/^[a-f0-9]{128}$/i.test(parts[2])) return false;
+        const [method, salt, digest] = parts;
+        if (!/^scrypt:\d+:\d+:\d+$/.test(method) || !salt) return false;
+        const [, N, r, p] = method.split(':').map(Number);
+        const expected = Buffer.from(digest, 'hex');
+        const actual = await scrypt(password, salt, expected.length, { N, r, p, maxmem });
+        return crypto.timingSafeEqual(actual, expected);
+    } catch {
         return false;
     }
 }
 
-/**
- * Hash password using Werkzeug-compatible scrypt so it can be verified
- * both here and in Python if needed.
- */
-function hashPassword(password) {
-    const N = 32768;
-    const r = 8;
-    const p = 1;
-    const salt = crypto.randomBytes(8).toString('hex'); // 16 characters
-    const derived = crypto.scryptSync(password, salt, 64, {
-        N,
-        r,
-        p,
-        maxmem: 128 * 1024 * 1024
-    });
-    return `scrypt:${N}:${r}:${p}$${salt}$${derived.toString('hex')}`;
-}
-
-module.exports = {
-    verifyPassword,
-    hashPassword
-};
+module.exports = { verifyPassword, hashPassword };

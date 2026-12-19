@@ -1,96 +1,128 @@
-# DevSearch ⚡
+# DevSearch
 
-DevSearch is a programming-language reference and syntax search app with a notebook-inspired interface. The latest snapshot serves versioned static reference data from the Vite client and uses an Express API with Supabase for authentication, user data, and syntax-submission workflows.
+DevSearch is a searchable notebook for programming. Pick a topic, type a question or a piece of syntax, and copy an example or open its source. The checked-in catalogue has **31,393 entries across 24 topics**. These are reference cards, not a claim of complete coverage. See [the coverage report](data/COVERAGE.md) for gaps.
 
-## Current features
+Try `how to find size for array/list/vector` in Python, then switch to JavaScript and try `log`. Use `/` or `Ctrl+K` to focus search and `Escape` to clear it. You can combine a tag with a difficulty filter, browse Python syntax, and change the page size, appearance or motion in Settings.
 
-- React + Vite single-page client with React Router and responsive notebook styling.
-- Searchable language directory and language references loaded from `client/public/data/` JSON files; the browser does not need the Express service to fetch reference entries.
-- Search across syntax titles, statements, descriptions, examples, and tags, plus difficulty/tag filters, copy buttons, and official-documentation links.
-- Language launch animation preferences, including reduced-motion handling.
-- Express authentication endpoints, registration OTP flow, profile/settings pages, user syntax submissions, and admin review routes.
-- Supabase-backed account/content access and Nodemailer OTP delivery, configured via environment variables.
+## Run locally
 
-The static index currently contains 19 languages. Dataset counts and coverage vary by language; imported legacy entries are explicitly not an exhaustive or newly version-verified reference. See the metadata in `client/public/data/index.json` and each language JSON file.
+Use Node.js 22.12 or newer with npm. You do not need Python or SQLite to run the app. In a new directory, clone the repository once:
 
-## Project layout
-
-```text
-DevSearch/
-├── client/                 # React/Vite app and public static reference JSON
-│   ├── public/data/        # index.json and one JSON file per language
-│   └── src/                # routes, auth context, pages, components, styles
-├── data/
-│   ├── build_static_reference.py  # regenerate SQLite + public JSON from preserved export
-│   └── reference.sqlite    # editable/imported reference source database
-├── server/                 # Express API, auth, Supabase and email helpers
-├── api/                    # Vercel API entry point (when configured)
-├── vercel.json
-└── package.json            # root development/build/start scripts
+```sh
+set -e
+git clone https://github.com/RajBhosale4323/DevSearch.git DevSearch
+cd DevSearch
 ```
 
-## Local setup
+If you already have a checkout, open its root instead. Check `git status -sb` before editing. From the root:
 
-Requirements: Node.js/npm compatible with the versions declared in the package manifests, plus Python 3 for regenerating the reference dataset.
+```sh
+set -e
+npm install
+# Create a local config only if you don't already have one.
+test -e .env || cp .env.example .env
+npm run dev
+```
 
-1. Install dependencies from the repository root:
+Open **http://localhost:5173**. Vite serves the client and forwards `/api` to Express on port 5000. `npm start` is also a development shortcut. Stop both with `Ctrl+C`. If you change `PORT`, update the Vite proxy target to match.
 
-   ```bash
-   npm install
-   ```
+You can build, run tests and inspect `/data/index.json` without credentials. The app's topic, profile, settings and tools screens require a signed-in account. Login needs a configured account database. Registration also needs working email delivery.
 
-   The root install script also installs the client and server dependencies.
+## What runs where
 
-2. Configure a local `.env` file (never commit it). The current server reads these variable names where needed:
+| Area | Start here | What it does |
+| --- | --- | --- |
+| Pages and sign-in | `client/src/App.jsx`, `client/src/context/AuthContext.jsx`, `client/src/accountApi.js` | Loads pages on demand, checks the session, and handles account requests. |
+| Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the index and downloads only the selected topic. The JSON is public. |
+| Search | `referenceSearch.js`, `sentenceSearch.js`, `quickAnswer.js` in `client/src/pages/` | Prepares an index once per open topic, ranks results in the browser and shows examples for clear matches. Typing does not call Supabase or an AI model. |
+| Result cards | `client/src/components/ReferenceCard.jsx`, `CodeBlock.jsx` | Displays syntax, tags, examples, output and source links. Copy feedback belongs to each snippet. |
+| CSV and model guidance | `client/src/pages/MLTools.jsx`, `mlTools.js` | Cleans CSVs and suggests starting models locally. No dataset upload, training or accuracy prediction. |
+| Server | `server/server.js`, `server/accounts.js`, `server/security.js`, `server/publicFiles.js` | Connects the account API, browser protections and static files. `api/index.js` exports the same app for Vercel. |
+| Data maintenance | `data/` | Builds and checks references offline. The legacy `data/reference.sqlite` backup is not used by the app. |
 
-   - `AUTH_SUPABASE_URL`, `AUTH_SUPABASE_KEY`
-   - `CONTENT_SUPABASE_URL`, `CONTENT_SUPABASE_KEY`
-   - `SECRET_KEY`
-   - `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`
-   - `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM`
-   - `ALLOWED_ORIGIN` (comma-separated allowed production frontend origins)
-   - `PORT` (optional; defaults to `5000`)
+CSV files must be UTF-8, at most 2 MiB, with unique headers, up to 10,000 rows, 100 columns and 200,000 data cells. Keep your original. Export prefixes formula-like cells with an apostrophe. Never put private files in `client/public/`.
 
-   Keep credentials in your local environment or deployment secret manager. Do not paste them into source files, logs, or issues. Email and Supabase-backed account/admin features require valid configuration; the static public reference files can be served without account credentials.
+Submission and admin review were already disabled. Their page files remain in the repository. The account API does not accept syntax submissions.
 
-3. Start the client and API together:
+## Account configuration
 
-   ```bash
-   npm run dev
-   ```
+See [`.env.example`](.env.example) for variable names. Keep credentials in an ignored `.env` or your host's secret manager. Never put them in `VITE_*`, screenshots, logs or Git.
 
-   Open **http://localhost:5173** on this computer. Vite serves the client and proxies `/api` requests to the Express server at port `5000`. Stop the development server with `Ctrl+C`.
+| Variable | Purpose |
+| --- | --- |
+| `AUTH_SUPABASE_URL`, `AUTH_SUPABASE_KEY` | Server-only access to the Supabase `users` table. Login reads `username`, `email` and `password_hash`. Registration also writes `email_verified`. Enforce unique usernames and emails in the database, consistent with case-insensitive lookup. |
+| `SECRET_KEY` | Use one stable, randomly generated secret across instances. Production rejects values shorter than 32 bytes. Without it, development generates a temporary key. Changing it ends existing sessions and pending registrations. |
+| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_FROM` | Verification email. Port 465 uses TLS immediately. Other ports (default 587) require STARTTLS in production. `MAIL_FROM` defaults to `SMTP_USER`. |
+| `ALLOWED_ORIGIN` | Optional comma-separated list of additional trusted frontend origins, including scheme and port if needed, without a trailing slash. Do not use `*`. The bundled client uses same-origin `/api`. |
+| `TRUST_PROXY_HOPS` | Defaults to zero for direct Express and one when `VERCEL=1`. Set a hop count only when every request passes through that many trusted proxies and they replace forwarded headers. |
+| `PORT`, `NODE_ENV` | Express port (default 5000) and runtime mode. Set `NODE_ENV=production` on the host, not when installing development tools. |
 
-## Build and production-style local run
+## Test and measure
 
-```bash
+```sh
+set -e
+npm test
+npm run lint
 npm run build
-npm start
+npm run bench:search
+npm run check:traffic
+git diff --check
 ```
 
-The Express server serves the built client from `client/dist` on port `5000` (or the configured `PORT`). Open **http://localhost:5000**. Production mode requires `SECRET_KEY` and valid service configuration for the features that use those services.
+- `npm test` covers search, settings, CSV tools and the account API. Server tests use local fixtures instead of a real database or SMTP account.
+- `bench:search` prints index preparation times, top results and warm query median and p95. It does not measure browser rendering.
+- `check:traffic` starts a temporary loopback server, verifies a compressed topic byte for byte, then runs 120 requests across eight clients. It checks session status, index revalidation and compressed Python data. It never targets a live site or creates accounts. This is a smoke test, not a capacity figure.
 
-## Reference-data generation
+For a manual check, try registration, email verification, login, profile and logout with a dedicated test account. Check search, tags, copy, paging and settings at desktop and mobile widths. Try the sample CSV and download the cleaned result.
 
-The generated static files are checked in so local browsing/builds do not require a database export. To regenerate them from the preserved export:
+## Before hosting
 
-```bash
-python3 data/build_static_reference.py
-```
+Build the client with `npm run build`. To serve the build and API from Express behind HTTPS, run `NODE_ENV=production npm run start:server` with the variables above. Keep both `client/dist` and `client/public/data` available. On Vercel, `vercel.json` routes API requests to `api/index.js` and other page routes to the SPA.
 
-The script writes `data/reference.sqlite`, `client/public/data/index.json`, and `client/public/data/languages/*.json`. Review the generated diff and provenance before accepting regenerated data.
+- Use HTTPS. Production cookies are `Secure`, `HttpOnly`, and `SameSite=Lax`. Sessions expire after seven days. Registration codes expire after ten minutes. Account responses use `private, no-store`.
+- Express compresses public responses. It revalidates the index and unversioned data and caches matching per-topic revisions and fingerprinted assets for a year. Vercel static data uses revalidation. Publish data and its matching index together.
+- The built-in request limits are **per process**. Before running multiple instances, configure shared rate limiting and shared verification state for consistent attempt limits and one-time code consumption. Check the real proxy chain, cookie behavior, database constraints, email delivery and expected traffic in staging.
+- Run the catalogue release check below. An unreviewed topic or stale manifest fails the check even if app tests pass. Nothing in these commands deploys the app.
 
-## Tests and validation
+## Rebuild and validate the reference catalogue
 
-The client includes a Node test for the language-launch settings helper:
+The checked-in public data is enough to run the app. To refresh Python and the data-science inventories, use a dedicated Python 3.13 environment. The official NumPy and pandas archives must match the documentation inventories. If their release changes, revalidate the packages and source versions rather than bypassing the fingerprint check.
 
-```bash
-node --test client/src/pages/languageLaunchSettings.test.js
+```sh
+set -e
+python -m pip install -r data/reference-requirements.txt
+export DEVSEARCH_DOCS="$HOME/.cache/devsearch-docs"
+mkdir -p "$DEVSEARCH_DOCS"
+curl -fL https://numpy.org/doc/2.5/numpy-html.zip -o "$DEVSEARCH_DOCS/numpy-ds.zip"
+curl -fL https://pandas.pydata.org/docs/pandas.zip -o "$DEVSEARCH_DOCS/pandas-ds.zip"
+python data/build_python_reference.py
+python data/build_topic_references.py
+python data/build_catalogue.py
+python -m unittest data.test_topic_references data.test_python_reference data.test_catalogue data.polyglot.test_polyglot
+npm test
+npm run lint
 npm run build
+python data/build_catalogue.py --release-check
 ```
 
-The server package currently has no declared test script. Do not use real SMTP or production credentials in tests.
+Run the builders offline from production traffic: the Python generator writes an intermediate index. The final catalogue builder regenerates the index and `data/COVERAGE.md`. Each topic is loaded only when opened. The API inventories include symbol-only entries where signatures are unavailable; these are **not** verified full coverage. Run the release check before merging or publishing. Review snapshots may contain open gaps; the check is not a Git hook. Independent reviews in `data/reviews/<topic>.json` must record the source URL, version, dataset SHA-256, source-derived expected IDs and `full_syntax_verified` decision. Never derive the expected list from the generated output itself.
 
-## Deployment note
+## Python reference coverage
 
-`vercel.json` contains Vercel build and rewrite configuration, but the complete deployment topology and production auth/session behavior have not been validated by this README. Treat deployment as a separate verification and approval step; do not assume the local setup proves production readiness.
+The generated static reference is pinned to **Python 3.15.3** and indexed from the official, versioned Python documentation. It contains **1,004 records**:
+
+| Record family | Count |
+|---|---:|
+| Formal grammar productions | 208 |
+| Language Reference sections | 281 |
+| Built-in type reference sections | 65 |
+| Built-in function entries | 61 |
+| Built-in type constructors | 21 |
+| Built-in type methods and protocols | 239 |
+| Built-in exception classes | 72 |
+| Exception attributes and methods | 37 |
+| Operator groups with tested examples | 20 |
+
+Records carry tags, stable IDs, Python version metadata, source links, signatures, and version/deprecation notes where documented. Selected examples and expected output are included; the formal grammar and source links cover forms for which a short example would be misleading. The full standard library module APIs, third-party packages, and CPython C API are out of scope. This is a versioned reference index, not a claim that every standard-library API is included.
+
+Each data record links directly to its official Python documentation page. The versioned sources include the [Language Reference](https://docs.python.org/3.15/reference/), [full grammar](https://docs.python.org/3.15/reference/grammar.html), [built-in functions](https://docs.python.org/3.15/builtins/functions.html), [built-in types](https://docs.python.org/3.15/builtins/stdtypes.html), and [built-in exceptions](https://docs.python.org/3.15/builtins/exceptions.html).

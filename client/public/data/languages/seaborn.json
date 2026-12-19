@@ -1,0 +1,4656 @@
+{
+  "version": "1261d8ff508f10a7f92d",
+  "language": {
+    "id": "seaborn",
+    "name": "Seaborn",
+    "docs_url": "https://seaborn.pydata.org/tutorial.html",
+    "scope_note": "High-level statistical plotting built on Matplotlib and designed to work naturally with pandas data.",
+    "coverage_status": "inventory",
+    "coverage_note": "197 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
+    "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
+    "aliases": [
+      "statistical-graphics",
+      "visualization"
+    ],
+    "count": 201,
+    "version_label": "0.13.2",
+    "inventory_sha256": "f7166637d1435a8be200795917d8b091addf5672fce334667311174e6e2948e3",
+    "inventory_url": "https://seaborn.pydata.org/objects.inv",
+    "api_symbols": 197,
+    "unresolved_signatures": 0
+  },
+  "results": [
+    {
+      "id": "seaborn-001",
+      "technology_id": "seaborn",
+      "title": "Scatterplot from a DataFrame",
+      "syntax": "df = pd.DataFrame({\"length\": [10, 12, 14], \"mass\": [20, 25, 32], \"kind\": [\"a\", \"a\", \"b\"]})",
+      "description": "Name columns with data, x, and y; hue encodes a category using color.",
+      "example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.DataFrame({\"length\": [10, 12, 14], \"mass\": [20, 25, 32], \"kind\": [\"a\", \"a\", \"b\"]})\nfig, ax = plt.subplots()\nsns.scatterplot(data=df, x=\"length\", y=\"mass\", hue=\"kind\", ax=ax)\nprint(ax.get_xlabel(), ax.get_ylabel())",
+      "output": "length mass",
+      "practice_prompt": "Practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "difficulty": "beginner",
+      "tags": [
+        "seaborn",
+        "scatterplot",
+        "hue",
+        "dataframe"
+      ],
+      "doc_link": "https://seaborn.pydata.org/tutorial.html",
+      "doc_url": "https://seaborn.pydata.org/tutorial.html",
+      "record_type": "visualization",
+      "source_url": "https://seaborn.pydata.org/tutorial.html",
+      "source_kind": "curated-notes-and-official-docs",
+      "search_text": "scatterplot from a dataframe name columns with data, x, and y; hue encodes a category using color. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"length\": [10, 12, 14], \"mass\": [20, 25, 32], \"kind\": [\"a\", \"a\", \"b\"]})\nfig, ax = plt.subplots()\nsns.scatterplot(data=df, x=\"length\", y=\"mass\", hue=\"kind\", ax=ax)\nprint(ax.get_xlabel(), ax.get_ylabel()) scatterplot hue dataframe length mass practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn scatterplot dataframe",
+        "seaborn plot from dataframe"
+      ]
+    },
+    {
+      "id": "seaborn-002",
+      "technology_id": "seaborn",
+      "title": "Histogram",
+      "syntax": "df = pd.DataFrame({\"score\": [60, 70, 70, 90]})",
+      "description": "A histogram groups numeric values into bins to show a distribution.",
+      "example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.DataFrame({\"score\": [60, 70, 70, 90]})\nfig, ax = plt.subplots()\nsns.histplot(data=df, x=\"score\", bins=3, ax=ax)\nprint(ax.get_xlabel())",
+      "output": "score",
+      "practice_prompt": "Practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "difficulty": "beginner",
+      "tags": [
+        "seaborn",
+        "histplot",
+        "distribution"
+      ],
+      "doc_link": "https://seaborn.pydata.org/tutorial.html",
+      "doc_url": "https://seaborn.pydata.org/tutorial.html",
+      "record_type": "visualization",
+      "source_url": "https://seaborn.pydata.org/tutorial.html",
+      "source_kind": "curated-notes-and-official-docs",
+      "search_text": "histogram a histogram groups numeric values into bins to show a distribution. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"score\": [60, 70, 70, 90]})\nfig, ax = plt.subplots()\nsns.histplot(data=df, x=\"score\", bins=3, ax=ax)\nprint(ax.get_xlabel()) histplot distribution score practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn histogram",
+        "plot distribution seaborn"
+      ]
+    },
+    {
+      "id": "seaborn-003",
+      "technology_id": "seaborn",
+      "title": "Heatmap from pivot table",
+      "syntax": "table = pd.DataFrame({\"day\": [\"M\", \"M\", \"T\"], \"time\": [\"lunch\", \"dinner\", \"lunch\"], \"tip\": [2, 4, 3]})",
+      "description": "A heatmap expects a rectangular numeric matrix; pivot unique categories to rows and columns first.",
+      "example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ntable = pd.DataFrame({\"day\": [\"M\", \"M\", \"T\"], \"time\": [\"lunch\", \"dinner\", \"lunch\"], \"tip\": [2, 4, 3]})\nwide = table.pivot(index=\"day\", columns=\"time\", values=\"tip\")\nfig, ax = plt.subplots()\nsns.heatmap(wide, annot=True, ax=ax)\nprint(wide.shape)",
+      "output": "(2, 2)",
+      "practice_prompt": "Practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "difficulty": "intermediate",
+      "tags": [
+        "seaborn",
+        "heatmap",
+        "pivot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/tutorial.html",
+      "doc_url": "https://seaborn.pydata.org/tutorial.html",
+      "record_type": "visualization",
+      "source_url": "https://seaborn.pydata.org/tutorial.html",
+      "source_kind": "curated-notes-and-official-docs",
+      "search_text": "heatmap from pivot table a heatmap expects a rectangular numeric matrix; pivot unique categories to rows and columns first. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ntable = pd.dataframe({\"day\": [\"m\", \"m\", \"t\"], \"time\": [\"lunch\", \"dinner\", \"lunch\"], \"tip\": [2, 4, 3]})\nwide = table.pivot(index=\"day\", columns=\"time\", values=\"tip\")\nfig, ax = plt.subplots()\nsns.heatmap(wide, annot=true, ax=ax)\nprint(wide.shape) heatmap pivot (2, 2) practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn heatmap pivot",
+        "seaborn heatmap from dataframe"
+      ]
+    },
+    {
+      "id": "seaborn-004",
+      "technology_id": "seaborn",
+      "title": "Troubleshoot missing plot column",
+      "syntax": "df = pd.DataFrame({\"mass_g\": [20]})",
+      "description": "A misspelled x/y/hue column causes a variable-not-found error. Inspect df.columns and pass names exactly as stored.",
+      "example": "import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.DataFrame({\"mass_g\": [20]})\nprint(\"mass_g\" in df.columns)",
+      "output": "True",
+      "practice_prompt": "Practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "difficulty": "beginner",
+      "tags": [
+        "seaborn",
+        "ValueError",
+        "column",
+        "data"
+      ],
+      "doc_link": "https://seaborn.pydata.org/tutorial.html",
+      "doc_url": "https://seaborn.pydata.org/tutorial.html",
+      "record_type": "troubleshooting",
+      "source_url": "https://seaborn.pydata.org/tutorial.html",
+      "source_kind": "curated-notes-and-official-docs",
+      "search_text": "troubleshoot missing plot column a misspelled x/y/hue column causes a variable-not-found error. inspect df.columns and pass names exactly as stored. import pandas as pd\nimport seaborn as sns\nimport matplotlib.pyplot as plt\ndf = pd.dataframe({\"mass_g\": [20]})\nprint(\"mass_g\" in df.columns) valueerror column data true practice: change one input in this example, predict the result, then run it and explain the difference.",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn missing data",
+        "seaborn plot troubleshooting"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.FacetGrid",
+      "title": "seaborn.FacetGrid",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.FacetGrid(data, *, row=None, col=None, hue=None, col_wrap=None, sharex=True, sharey=True, height=3, aspect=1, palette=None, row_order=None, col_order=None, hue_order=None, hue_kws=None, dropna=False, legend_out=True, despine=True, margin_titles=False, xlim=None, ylim=None, subplot_kws=None, gridspec_kws=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.",
+      "tags": [
+        "class",
+        "facetgrid",
+        "seaborn",
+        "seaborn.facetgrid",
+        "sns.facetgrid"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid",
+        "seaborn multiplot grid"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.__init__",
+      "title": "seaborn.FacetGrid.__init__",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.__init__(self, data, *, row=None, col=None, hue=None, col_wrap=None, sharex=True, sharey=True, height=3, aspect=1, palette=None, row_order=None, col_order=None, hue_order=None, hue_kws=None, dropna=False, legend_out=True, despine=True, margin_titles=False, xlim=None, ylim=None, subplot_kws=None, gridspec_kws=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "init",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.__init__",
+        "sns.facetgrid.__init__"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.__init__.html#seaborn.FacetGrid.__init__",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid init",
+        "seaborn grid setup"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.add_legend",
+      "title": "seaborn.FacetGrid.add_legend",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.add_legend(self, legend_data=None, title=None, label_order=None, adjust_subtitles=False, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "add",
+        "facetgrid",
+        "legend",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.add_legend",
+        "sns.facetgrid.add_legend"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.add_legend.html#seaborn.FacetGrid.add_legend",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn add legend",
+        "seaborn facetgrid legend"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.apply",
+      "title": "seaborn.FacetGrid.apply",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.apply(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "apply",
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.apply",
+        "sns.facetgrid.apply"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.apply.html#seaborn.FacetGrid.apply",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid apply",
+        "seaborn apply function"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.despine",
+      "title": "seaborn.FacetGrid.despine",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.despine(self, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "despine",
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.despine",
+        "sns.facetgrid.despine"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.despine.html#seaborn.FacetGrid.despine",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn despine",
+        "seaborn remove spines"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.facet_axis",
+      "title": "seaborn.FacetGrid.facet_axis",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.facet_axis(self, row_i, col_j, modify_state=True)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "axis",
+        "facet",
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.facet_axis",
+        "sns.facetgrid.facet_axis"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.facet_axis.html#seaborn.FacetGrid.facet_axis",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facet axis",
+        "seaborn facetgrid axis"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.facet_data",
+      "title": "seaborn.FacetGrid.facet_data",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.facet_data(self)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "data",
+        "facet",
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.facet_data",
+        "sns.facetgrid.facet_data"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.facet_data.html#seaborn.FacetGrid.facet_data",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facet data",
+        "seaborn facetgrid data"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.map",
+      "title": "seaborn.FacetGrid.map",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.map(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "map",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.map",
+        "sns.facetgrid.map"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.map.html#seaborn.FacetGrid.map",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid map",
+        "seaborn plot function"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.map_dataframe",
+      "title": "seaborn.FacetGrid.map_dataframe",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.map_dataframe(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "dataframe",
+        "facetgrid",
+        "map",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.map_dataframe",
+        "sns.facetgrid.map_dataframe"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.map_dataframe.html#seaborn.FacetGrid.map_dataframe",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn map dataframe",
+        "seaborn facetgrid map"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.pipe",
+      "title": "seaborn.FacetGrid.pipe",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.pipe(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "pipe",
+        "seaborn",
+        "seaborn.facetgrid.pipe",
+        "sns.facetgrid.pipe"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.pipe.html#seaborn.FacetGrid.pipe",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid pipe method",
+        "seaborn pipe function"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.refline",
+      "title": "seaborn.FacetGrid.refline",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.refline(self, *, x=None, y=None, color='.5', linestyle='--', **line_kws)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "refline",
+        "seaborn",
+        "seaborn.facetgrid.refline",
+        "sns.facetgrid.refline"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.refline.html#seaborn.FacetGrid.refline",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid refline",
+        "seaborn add reference line"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.savefig",
+      "title": "seaborn.FacetGrid.savefig",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.savefig(self, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "savefig",
+        "seaborn",
+        "seaborn.facetgrid.savefig",
+        "sns.facetgrid.savefig"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.savefig.html#seaborn.FacetGrid.savefig",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid savefig",
+        "seaborn save plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set",
+      "title": "seaborn.FacetGrid.set",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set(self, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set",
+        "set",
+        "sns.facetgrid.set"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set.html#seaborn.FacetGrid.set",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set",
+        "seaborn facetgrid properties"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set_axis_labels",
+      "title": "seaborn.FacetGrid.set_axis_labels",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set_axis_labels(self, x_var=None, y_var=None, clear_inner=True, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "axis",
+        "facetgrid",
+        "labels",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set_axis_labels",
+        "set",
+        "sns.facetgrid.set_axis_labels"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_axis_labels.html#seaborn.FacetGrid.set_axis_labels",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set axis labels",
+        "seaborn axis labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set_titles",
+      "title": "seaborn.FacetGrid.set_titles",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set_titles(self, template=None, row_template=None, col_template=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set_titles",
+        "set",
+        "sns.facetgrid.set_titles",
+        "titles"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_titles.html#seaborn.FacetGrid.set_titles",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set titles",
+        "seaborn facet titles"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set_xlabels",
+      "title": "seaborn.FacetGrid.set_xlabels",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set_xlabels(self, label=None, clear_inner=True, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set_xlabels",
+        "set",
+        "sns.facetgrid.set_xlabels",
+        "xlabels"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_xlabels.html#seaborn.FacetGrid.set_xlabels",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set xlabels",
+        "seaborn x axis labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set_xticklabels",
+      "title": "seaborn.FacetGrid.set_xticklabels",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set_xticklabels(self, labels=None, step=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set_xticklabels",
+        "set",
+        "sns.facetgrid.set_xticklabels",
+        "xticklabels"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_xticklabels.html#seaborn.FacetGrid.set_xticklabels",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set xticklabels",
+        "seaborn x tick labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set_ylabels",
+      "title": "seaborn.FacetGrid.set_ylabels",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set_ylabels(self, label=None, clear_inner=True, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set_ylabels",
+        "set",
+        "sns.facetgrid.set_ylabels",
+        "ylabels"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_ylabels.html#seaborn.FacetGrid.set_ylabels",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set ylabels",
+        "seaborn y axis labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.set_yticklabels",
+      "title": "seaborn.FacetGrid.set_yticklabels",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.set_yticklabels(self, labels=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.set_yticklabels",
+        "set",
+        "sns.facetgrid.set_yticklabels",
+        "yticklabels"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.set_yticklabels.html#seaborn.FacetGrid.set_yticklabels",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid set yticklabels",
+        "seaborn y tick labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.tick_params",
+      "title": "seaborn.FacetGrid.tick_params",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.tick_params(self, axis='both', **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "method",
+        "params",
+        "seaborn",
+        "seaborn.facetgrid.tick_params",
+        "sns.facetgrid.tick_params",
+        "tick"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.tick_params.html#seaborn.FacetGrid.tick_params",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid tick params",
+        "seaborn tick parameters"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.FacetGrid.tight_layout",
+      "title": "seaborn.FacetGrid.tight_layout",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.FacetGrid.tight_layout(self, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.FacetGrid.",
+      "tags": [
+        "facetgrid",
+        "layout",
+        "method",
+        "seaborn",
+        "seaborn.facetgrid.tight_layout",
+        "sns.facetgrid.tight_layout",
+        "tight"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.tight_layout.html#seaborn.FacetGrid.tight_layout",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid tight layout",
+        "seaborn tight layout"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.JointGrid",
+      "title": "seaborn.JointGrid",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.JointGrid(data=None, *, x=None, y=None, hue=None, height=6, ratio=5, space=0.2, palette=None, hue_order=None, hue_norm=None, dropna=False, xlim=None, ylim=None, marginal_ticks=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.",
+      "tags": [
+        "class",
+        "jointgrid",
+        "seaborn",
+        "seaborn.jointgrid",
+        "sns.jointgrid"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.html#seaborn.JointGrid",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid",
+        "seaborn joint plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.__init__",
+      "title": "seaborn.JointGrid.__init__",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.__init__(self, data=None, *, x=None, y=None, hue=None, height=6, ratio=5, space=0.2, palette=None, hue_order=None, hue_norm=None, dropna=False, xlim=None, ylim=None, marginal_ticks=False)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "init",
+        "jointgrid",
+        "method",
+        "seaborn",
+        "seaborn.jointgrid.__init__",
+        "sns.jointgrid.__init__"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.__init__.html#seaborn.JointGrid.__init__",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid init",
+        "seaborn joint plot setup"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.apply",
+      "title": "seaborn.JointGrid.apply",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.apply(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "apply",
+        "jointgrid",
+        "method",
+        "seaborn",
+        "seaborn.jointgrid.apply",
+        "sns.jointgrid.apply"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.apply.html#seaborn.JointGrid.apply",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid apply",
+        "seaborn apply function"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.pipe",
+      "title": "seaborn.JointGrid.pipe",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.pipe(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "jointgrid",
+        "method",
+        "pipe",
+        "seaborn",
+        "seaborn.jointgrid.pipe",
+        "sns.jointgrid.pipe"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.pipe.html#seaborn.JointGrid.pipe",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid pipe",
+        "seaborn pipe function"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.plot",
+      "title": "seaborn.JointGrid.plot",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.plot(self, joint_func, marginal_func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "jointgrid",
+        "method",
+        "plot",
+        "seaborn",
+        "seaborn.jointgrid.plot",
+        "sns.jointgrid.plot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.plot.html#seaborn.JointGrid.plot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid plot",
+        "seaborn joint plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.plot_joint",
+      "title": "seaborn.JointGrid.plot_joint",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.plot_joint(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "joint",
+        "jointgrid",
+        "method",
+        "plot",
+        "seaborn",
+        "seaborn.jointgrid.plot_joint",
+        "sns.jointgrid.plot_joint"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.plot_joint.html#seaborn.JointGrid.plot_joint",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot joint",
+        "seaborn joint plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.plot_marginals",
+      "title": "seaborn.JointGrid.plot_marginals",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.plot_marginals(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "jointgrid",
+        "marginals",
+        "method",
+        "plot",
+        "seaborn",
+        "seaborn.jointgrid.plot_marginals",
+        "sns.jointgrid.plot_marginals"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.plot_marginals.html#seaborn.JointGrid.plot_marginals",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot marginals",
+        "seaborn marginal plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.refline",
+      "title": "seaborn.JointGrid.refline",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.refline(self, *, x=None, y=None, joint=True, marginal=True, color='.5', linestyle='--', **line_kws)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "jointgrid",
+        "method",
+        "refline",
+        "seaborn",
+        "seaborn.jointgrid.refline",
+        "sns.jointgrid.refline"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.refline.html#seaborn.JointGrid.refline",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid refline",
+        "seaborn reference line"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.savefig",
+      "title": "seaborn.JointGrid.savefig",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.savefig(self, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "jointgrid",
+        "method",
+        "savefig",
+        "seaborn",
+        "seaborn.jointgrid.savefig",
+        "sns.jointgrid.savefig"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.savefig.html#seaborn.JointGrid.savefig",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid savefig",
+        "seaborn save plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.set",
+      "title": "seaborn.JointGrid.set",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.set(self, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "jointgrid",
+        "method",
+        "seaborn",
+        "seaborn.jointgrid.set",
+        "set",
+        "sns.jointgrid.set"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.set.html#seaborn.JointGrid.set",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid set",
+        "seaborn plot settings"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.JointGrid.set_axis_labels",
+      "title": "seaborn.JointGrid.set_axis_labels",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.JointGrid.set_axis_labels(self, xlabel='', ylabel='', **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.JointGrid.",
+      "tags": [
+        "axis",
+        "jointgrid",
+        "labels",
+        "method",
+        "seaborn",
+        "seaborn.jointgrid.set_axis_labels",
+        "set",
+        "sns.jointgrid.set_axis_labels"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.set_axis_labels.html#seaborn.JointGrid.set_axis_labels",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid labels",
+        "seaborn axis labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.PairGrid",
+      "title": "seaborn.PairGrid",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.PairGrid(data, *, hue=None, vars=None, x_vars=None, y_vars=None, hue_order=None, palette=None, hue_kws=None, corner=False, diag_sharey=True, height=2.5, aspect=1, layout_pad=0.5, despine=True, dropna=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.",
+      "tags": [
+        "class",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid",
+        "sns.pairgrid"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.html#seaborn.PairGrid",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid",
+        "seaborn pair plot grid"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.__init__",
+      "title": "seaborn.PairGrid.__init__",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.__init__(self, data, *, hue=None, vars=None, x_vars=None, y_vars=None, hue_order=None, palette=None, hue_kws=None, corner=False, diag_sharey=True, height=2.5, aspect=1, layout_pad=0.5, despine=True, dropna=False)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "init",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.__init__",
+        "sns.pairgrid.__init__"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.__init__.html#seaborn.PairGrid.__init__",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid init"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.add_legend",
+      "title": "seaborn.PairGrid.add_legend",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.add_legend(self, legend_data=None, title=None, label_order=None, adjust_subtitles=False, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "add",
+        "legend",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.add_legend",
+        "sns.pairgrid.add_legend"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.add_legend.html#seaborn.PairGrid.add_legend",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid add legend"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.apply",
+      "title": "seaborn.PairGrid.apply",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.apply(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "apply",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.apply",
+        "sns.pairgrid.apply"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.apply.html#seaborn.PairGrid.apply",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid apply"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.map",
+      "title": "seaborn.PairGrid.map",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.map(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "map",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.map",
+        "sns.pairgrid.map"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map.html#seaborn.PairGrid.map",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.map_diag",
+      "title": "seaborn.PairGrid.map_diag",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.map_diag(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "diag",
+        "map",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.map_diag",
+        "sns.pairgrid.map_diag"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_diag.html#seaborn.PairGrid.map_diag",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map diag"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.map_lower",
+      "title": "seaborn.PairGrid.map_lower",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.map_lower(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "lower",
+        "map",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.map_lower",
+        "sns.pairgrid.map_lower"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_lower.html#seaborn.PairGrid.map_lower",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map lower"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.map_offdiag",
+      "title": "seaborn.PairGrid.map_offdiag",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.map_offdiag(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "map",
+        "method",
+        "offdiag",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.map_offdiag",
+        "sns.pairgrid.map_offdiag"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_offdiag.html#seaborn.PairGrid.map_offdiag",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map offdiag"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.map_upper",
+      "title": "seaborn.PairGrid.map_upper",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.map_upper(self, func, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "map",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.map_upper",
+        "sns.pairgrid.map_upper",
+        "upper"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.map_upper.html#seaborn.PairGrid.map_upper",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid map upper"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.pipe",
+      "title": "seaborn.PairGrid.pipe",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.pipe(self, func, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "method",
+        "pairgrid",
+        "pipe",
+        "seaborn",
+        "seaborn.pairgrid.pipe",
+        "sns.pairgrid.pipe"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.pipe.html#seaborn.PairGrid.pipe",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid pipe"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.savefig",
+      "title": "seaborn.PairGrid.savefig",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.savefig(self, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "method",
+        "pairgrid",
+        "savefig",
+        "seaborn",
+        "seaborn.pairgrid.savefig",
+        "sns.pairgrid.savefig"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.savefig.html#seaborn.PairGrid.savefig",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid savefig"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.set",
+      "title": "seaborn.PairGrid.set",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.set(self, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.set",
+        "set",
+        "sns.pairgrid.set"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.set.html#seaborn.PairGrid.set",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid set"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.tick_params",
+      "title": "seaborn.PairGrid.tick_params",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.tick_params(self, axis='both', **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "method",
+        "pairgrid",
+        "params",
+        "seaborn",
+        "seaborn.pairgrid.tick_params",
+        "sns.pairgrid.tick_params",
+        "tick"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.tick_params.html#seaborn.PairGrid.tick_params",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid tick params",
+        "seaborn pairgrid ticks"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.PairGrid.tight_layout",
+      "title": "seaborn.PairGrid.tight_layout",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.PairGrid.tight_layout(self, *args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.PairGrid.",
+      "tags": [
+        "layout",
+        "method",
+        "pairgrid",
+        "seaborn",
+        "seaborn.pairgrid.tight_layout",
+        "sns.pairgrid.tight_layout",
+        "tight"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.tight_layout.html#seaborn.PairGrid.tight_layout",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid tight layout",
+        "seaborn pairgrid layout"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.moves.Dodge",
+      "title": "seaborn._core.moves.Dodge",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.moves.Dodge(empty='keep', gap=0, by=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.moves.",
+      "tags": [
+        "class",
+        "core",
+        "dodge",
+        "moves",
+        "seaborn",
+        "seaborn._core.moves.dodge",
+        "sns._core.moves.dodge"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dodge.html#seaborn.objects.Dodge",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dodge move",
+        "seaborn dodge plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.moves.Jitter",
+      "title": "seaborn._core.moves.Jitter",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.moves.Jitter(width=<default>, x=0, y=0, seed=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.moves.",
+      "tags": [
+        "class",
+        "core",
+        "jitter",
+        "moves",
+        "seaborn",
+        "seaborn._core.moves.jitter",
+        "sns._core.moves.jitter"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Jitter.html#seaborn.objects.Jitter",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jitter move",
+        "seaborn jitter plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.moves.Move",
+      "title": "seaborn._core.moves.Move",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.moves.Move()",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.moves.",
+      "tags": [
+        "class",
+        "core",
+        "move",
+        "moves",
+        "seaborn",
+        "seaborn._core.moves.move",
+        "sns._core.moves.move"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Move.html#seaborn.objects.Move",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn move",
+        "seaborn plot move"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.moves.Norm",
+      "title": "seaborn._core.moves.Norm",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.moves.Norm(func='max', where=None, by=None, percent=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.moves.",
+      "tags": [
+        "class",
+        "core",
+        "moves",
+        "norm",
+        "seaborn",
+        "seaborn._core.moves.norm",
+        "sns._core.moves.norm"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Norm.html#seaborn.objects.Norm",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn norm move",
+        "seaborn normalization move"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.moves.Shift",
+      "title": "seaborn._core.moves.Shift",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.moves.Shift(x=0, y=0)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.moves.",
+      "tags": [
+        "class",
+        "core",
+        "moves",
+        "seaborn",
+        "seaborn._core.moves.shift",
+        "shift",
+        "sns._core.moves.shift"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Shift.html#seaborn.objects.Shift",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn shift move",
+        "seaborn shift plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.moves.Stack",
+      "title": "seaborn._core.moves.Stack",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.moves.Stack()",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.moves.",
+      "tags": [
+        "class",
+        "core",
+        "moves",
+        "seaborn",
+        "seaborn._core.moves.stack",
+        "sns._core.moves.stack",
+        "stack"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stack.html#seaborn.objects.Stack",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn stack move",
+        "seaborn stack plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.plot.Plot",
+      "title": "seaborn._core.plot.Plot",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.plot.Plot(*args, data=None, x=None, y=None, color=None, alpha=None, fill=None, marker=None, pointsize=None, stroke=None, linewidth=None, linestyle=None, fillcolor=None, fillalpha=None, edgewidth=None, edgestyle=None, edgecolor=None, edgealpha=None, text=None, halign=None, valign=None, offset=None, fontsize=None, xmin=None, xmax=None, ymin=None, ymax=None, group=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.plot.",
+      "tags": [
+        "class",
+        "core",
+        "plot",
+        "seaborn",
+        "seaborn._core.plot.plot",
+        "sns._core.plot.plot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#seaborn.objects.Plot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot",
+        "seaborn plot object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.scales.Boolean",
+      "title": "seaborn._core.scales.Boolean",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.scales.Boolean(values=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.scales.",
+      "tags": [
+        "boolean",
+        "class",
+        "core",
+        "scales",
+        "seaborn",
+        "seaborn._core.scales.boolean",
+        "sns._core.scales.boolean"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boolean scale",
+        "seaborn boolean scale type"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.scales.Continuous",
+      "title": "seaborn._core.scales.Continuous",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.scales.Continuous(values=None, norm=None, trans=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.scales.",
+      "tags": [
+        "class",
+        "continuous",
+        "core",
+        "scales",
+        "seaborn",
+        "seaborn._core.scales.continuous",
+        "sns._core.scales.continuous"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous scale",
+        "seaborn continuous scale type"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.scales.Nominal",
+      "title": "seaborn._core.scales.Nominal",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.scales.Nominal(values=None, order=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.scales.",
+      "tags": [
+        "class",
+        "core",
+        "nominal",
+        "scales",
+        "seaborn",
+        "seaborn._core.scales.nominal",
+        "sns._core.scales.nominal"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal scale",
+        "seaborn nominal scale type"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.scales.Scale",
+      "title": "seaborn._core.scales.Scale",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.scales.Scale()",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.scales.",
+      "tags": [
+        "class",
+        "core",
+        "scale",
+        "scales",
+        "seaborn",
+        "seaborn._core.scales.scale",
+        "sns._core.scales.scale"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Scale.html#seaborn.objects.Scale",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn scale class",
+        "seaborn core scale"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._core.scales.Temporal",
+      "title": "seaborn._core.scales.Temporal",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._core.scales.Temporal(values=None, norm=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._core.scales.",
+      "tags": [
+        "class",
+        "core",
+        "scales",
+        "seaborn",
+        "seaborn._core.scales.temporal",
+        "sns._core.scales.temporal",
+        "temporal"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn temporal scale",
+        "seaborn time scale"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.area.Area",
+      "title": "seaborn._marks.area.Area",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.area.Area(artist_kws=<factory>, color=<'C0'>, alpha=<0.2>, fill=<True>, edgecolor=<depend:color>, edgealpha=<1>, edgewidth=<rc:patch.linewidth>, edgestyle=<'-'>, baseline=<0>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.area.",
+      "tags": [
+        "area",
+        "class",
+        "marks",
+        "seaborn",
+        "seaborn._marks.area.area",
+        "sns._marks.area.area"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Area.html#seaborn.objects.Area",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn area mark",
+        "seaborn area plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.area.Band",
+      "title": "seaborn._marks.area.Band",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.area.Band(artist_kws=<factory>, color=<'C0'>, alpha=<0.2>, fill=<True>, edgecolor=<depend:color>, edgealpha=<1>, edgewidth=<0>, edgestyle=<'-'>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.area.",
+      "tags": [
+        "area",
+        "band",
+        "class",
+        "marks",
+        "seaborn",
+        "seaborn._marks.area.band",
+        "sns._marks.area.band"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Band.html#seaborn.objects.Band",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn band mark",
+        "seaborn band plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.bar.Bar",
+      "title": "seaborn._marks.bar.Bar",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.bar.Bar(artist_kws=<factory>, color=<'C0'>, alpha=<0.7>, fill=<True>, edgecolor=<depend:color>, edgealpha=<1>, edgewidth=<rc:patch.linewidth>, edgestyle=<'-'>, width=<0.8>, baseline=<0>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.bar.",
+      "tags": [
+        "bar",
+        "class",
+        "marks",
+        "seaborn",
+        "seaborn._marks.bar.bar",
+        "sns._marks.bar.bar"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bar.html#seaborn.objects.Bar",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn bar mark",
+        "seaborn bar plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.bar.Bars",
+      "title": "seaborn._marks.bar.Bars",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.bar.Bars(artist_kws=<factory>, color=<'C0'>, alpha=<0.7>, fill=<True>, edgecolor=<rc:patch.edgecolor>, edgealpha=<1>, edgewidth=<auto>, edgestyle=<'-'>, width=<1>, baseline=<0>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.bar.",
+      "tags": [
+        "bar",
+        "bars",
+        "class",
+        "marks",
+        "seaborn",
+        "seaborn._marks.bar.bars",
+        "sns._marks.bar.bars"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bars.html#seaborn.objects.Bars",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn bars mark",
+        "seaborn bars plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.base.Mark",
+      "title": "seaborn._marks.base.Mark",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.base.Mark(artist_kws=<factory>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.base.",
+      "tags": [
+        "base",
+        "class",
+        "mark",
+        "marks",
+        "seaborn",
+        "seaborn._marks.base.mark",
+        "sns._marks.base.mark"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Mark.html#seaborn.objects.Mark",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn mark base",
+        "seaborn base mark"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.dot.Dot",
+      "title": "seaborn._marks.dot.Dot",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.dot.Dot(artist_kws=<factory>, marker=<'o'>, pointsize=<6>, stroke=<0.75>, color=<'C0'>, alpha=<1>, fill=<True>, edgecolor=<depend:color>, edgealpha=<depend:alpha>, edgewidth=<0.5>, edgestyle=<'-'>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.dot.",
+      "tags": [
+        "class",
+        "dot",
+        "marks",
+        "seaborn",
+        "seaborn._marks.dot.dot",
+        "sns._marks.dot.dot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dot.html#seaborn.objects.Dot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dot mark",
+        "seaborn dot plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.dot.Dots",
+      "title": "seaborn._marks.dot.Dots",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.dot.Dots(artist_kws=<factory>, marker=<rc:scatter.marker>, pointsize=<4>, stroke=<0.75>, color=<'C0'>, alpha=<1>, fill=<True>, fillcolor=<depend:color>, fillalpha=<0.2>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.dot.",
+      "tags": [
+        "class",
+        "dot",
+        "dots",
+        "marks",
+        "seaborn",
+        "seaborn._marks.dot.dots",
+        "sns._marks.dot.dots"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dots.html#seaborn.objects.Dots",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dots mark",
+        "seaborn dots plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.line.Dash",
+      "title": "seaborn._marks.line.Dash",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.line.Dash(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>, width=<0.8>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.line.",
+      "tags": [
+        "class",
+        "dash",
+        "line",
+        "marks",
+        "seaborn",
+        "seaborn._marks.line.dash",
+        "sns._marks.line.dash"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dash.html#seaborn.objects.Dash",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dash mark",
+        "seaborn dash plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.line.Line",
+      "title": "seaborn._marks.line.Line",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.line.Line(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>, marker=<rc:lines.marker>, pointsize=<rc:lines.markersize>, fillcolor=<depend:color>, edgecolor=<depend:color>, edgewidth=<rc:lines.markeredgewidth>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.line.",
+      "tags": [
+        "class",
+        "line",
+        "marks",
+        "seaborn",
+        "seaborn._marks.line.line",
+        "sns._marks.line.line"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Line.html#seaborn.objects.Line",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line mark",
+        "seaborn line plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.line.Lines",
+      "title": "seaborn._marks.line.Lines",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.line.Lines(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.line.",
+      "tags": [
+        "class",
+        "line",
+        "lines",
+        "marks",
+        "seaborn",
+        "seaborn._marks.line.lines",
+        "sns._marks.line.lines"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Lines.html#seaborn.objects.Lines",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line marks",
+        "seaborn line plot settings"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.line.Path",
+      "title": "seaborn._marks.line.Path",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.line.Path(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>, marker=<rc:lines.marker>, pointsize=<rc:lines.markersize>, fillcolor=<depend:color>, edgecolor=<depend:color>, edgewidth=<rc:lines.markeredgewidth>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.line.",
+      "tags": [
+        "class",
+        "line",
+        "marks",
+        "path",
+        "seaborn",
+        "seaborn._marks.line.path",
+        "sns._marks.line.path"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Path.html#seaborn.objects.Path",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line path",
+        "seaborn path marks"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.line.Paths",
+      "title": "seaborn._marks.line.Paths",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.line.Paths(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.line.",
+      "tags": [
+        "class",
+        "line",
+        "marks",
+        "paths",
+        "seaborn",
+        "seaborn._marks.line.paths",
+        "sns._marks.line.paths"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Paths.html#seaborn.objects.Paths",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line paths",
+        "seaborn line path marks"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.line.Range",
+      "title": "seaborn._marks.line.Range",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.line.Range(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.line.",
+      "tags": [
+        "class",
+        "line",
+        "marks",
+        "range",
+        "seaborn",
+        "seaborn._marks.line.range",
+        "sns._marks.line.range"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Range.html#seaborn.objects.Range",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line range",
+        "seaborn range marks"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._marks.text.Text",
+      "title": "seaborn._marks.text.Text",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._marks.text.Text(artist_kws=<factory>, text=<''>, color=<'k'>, alpha=<1>, fontsize=<rc:font.size>, halign=<'center'>, valign=<'center_baseline'>, offset=<4>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._marks.text.",
+      "tags": [
+        "class",
+        "marks",
+        "seaborn",
+        "seaborn._marks.text.text",
+        "sns._marks.text.text",
+        "text"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Text.html#seaborn.objects.Text",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn text marks",
+        "seaborn text plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.aggregation.Agg",
+      "title": "seaborn._stats.aggregation.Agg",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.aggregation.Agg(func='mean')",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.aggregation.",
+      "tags": [
+        "agg",
+        "aggregation",
+        "class",
+        "seaborn",
+        "seaborn._stats.aggregation.agg",
+        "sns._stats.aggregation.agg",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Agg.html#seaborn.objects.Agg",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn aggregation",
+        "seaborn stat aggregation"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.aggregation.Est",
+      "title": "seaborn._stats.aggregation.Est",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.aggregation.Est(func='mean', errorbar=('ci', 95), n_boot=1000, seed=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.aggregation.",
+      "tags": [
+        "aggregation",
+        "class",
+        "est",
+        "seaborn",
+        "seaborn._stats.aggregation.est",
+        "sns._stats.aggregation.est",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Est.html#seaborn.objects.Est",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn estimation",
+        "seaborn errorbar estimation"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.base.Stat",
+      "title": "seaborn._stats.base.Stat",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.base.Stat()",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.base.",
+      "tags": [
+        "base",
+        "class",
+        "seaborn",
+        "seaborn._stats.base.stat",
+        "sns._stats.base.stat",
+        "stat",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stat.html#seaborn.objects.Stat",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn stat base",
+        "seaborn base stat"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.counting.Count",
+      "title": "seaborn._stats.counting.Count",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.counting.Count()",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.counting.",
+      "tags": [
+        "class",
+        "count",
+        "counting",
+        "seaborn",
+        "seaborn._stats.counting.count",
+        "sns._stats.counting.count",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Count.html#seaborn.objects.Count",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn count stat",
+        "seaborn count plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.counting.Hist",
+      "title": "seaborn._stats.counting.Hist",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.counting.Hist(stat='count', bins='auto', binwidth=None, binrange=None, common_norm=True, common_bins=True, cumulative=False, discrete=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.counting.",
+      "tags": [
+        "class",
+        "counting",
+        "hist",
+        "seaborn",
+        "seaborn._stats.counting.hist",
+        "sns._stats.counting.hist",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Hist.html#seaborn.objects.Hist",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn hist stat",
+        "seaborn histogram plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.density.KDE",
+      "title": "seaborn._stats.density.KDE",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.density.KDE(bw_adjust=1, bw_method='scott', common_norm=True, common_grid=True, gridsize=200, cut=3, cumulative=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.density.",
+      "tags": [
+        "class",
+        "density",
+        "kde",
+        "seaborn",
+        "seaborn._stats.density.kde",
+        "sns._stats.density.kde",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.KDE.html#seaborn.objects.KDE",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn kde",
+        "seaborn density plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.order.Perc",
+      "title": "seaborn._stats.order.Perc",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.order.Perc(k=5, method='linear')",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.order.",
+      "tags": [
+        "class",
+        "order",
+        "perc",
+        "seaborn",
+        "seaborn._stats.order.perc",
+        "sns._stats.order.perc",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Perc.html#seaborn.objects.Perc",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn percentile",
+        "seaborn percentile stat"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn._stats.regression.PolyFit",
+      "title": "seaborn._stats.regression.PolyFit",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn._stats.regression.PolyFit(order=2, gridsize=100)",
+      "signature_status": "signature",
+      "description": "Class in seaborn._stats.regression.",
+      "tags": [
+        "class",
+        "polyfit",
+        "regression",
+        "seaborn",
+        "seaborn._stats.regression.polyfit",
+        "sns._stats.regression.polyfit",
+        "stats"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.PolyFit.html#seaborn.objects.PolyFit",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn polyfit",
+        "seaborn polynomial regression fit"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.axes_style",
+      "title": "seaborn.axes_style",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.axes_style(style=None, rc=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "axes",
+        "function",
+        "seaborn",
+        "seaborn.axes_style",
+        "sns.axes_style",
+        "style"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.axes_style.html#seaborn.axes_style",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn axes style",
+        "seaborn set plot style"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.axisgrid.FacetGrid",
+      "title": "seaborn.axisgrid.FacetGrid",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.axisgrid.FacetGrid(data, *, row=None, col=None, hue=None, col_wrap=None, sharex=True, sharey=True, height=3, aspect=1, palette=None, row_order=None, col_order=None, hue_order=None, hue_kws=None, dropna=False, legend_out=True, despine=True, margin_titles=False, xlim=None, ylim=None, subplot_kws=None, gridspec_kws=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.axisgrid.",
+      "tags": [
+        "axisgrid",
+        "class",
+        "facetgrid",
+        "seaborn",
+        "seaborn.axisgrid.facetgrid",
+        "sns.axisgrid.facetgrid"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.FacetGrid.html#seaborn.FacetGrid",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn facetgrid",
+        "seaborn multi-plot grid"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.axisgrid.JointGrid",
+      "title": "seaborn.axisgrid.JointGrid",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.axisgrid.JointGrid(data=None, *, x=None, y=None, hue=None, height=6, ratio=5, space=0.2, palette=None, hue_order=None, hue_norm=None, dropna=False, xlim=None, ylim=None, marginal_ticks=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.axisgrid.",
+      "tags": [
+        "axisgrid",
+        "class",
+        "jointgrid",
+        "seaborn",
+        "seaborn.axisgrid.jointgrid",
+        "sns.axisgrid.jointgrid"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.JointGrid.html#seaborn.JointGrid",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointgrid",
+        "seaborn joint plot grid"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.axisgrid.PairGrid",
+      "title": "seaborn.axisgrid.PairGrid",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.axisgrid.PairGrid(data, *, hue=None, vars=None, x_vars=None, y_vars=None, hue_order=None, palette=None, hue_kws=None, corner=False, diag_sharey=True, height=2.5, aspect=1, layout_pad=0.5, despine=True, dropna=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.axisgrid.",
+      "tags": [
+        "axisgrid",
+        "class",
+        "pairgrid",
+        "seaborn",
+        "seaborn.axisgrid.pairgrid",
+        "sns.axisgrid.pairgrid"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.PairGrid.html#seaborn.PairGrid",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairgrid",
+        "seaborn pair plot grid"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.barplot",
+      "title": "seaborn.barplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.barplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, estimator='mean', errorbar=('ci', 95), n_boot=1000, seed=None, units=None, weights=None, orient=None, color=None, palette=None, saturation=0.75, fill=True, hue_norm=None, width=0.8, dodge='auto', gap=0, log_scale=None, native_scale=False, formatter=None, legend='auto', capsize=0, err_kws=None, ci=<deprecated>, errcolor=<deprecated>, errwidth=<deprecated>, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "barplot",
+        "function",
+        "seaborn",
+        "seaborn.barplot",
+        "sns.barplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.barplot.html#seaborn.barplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn barplot",
+        "seaborn draw bar chart"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.blend_palette",
+      "title": "seaborn.blend_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.blend_palette(colors, n_colors=6, as_cmap=False, input='rgb')",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "blend",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.blend_palette",
+        "sns.blend_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.blend_palette.html#seaborn.blend_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn blend palette",
+        "seaborn create color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.boxenplot",
+      "title": "seaborn.boxenplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.boxenplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, orient=None, color=None, palette=None, saturation=0.75, fill=True, dodge='auto', width=0.8, gap=0, linewidth=None, linecolor=None, width_method='exponential', k_depth='tukey', outlier_prop=0.007, trust_alpha=0.05, showfliers=True, hue_norm=None, log_scale=None, native_scale=False, formatter=None, legend='auto', scale=<deprecated>, box_kws=None, flier_kws=None, line_kws=None, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "boxenplot",
+        "function",
+        "seaborn",
+        "seaborn.boxenplot",
+        "sns.boxenplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.boxenplot.html#seaborn.boxenplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boxenplot",
+        "seaborn boxen plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.boxplot",
+      "title": "seaborn.boxplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.boxplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, orient=None, color=None, palette=None, saturation=0.75, fill=True, dodge='auto', width=0.8, gap=0, whis=1.5, linecolor='auto', linewidth=None, fliersize=None, hue_norm=None, native_scale=False, log_scale=None, formatter=None, legend='auto', ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "boxplot",
+        "function",
+        "seaborn",
+        "seaborn.boxplot",
+        "sns.boxplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.boxplot.html#seaborn.boxplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boxplot",
+        "seaborn draw box plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.catplot",
+      "title": "seaborn.catplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.catplot(data=None, *, x=None, y=None, hue=None, row=None, col=None, kind='strip', estimator='mean', errorbar=('ci', 95), n_boot=1000, seed=None, units=None, weights=None, order=None, hue_order=None, row_order=None, col_order=None, col_wrap=None, height=5, aspect=1, log_scale=None, native_scale=False, formatter=None, orient=None, color=None, palette=None, hue_norm=None, legend='auto', legend_out=True, sharex=True, sharey=True, margin_titles=False, facet_kws=None, ci=<deprecated>, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "catplot",
+        "function",
+        "seaborn",
+        "seaborn.catplot",
+        "sns.catplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.catplot.html#seaborn.catplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn catplot",
+        "seaborn categorical plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.choose_colorbrewer_palette",
+      "title": "seaborn.choose_colorbrewer_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.choose_colorbrewer_palette(data_type, as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "choose",
+        "colorbrewer",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.choose_colorbrewer_palette",
+        "sns.choose_colorbrewer_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_colorbrewer_palette.html#seaborn.choose_colorbrewer_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn colorbrewer",
+        "seaborn colorbrewer palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.choose_cubehelix_palette",
+      "title": "seaborn.choose_cubehelix_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.choose_cubehelix_palette(as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "choose",
+        "cubehelix",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.choose_cubehelix_palette",
+        "sns.choose_cubehelix_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_cubehelix_palette.html#seaborn.choose_cubehelix_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn cubehelix",
+        "seaborn cubehelix palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.choose_dark_palette",
+      "title": "seaborn.choose_dark_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.choose_dark_palette(input='husl', as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "choose",
+        "dark",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.choose_dark_palette",
+        "sns.choose_dark_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_dark_palette.html#seaborn.choose_dark_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dark palette",
+        "seaborn color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.choose_diverging_palette",
+      "title": "seaborn.choose_diverging_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.choose_diverging_palette(as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "choose",
+        "diverging",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.choose_diverging_palette",
+        "sns.choose_diverging_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_diverging_palette.html#seaborn.choose_diverging_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn diverging palette",
+        "seaborn color map"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.choose_light_palette",
+      "title": "seaborn.choose_light_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.choose_light_palette(input='husl', as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "choose",
+        "function",
+        "light",
+        "palette",
+        "seaborn",
+        "seaborn.choose_light_palette",
+        "sns.choose_light_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.choose_light_palette.html#seaborn.choose_light_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn light palette",
+        "seaborn color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.clustermap",
+      "title": "seaborn.clustermap",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.clustermap(data, *, pivot_kws=None, method='average', metric='euclidean', z_score=None, standard_scale=None, figsize=(10, 10), cbar_kws=None, row_cluster=True, col_cluster=True, row_linkage=None, col_linkage=None, row_colors=None, col_colors=None, mask=None, dendrogram_ratio=0.2, colors_ratio=0.03, cbar_pos=(0.02, 0.8, 0.05, 0.18), tree_kws=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "clustermap",
+        "function",
+        "seaborn",
+        "seaborn.clustermap",
+        "sns.clustermap"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.clustermap.html#seaborn.clustermap",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn clustermap",
+        "seaborn cluster map"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.color_palette",
+      "title": "seaborn.color_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.color_palette(palette=None, n_colors=None, desat=None, as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "color",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.color_palette",
+        "sns.color_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.color_palette.html#seaborn.color_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn color palette",
+        "seaborn color map"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.countplot",
+      "title": "seaborn.countplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.countplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, orient=None, color=None, palette=None, saturation=0.75, fill=True, hue_norm=None, stat='count', width=0.8, dodge='auto', gap=0, log_scale=None, native_scale=False, formatter=None, legend='auto', ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "countplot",
+        "function",
+        "seaborn",
+        "seaborn.countplot",
+        "sns.countplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.countplot.html#seaborn.countplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn countplot",
+        "seaborn count plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.crayon_palette",
+      "title": "seaborn.crayon_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.crayon_palette(colors)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "crayon",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.crayon_palette",
+        "sns.crayon_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.crayon_palette.html#seaborn.crayon_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn crayon palette",
+        "seaborn color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.cubehelix_palette",
+      "title": "seaborn.cubehelix_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.cubehelix_palette(n_colors=6, start=0, rot=0.4, gamma=1.0, hue=0.8, light=0.85, dark=0.15, reverse=False, as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "cubehelix",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.cubehelix_palette",
+        "sns.cubehelix_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.cubehelix_palette.html#seaborn.cubehelix_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn cubehelix palette",
+        "seaborn color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.dark_palette",
+      "title": "seaborn.dark_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.dark_palette(color, n_colors=6, reverse=False, as_cmap=False, input='rgb')",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "dark",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.dark_palette",
+        "sns.dark_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.dark_palette.html#seaborn.dark_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dark palette",
+        "seaborn color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.desaturate",
+      "title": "seaborn.desaturate",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.desaturate(color, prop)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "desaturate",
+        "function",
+        "seaborn",
+        "seaborn.desaturate",
+        "sns.desaturate"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.desaturate.html#seaborn.desaturate",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn desaturate",
+        "seaborn color desaturate"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.despine",
+      "title": "seaborn.despine",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.despine(fig=None, ax=None, top=True, right=True, left=False, bottom=False, offset=None, trim=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "despine",
+        "function",
+        "seaborn",
+        "seaborn.despine",
+        "sns.despine"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.despine.html#seaborn.despine",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn despine",
+        "seaborn remove spines"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.displot",
+      "title": "seaborn.displot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.displot(data=None, *, x=None, y=None, hue=None, row=None, col=None, weights=None, kind='hist', rug=False, rug_kws=None, log_scale=None, legend=True, palette=None, hue_order=None, hue_norm=None, color=None, col_wrap=None, row_order=None, col_order=None, height=5, aspect=1, facet_kws=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "displot",
+        "function",
+        "seaborn",
+        "seaborn.displot",
+        "sns.displot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.displot.html#seaborn.displot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn displot",
+        "seaborn distribution plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.distplot",
+      "title": "seaborn.distplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.distplot(a=None, bins=None, hist=True, kde=True, rug=False, fit=None, hist_kws=None, kde_kws=None, rug_kws=None, fit_kws=None, color=None, vertical=False, norm_hist=False, axlabel=None, label=None, ax=None, x=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "distplot",
+        "function",
+        "seaborn",
+        "seaborn.distplot",
+        "sns.distplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.distplot.html#seaborn.distplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn distplot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.diverging_palette",
+      "title": "seaborn.diverging_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.diverging_palette(h_neg, h_pos, s=75, l=50, sep=1, n=6, center='light', as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "diverging",
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.diverging_palette",
+        "sns.diverging_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.diverging_palette.html#seaborn.diverging_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn diverging palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.ecdfplot",
+      "title": "seaborn.ecdfplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.ecdfplot(data=None, *, x=None, y=None, hue=None, weights=None, stat='proportion', complementary=False, palette=None, hue_order=None, hue_norm=None, log_scale=None, legend=True, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "ecdfplot",
+        "function",
+        "seaborn",
+        "seaborn.ecdfplot",
+        "sns.ecdfplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.ecdfplot.html#seaborn.ecdfplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn ecdfplot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.get_data_home",
+      "title": "seaborn.get_data_home",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.get_data_home(data_home=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "data",
+        "function",
+        "get",
+        "home",
+        "seaborn",
+        "seaborn.get_data_home",
+        "sns.get_data_home"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.get_data_home.html#seaborn.get_data_home",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn get data home"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.get_dataset_names",
+      "title": "seaborn.get_dataset_names",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.get_dataset_names()",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "dataset",
+        "function",
+        "get",
+        "names",
+        "seaborn",
+        "seaborn.get_dataset_names",
+        "sns.get_dataset_names"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.get_dataset_names.html#seaborn.get_dataset_names",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn get dataset names"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.heatmap",
+      "title": "seaborn.heatmap",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.heatmap(data, *, vmin=None, vmax=None, cmap=None, center=None, robust=False, annot=None, fmt='.2g', annot_kws=None, linewidths=0, linecolor='white', cbar=True, cbar_kws=None, cbar_ax=None, square=False, xticklabels='auto', yticklabels='auto', mask=None, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "heatmap",
+        "seaborn",
+        "seaborn.heatmap",
+        "sns.heatmap"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.heatmap.html#seaborn.heatmap",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn heatmap"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.histplot",
+      "title": "seaborn.histplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.histplot(data=None, *, x=None, y=None, hue=None, weights=None, stat='count', bins='auto', binwidth=None, binrange=None, discrete=None, cumulative=False, common_bins=True, common_norm=True, multiple='layer', element='bars', fill=True, shrink=1, kde=False, kde_kws=None, line_kws=None, thresh=0, pthresh=None, pmax=None, cbar=False, cbar_ax=None, cbar_kws=None, palette=None, hue_order=None, hue_norm=None, color=None, log_scale=None, legend=True, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "histplot",
+        "seaborn",
+        "seaborn.histplot",
+        "sns.histplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.histplot.html#seaborn.histplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn histplot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.hls_palette",
+      "title": "seaborn.hls_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.hls_palette(n_colors=6, h=0.01, l=0.6, s=0.65, as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "hls",
+        "palette",
+        "seaborn",
+        "seaborn.hls_palette",
+        "sns.hls_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.hls_palette.html#seaborn.hls_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn hls palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.husl_palette",
+      "title": "seaborn.husl_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.husl_palette(n_colors=6, h=0.01, s=0.9, l=0.65, as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "husl",
+        "palette",
+        "seaborn",
+        "seaborn.husl_palette",
+        "sns.husl_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.husl_palette.html#seaborn.husl_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn husl palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.jointplot",
+      "title": "seaborn.jointplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.jointplot(data=None, *, x=None, y=None, hue=None, kind='scatter', height=6, ratio=5, space=0.2, dropna=False, xlim=None, ylim=None, color=None, palette=None, hue_order=None, hue_norm=None, marginal_ticks=False, joint_kws=None, marginal_kws=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "jointplot",
+        "seaborn",
+        "seaborn.jointplot",
+        "sns.jointplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.jointplot.html#seaborn.jointplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jointplot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.kdeplot",
+      "title": "seaborn.kdeplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.kdeplot(data=None, *, x=None, y=None, hue=None, weights=None, palette=None, hue_order=None, hue_norm=None, color=None, fill=None, multiple='layer', common_norm=True, common_grid=False, cumulative=False, bw_method='scott', bw_adjust=1, warn_singular=True, log_scale=None, levels=10, thresh=0.05, gridsize=200, cut=3, clip=None, legend=True, cbar=False, cbar_ax=None, cbar_kws=None, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "kdeplot",
+        "seaborn",
+        "seaborn.kdeplot",
+        "sns.kdeplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.kdeplot.html#seaborn.kdeplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn kdeplot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.light_palette",
+      "title": "seaborn.light_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.light_palette(color, n_colors=6, reverse=False, as_cmap=False, input='rgb')",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "light",
+        "palette",
+        "seaborn",
+        "seaborn.light_palette",
+        "sns.light_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.light_palette.html#seaborn.light_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn light palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.lineplot",
+      "title": "seaborn.lineplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.lineplot(data=None, *, x=None, y=None, hue=None, size=None, style=None, units=None, weights=None, palette=None, hue_order=None, hue_norm=None, sizes=None, size_order=None, size_norm=None, dashes=True, markers=None, style_order=None, estimator='mean', errorbar=('ci', 95), n_boot=1000, seed=None, orient='x', sort=True, err_style='band', err_kws=None, legend='auto', ci='deprecated', ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "lineplot",
+        "seaborn",
+        "seaborn.lineplot",
+        "sns.lineplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.lineplot.html#seaborn.lineplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn lineplot",
+        "draw line chart"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.lmplot",
+      "title": "seaborn.lmplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.lmplot(data, *, x=None, y=None, hue=None, col=None, row=None, palette=None, col_wrap=None, height=5, aspect=1, markers='o', sharex=None, sharey=None, hue_order=None, col_order=None, row_order=None, legend=True, legend_out=None, x_estimator=None, x_bins=None, x_ci='ci', scatter=True, fit_reg=True, ci=95, n_boot=1000, units=None, seed=None, order=1, logistic=False, lowess=False, robust=False, logx=False, x_partial=None, y_partial=None, truncate=True, x_jitter=None, y_jitter=None, scatter_kws=None, line_kws=None, facet_kws=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "lmplot",
+        "seaborn",
+        "seaborn.lmplot",
+        "sns.lmplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.lmplot.html#seaborn.lmplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn lmplot",
+        "linear regression plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.load_dataset",
+      "title": "seaborn.load_dataset",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.load_dataset(name, cache=True, data_home=None, **kws)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "dataset",
+        "function",
+        "load",
+        "seaborn",
+        "seaborn.load_dataset",
+        "sns.load_dataset"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.load_dataset.html#seaborn.load_dataset",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn load dataset"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.move_legend",
+      "title": "seaborn.move_legend",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.move_legend(obj, loc, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "legend",
+        "move",
+        "seaborn",
+        "seaborn.move_legend",
+        "sns.move_legend"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.move_legend.html#seaborn.move_legend",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn move legend"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.mpl_palette",
+      "title": "seaborn.mpl_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.mpl_palette(name, n_colors=6, as_cmap=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "mpl",
+        "palette",
+        "seaborn",
+        "seaborn.mpl_palette",
+        "sns.mpl_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.mpl_palette.html#seaborn.mpl_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn matplotlib palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Agg",
+      "title": "seaborn.objects.Agg",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Agg(func='mean')",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "agg",
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.agg",
+        "sns.objects.agg"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Agg.html#seaborn.objects.Agg",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects agg"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Area",
+      "title": "seaborn.objects.Area",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Area(artist_kws=<factory>, color=<'C0'>, alpha=<0.2>, fill=<True>, edgecolor=<depend:color>, edgealpha=<1>, edgewidth=<rc:patch.linewidth>, edgestyle=<'-'>, baseline=<0>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "area",
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.area",
+        "sns.objects.area"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Area.html#seaborn.objects.Area",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects area"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Band",
+      "title": "seaborn.objects.Band",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Band(artist_kws=<factory>, color=<'C0'>, alpha=<0.2>, fill=<True>, edgecolor=<depend:color>, edgealpha=<1>, edgewidth=<0>, edgestyle=<'-'>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "band",
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.band",
+        "sns.objects.band"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Band.html#seaborn.objects.Band",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects band"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Bar",
+      "title": "seaborn.objects.Bar",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Bar(artist_kws=<factory>, color=<'C0'>, alpha=<0.7>, fill=<True>, edgecolor=<depend:color>, edgealpha=<1>, edgewidth=<rc:patch.linewidth>, edgestyle=<'-'>, width=<0.8>, baseline=<0>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "bar",
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.bar",
+        "sns.objects.bar"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bar.html#seaborn.objects.Bar",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects bar"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Bars",
+      "title": "seaborn.objects.Bars",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Bars(artist_kws=<factory>, color=<'C0'>, alpha=<0.7>, fill=<True>, edgecolor=<rc:patch.edgecolor>, edgealpha=<1>, edgewidth=<auto>, edgestyle=<'-'>, width=<1>, baseline=<0>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "bars",
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.bars",
+        "sns.objects.bars"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Bars.html#seaborn.objects.Bars",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects bars"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Boolean",
+      "title": "seaborn.objects.Boolean",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Boolean(values=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "boolean",
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.boolean",
+        "sns.objects.boolean"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects boolean"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Boolean.label",
+      "title": "seaborn.objects.Boolean.label",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Boolean.label(self, formatter=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Boolean.",
+      "tags": [
+        "boolean",
+        "label",
+        "method",
+        "objects",
+        "seaborn",
+        "seaborn.objects.boolean.label",
+        "sns.objects.boolean.label"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean.label",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects boolean label"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Boolean.tick",
+      "title": "seaborn.objects.Boolean.tick",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Boolean.tick(self, locator=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Boolean.",
+      "tags": [
+        "boolean",
+        "method",
+        "objects",
+        "seaborn",
+        "seaborn.objects.boolean.tick",
+        "sns.objects.boolean.tick",
+        "tick"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Boolean.html#seaborn.objects.Boolean.tick",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn boolean tick"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Continuous",
+      "title": "seaborn.objects.Continuous",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Continuous(values=None, norm=None, trans=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "continuous",
+        "objects",
+        "seaborn",
+        "seaborn.objects.continuous",
+        "sns.objects.continuous"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous scale"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Continuous.label",
+      "title": "seaborn.objects.Continuous.label",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Continuous.label(self, formatter=None, *, like=None, base=<default>, unit=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Continuous.",
+      "tags": [
+        "continuous",
+        "label",
+        "method",
+        "objects",
+        "seaborn",
+        "seaborn.objects.continuous.label",
+        "sns.objects.continuous.label"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous.label",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous label"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Continuous.tick",
+      "title": "seaborn.objects.Continuous.tick",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Continuous.tick(self, locator=None, *, at=None, upto=None, count=None, every=None, between=None, minor=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Continuous.",
+      "tags": [
+        "continuous",
+        "method",
+        "objects",
+        "seaborn",
+        "seaborn.objects.continuous.tick",
+        "sns.objects.continuous.tick",
+        "tick"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Continuous.html#seaborn.objects.Continuous.tick",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn continuous tick"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Count",
+      "title": "seaborn.objects.Count",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Count()",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "count",
+        "objects",
+        "seaborn",
+        "seaborn.objects.count",
+        "sns.objects.count"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Count.html#seaborn.objects.Count",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn count plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Dash",
+      "title": "seaborn.objects.Dash",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Dash(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>, width=<0.8>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "dash",
+        "objects",
+        "seaborn",
+        "seaborn.objects.dash",
+        "sns.objects.dash"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dash.html#seaborn.objects.Dash",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dash object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Dodge",
+      "title": "seaborn.objects.Dodge",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Dodge(empty='keep', gap=0, by=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "dodge",
+        "objects",
+        "seaborn",
+        "seaborn.objects.dodge",
+        "sns.objects.dodge"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dodge.html#seaborn.objects.Dodge",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dodge object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Dot",
+      "title": "seaborn.objects.Dot",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Dot(artist_kws=<factory>, marker=<'o'>, pointsize=<6>, stroke=<0.75>, color=<'C0'>, alpha=<1>, fill=<True>, edgecolor=<depend:color>, edgealpha=<depend:alpha>, edgewidth=<0.5>, edgestyle=<'-'>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "dot",
+        "objects",
+        "seaborn",
+        "seaborn.objects.dot",
+        "sns.objects.dot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dot.html#seaborn.objects.Dot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dot object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Dots",
+      "title": "seaborn.objects.Dots",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Dots(artist_kws=<factory>, marker=<rc:scatter.marker>, pointsize=<4>, stroke=<0.75>, color=<'C0'>, alpha=<1>, fill=<True>, fillcolor=<depend:color>, fillalpha=<0.2>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "dots",
+        "objects",
+        "seaborn",
+        "seaborn.objects.dots",
+        "sns.objects.dots"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Dots.html#seaborn.objects.Dots",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn dots object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Est",
+      "title": "seaborn.objects.Est",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Est(func='mean', errorbar=('ci', 95), n_boot=1000, seed=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "est",
+        "objects",
+        "seaborn",
+        "seaborn.objects.est",
+        "sns.objects.est"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Est.html#seaborn.objects.Est",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn est object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Hist",
+      "title": "seaborn.objects.Hist",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Hist(stat='count', bins='auto', binwidth=None, binrange=None, common_norm=True, common_bins=True, cumulative=False, discrete=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "hist",
+        "objects",
+        "seaborn",
+        "seaborn.objects.hist",
+        "sns.objects.hist"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Hist.html#seaborn.objects.Hist",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn hist object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Jitter",
+      "title": "seaborn.objects.Jitter",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Jitter(width=<default>, x=0, y=0, seed=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "jitter",
+        "objects",
+        "seaborn",
+        "seaborn.objects.jitter",
+        "sns.objects.jitter"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Jitter.html#seaborn.objects.Jitter",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn jitter object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.KDE",
+      "title": "seaborn.objects.KDE",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.KDE(bw_adjust=1, bw_method='scott', common_norm=True, common_grid=True, gridsize=200, cut=3, cumulative=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "kde",
+        "objects",
+        "seaborn",
+        "seaborn.objects.kde",
+        "sns.objects.kde"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.KDE.html#seaborn.objects.KDE",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn kde object",
+        "seaborn kernel density estimation"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Line",
+      "title": "seaborn.objects.Line",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Line(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>, marker=<rc:lines.marker>, pointsize=<rc:lines.markersize>, fillcolor=<depend:color>, edgecolor=<depend:color>, edgewidth=<rc:lines.markeredgewidth>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "line",
+        "objects",
+        "seaborn",
+        "seaborn.objects.line",
+        "sns.objects.line"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Line.html#seaborn.objects.Line",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn line object",
+        "seaborn line plot object"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Lines",
+      "title": "seaborn.objects.Lines",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Lines(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "lines",
+        "objects",
+        "seaborn",
+        "seaborn.objects.lines",
+        "sns.objects.lines"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Lines.html#seaborn.objects.Lines",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn lines object",
+        "seaborn line collection"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Mark",
+      "title": "seaborn.objects.Mark",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Mark(artist_kws=<factory>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "mark",
+        "objects",
+        "seaborn",
+        "seaborn.objects.mark",
+        "sns.objects.mark"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Mark.html#seaborn.objects.Mark",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn mark object",
+        "seaborn visual mark"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Move",
+      "title": "seaborn.objects.Move",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Move()",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "move",
+        "objects",
+        "seaborn",
+        "seaborn.objects.move",
+        "sns.objects.move"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Move.html#seaborn.objects.Move",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn move object",
+        "seaborn data move"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Nominal",
+      "title": "seaborn.objects.Nominal",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Nominal(values=None, order=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "nominal",
+        "objects",
+        "seaborn",
+        "seaborn.objects.nominal",
+        "sns.objects.nominal"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal object",
+        "seaborn nominal data"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Nominal.label",
+      "title": "seaborn.objects.Nominal.label",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Nominal.label(self, formatter=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Nominal.",
+      "tags": [
+        "label",
+        "method",
+        "nominal",
+        "objects",
+        "seaborn",
+        "seaborn.objects.nominal.label",
+        "sns.objects.nominal.label"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal.label",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal label",
+        "seaborn nominal formatter"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Nominal.tick",
+      "title": "seaborn.objects.Nominal.tick",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Nominal.tick(self, locator=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Nominal.",
+      "tags": [
+        "method",
+        "nominal",
+        "objects",
+        "seaborn",
+        "seaborn.objects.nominal.tick",
+        "sns.objects.nominal.tick",
+        "tick"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Nominal.html#seaborn.objects.Nominal.tick",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn nominal tick",
+        "seaborn nominal locator"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Norm",
+      "title": "seaborn.objects.Norm",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Norm(func='max', where=None, by=None, percent=False)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "norm",
+        "objects",
+        "seaborn",
+        "seaborn.objects.norm",
+        "sns.objects.norm"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Norm.html#seaborn.objects.Norm",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn norm object",
+        "seaborn normalization"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Path",
+      "title": "seaborn.objects.Path",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Path(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>, marker=<rc:lines.marker>, pointsize=<rc:lines.markersize>, fillcolor=<depend:color>, edgecolor=<depend:color>, edgewidth=<rc:lines.markeredgewidth>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "path",
+        "seaborn",
+        "seaborn.objects.path",
+        "sns.objects.path"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Path.html#seaborn.objects.Path",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn path object",
+        "seaborn path visual"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Paths",
+      "title": "seaborn.objects.Paths",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Paths(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "paths",
+        "seaborn",
+        "seaborn.objects.paths",
+        "sns.objects.paths"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Paths.html#seaborn.objects.Paths",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn paths object",
+        "seaborn path collection"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Perc",
+      "title": "seaborn.objects.Perc",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Perc(k=5, method='linear')",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "perc",
+        "seaborn",
+        "seaborn.objects.perc",
+        "sns.objects.perc"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Perc.html#seaborn.objects.Perc",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn perc object",
+        "seaborn percentile"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Plot",
+      "title": "seaborn.objects.Plot",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Plot(*args, data=None, x=None, y=None, color=None, alpha=None, fill=None, marker=None, pointsize=None, stroke=None, linewidth=None, linestyle=None, fillcolor=None, fillalpha=None, edgewidth=None, edgestyle=None, edgecolor=None, edgealpha=None, text=None, halign=None, valign=None, offset=None, fontsize=None, xmin=None, xmax=None, ymin=None, ymax=None, group=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot",
+        "sns.objects.plot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.html#seaborn.objects.Plot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot object",
+        "seaborn plot constructor"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.add",
+      "title": "seaborn.objects.Plot.add",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.add(self, mark, *transforms, orient=None, legend=True, label=None, data=None, **variables)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "add",
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.add",
+        "sns.objects.plot.add"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.add.html#seaborn.objects.Plot.add",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot add",
+        "seaborn add layer"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.facet",
+      "title": "seaborn.objects.Plot.facet",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.facet(self, col=None, row=None, order=None, wrap=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "facet",
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.facet",
+        "sns.objects.plot.facet"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.facet.html#seaborn.objects.Plot.facet",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot facet",
+        "seaborn facet grid"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.label",
+      "title": "seaborn.objects.Plot.label",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.label(self, *, title=None, legend=None, **variables)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "label",
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.label",
+        "sns.objects.plot.label"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.label.html#seaborn.objects.Plot.label",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot label",
+        "seaborn add labels"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.layout",
+      "title": "seaborn.objects.Plot.layout",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.layout(self, *, size=<default>, engine=<default>, extent=<default>)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "layout",
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.layout",
+        "sns.objects.plot.layout"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.layout.html#seaborn.objects.Plot.layout",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot layout",
+        "seaborn plot size"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.limit",
+      "title": "seaborn.objects.Plot.limit",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.limit(self, **limits)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "limit",
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.limit",
+        "sns.objects.plot.limit"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.limit.html#seaborn.objects.Plot.limit",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot limit",
+        "seaborn axis limits"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.on",
+      "title": "seaborn.objects.Plot.on",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.on(self, target)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "on",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.on",
+        "sns.objects.plot.on"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.on.html#seaborn.objects.Plot.on",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot on",
+        "seaborn plot target"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.pair",
+      "title": "seaborn.objects.Plot.pair",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.pair(self, x=None, y=None, wrap=None, cross=True)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "pair",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.pair",
+        "sns.objects.plot.pair"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.pair.html#seaborn.objects.Plot.pair",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot pair",
+        "seaborn pair plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.plot",
+      "title": "seaborn.objects.Plot.plot",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.plot(self, pyplot=False)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.plot",
+        "sns.objects.plot.plot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.plot.html#seaborn.objects.Plot.plot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot",
+        "seaborn plot method"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.save",
+      "title": "seaborn.objects.Plot.save",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.save(self, loc, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "plot",
+        "save",
+        "seaborn",
+        "seaborn.objects.plot.save",
+        "sns.objects.plot.save"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.save.html#seaborn.objects.Plot.save",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot save",
+        "seaborn save plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.scale",
+      "title": "seaborn.objects.Plot.scale",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.scale(self, **scales)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "plot",
+        "scale",
+        "seaborn",
+        "seaborn.objects.plot.scale",
+        "sns.objects.plot.scale"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.scale.html#seaborn.objects.Plot.scale",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot scale",
+        "seaborn plot scales"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.share",
+      "title": "seaborn.objects.Plot.share",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.share(self, **shares)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.share",
+        "share",
+        "sns.objects.plot.share"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.share.html#seaborn.objects.Plot.share",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot share",
+        "seaborn share axes"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.show",
+      "title": "seaborn.objects.Plot.show",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.show(self, **kwargs)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.show",
+        "show",
+        "sns.objects.plot.show"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.show.html#seaborn.objects.Plot.show",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot show",
+        "display seaborn plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Plot.theme",
+      "title": "seaborn.objects.Plot.theme",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Plot.theme(self, config, /)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Plot.",
+      "tags": [
+        "method",
+        "objects",
+        "plot",
+        "seaborn",
+        "seaborn.objects.plot.theme",
+        "sns.objects.plot.theme",
+        "theme"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Plot.theme.html#seaborn.objects.Plot.theme",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plot theme",
+        "set seaborn plot theme"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.PolyFit",
+      "title": "seaborn.objects.PolyFit",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.PolyFit(order=2, gridsize=100)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "polyfit",
+        "seaborn",
+        "seaborn.objects.polyfit",
+        "sns.objects.polyfit"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.PolyFit.html#seaborn.objects.PolyFit",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn polyfit",
+        "seaborn polynomial fit"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Range",
+      "title": "seaborn.objects.Range",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Range(artist_kws=<factory>, color=<'C0'>, alpha=<1>, linewidth=<rc:lines.linewidth>, linestyle=<rc:lines.linestyle>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "range",
+        "seaborn",
+        "seaborn.objects.range",
+        "sns.objects.range"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Range.html#seaborn.objects.Range",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects range",
+        "seaborn range mark"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Scale",
+      "title": "seaborn.objects.Scale",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Scale()",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "scale",
+        "seaborn",
+        "seaborn.objects.scale",
+        "sns.objects.scale"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Scale.html#seaborn.objects.Scale",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects scale",
+        "seaborn plot scale"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Shift",
+      "title": "seaborn.objects.Shift",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Shift(x=0, y=0)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.shift",
+        "shift",
+        "sns.objects.shift"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Shift.html#seaborn.objects.Shift",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects shift",
+        "seaborn shift data"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Stack",
+      "title": "seaborn.objects.Stack",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Stack()",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.stack",
+        "sns.objects.stack",
+        "stack"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stack.html#seaborn.objects.Stack",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects stack",
+        "seaborn stack data"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Stat",
+      "title": "seaborn.objects.Stat",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Stat()",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.stat",
+        "sns.objects.stat",
+        "stat"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Stat.html#seaborn.objects.Stat",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects stat",
+        "seaborn statistical transform"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Temporal",
+      "title": "seaborn.objects.Temporal",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Temporal(values=None, norm=None)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.temporal",
+        "sns.objects.temporal",
+        "temporal"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects temporal",
+        "seaborn temporal data"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Temporal.label",
+      "title": "seaborn.objects.Temporal.label",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Temporal.label(self, formatter=None, *, concise=False)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Temporal.",
+      "tags": [
+        "label",
+        "method",
+        "objects",
+        "seaborn",
+        "seaborn.objects.temporal.label",
+        "sns.objects.temporal.label",
+        "temporal"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal.label",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn temporal label",
+        "seaborn temporal axis label"
+      ]
+    },
+    {
+      "id": "seaborn:api:method:seaborn.objects.Temporal.tick",
+      "title": "seaborn.objects.Temporal.tick",
+      "technology_id": "seaborn",
+      "record_type": "method",
+      "syntax": "seaborn.objects.Temporal.tick(self, locator=None, *, upto=None)",
+      "signature_status": "signature",
+      "description": "Method in seaborn.objects.Temporal.",
+      "tags": [
+        "method",
+        "objects",
+        "seaborn",
+        "seaborn.objects.temporal.tick",
+        "sns.objects.temporal.tick",
+        "temporal",
+        "tick"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Temporal.html#seaborn.objects.Temporal.tick",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn temporal tick",
+        "seaborn temporal axis ticks"
+      ]
+    },
+    {
+      "id": "seaborn:api:class:seaborn.objects.Text",
+      "title": "seaborn.objects.Text",
+      "technology_id": "seaborn",
+      "record_type": "class",
+      "syntax": "seaborn.objects.Text(artist_kws=<factory>, text=<''>, color=<'k'>, alpha=<1>, fontsize=<rc:font.size>, halign=<'center'>, valign=<'center_baseline'>, offset=<4>)",
+      "signature_status": "signature",
+      "description": "Class in seaborn.objects.",
+      "tags": [
+        "class",
+        "objects",
+        "seaborn",
+        "seaborn.objects.text",
+        "sns.objects.text",
+        "text"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.objects.Text.html#seaborn.objects.Text",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn objects text",
+        "seaborn text mark"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.pairplot",
+      "title": "seaborn.pairplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.pairplot(data, *, hue=None, hue_order=None, palette=None, vars=None, x_vars=None, y_vars=None, kind='scatter', diag_kind='auto', markers=None, height=2.5, aspect=1, corner=False, dropna=False, plot_kws=None, diag_kws=None, grid_kws=None, size=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "pairplot",
+        "seaborn",
+        "seaborn.pairplot",
+        "sns.pairplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.pairplot.html#seaborn.pairplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pairplot",
+        "seaborn pair plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.plotting_context",
+      "title": "seaborn.plotting_context",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.plotting_context(context=None, font_scale=1, rc=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "context",
+        "function",
+        "plotting",
+        "seaborn",
+        "seaborn.plotting_context",
+        "sns.plotting_context"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.plotting_context.html#seaborn.plotting_context",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn plotting context settings"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.pointplot",
+      "title": "seaborn.pointplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.pointplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, estimator='mean', errorbar=('ci', 95), n_boot=1000, seed=None, units=None, weights=None, color=None, palette=None, hue_norm=None, markers=<default>, linestyles=<default>, dodge=False, log_scale=None, native_scale=False, orient=None, capsize=0, formatter=None, legend='auto', err_kws=None, ci=<deprecated>, errwidth=<deprecated>, join=<deprecated>, scale=<deprecated>, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "pointplot",
+        "seaborn",
+        "seaborn.pointplot",
+        "sns.pointplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.pointplot.html#seaborn.pointplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn pointplot usage"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.regplot",
+      "title": "seaborn.regplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.regplot(data=None, *, x=None, y=None, x_estimator=None, x_bins=None, x_ci='ci', scatter=True, fit_reg=True, ci=95, n_boot=1000, units=None, seed=None, order=1, logistic=False, lowess=False, robust=False, logx=False, x_partial=None, y_partial=None, truncate=True, dropna=True, x_jitter=None, y_jitter=None, label=None, color=None, marker='o', scatter_kws=None, line_kws=None, ax=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "regplot",
+        "seaborn",
+        "seaborn.regplot",
+        "sns.regplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.regplot.html#seaborn.regplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn regplot usage"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.relplot",
+      "title": "seaborn.relplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.relplot(data=None, *, x=None, y=None, hue=None, size=None, style=None, units=None, weights=None, row=None, col=None, col_wrap=None, row_order=None, col_order=None, palette=None, hue_order=None, hue_norm=None, sizes=None, size_order=None, size_norm=None, markers=None, dashes=None, style_order=None, legend='auto', kind='scatter', height=5, aspect=1, facet_kws=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "relplot",
+        "seaborn",
+        "seaborn.relplot",
+        "sns.relplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.relplot.html#seaborn.relplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn relplot usage"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.reset_defaults",
+      "title": "seaborn.reset_defaults",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.reset_defaults()",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "defaults",
+        "function",
+        "reset",
+        "seaborn",
+        "seaborn.reset_defaults",
+        "sns.reset_defaults"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.reset_defaults.html#seaborn.reset_defaults",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn reset defaults"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.reset_orig",
+      "title": "seaborn.reset_orig",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.reset_orig()",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "orig",
+        "reset",
+        "seaborn",
+        "seaborn.reset_orig",
+        "sns.reset_orig"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.reset_orig.html#seaborn.reset_orig",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn reset original settings"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.residplot",
+      "title": "seaborn.residplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.residplot(data=None, *, x=None, y=None, x_partial=None, y_partial=None, lowess=False, order=1, robust=False, dropna=True, label=None, color=None, scatter_kws=None, line_kws=None, ax=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "residplot",
+        "seaborn",
+        "seaborn.residplot",
+        "sns.residplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.residplot.html#seaborn.residplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn residplot usage"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.rugplot",
+      "title": "seaborn.rugplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.rugplot(data=None, *, x=None, y=None, hue=None, height=0.025, expand_margins=True, palette=None, hue_order=None, hue_norm=None, legend=True, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "rugplot",
+        "seaborn",
+        "seaborn.rugplot",
+        "sns.rugplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.rugplot.html#seaborn.rugplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn rugplot usage"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.saturate",
+      "title": "seaborn.saturate",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.saturate(color)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "saturate",
+        "seaborn",
+        "seaborn.saturate",
+        "sns.saturate"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.saturate.html#seaborn.saturate",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn saturate color"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.scatterplot",
+      "title": "seaborn.scatterplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.scatterplot(data=None, *, x=None, y=None, hue=None, size=None, style=None, palette=None, hue_order=None, hue_norm=None, sizes=None, size_order=None, size_norm=None, markers=True, style_order=None, legend='auto', ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "scatterplot",
+        "seaborn",
+        "seaborn.scatterplot",
+        "sns.scatterplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.scatterplot.html#seaborn.scatterplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn scatterplot usage"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set",
+      "title": "seaborn.set",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set(*args, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "seaborn",
+        "seaborn.set",
+        "set",
+        "sns.set"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set.html#seaborn.set",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set plot parameters"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set_color_codes",
+      "title": "seaborn.set_color_codes",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set_color_codes(palette='deep')",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "codes",
+        "color",
+        "function",
+        "seaborn",
+        "seaborn.set_color_codes",
+        "set",
+        "sns.set_color_codes"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_color_codes.html#seaborn.set_color_codes",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set color codes"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set_context",
+      "title": "seaborn.set_context",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set_context(context=None, font_scale=1, rc=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "context",
+        "function",
+        "seaborn",
+        "seaborn.set_context",
+        "set",
+        "sns.set_context"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_context.html#seaborn.set_context",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set context"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set_hls_values",
+      "title": "seaborn.set_hls_values",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set_hls_values(color, h=None, l=None, s=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "hls",
+        "seaborn",
+        "seaborn.set_hls_values",
+        "set",
+        "sns.set_hls_values",
+        "values"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_hls_values.html#seaborn.set_hls_values",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set hls values",
+        "set color hls"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set_palette",
+      "title": "seaborn.set_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set_palette(palette, n_colors=None, desat=None, color_codes=False)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.set_palette",
+        "set",
+        "sns.set_palette"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_palette.html#seaborn.set_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set palette",
+        "seaborn color palette"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set_style",
+      "title": "seaborn.set_style",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set_style(style=None, rc=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "seaborn",
+        "seaborn.set_style",
+        "set",
+        "sns.set_style",
+        "style"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_style.html#seaborn.set_style",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set style",
+        "seaborn plot style"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.set_theme",
+      "title": "seaborn.set_theme",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.set_theme(context='notebook', style='darkgrid', palette='deep', font='sans-serif', font_scale=1, color_codes=True, rc=None)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "seaborn",
+        "seaborn.set_theme",
+        "set",
+        "sns.set_theme",
+        "theme"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.set_theme.html#seaborn.set_theme",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn set theme",
+        "seaborn plot theme"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.stripplot",
+      "title": "seaborn.stripplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.stripplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, jitter=True, dodge=False, orient=None, color=None, palette=None, size=5, edgecolor=<default>, linewidth=0, hue_norm=None, log_scale=None, native_scale=False, formatter=None, legend='auto', ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "seaborn",
+        "seaborn.stripplot",
+        "sns.stripplot",
+        "stripplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.stripplot.html#seaborn.stripplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn stripplot",
+        "seaborn strip plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.swarmplot",
+      "title": "seaborn.swarmplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.swarmplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, dodge=False, orient=None, color=None, palette=None, size=5, edgecolor=None, linewidth=0, hue_norm=None, log_scale=None, native_scale=False, formatter=None, legend='auto', warn_thresh=0.05, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "seaborn",
+        "seaborn.swarmplot",
+        "sns.swarmplot",
+        "swarmplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.swarmplot.html#seaborn.swarmplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn swarmplot",
+        "seaborn swarm plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.violinplot",
+      "title": "seaborn.violinplot",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.violinplot(data=None, *, x=None, y=None, hue=None, order=None, hue_order=None, orient=None, color=None, palette=None, saturation=0.75, fill=True, inner='box', split=False, width=0.8, dodge='auto', gap=0, linewidth=None, linecolor='auto', cut=2, gridsize=100, bw_method='scott', bw_adjust=1, density_norm='area', common_norm=False, hue_norm=None, formatter=None, log_scale=None, native_scale=False, legend='auto', scale=<deprecated>, scale_hue=<deprecated>, bw=<deprecated>, inner_kws=None, ax=None, **kwargs)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "seaborn",
+        "seaborn.violinplot",
+        "sns.violinplot",
+        "violinplot"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.violinplot.html#seaborn.violinplot",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn violinplot",
+        "seaborn violin plot"
+      ]
+    },
+    {
+      "id": "seaborn:api:function:seaborn.xkcd_palette",
+      "title": "seaborn.xkcd_palette",
+      "technology_id": "seaborn",
+      "record_type": "function",
+      "syntax": "seaborn.xkcd_palette(colors)",
+      "signature_status": "signature",
+      "description": "Function in seaborn.",
+      "tags": [
+        "function",
+        "palette",
+        "seaborn",
+        "seaborn.xkcd_palette",
+        "sns.xkcd_palette",
+        "xkcd"
+      ],
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.xkcd_palette.html#seaborn.xkcd_palette",
+      "source_version": "0.13.2",
+      "search_phrases": [
+        "seaborn xkcd palette",
+        "seaborn xkcd colors"
+      ]
+    }
+  ]
+}
