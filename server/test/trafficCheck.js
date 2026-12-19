@@ -6,7 +6,7 @@ const { once } = require('node:events');
 const { gunzipSync } = require('node:zlib');
 const { readFileSync } = require('node:fs');
 const path = require('node:path');
-const app = require('./server');
+const app = require('../server');
 
 const server = app.listen(0, '127.0.0.1');
 const clients = 8;
@@ -32,7 +32,7 @@ async function run() {
     await once(server, 'listening');
     const gzip = { 'Accept-Encoding': 'gzip' };
     const file = '/data/languages/nodejs.json';
-    const original = readFileSync(path.join(__dirname, '../client/public', file));
+    const original = readFileSync(path.join(__dirname, '../../client/public', file));
     const compressed = await get(file, gzip);
     assert.equal(compressed.headers['content-encoding'], 'gzip');
     assert.deepEqual(gunzipSync(compressed.body), original);
