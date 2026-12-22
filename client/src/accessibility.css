@@ -1,0 +1,52 @@
+/* Keep keyboard focus visible even where Bootstrap removes native outlines. */
+main :is(.btn, .form-control, .form-select, .topic-finder input):focus-visible {
+    outline: 3px solid var(--ink-blue);
+    outline-offset: 2px;
+}
+/* Keep the entire padded link tappable, including short profile names. */
+.book-nav :is(a, button:not(.skip-nav)) {
+    min-width: 44px;
+    min-height: 44px;
+    align-content: center;
+    text-align: center;
+}
+.book-nav .skip-nav:focus {
+    position: absolute;
+    inset: 10px auto auto 10px;
+    z-index: 10;
+    background: #203243;
+    color: white;
+}
+.code-block-wrapper .copy-code-btn:focus-visible { outline-color: #ffed95; }
+.code-block-wrapper .copy-code-btn.copied { background: #036448; }
+.output-box .return-out { color: #ffaaa5; }
+
+/* Darker inks on tinted paper and translucent difficulty badges. */
+.desk .text-secondary { color: #49586b !important; }
+.desk .btn-outline-success, .syntax-card .badge.text-success { --readable: #105d40; }
+.desk .btn-outline-danger, .syntax-card .badge.text-danger { --readable: #982333; }
+.desk .btn-outline-warning, .syntax-card .badge.text-warning { --readable: #754300; }
+.desk .btn-outline-secondary { --readable: #475569; }
+.desk :is(.btn-outline-success, .btn-outline-danger, .btn-outline-warning, .btn-outline-secondary) {
+    --bs-btn-color: var(--readable);
+    --bs-btn-border-color: var(--readable);
+}
+.syntax-card .badge:is(.text-success, .text-danger, .text-warning) { color: var(--readable) !important; }
+/* The clear button keeps its white background even on hover. */
+#search-form .btn.bg-white { color: #36455a; }
+.desk .form-control, .desk .form-select, .desk .topic-finder, .settings-desk label select {
+    border-color: #65758a !important;
+}
+
+.reference-heading { gap: 1rem; }
+.reference-heading > div { min-width: 0; }
+.desk, .syntax-card .badge { overflow-wrap: anywhere; }
+.desk .badge { white-space: normal; }
+.syntax-card .tag-pill, .desk [aria-label="Remove tag filter"] { min-width: 24px; min-height: 28px; }
+
+@media (max-width: 575px) {
+    .reference-heading { flex-direction: column; gap: .6rem; }
+    .desk .card.syntax-card { padding: min(var(--pad), 14px) !important; }
+    .desk .tag-pill, .desk .btn-sm { min-height: 36px; }
+    .desk .form-control { font-size: max(1rem, 16px); }
+}

@@ -1,22 +1,24 @@
 {
-  "version": "64d702fde49b583275d0",
+  "version": "894aa24fe5913c5b8442",
   "languages": [
     {
       "id": "python",
       "name": "Python",
       "docs_url": "https://docs.python.org/3.15/reference/",
       "docs_home": "https://docs.python.org/3.15/",
-      "scope_note": "Python 3.15.3 Language Reference, formal grammar, built-in functions/types/methods, exceptions, and operators. Standard-library module APIs and third-party packages are excluded.",
+      "scope_note": "Python 3.15.3 Language Reference, formal grammar, built-in functions/types/methods, exceptions, and operators. Standard-library module APIs and third-party packages are excluded. Includes selected ML recipes.",
       "coverage_status": "versioned-official-reference-index",
       "source_snapshot": "python-docs-3.15.3-sha256:f203b8824bacc351b579",
       "aliases": [
         "py"
       ],
-      "count": 1004,
+      "count": 8490,
+      "recipe_count": 3,
+      "directory_count": 7483,
       "coverage_note": "Language reference, grammar, operators and built-ins. Not the entire standard library.",
       "version_label": "3.15.3",
-      "tag_count": 952,
-      "sha256": "dead1e8ce4adc327b956a851456340357cb4412009c281e03735993d5da91304"
+      "tag_count": 957,
+      "sha256": "647042759173f6f0038098a6ecc05d246530fb75c94152ec5b549efd152556c9"
     },
     {
       "id": "numpy",
@@ -24,21 +26,23 @@
       "docs_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "scope_note": "Python library for fast, multidimensional numerical arrays.",
       "coverage_status": "inventory",
-      "coverage_note": "2535 API symbols plus curated lessons. 7 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "2535 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "arrays",
         "np",
         "numerical-python"
       ],
-      "count": 2555,
+      "count": 2559,
       "version_label": "2.5.5",
       "inventory_sha256": "d16572c0fac3f941a5eb831f393a18418e90429a7f9e439976f2f01a6b3ee877",
       "inventory_url": "https://numpy.org/doc/2.5/objects.inv",
       "api_symbols": 2535,
-      "unresolved_signatures": 7,
-      "tag_count": 6262,
-      "sha256": "6db33c667c0bda81f15a6ee6c711fd4bb6d4861719088e8c9092cd2e23a1a0de"
+      "unresolved_signatures": 0,
+      "recipe_count": 4,
+      "directory_count": 0,
+      "tag_count": 6264,
+      "sha256": "4babdea60e505369ffa80aa6451312e51586ce72cb4811129e6b0360af8cda33"
     },
     {
       "id": "pandas",
@@ -46,21 +50,23 @@
       "docs_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "scope_note": "Python tools for labeled tabular data using Series and DataFrame objects.",
       "coverage_status": "inventory",
-      "coverage_note": "1795 API symbols plus curated lessons. 47 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "1795 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "dataframes",
         "pd",
         "tabular-data"
       ],
-      "count": 1828,
+      "count": 1831,
       "version_label": "3.1.2",
       "inventory_sha256": "2df2f1c6e698abe5c2535e3aee2cef891b89257214fdc660264c586b4f580a8a",
       "inventory_url": "https://pandas.pydata.org/docs/objects.inv",
       "api_symbols": 1795,
-      "unresolved_signatures": 47,
-      "tag_count": 4447,
-      "sha256": "4ce3d6d8cb42eb3053d980c22fdf00c421bdb41087feb149ac0ae6557c0a4819"
+      "unresolved_signatures": 0,
+      "recipe_count": 3,
+      "directory_count": 0,
+      "tag_count": 4450,
+      "sha256": "bca3052b35a7e32ed868ffd17c196364f0f6c63b0d9cf8879842812913f805ec"
     },
     {
       "id": "web-scraping",
@@ -68,23 +74,27 @@
       "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "scope_note": "A safe, step-by-step way to fetch and parse public pages you are authorized to access. Prefer an official API; respect terms, robots guidance and reasonable pacing. Never bypass login, CAPTCHA, rate limits or access controls.",
       "coverage_status": "inventory",
-      "coverage_note": "447 API symbols plus curated lessons. 2 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "447 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "beautiful soup",
         "beautifulsoup",
+        "beautifulsoup4",
         "bs4",
         "requests",
-        "scraping"
+        "scraping",
+        "soup"
       ],
-      "count": 458,
+      "count": 496,
       "version_label": "2.34.2 + Beautiful Soup 4.15.0",
       "inventory_sha256": "95ae5afbb0b4966478327f206b6290b5df3d5fe3c67364cd488874498ce60ed4",
       "inventory_url": "https://requests.readthedocs.io/en/latest/objects.inv",
       "api_symbols": 447,
-      "unresolved_signatures": 2,
-      "tag_count": 717,
-      "sha256": "a938092aba64922c9c14e5c176eb3ac24ae93c46ac556c38638de6beb0b1778d"
+      "unresolved_signatures": 0,
+      "directory_count": 0,
+      "recipe_count": 38,
+      "tag_count": 725,
+      "sha256": "b1def3dd4f400acaaaf1d772a1691517e76cf39b9f2a5b87ca7847ce07e48817"
     },
     {
       "id": "matplotlib",
@@ -92,7 +102,7 @@
       "docs_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "scope_note": "Python plotting library for charts, figures, axes, labels and saved images.",
       "coverage_status": "inventory",
-      "coverage_note": "7162 API symbols plus curated lessons. 37 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "7162 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "plotting",
@@ -100,14 +110,16 @@
         "pyplot",
         "visualization"
       ],
-      "count": 7167,
+      "count": 7169,
       "version_label": "3.11.2",
       "inventory_sha256": "1f9b5ee2fcdc39a726003084cdda9f10c7c54c47e01a4ad2ffa57502dec79b82",
       "inventory_url": "https://matplotlib.org/stable/objects.inv",
       "api_symbols": 7162,
-      "unresolved_signatures": 37,
-      "tag_count": 9369,
-      "sha256": "ebf05f197df731a24979c9dc6507807d69e4a83b64f81f4d817e71809fd0142c"
+      "unresolved_signatures": 0,
+      "directory_count": 0,
+      "recipe_count": 2,
+      "tag_count": 9371,
+      "sha256": "4ed6d98cd9c731db8f813793eea6d67834a3c898bd23c48738f1d11a193c4b7f"
     },
     {
       "id": "seaborn",
@@ -122,14 +134,16 @@
         "statistical-graphics",
         "visualization"
       ],
-      "count": 201,
+      "count": 206,
       "version_label": "0.13.2",
       "inventory_sha256": "f7166637d1435a8be200795917d8b091addf5672fce334667311174e6e2948e3",
       "inventory_url": "https://seaborn.pydata.org/objects.inv",
       "api_symbols": 197,
       "unresolved_signatures": 0,
-      "tag_count": 546,
-      "sha256": "fd0e93828f19fdad15f35e5848354b53a4d32705843ee6ca9081876a61393d83"
+      "directory_count": 0,
+      "recipe_count": 5,
+      "tag_count": 554,
+      "sha256": "f564bf529d9ea12328db2c5fad1f9d7677844c8032aa618784cc48682f506dda"
     },
     {
       "id": "c",
@@ -141,10 +155,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "c-sha256:9ccc3852c73f4388b111",
       "aliases": [],
-      "count": 201,
+      "count": 1165,
+      "directory_count": 959,
+      "recipe_count": 5,
       "version_label": "C23 draft N3096",
-      "tag_count": 338,
-      "sha256": "a7a448c4cb9ddff4296e730793dc4a9511fe8ddaf2a27a03395ae5adfd333d37"
+      "tag_count": 347,
+      "sha256": "f2e9493db910290d276527b881f4e34e9d6e7d168613f10860006e8b51f90c98"
     },
     {
       "id": "cpp",
@@ -159,10 +175,12 @@
         "c++",
         "cxx"
       ],
-      "count": 412,
+      "count": 1131,
+      "directory_count": 715,
+      "recipe_count": 4,
       "version_label": "working draft 52a6c452fec2",
-      "tag_count": 648,
-      "sha256": "32d51d80df088e6c6ecf351a1600bd0a252a0d355c8feb9054d0d9f7459761a5"
+      "tag_count": 656,
+      "sha256": "5b7a8bdc40fbc283b7d87ac810d853704f6af23ce2d7bd45cc56919742101052"
     },
     {
       "id": "csharp",
@@ -178,10 +196,12 @@
         "cs",
         "dotnet"
       ],
-      "count": 514,
+      "count": 807,
+      "directory_count": 289,
+      "recipe_count": 4,
       "version_label": "8.0 draft-v8",
-      "tag_count": 769,
-      "sha256": "562b244ac047eb6f34aa97c6b0afa23d49bd3c7bb6f25a7233908d38b8d658ea"
+      "tag_count": 778,
+      "sha256": "a6af697683c3e3b28f567d03c55566de27629175bb58d1882f941cb515e6cdc2"
     },
     {
       "id": "java",
@@ -193,10 +213,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "java-sha256:83cd2d5ec3c1e7999bcb",
       "aliases": [],
-      "count": 326,
+      "count": 4954,
+      "directory_count": 4623,
+      "recipe_count": 5,
       "version_label": "SE 25",
-      "tag_count": 514,
-      "sha256": "c27fadb554c6ba31c63b6ccac01f813274336578c04d3a382f5f59821123ded3"
+      "tag_count": 522,
+      "sha256": "ec19879aa5bbbe3c2839cf947ec2f985b8f0322fa8654f3b2869c6fd8f6168c5"
     },
     {
       "id": "go",
@@ -210,10 +232,12 @@
       "aliases": [
         "golang"
       ],
-      "count": 166,
+      "count": 357,
+      "directory_count": 186,
+      "recipe_count": 5,
       "version_label": "1.27",
-      "tag_count": 268,
-      "sha256": "57b7c52725c42e9d43330a2ef58ac3fbdb4e1484812dda7e81849173446bcbb7"
+      "tag_count": 276,
+      "sha256": "20b56dc6a4f4e69529b0c26de4a53bc90731b36b37d3c750c8f8339b84c87d30"
     },
     {
       "id": "rust",
@@ -227,10 +251,12 @@
       "aliases": [
         "rs"
       ],
-      "count": 343,
+      "count": 2236,
+      "directory_count": 1889,
+      "recipe_count": 4,
       "version_label": "1.95.0",
-      "tag_count": 556,
-      "sha256": "e96f55fb485a8b35c13ce17e78f03df74949e6212f8390183cbc607d39342546"
+      "tag_count": 565,
+      "sha256": "589f91c9ea9ea03999c182596884b5b6f125e71d68b48bcee30b4ac71090aa66"
     },
     {
       "id": "kotlin",
@@ -244,10 +270,12 @@
       "aliases": [
         "kt"
       ],
-      "count": 353,
+      "count": 2542,
+      "directory_count": 2185,
+      "recipe_count": 4,
       "version_label": "1.9-rfc+0.1",
-      "tag_count": 483,
-      "sha256": "c07e8b85df1bd6b0187438953b4a97ea9f06fec927b722e30046e8eef716ca98"
+      "tag_count": 490,
+      "sha256": "3cc2beda13ec42ad4c6c3ca6d58f476073ed10e1b60fee64cdf2b1a1fa5006f4"
     },
     {
       "id": "swift",
@@ -259,10 +287,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "swift-sha256:1833c6cb8d443a006ef3",
       "aliases": [],
-      "count": 399,
+      "count": 442,
+      "directory_count": 39,
+      "recipe_count": 4,
       "version_label": "6.4 beta",
-      "tag_count": 601,
-      "sha256": "bfa1a001e98aadeefe69d847619b1d761e7e7edf7ae91d6808d843c7c3fbc355"
+      "tag_count": 610,
+      "sha256": "c28d2a77fe25fe87ef380278d804111b893a6119dd2c85c85e14953c14e549b1"
     },
     {
       "id": "php",
@@ -274,10 +304,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "php-sha256:c95ac39ea544ac9723ce",
       "aliases": [],
-      "count": 177,
+      "count": 2317,
+      "directory_count": 2135,
+      "recipe_count": 5,
       "version_label": "8.5.0",
-      "tag_count": 284,
-      "sha256": "9d47317d352d4995f5a180213dcd174c11f30f81b1fbc713b9733abe033e30cc"
+      "tag_count": 292,
+      "sha256": "76cc303909d921431e1832c7d38549f05dbd17112eb97cc281b114151af96471"
     },
     {
       "id": "ruby",
@@ -291,17 +323,19 @@
       "aliases": [
         "rb"
       ],
-      "count": 237,
+      "count": 13021,
+      "directory_count": 12779,
+      "recipe_count": 5,
       "version_label": "3.4.0",
-      "tag_count": 361,
-      "sha256": "9ec37ec3ca01bb0704ca064d04893231a3d12238e01c32b462619797527ee1a8"
+      "tag_count": 368,
+      "sha256": "c594290d36258b583a6562974f009e420de5f6a7c91cf147a01dd41cb633f251"
     },
     {
       "id": "javascript",
       "name": "JavaScript",
       "docs_url": "https://tc39.es/ecma262/2025/",
       "docs_home": "https://tc39.es/ecma262/2025/",
-      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; Intl and host APIs excluded except three supplementary WHATWG browser APIs.",
+      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Selected browser APIs and practical recipes; not exhaustive.",
       "coverage_status": "versioned-official-reference-index",
       "version": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
       "source_snapshot": "javascript-sha256:69994cbfe598683d65e1",
@@ -310,10 +344,12 @@
         "es2025",
         "js"
       ],
-      "count": 2758,
+      "count": 2788,
+      "recipe_count": 30,
+      "directory_count": 0,
       "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
-      "tag_count": 2446,
-      "sha256": "2c9330371e8f6713210ffb7d44920eb7b4ae9e48eabce464eb918bfcb70d411d"
+      "tag_count": 2456,
+      "sha256": "3eff46dceca6e82207d3c5e9a0698744d3ef0caa98ac3c04454ee31f19538aad"
     },
     {
       "id": "typescript",
@@ -327,10 +363,12 @@
       "aliases": [
         "ts"
       ],
-      "count": 1000,
+      "count": 1002,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "6.0.3",
-      "tag_count": 651,
-      "sha256": "ec44e0056c7ba910063d75df9affc9dda414aa7e598b390f1107aa1d770fe264"
+      "tag_count": 654,
+      "sha256": "46fd795b8cde40f2923491c7bf12614a3e70a019a04a91db2d0ae37ad71e5336"
     },
     {
       "id": "html",
@@ -344,10 +382,12 @@
       "aliases": [
         "html5"
       ],
-      "count": 555,
+      "count": 557,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "Living Standard 18 December 2026",
-      "tag_count": 367,
-      "sha256": "78e43500f9afc2d2acca62da1c433c490be9000466cd8d6112d8414dbeb94784"
+      "tag_count": 370,
+      "sha256": "9a8752611d0720b806f84ce91118e735f9226baa1bd83a3d7ba50bc0ef6946fc"
     },
     {
       "id": "css",
@@ -361,10 +401,12 @@
       "aliases": [
         "css3"
       ],
-      "count": 1876,
+      "count": 1878,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "@webref/css 8.8.4",
-      "tag_count": 237,
-      "sha256": "dd521b1f0a83bf328e6e17c82a8155670f8600dff040db47877d4b5b6602d43d"
+      "tag_count": 241,
+      "sha256": "272f3dd56d7d4111e8187390719a2aaee60aa5ed9bd84963bbf62f45f424da8e"
     },
     {
       "id": "react",
@@ -380,10 +422,12 @@
         "react.js",
         "reactjs"
       ],
-      "count": 1687,
+      "count": 1689,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "19.3",
-      "tag_count": 214,
-      "sha256": "caf8de14ee507ee38fca43a8aa78adf93268be88b18b425b769c5231a3ee1f91"
+      "tag_count": 218,
+      "sha256": "6cf75d1b2298c7abba294dceb3a75bbe6a350008aecbbafba4b4544e8441379e"
     },
     {
       "id": "nodejs",
@@ -398,10 +442,12 @@
         "node",
         "node.js"
       ],
-      "count": 5436,
+      "count": 5438,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "26.12.1",
-      "tag_count": 316,
-      "sha256": "53fc4293c9fa92c3d3d9f4f7865bbc690d4498c118737ff29589b1aa46ee94d2"
+      "tag_count": 319,
+      "sha256": "57b03ad6e7e7799141e7931882795d9f3694d60bdb5abe7019ca659c5113033a"
     },
     {
       "id": "expressjs",
@@ -416,10 +462,12 @@
         "express",
         "express.js"
       ],
-      "count": 124,
+      "count": 128,
+      "directory_count": 0,
+      "recipe_count": 4,
       "version_label": "5.x",
-      "tag_count": 16,
-      "sha256": "a001ec29319929bcab2b3cf98eb03eea05ee05cd1c4ca1c74cdd5b39c892ac56"
+      "tag_count": 21,
+      "sha256": "6cbcb9bfaa6d2d324ac53f9c04551c5c2b5cdc1e6c9536d61a36606df6d435d9"
     },
     {
       "id": "sql",
@@ -434,10 +482,12 @@
         "postgres",
         "postgresql"
       ],
-      "count": 1616,
+      "count": 1619,
+      "directory_count": 0,
+      "recipe_count": 3,
       "version_label": "PostgreSQL 18",
-      "tag_count": 101,
-      "sha256": "6d45564b02cf4fa4d2c47eb4a4f78e15ae37f3f05b36a118f8c3d001d19a4450"
+      "tag_count": 107,
+      "sha256": "922469330718de32d7ed5768794b9c3d4434ae18959267fb09fd504aacfa0934"
     }
   ],
   "topics": [
@@ -447,21 +497,23 @@
       "docs_url": "https://numpy.org/doc/stable/user/quickstart.html",
       "scope_note": "Python library for fast, multidimensional numerical arrays.",
       "coverage_status": "inventory",
-      "coverage_note": "2535 API symbols plus curated lessons. 7 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "2535 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "arrays",
         "np",
         "numerical-python"
       ],
-      "count": 2555,
+      "count": 2559,
       "version_label": "2.5.5",
       "inventory_sha256": "d16572c0fac3f941a5eb831f393a18418e90429a7f9e439976f2f01a6b3ee877",
       "inventory_url": "https://numpy.org/doc/2.5/objects.inv",
       "api_symbols": 2535,
-      "unresolved_signatures": 7,
-      "tag_count": 6262,
-      "sha256": "6db33c667c0bda81f15a6ee6c711fd4bb6d4861719088e8c9092cd2e23a1a0de"
+      "unresolved_signatures": 0,
+      "recipe_count": 4,
+      "directory_count": 0,
+      "tag_count": 6264,
+      "sha256": "4babdea60e505369ffa80aa6451312e51586ce72cb4811129e6b0360af8cda33"
     },
     {
       "id": "pandas",
@@ -469,21 +521,23 @@
       "docs_url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html",
       "scope_note": "Python tools for labeled tabular data using Series and DataFrame objects.",
       "coverage_status": "inventory",
-      "coverage_note": "1795 API symbols plus curated lessons. 47 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "1795 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "dataframes",
         "pd",
         "tabular-data"
       ],
-      "count": 1828,
+      "count": 1831,
       "version_label": "3.1.2",
       "inventory_sha256": "2df2f1c6e698abe5c2535e3aee2cef891b89257214fdc660264c586b4f580a8a",
       "inventory_url": "https://pandas.pydata.org/docs/objects.inv",
       "api_symbols": 1795,
-      "unresolved_signatures": 47,
-      "tag_count": 4447,
-      "sha256": "4ce3d6d8cb42eb3053d980c22fdf00c421bdb41087feb149ac0ae6557c0a4819"
+      "unresolved_signatures": 0,
+      "recipe_count": 3,
+      "directory_count": 0,
+      "tag_count": 4450,
+      "sha256": "bca3052b35a7e32ed868ffd17c196364f0f6c63b0d9cf8879842812913f805ec"
     },
     {
       "id": "web-scraping",
@@ -491,23 +545,27 @@
       "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
       "scope_note": "A safe, step-by-step way to fetch and parse public pages you are authorized to access. Prefer an official API; respect terms, robots guidance and reasonable pacing. Never bypass login, CAPTCHA, rate limits or access controls.",
       "coverage_status": "inventory",
-      "coverage_note": "447 API symbols plus curated lessons. 2 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "447 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "beautiful soup",
         "beautifulsoup",
+        "beautifulsoup4",
         "bs4",
         "requests",
-        "scraping"
+        "scraping",
+        "soup"
       ],
-      "count": 458,
+      "count": 496,
       "version_label": "2.34.2 + Beautiful Soup 4.15.0",
       "inventory_sha256": "95ae5afbb0b4966478327f206b6290b5df3d5fe3c67364cd488874498ce60ed4",
       "inventory_url": "https://requests.readthedocs.io/en/latest/objects.inv",
       "api_symbols": 447,
-      "unresolved_signatures": 2,
-      "tag_count": 717,
-      "sha256": "a938092aba64922c9c14e5c176eb3ac24ae93c46ac556c38638de6beb0b1778d"
+      "unresolved_signatures": 0,
+      "directory_count": 0,
+      "recipe_count": 38,
+      "tag_count": 725,
+      "sha256": "b1def3dd4f400acaaaf1d772a1691517e76cf39b9f2a5b87ca7847ce07e48817"
     },
     {
       "id": "matplotlib",
@@ -515,7 +573,7 @@
       "docs_url": "https://matplotlib.org/stable/tutorials/pyplot.html",
       "scope_note": "Python plotting library for charts, figures, axes, labels and saved images.",
       "coverage_status": "inventory",
-      "coverage_note": "7162 API symbols plus curated lessons. 37 callable signatures need review. Not an exhaustive usage guide.",
+      "coverage_note": "7162 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
       "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
       "aliases": [
         "plotting",
@@ -523,14 +581,16 @@
         "pyplot",
         "visualization"
       ],
-      "count": 7167,
+      "count": 7169,
       "version_label": "3.11.2",
       "inventory_sha256": "1f9b5ee2fcdc39a726003084cdda9f10c7c54c47e01a4ad2ffa57502dec79b82",
       "inventory_url": "https://matplotlib.org/stable/objects.inv",
       "api_symbols": 7162,
-      "unresolved_signatures": 37,
-      "tag_count": 9369,
-      "sha256": "ebf05f197df731a24979c9dc6507807d69e4a83b64f81f4d817e71809fd0142c"
+      "unresolved_signatures": 0,
+      "directory_count": 0,
+      "recipe_count": 2,
+      "tag_count": 9371,
+      "sha256": "4ed6d98cd9c731db8f813793eea6d67834a3c898bd23c48738f1d11a193c4b7f"
     },
     {
       "id": "seaborn",
@@ -545,14 +605,16 @@
         "statistical-graphics",
         "visualization"
       ],
-      "count": 201,
+      "count": 206,
       "version_label": "0.13.2",
       "inventory_sha256": "f7166637d1435a8be200795917d8b091addf5672fce334667311174e6e2948e3",
       "inventory_url": "https://seaborn.pydata.org/objects.inv",
       "api_symbols": 197,
       "unresolved_signatures": 0,
-      "tag_count": 546,
-      "sha256": "fd0e93828f19fdad15f35e5848354b53a4d32705843ee6ca9081876a61393d83"
+      "directory_count": 0,
+      "recipe_count": 5,
+      "tag_count": 554,
+      "sha256": "f564bf529d9ea12328db2c5fad1f9d7677844c8032aa618784cc48682f506dda"
     },
     {
       "id": "c",
@@ -564,10 +626,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "c-sha256:9ccc3852c73f4388b111",
       "aliases": [],
-      "count": 201,
+      "count": 1165,
+      "directory_count": 959,
+      "recipe_count": 5,
       "version_label": "C23 draft N3096",
-      "tag_count": 338,
-      "sha256": "a7a448c4cb9ddff4296e730793dc4a9511fe8ddaf2a27a03395ae5adfd333d37"
+      "tag_count": 347,
+      "sha256": "f2e9493db910290d276527b881f4e34e9d6e7d168613f10860006e8b51f90c98"
     },
     {
       "id": "cpp",
@@ -582,10 +646,12 @@
         "c++",
         "cxx"
       ],
-      "count": 412,
+      "count": 1131,
+      "directory_count": 715,
+      "recipe_count": 4,
       "version_label": "working draft 52a6c452fec2",
-      "tag_count": 648,
-      "sha256": "32d51d80df088e6c6ecf351a1600bd0a252a0d355c8feb9054d0d9f7459761a5"
+      "tag_count": 656,
+      "sha256": "5b7a8bdc40fbc283b7d87ac810d853704f6af23ce2d7bd45cc56919742101052"
     },
     {
       "id": "csharp",
@@ -601,10 +667,12 @@
         "cs",
         "dotnet"
       ],
-      "count": 514,
+      "count": 807,
+      "directory_count": 289,
+      "recipe_count": 4,
       "version_label": "8.0 draft-v8",
-      "tag_count": 769,
-      "sha256": "562b244ac047eb6f34aa97c6b0afa23d49bd3c7bb6f25a7233908d38b8d658ea"
+      "tag_count": 778,
+      "sha256": "a6af697683c3e3b28f567d03c55566de27629175bb58d1882f941cb515e6cdc2"
     },
     {
       "id": "java",
@@ -616,10 +684,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "java-sha256:83cd2d5ec3c1e7999bcb",
       "aliases": [],
-      "count": 326,
+      "count": 4954,
+      "directory_count": 4623,
+      "recipe_count": 5,
       "version_label": "SE 25",
-      "tag_count": 514,
-      "sha256": "c27fadb554c6ba31c63b6ccac01f813274336578c04d3a382f5f59821123ded3"
+      "tag_count": 522,
+      "sha256": "ec19879aa5bbbe3c2839cf947ec2f985b8f0322fa8654f3b2869c6fd8f6168c5"
     },
     {
       "id": "go",
@@ -633,10 +703,12 @@
       "aliases": [
         "golang"
       ],
-      "count": 166,
+      "count": 357,
+      "directory_count": 186,
+      "recipe_count": 5,
       "version_label": "1.27",
-      "tag_count": 268,
-      "sha256": "57b7c52725c42e9d43330a2ef58ac3fbdb4e1484812dda7e81849173446bcbb7"
+      "tag_count": 276,
+      "sha256": "20b56dc6a4f4e69529b0c26de4a53bc90731b36b37d3c750c8f8339b84c87d30"
     },
     {
       "id": "rust",
@@ -650,10 +722,12 @@
       "aliases": [
         "rs"
       ],
-      "count": 343,
+      "count": 2236,
+      "directory_count": 1889,
+      "recipe_count": 4,
       "version_label": "1.95.0",
-      "tag_count": 556,
-      "sha256": "e96f55fb485a8b35c13ce17e78f03df74949e6212f8390183cbc607d39342546"
+      "tag_count": 565,
+      "sha256": "589f91c9ea9ea03999c182596884b5b6f125e71d68b48bcee30b4ac71090aa66"
     },
     {
       "id": "kotlin",
@@ -667,10 +741,12 @@
       "aliases": [
         "kt"
       ],
-      "count": 353,
+      "count": 2542,
+      "directory_count": 2185,
+      "recipe_count": 4,
       "version_label": "1.9-rfc+0.1",
-      "tag_count": 483,
-      "sha256": "c07e8b85df1bd6b0187438953b4a97ea9f06fec927b722e30046e8eef716ca98"
+      "tag_count": 490,
+      "sha256": "3cc2beda13ec42ad4c6c3ca6d58f476073ed10e1b60fee64cdf2b1a1fa5006f4"
     },
     {
       "id": "swift",
@@ -682,10 +758,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "swift-sha256:1833c6cb8d443a006ef3",
       "aliases": [],
-      "count": 399,
+      "count": 442,
+      "directory_count": 39,
+      "recipe_count": 4,
       "version_label": "6.4 beta",
-      "tag_count": 601,
-      "sha256": "bfa1a001e98aadeefe69d847619b1d761e7e7edf7ae91d6808d843c7c3fbc355"
+      "tag_count": 610,
+      "sha256": "c28d2a77fe25fe87ef380278d804111b893a6119dd2c85c85e14953c14e549b1"
     },
     {
       "id": "php",
@@ -697,10 +775,12 @@
       "coverage_status": "partial-grammar-index",
       "source_snapshot": "php-sha256:c95ac39ea544ac9723ce",
       "aliases": [],
-      "count": 177,
+      "count": 2317,
+      "directory_count": 2135,
+      "recipe_count": 5,
       "version_label": "8.5.0",
-      "tag_count": 284,
-      "sha256": "9d47317d352d4995f5a180213dcd174c11f30f81b1fbc713b9733abe033e30cc"
+      "tag_count": 292,
+      "sha256": "76cc303909d921431e1832c7d38549f05dbd17112eb97cc281b114151af96471"
     },
     {
       "id": "ruby",
@@ -714,17 +794,19 @@
       "aliases": [
         "rb"
       ],
-      "count": 237,
+      "count": 13021,
+      "directory_count": 12779,
+      "recipe_count": 5,
       "version_label": "3.4.0",
-      "tag_count": 361,
-      "sha256": "9ec37ec3ca01bb0704ca064d04893231a3d12238e01c32b462619797527ee1a8"
+      "tag_count": 368,
+      "sha256": "c594290d36258b583a6562974f009e420de5f6a7c91cf147a01dd41cb633f251"
     },
     {
       "id": "javascript",
       "name": "JavaScript",
       "docs_url": "https://tc39.es/ecma262/2025/",
       "docs_home": "https://tc39.es/ecma262/2025/",
-      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; Intl and host APIs excluded except three supplementary WHATWG browser APIs.",
+      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Selected browser APIs and practical recipes; not exhaustive.",
       "coverage_status": "versioned-official-reference-index",
       "version": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
       "source_snapshot": "javascript-sha256:69994cbfe598683d65e1",
@@ -733,10 +815,12 @@
         "es2025",
         "js"
       ],
-      "count": 2758,
+      "count": 2788,
+      "recipe_count": 30,
+      "directory_count": 0,
       "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
-      "tag_count": 2446,
-      "sha256": "2c9330371e8f6713210ffb7d44920eb7b4ae9e48eabce464eb918bfcb70d411d"
+      "tag_count": 2456,
+      "sha256": "3eff46dceca6e82207d3c5e9a0698744d3ef0caa98ac3c04454ee31f19538aad"
     },
     {
       "id": "typescript",
@@ -750,10 +834,12 @@
       "aliases": [
         "ts"
       ],
-      "count": 1000,
+      "count": 1002,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "6.0.3",
-      "tag_count": 651,
-      "sha256": "ec44e0056c7ba910063d75df9affc9dda414aa7e598b390f1107aa1d770fe264"
+      "tag_count": 654,
+      "sha256": "46fd795b8cde40f2923491c7bf12614a3e70a019a04a91db2d0ae37ad71e5336"
     },
     {
       "id": "html",
@@ -767,10 +853,12 @@
       "aliases": [
         "html5"
       ],
-      "count": 555,
+      "count": 557,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "Living Standard 18 December 2026",
-      "tag_count": 367,
-      "sha256": "78e43500f9afc2d2acca62da1c433c490be9000466cd8d6112d8414dbeb94784"
+      "tag_count": 370,
+      "sha256": "9a8752611d0720b806f84ce91118e735f9226baa1bd83a3d7ba50bc0ef6946fc"
     },
     {
       "id": "css",
@@ -784,10 +872,12 @@
       "aliases": [
         "css3"
       ],
-      "count": 1876,
+      "count": 1878,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "@webref/css 8.8.4",
-      "tag_count": 237,
-      "sha256": "dd521b1f0a83bf328e6e17c82a8155670f8600dff040db47877d4b5b6602d43d"
+      "tag_count": 241,
+      "sha256": "272f3dd56d7d4111e8187390719a2aaee60aa5ed9bd84963bbf62f45f424da8e"
     },
     {
       "id": "react",
@@ -803,10 +893,12 @@
         "react.js",
         "reactjs"
       ],
-      "count": 1687,
+      "count": 1689,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "19.3",
-      "tag_count": 214,
-      "sha256": "caf8de14ee507ee38fca43a8aa78adf93268be88b18b425b769c5231a3ee1f91"
+      "tag_count": 218,
+      "sha256": "6cf75d1b2298c7abba294dceb3a75bbe6a350008aecbbafba4b4544e8441379e"
     },
     {
       "id": "nodejs",
@@ -821,10 +913,12 @@
         "node",
         "node.js"
       ],
-      "count": 5436,
+      "count": 5438,
+      "directory_count": 0,
+      "recipe_count": 2,
       "version_label": "26.12.1",
-      "tag_count": 316,
-      "sha256": "53fc4293c9fa92c3d3d9f4f7865bbc690d4498c118737ff29589b1aa46ee94d2"
+      "tag_count": 319,
+      "sha256": "57b03ad6e7e7799141e7931882795d9f3694d60bdb5abe7019ca659c5113033a"
     },
     {
       "id": "expressjs",
@@ -839,10 +933,12 @@
         "express",
         "express.js"
       ],
-      "count": 124,
+      "count": 128,
+      "directory_count": 0,
+      "recipe_count": 4,
       "version_label": "5.x",
-      "tag_count": 16,
-      "sha256": "a001ec29319929bcab2b3cf98eb03eea05ee05cd1c4ca1c74cdd5b39c892ac56"
+      "tag_count": 21,
+      "sha256": "6cbcb9bfaa6d2d324ac53f9c04551c5c2b5cdc1e6c9536d61a36606df6d435d9"
     },
     {
       "id": "sql",
@@ -857,10 +953,12 @@
         "postgres",
         "postgresql"
       ],
-      "count": 1616,
+      "count": 1619,
+      "directory_count": 0,
+      "recipe_count": 3,
       "version_label": "PostgreSQL 18",
-      "tag_count": 101,
-      "sha256": "6d45564b02cf4fa4d2c47eb4a4f78e15ae37f3f05b36a118f8c3d001d19a4450"
+      "tag_count": 107,
+      "sha256": "922469330718de32d7ed5768794b9c3d4434ae18959267fb09fd504aacfa0934"
     }
   ]
 }

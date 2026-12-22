@@ -1,11 +1,13 @@
+import { groupTopics } from './topicFolders';
+import './topicFolders.css';
 import TopicIcon from '../TopicIcon';
 import { preferences } from '../preferences';
 import { loadIndex, loadTopic, savedLanguages } from './catalogue';
 import { useSearchShortcuts } from './useSearchShortcuts';
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
-import { DEFAULT_LAUNCH_SPEED, getLaunchDuration, LAUNCH_EXIT_DURATION, readLaunchSpeed, shouldSkipLaunchAnimation } from './languageLaunchSettings.js';
+import PageSkeleton from '../components/PageSkeleton';
 
 const sections = {
     'All topics': [],
@@ -17,18 +19,12 @@ const sections = {
 export default function Languages() {
     const [languages, setLanguages] = useState(savedLanguages);
     const [section, setSection] = useState('All topics');
-    const { order, motion } = preferences();
+    const [folders, setFolders] = useState(true);
+    const { order } = preferences();
     const [filterQuery, setFilterQuery] = useState('');
     const [loading, setLoading] = useState(languages.length === 0);
     const [attempt, retry] = useState(0);
     const [error, setError] = useState('');
-    const [launchingLanguage, setLaunchingLanguage] = useState(null);
-    const [launchPhase, setLaunchPhase] = useState('');
-    const [launchDuration, setLaunchDuration] = useState(DEFAULT_LAUNCH_SPEED);
-    const launchTimerRef = useRef(null);
-    const launchFrameRef = useRef(null);
-    const launchingRef = useRef(false);
-
     const searchInputRef = useSearchShortcuts(setFilterQuery);
     const { setCurrentLanguage } = useAuth();
     const navigate = useNavigate();
@@ -42,34 +38,12 @@ export default function Languages() {
         return () => { isMounted = false; };
     }, [attempt]);
 
-    useEffect(() => () => {
-        window.clearTimeout(launchTimerRef.current);
-        window.cancelAnimationFrame(launchFrameRef.current);
-    }, []);
-
     const handleLanguageClick = (lang) => {
-        if (launchingRef.current) return;
-        // Start both requests on selection, not after the launch animation.
-        // The route owns the error UI and can retry a failed preload.
+        // Fetch code and data in parallel without waiting for the page turn.
         void loadTopic(lang.id).catch(() => {});
         void import('./LanguageSearch').catch(() => {});
         setCurrentLanguage(lang.id);
-        let reducedMotion = false;
-        try { reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { /* Fall through to the configured animation. */ }
-        const speed = readLaunchSpeed();
-        const duration = getLaunchDuration(speed);
-        if (motion === 'Off' || shouldSkipLaunchAnimation(speed, reducedMotion)) {
-            navigate(`/${lang.id}`);
-            return;
-        }
-        launchingRef.current = true;
-        setLaunchingLanguage(lang);
-        launchFrameRef.current = window.requestAnimationFrame(() => setLaunchPhase('is-expanded'));
-        setLaunchDuration(duration);
-        launchTimerRef.current = window.setTimeout(() => {
-            setLaunchPhase('is-expanded is-exiting');
-            launchTimerRef.current = window.setTimeout(() => navigate(`/${lang.id}`), LAUNCH_EXIT_DURATION);
-        }, duration);
+        navigate(`/${lang.id}`);
     };
 
     function retryIndex() {
@@ -84,6 +58,24 @@ export default function Languages() {
         searchInputRef.current?.focus();
     }
 
+    function renderTopics(items) {
+        return (
+            <div className="topic-grid">
+                {items.map((lang, index) => (
+                    <button key={lang.id} type="button" className="topic-slip" style={{ '--i': Math.min(index, 10) }}
+                        onClick={() => handleLanguageClick(lang)}>
+                        <TopicIcon id={lang.id} />
+                        <span className="slip-body">
+                            <strong>{lang.id === 'web-scraping' ? 'Web Scraping · Beautiful Soup' : lang.name}</strong>
+                            <small>{(lang.count - (lang.directory_count ?? 0)).toLocaleString('en-US')} cards{lang.directory_count > 0 && ` · ${lang.directory_count.toLocaleString('en-US')} docs`}</small>
+                        </span>
+                        <span className="turn-arrow" aria-hidden="true">↗</span>
+                    </button>
+                ))}
+            </div>
+        );
+    }
+
     const query = filterQuery.trim().toLowerCase();
     const category = sections[section];
     const filteredLanguages = languages.filter(topic => {
@@ -95,16 +87,7 @@ export default function Languages() {
 
     if (order === 'A–Z') filteredLanguages.sort((a, b) => a.name.localeCompare(b.name));
     if (order === 'Most entries') filteredLanguages.sort((a, b) => b.count - a.count);
-    if (loading) {
-        return (
-            <div className="text-center my-5 py-5">
-                <div className="spinner-border text-success" role="status">
-                    <span className="visually-hidden">Loading topics...</span>
-                </div>
-                <p className="text-secondary mt-3">Loading topics...</p>
-            </div>
-        );
-    }
+    if (loading) return <PageSkeleton variant="topics" message="Loading topics…" />;
 
     if (error && languages.length === 0) {
         return (
@@ -119,6 +102,7 @@ export default function Languages() {
         <section className="desk topic-index">
             <header className="desk-head">
                 <div><span className="folio">DevSearch / Index</span><h1>My code notebook</h1>
+                    <Link to="/developer-tools" className="btn btn-sm btn-success me-2">Fix · Explain · Build · Optimize →</Link>
                     <Link to="/study" className="btn btn-sm btn-outline-success">Compare syntax &amp; understand errors →</Link>
                 </div>
                 <label className="topic-finder">
@@ -134,36 +118,28 @@ export default function Languages() {
                         {name}
                     </button>
                 ))}
+                <button type="button" aria-pressed={folders} onClick={() => setFolders(value => !value)}>Folders</button>
                 <small aria-live="polite">{filteredLanguages.length} of {languages.length} topics</small>
             </div>
             {error && <p role="alert">Using saved topics. {error}
                 <button className="btn btn-outline-dark ms-2" onClick={retryIndex}>Retry</button>
             </p>}
-            <div className="topic-grid">
-                {filteredLanguages.map((lang, index) => (
-                    <button key={lang.id} type="button" className="topic-slip" style={{ '--i': Math.min(index, 10) }}
-                        disabled={Boolean(launchingLanguage)} onClick={() => handleLanguageClick(lang)}
-                        aria-label={`Open ${lang.name} reference`}>
-                        <TopicIcon id={lang.id} />
-                        <span className="slip-body">
-                            <strong>{lang.name}</strong>
-                            <small>{lang.count.toLocaleString('en-US')} entries</small>
-                        </span>
-                        <span className="turn-arrow" aria-hidden="true">↗</span>
-                    </button>
-                ))}
-            </div>
+            {folders ? groupTopics(filteredLanguages).map(([name, items]) => (
+                <details className="topic-folder" key={`${name}-${Boolean(query)}-${section}`} open={Boolean(query) || section !== 'All topics'}>
+                    <summary>
+                        <svg width="27" height="22" viewBox="0 0 27 22" aria-hidden="true">
+                            <path d="M1 20V2h9l3 3h13v15Z" fill="#ffdf8c" stroke="currentColor" />
+                            <path d="M1 8h25" stroke="currentColor" />
+                        </svg>
+                        <strong>{name}</strong><span>{items.length} topics</span>
+                    </summary>
+                    {renderTopics(items)}
+                </details>
+            )) : renderTopics(filteredLanguages)}
             {!filteredLanguages.length && (
                 <p className="my-4">
                     No topic matches. <button className="paper-btn" onClick={clearFilters}>Clear filters</button>
                 </p>
-            )}
-            {launchingLanguage && (
-                <div className={`language-launch-overlay ${launchPhase}`} role="status"
-                    style={{ '--launch-duration': `${launchDuration}ms` }}>
-                    <TopicIcon id={launchingLanguage.id} size={84} />
-                    <h2 className="mt-3">Opening {launchingLanguage.name}…</h2>
-                </div>
             )}
         </section>
     );

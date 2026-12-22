@@ -1,5 +1,5 @@
 {
-  "version": "727d53fe0d4e93317911",
+  "version": "6978f46e54093f32fa95",
   "generated_at": "2026-12-18T15:24:39.136896+00:00",
   "documentation_version": "8.0 draft-v8",
   "source_manifest": {
@@ -26,7 +26,9 @@
       "c#",
       "cs"
     ],
-    "count": 514
+    "count": 807,
+    "directory_count": 289,
+    "recipe_count": 4
   },
   "results": [
     {
@@ -22781,6 +22783,3925 @@
         "csharp yield statement",
         "yield return csharp"
       ]
+    },
+    {
+      "id": "csharp:recipe:guide-try-parse",
+      "technology_id": "csharp",
+      "title": "Validate an integer without throwing",
+      "syntax": "int.TryParse(text, out int number)",
+      "description": "Branch on the Boolean result, not on number. Zero is a valid input as well as the output of this overload on failure.",
+      "example": "using System;\n\nclass Demo {\n    static void Main() {\n        string text = \"0\";\n        if (int.TryParse(text, out int number))\n            Console.WriteLine(number); // 0\n        else\n            Console.WriteLine(\"Invalid integer\");\n    }\n}",
+      "tags": [
+        "numbers",
+        "debug"
+      ],
+      "search_phrases": [
+        "input string was not in a correct format",
+        "System.FormatException",
+        "convert string to int safely"
+      ],
+      "category": "numbers",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/api/system.int32.tryparse",
+      "docs_url": "https://learn.microsoft.com/en-us/dotnet/api/system.int32.tryparse",
+      "source_url": "https://learn.microsoft.com/en-us/dotnet/api/system.int32.tryparse",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "csharp:recipe:guide-try-get",
+      "technology_id": "csharp",
+      "title": "Tell a missing dictionary key from a stored zero",
+      "syntax": "stock.TryGetValue(key, out int count)",
+      "description": "The return value reports whether the key exists. Unlike reading with the indexer, a missing key does not throw; the output then holds the default value.",
+      "example": "using System;\n\nclass Demo {\n    static void Main() {\n        var stock = new System.Collections.Generic.Dictionary<string, int> { [\"tea\"] = 0 };\n        if (stock.TryGetValue(\"tea\", out int count))\n            Console.WriteLine(count); // 0\n    }\n}",
+      "tags": [
+        "dictionaries",
+        "understand"
+      ],
+      "search_phrases": [
+        "KeyNotFoundException",
+        "the given key was not present in the dictionary",
+        "check key and get value"
+      ],
+      "category": "dictionaries",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2.trygetvalue",
+      "docs_url": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2.trygetvalue",
+      "source_url": "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2.trygetvalue",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "csharp:recipe:guide-group-count",
+      "technology_id": "csharp",
+      "title": "Count rows per category with LINQ",
+      "syntax": "items.GroupBy(item => item)",
+      "description": "Group equal values and count the members of each group. The Key property identifies the category, not its position.",
+      "example": "using System;\nusing System.Linq;\n\nclass Demo {\n    static void Main() {\n        var items = new[] { \"tea\", \"jam\", \"tea\" };\n        foreach (var group in items.GroupBy(item => item))\n            Console.WriteLine($\"{group.Key}: {group.Count()}\");\n    }\n}",
+      "tags": [
+        "linq",
+        "build"
+      ],
+      "search_phrases": [
+        "group by and count",
+        "frequency of each string",
+        "count duplicates with LINQ"
+      ],
+      "category": "linq",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.groupby",
+      "docs_url": "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.groupby",
+      "source_url": "https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.groupby",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "csharp:recipe:guide-builder",
+      "technology_id": "csharp",
+      "title": "Append many fragments before creating a string",
+      "syntax": "builder.Append(value)",
+      "description": "Use one mutable buffer for repeated appends. Call ToString once at the end rather than rebuilding the complete string inside the loop.",
+      "example": "using System;\n\nclass Demo {\n    static void Main() {\n        var builder = new System.Text.StringBuilder();\n        for (int i = 1; i <= 3; i++)\n            builder.Append('#').Append(i);\n        Console.WriteLine(builder.ToString()); // #1#2#3\n    }\n}",
+      "tags": [
+        "strings",
+        "optimize"
+      ],
+      "search_phrases": [
+        "string concatenation in a loop",
+        "StringBuilder vs string",
+        "append numbers to text"
+      ],
+      "category": "strings",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/api/system.text.stringbuilder",
+      "docs_url": "https://learn.microsoft.com/en-us/dotnet/api/system.text.stringbuilder",
+      "source_url": "https://learn.microsoft.com/en-us/dotnet/api/system.text.stringbuilder",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "csharp:docs:36b97d00d5ea6ebd",
+      "technology_id": "csharp",
+      "title": "Abstract and Sealed Classes and Class Members",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/abstract-and-sealed-classes-and-class-members",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:96a4f43a2e89d310",
+      "technology_id": "csharp",
+      "title": "Access Modifiers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:63d78cda66baf164",
+      "technology_id": "csharp",
+      "title": "Access Office interop objects",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/how-to-access-office-interop-objects",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:393eb69e6f05ef1e",
+      "technology_id": "csharp",
+      "title": "Access attributes using reflection",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/accessing-attributes-by-using-reflection",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9afb673db304a77f",
+      "technology_id": "csharp",
+      "title": "After C# 10",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 10"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/breaking-changes/compiler breaking changes - dotnet 7",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a49267e4fd15ac4a",
+      "technology_id": "csharp",
+      "title": "After C# 11",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 11"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/breaking-changes/compiler breaking changes - dotnet 8",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a53e70630e185e71",
+      "technology_id": "csharp",
+      "title": "After C# 12",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 12"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/breaking-changes/compiler breaking changes - dotnet 9",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e89b7ef634a6c2fc",
+      "technology_id": "csharp",
+      "title": "After C# 13",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 13"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/breaking-changes/compiler breaking changes - dotnet 10",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:931eb9155f2a5858",
+      "technology_id": "csharp",
+      "title": "After C# 14",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 14"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/breaking-changes/compiler breaking changes - dotnet 11",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:39b55500ea5b918b",
+      "technology_id": "csharp",
+      "title": "Anonymous types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/anonymous-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c30660e77be364cb",
+      "technology_id": "csharp",
+      "title": "Article index",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/how-to/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:fe685b0f254156f2",
+      "technology_id": "csharp",
+      "title": "Async return types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-return-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:7b2ba70adaffee76",
+      "technology_id": "csharp",
+      "title": "Asynchronous file access",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/using-async-for-file-access",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6860a6174e42801d",
+      "technology_id": "csharp",
+      "title": "Asynchronous programming scenarios",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/async-scenarios",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:8ace54460d6633d3",
+      "technology_id": "csharp",
+      "title": "Automatically implemented properties",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/auto-implemented-properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0431d26077450992",
+      "technology_id": "csharp",
+      "title": "Boxing and Unboxing",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/boxing-and-unboxing",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:520c800201828609",
+      "technology_id": "csharp",
+      "title": "Branches and loops",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/branches-and-loops",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:afd989f40fd46db6",
+      "technology_id": "csharp",
+      "title": "Breaking before C# 10",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 10"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/breaking-changes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:61da766cc11cbbe2",
+      "technology_id": "csharp",
+      "title": "Build a command-line app with System.CommandLine",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "CommandLine"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/system-command-line",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3a33a9e8f4809d22",
+      "technology_id": "csharp",
+      "title": "Build algorithms using pattern matching",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/build-algorithms-using-pattern-matching",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:7478edcbaed67a45",
+      "technology_id": "csharp",
+      "title": "Build expressions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-trees-building",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:63ae55d3ef7154a6",
+      "technology_id": "csharp",
+      "title": "Build file-based apps",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/file-based-programs",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e46285b624c242c4",
+      "technology_id": "csharp",
+      "title": "Build your first analyzer and code fix",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/tutorials/how-to-write-csharp-analyzer-code-fix",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:faa9b31a4619ebfd",
+      "technology_id": "csharp",
+      "title": "Built-in types and literals",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/built-in-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b4bbb5501333b5b3",
+      "technology_id": "csharp",
+      "title": "C# 13",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 13"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-13",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5415342e8b5027d5",
+      "technology_id": "csharp",
+      "title": "C# 14",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 14"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-14",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a8519caf375b08e2",
+      "technology_id": "csharp",
+      "title": "C# 15",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " 15"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-15",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:87c883a5ffbac0c4",
+      "technology_id": "csharp",
+      "title": "C# classes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " classes"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/classes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e1408559abb55f8b",
+      "technology_id": "csharp",
+      "title": "C# coding conventions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " coding conventions"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:120bb95952909fcc",
+      "technology_id": "csharp",
+      "title": "C# documentation",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " documentation"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:643d4db1a7c60644",
+      "technology_id": "csharp",
+      "title": "C# features that support LINQ",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " features that support LINQ"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/get-started/features-that-support-linq",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b7b03c45d1d82973",
+      "technology_id": "csharp",
+      "title": "C# identifier names",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " identifier names"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:57ed927145484784",
+      "technology_id": "csharp",
+      "title": "C# language reference",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " language reference"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5e1f51921dd962f7",
+      "technology_id": "csharp",
+      "title": "C# language strategy",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " language strategy"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/strategy",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:72dcf04aed0caa21",
+      "technology_id": "csharp",
+      "title": "C# record types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " record types"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/records",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0f8b5b5182867631",
+      "technology_id": "csharp",
+      "title": "C# specification",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " specification"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/specification/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:75f598c7e065819f",
+      "technology_id": "csharp",
+      "title": "C# version history",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " version history"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:93c5b00b564bed0e",
+      "technology_id": "csharp",
+      "title": "Cancel a list of tasks",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-an-async-task-or-a-list-of-tasks",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a1a81fc40c60b3b8",
+      "technology_id": "csharp",
+      "title": "Cancel tasks after a period of time",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/cancel-async-tasks-after-a-period-of-time",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e6884c699e82a19e",
+      "technology_id": "csharp",
+      "title": "Casting and Type Conversions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/casting-and-type-conversions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f95e69ff26f09a3b",
+      "technology_id": "csharp",
+      "title": "Choose diagnostic IDs",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/choosing-diagnostic-ids",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:45df99248e379e46",
+      "technology_id": "csharp",
+      "title": "Choose your first lesson",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cb4b43db1671e95b",
+      "technology_id": "csharp",
+      "title": "Choosing between tuples, records, structs, and classes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/choosing-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:31d5222ede15be91",
+      "technology_id": "csharp",
+      "title": "Class accessibility",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/classes/access-modifiers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:aa2b34eea3f65fec",
+      "technology_id": "csharp",
+      "title": "Class members and instances",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/classes/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f3192a80f1f1eef4",
+      "technology_id": "csharp",
+      "title": "Classes, structs, and records",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:560743511f9956ae",
+      "technology_id": "csharp",
+      "title": "Collections",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/statements/collections",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f30c4d458ff8316b",
+      "technology_id": "csharp",
+      "title": "Common patterns for delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/delegates-patterns",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ba0c2ac3fe645811",
+      "technology_id": "csharp",
+      "title": "Compare strings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/common-tasks/compare",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:8a8c08a0f89978f3",
+      "technology_id": "csharp",
+      "title": "Comparison Between Properties and Indexers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/indexers/comparison-between-properties-and-indexers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5f8a2d7a26844043",
+      "technology_id": "csharp",
+      "title": "Compiler-generated exceptions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/compiler-generated-exceptions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:659fc5a7a052fb23",
+      "technology_id": "csharp",
+      "title": "Concatenate strings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/common-tasks/concatenate",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:7bc9574c963d4195",
+      "technology_id": "csharp",
+      "title": "Console Application",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/console-teleprompter",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e64c7c2512fa2472",
+      "technology_id": "csharp",
+      "title": "Constants",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constants",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1b3782a7b4ffb3a7",
+      "technology_id": "csharp",
+      "title": "Constraints on Type Parameters",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/constraints-on-type-parameters",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:17a23b267fc524e9",
+      "technology_id": "csharp",
+      "title": "Constructors overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e845dec4be701700",
+      "technology_id": "csharp",
+      "title": "Convert data types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/converting-data-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cc70a6a3bc7f1d7b",
+      "technology_id": "csharp",
+      "title": "Converting types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/safely-cast-using-pattern-matching-is-and-as-operators",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:04c26470c7b84ed3",
+      "technology_id": "csharp",
+      "title": "Create Variant Generic Interfaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/creating-variant-generic-interfaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:30bc657a802f40e7",
+      "technology_id": "csharp",
+      "title": "Create custom attributes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/creating-custom-attributes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9291458ede551dee",
+      "technology_id": "csharp",
+      "title": "Create mixin functionality with default interface methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interface-implementation/mixins-with-default-interface-methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:2d2b0aee8b48f0e4",
+      "technology_id": "csharp",
+      "title": "Creating and throwing exceptions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/creating-and-throwing-exceptions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ddd9fc5ba1a81bb0",
+      "technology_id": "csharp",
+      "title": "Debug expression trees in Visual Studio",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/debugging-expression-trees-in-visual-studio",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:322a2539101e6935",
+      "technology_id": "csharp",
+      "title": "DebugView Syntax",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/debugview-syntax",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:8f86f8c0ab98b1bf",
+      "technology_id": "csharp",
+      "title": "Declaration, constant, and var patterns",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/declaration-constant-var-patterns",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5cbf8a672fd9af37",
+      "technology_id": "csharp",
+      "title": "Deconstruct tuples and other types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/deconstruct",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a0c69166f6031027",
+      "technology_id": "csharp",
+      "title": "Delegates with Named vs. Anonymous Methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " Anonymous Methods"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/delegates-with-named-vs-anonymous-methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bedc2852cd40280e",
+      "technology_id": "csharp",
+      "title": "Differences Between C++ Templates and C# Generics",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " Generics"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/differences-between-cpp-templates-and-csharp-generics",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:779d8816edb4ba6f",
+      "technology_id": "csharp",
+      "title": "Discards and the discard pattern",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/discards",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:7099f674d64f38cb",
+      "technology_id": "csharp",
+      "title": "Distinguish delegates and events",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/distinguish-delegates-events",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1cf7ee434482330b",
+      "technology_id": "csharp",
+      "title": "Enumerations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/enums",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ce5d9a5aae6be12d",
+      "technology_id": "csharp",
+      "title": "Equality",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bbbf4198b3abec3e",
+      "technology_id": "csharp",
+      "title": "Equality comparisons",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5013a43d1a4c924b",
+      "technology_id": "csharp",
+      "title": "Example COM class",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/example-com-class",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ea95985ee34d025a",
+      "technology_id": "csharp",
+      "title": "Exception handling",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/exception-handling",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:61a45fc93b8a6b67",
+      "technology_id": "csharp",
+      "title": "Execute expressions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-trees-execution",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1644dd76cb251540",
+      "technology_id": "csharp",
+      "title": "Explicit Interface Implementation",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/explicit-interface-implementation",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:59e5f4734f285fa6",
+      "technology_id": "csharp",
+      "title": "Explore closed hierarchies",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/tutorials/closed-hierarchies",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:859d87d6121472a0",
+      "technology_id": "csharp",
+      "title": "Explore code with the syntax visualizer",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/syntax-visualizer",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:649f8b48ee11eff5",
+      "technology_id": "csharp",
+      "title": "Explore compound assignment",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/tutorials/compound-assignment-operators",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0e2a0fbbbca10943",
+      "technology_id": "csharp",
+      "title": "Explore extension members",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/tutorials/extension-members",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c7a90a5774483f87",
+      "technology_id": "csharp",
+      "title": "Explore indexes and ranges",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/ranges-indexes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:602f1637cb121493",
+      "technology_id": "csharp",
+      "title": "Explore primary constructors",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/tutorials/primary-constructors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c962939706163cc1",
+      "technology_id": "csharp",
+      "title": "Explore static interface members",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interface-implementation/static-virtual-interface-members",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:529d8a11b770f064",
+      "technology_id": "csharp",
+      "title": "Explore top-level statements",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/top-level-statements",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:81ae97bc7c7e8462",
+      "technology_id": "csharp",
+      "title": "Explore union types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/tutorials/unions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:89a6d9b7da6ff6d7",
+      "technology_id": "csharp",
+      "title": "Express your design intent with nullable reference types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/nullable-reference-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:7c2504c210ba83c0",
+      "technology_id": "csharp",
+      "title": "Expression Trees Explained",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-trees-explained",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a3b66e2484bdbe69",
+      "technology_id": "csharp",
+      "title": "Expressions overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:78382f4a01ea2b0d",
+      "technology_id": "csharp",
+      "title": "Extension members",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c346d1d704d26a60",
+      "technology_id": "csharp",
+      "title": "Fields",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/fields",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9871437ab3424ee8",
+      "technology_id": "csharp",
+      "title": "Fields and constants",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/classes/fields-constants",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9f4730a54b5e3b1a",
+      "technology_id": "csharp",
+      "title": "Filter data",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/filtering-data",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1462d5149c9bce3f",
+      "technology_id": "csharp",
+      "title": "Finalizers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/finalizers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:df79678ea44b74bb",
+      "technology_id": "csharp",
+      "title": "Framework Types Supporting Expression Trees",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-classes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:49d8213e863e90fe",
+      "technology_id": "csharp",
+      "title": "Generate API documentation with XML comments",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/xml-documentation",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1d00bccd57580646",
+      "technology_id": "csharp",
+      "title": "Generate and consume asynchronous streams",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/generate-consume-asynchronous-stream",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c8bf25362c4bd0d3",
+      "technology_id": "csharp",
+      "title": "Generic Classes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generic-classes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:fda8ae889344170a",
+      "technology_id": "csharp",
+      "title": "Generic Delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generic-delegates",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:eb1be735ec39b0cb",
+      "technology_id": "csharp",
+      "title": "Generic Interfaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generic-interfaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:2edfee8017b4752a",
+      "technology_id": "csharp",
+      "title": "Generic Methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generic-methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3d3f72ef8fb609b5",
+      "technology_id": "csharp",
+      "title": "Generic Type Parameters",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generic-type-parameters",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e9000ee83ea66045",
+      "technology_id": "csharp",
+      "title": "Generics",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/generics",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6c512f9627fd58b6",
+      "technology_id": "csharp",
+      "title": "Generics and Arrays",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generics-and-arrays",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1e1b30bdb75b15c9",
+      "technology_id": "csharp",
+      "title": "Generics and attributes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/generics-and-attributes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:2d9d7c034d71ec6a",
+      "technology_id": "csharp",
+      "title": "Generics and reflection",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/generics-and-reflection",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b7f8ca1580d39323",
+      "technology_id": "csharp",
+      "title": "Generics in the Run Time",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/generics/generics-in-the-run-time",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1c8d2348f995284e",
+      "technology_id": "csharp",
+      "title": "Group data",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/grouping-data",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:271f67f6acb6067f",
+      "technology_id": "csharp",
+      "title": "Hello world and text",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/hello-world",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0a5967d849d493cb",
+      "technology_id": "csharp",
+      "title": "How to build dynamic queries at run time",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/how-to-build-dynamic-queries",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9b87948f72cf1d07",
+      "technology_id": "csharp",
+      "title": "How to catch a non-CLS exception",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/how-to/how-to-catch-a-non-cls-exception",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:08ae25b04dec66b6",
+      "technology_id": "csharp",
+      "title": "How to combine delegates (Multicast Delegates) (C# Programming Guide)",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " Programming Guide)"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/how-to-combine-delegates-multicast-delegates",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3ea969f3e9b73c91",
+      "technology_id": "csharp",
+      "title": "How to convert a byte array to an int",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/how-to-convert-a-byte-array-to-an-int",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a2b33d2685cf83c6",
+      "technology_id": "csharp",
+      "title": "How to convert a string to a number",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/how-to-convert-a-string-to-a-number",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6e2ef8da2dad3889",
+      "technology_id": "csharp",
+      "title": "How to convert between hexadecimal strings and numeric types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/types/how-to-convert-between-hexadecimal-strings-and-numeric-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:102251fb62d8b0a1",
+      "technology_id": "csharp",
+      "title": "How to create a C/C++ union by using attributes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/how-to-create-a-c-cpp-union-by-using-attributes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:8b87e764363bdfa0",
+      "technology_id": "csharp",
+      "title": "How to create a new method for an enumeration",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-create-a-new-method-for-an-enumeration",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:08e7f68baeaf7202",
+      "technology_id": "csharp",
+      "title": "How to declare and use read write properties",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-declare-and-use-read-write-properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6e9e2e63a9e4707d",
+      "technology_id": "csharp",
+      "title": "How to declare, instantiate, and use a delegate",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/how-to-declare-instantiate-and-use-a-delegate",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:48eadea2a8386981",
+      "technology_id": "csharp",
+      "title": "How to define abstract properties",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-define-abstract-properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9280d0641cdf3b1e",
+      "technology_id": "csharp",
+      "title": "How to define value equality for a type",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/equality-operators#implement-equality-yourself-when-a-type-cant-be-a-record",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cdfccc335a481a1f",
+      "technology_id": "csharp",
+      "title": "How to determine whether a string represents a numeric value",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/how-to-determine-whether-a-string-represents-a-numeric-value",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:14c37b950f12c3d4",
+      "technology_id": "csharp",
+      "title": "How to display command-line arguments",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/how-to-display-command-line-arguments",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0ed065943cc7cb3b",
+      "technology_id": "csharp",
+      "title": "How to execute cleanup code using finally",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/how-to-execute-cleanup-code-using-finally",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6faeb690077388bf",
+      "technology_id": "csharp",
+      "title": "How to explicitly implement interface members",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/how-to-explicitly-implement-interface-members",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3c20d0e2b8f7bd05",
+      "technology_id": "csharp",
+      "title": "How to explicitly implement members of two interfaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/interfaces/how-to-explicitly-implement-members-of-two-interfaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e6a16d841ab16326",
+      "technology_id": "csharp",
+      "title": "How to extend LINQ with new methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/how-to-extend-linq",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9b13c733a2aabc67",
+      "technology_id": "csharp",
+      "title": "How to handle an exception using try-catch",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/how-to-handle-an-exception-using-try-catch",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cfbbaf4e9b75a4c8",
+      "technology_id": "csharp",
+      "title": "How to implement a lightweight class with automatically implemented properties",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-implement-a-lightweight-class-with-auto-implemented-properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:53bbe3c856d86bb9",
+      "technology_id": "csharp",
+      "title": "How to implement and call a custom extension method",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-implement-and-call-a-custom-extension-method",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:212fec15fafe33ac",
+      "technology_id": "csharp",
+      "title": "How to implement custom event accessors",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/how-to-implement-custom-event-accessors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:307c3a3c075a106e",
+      "technology_id": "csharp",
+      "title": "How to implement interface events",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/how-to-implement-interface-events",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bc950d3ff75c5964",
+      "technology_id": "csharp",
+      "title": "How to initialize a dictionary with a collection initializer",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-initialize-a-dictionary-with-a-collection-initializer",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:fd457672a15f1f3f",
+      "technology_id": "csharp",
+      "title": "How to initialize objects by using an object initializer",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-initialize-objects-by-using-an-object-initializer",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a3154135509a85a5",
+      "technology_id": "csharp",
+      "title": "How to override the ToString method",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-override-the-tostring-method",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b154fa57933f21ca",
+      "technology_id": "csharp",
+      "title": "How to query an assembly's metadata with reflection and LINQ",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/how-to-query-assembly-metadata-with-reflection-linq",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:daa5534e303d2e06",
+      "technology_id": "csharp",
+      "title": "How to raise base class events in derived classes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/how-to-raise-base-class-events-in-derived-classes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9d5fe658336b576f",
+      "technology_id": "csharp",
+      "title": "How to return subsets of element properties in a query",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-return-subsets-of-element-properties-in-a-query",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c9ef54351a67ad5b",
+      "technology_id": "csharp",
+      "title": "How to subscribe to and unsubscribe from events",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/how-to-subscribe-to-and-unsubscribe-from-events",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a52e541bc6a1f36c",
+      "technology_id": "csharp",
+      "title": "How to test for reference equality (identity)",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/equality#use-objectreferenceequals-to-test-identity-directly",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:74a06eb5a2edd4a0",
+      "technology_id": "csharp",
+      "title": "How to use implicitly typed local variables and arrays in a query expression",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-use-implicitly-typed-local-variables-and-arrays-in-a-query-expression",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f0f0137e3106f18f",
+      "technology_id": "csharp",
+      "title": "How to write a copy constructor",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-write-a-copy-constructor",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:4d590cb777ffff9d",
+      "technology_id": "csharp",
+      "title": "How to: LINQ and collections",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/how-to-query-collections",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:afcb27b61fd90e15",
+      "technology_id": "csharp",
+      "title": "How to: LINQ and file directories",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/how-to-query-files-and-directories",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:74b36acb9da89e0f",
+      "technology_id": "csharp",
+      "title": "How to: LINQ and strings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/how-to-query-strings",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b8c894ad2e7ab40c",
+      "technology_id": "csharp",
+      "title": "Implicitly Typed Local Variables",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/implicitly-typed-local-variables",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:aef1e6a9c36e9ac1",
+      "technology_id": "csharp",
+      "title": "Indexers in Interfaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/indexers/indexers-in-interfaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c1ff185be5a5a1cd",
+      "technology_id": "csharp",
+      "title": "Inheritance",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9bf95e782579332f",
+      "technology_id": "csharp",
+      "title": "Inheritance in C# and .NET",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "NET"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/inheritance",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1155a709d830f092",
+      "technology_id": "csharp",
+      "title": "Instance constructors",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/instance-constructors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a240eab1cf691aa0",
+      "technology_id": "csharp",
+      "title": "Interface Properties",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/interface-properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3f6036467a0f7c4d",
+      "technology_id": "csharp",
+      "title": "Interfaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/interfaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:00917ee6084307a3",
+      "technology_id": "csharp",
+      "title": "Interpret expressions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-trees-interpreting",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:27322f9fbc4b68fd",
+      "technology_id": "csharp",
+      "title": "Introduction to LINQ queries",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/get-started/introduction-to-linq-queries",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:13845c81c5645571",
+      "technology_id": "csharp",
+      "title": "Introduction to classes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/classes",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f8f856574bf2b23d",
+      "technology_id": "csharp",
+      "title": "Introduction to delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/delegates-overview",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:8c4e668b7160806a",
+      "technology_id": "csharp",
+      "title": "Introduction to events",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/events-overview",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5af9236b28504aea",
+      "technology_id": "csharp",
+      "title": "Iteration statements",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/statements/iteration",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f48b75303d43c813",
+      "technology_id": "csharp",
+      "title": "Iterators",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/building-software/iterators",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0a367a2a667fb805",
+      "technology_id": "csharp",
+      "title": "Join operations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/join-operations",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ebcc3fc79c6f4124",
+      "technology_id": "csharp",
+      "title": "Knowing When to Use Override and New Keywords",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/knowing-when-to-use-override-and-new-keywords",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6eaad34f1b19091b",
+      "technology_id": "csharp",
+      "title": "LINQ",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/statements/linq",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:60b14e7829ad02d0",
+      "technology_id": "csharp",
+      "title": "Lambda expressions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/building-software/lambdas",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b425519808a71d76",
+      "technology_id": "csharp",
+      "title": "Lambda expressions, delegates, and events",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/delegates-lambdas",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a87e5b30a35669f3",
+      "technology_id": "csharp",
+      "title": "Learn C# for Java developers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " for Java developers"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tips-for-java-developers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:40ec8f2e40c91471",
+      "technology_id": "csharp",
+      "title": "Learn C# for JavaScript developers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " for JavaScript developers"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tips-for-javascript-developers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:69d0e7a02e31a028",
+      "technology_id": "csharp",
+      "title": "Learn C# for Python developers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " for Python developers"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tips-for-python-developers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:661044514a86f415",
+      "technology_id": "csharp",
+      "title": "List and slice patterns",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/list-patterns",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:85ca89289354d850",
+      "technology_id": "csharp",
+      "title": "List collections",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/list-collection",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:11ac3e3b33229fcf",
+      "technology_id": "csharp",
+      "title": "Local functions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/building-software/local-functions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:fd71c08fedde3de6",
+      "technology_id": "csharp",
+      "title": "Main method",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/main-command-line",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:4091a6b0e1c4c712",
+      "technology_id": "csharp",
+      "title": "Methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5cefe2cb773c3d98",
+      "technology_id": "csharp",
+      "title": "Methods overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0ead63fa30554acb",
+      "technology_id": "csharp",
+      "title": "Modify string contents",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/common-tasks/modify",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a6b9a955e4ca31b4",
+      "technology_id": "csharp",
+      "title": "Named and Optional Arguments",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/named-and-optional-arguments",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:21210378bb3681f7",
+      "technology_id": "csharp",
+      "title": "Namespaces and using directives",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/namespaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3deffae0b1d07b17",
+      "technology_id": "csharp",
+      "title": "Nested Types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/nested-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:29fe1fd91d4a7d44",
+      "technology_id": "csharp",
+      "title": "Null operators",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/null-operators",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f5ba10b2d009ecff",
+      "technology_id": "csharp",
+      "title": "Nullable migration strategies",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/update-applications/nullable-migration-strategies",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:4a0834aa2769f1f5",
+      "technology_id": "csharp",
+      "title": "Nullable reference types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/nullable-reference-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:acd7939b3c576ae3",
+      "technology_id": "csharp",
+      "title": "Nullable value types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/nullable-value-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:040c9a1b57a667db",
+      "technology_id": "csharp",
+      "title": "Numbers in C#",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/numbers-in-csharp",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cb13df3da54fe486",
+      "technology_id": "csharp",
+      "title": "Object and Collection Initializers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/object-and-collection-initializers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b39759075991563e",
+      "technology_id": "csharp",
+      "title": "Object-oriented C#",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:71acc346a88f82dc",
+      "technology_id": "csharp",
+      "title": "Objects - create instances of types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/objects",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:2fef72b5ffba17c2",
+      "technology_id": "csharp",
+      "title": "Operators",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/expressions/operators",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:203615a6b34409ad",
+      "technology_id": "csharp",
+      "title": "Organize types with namespaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/namespaces/overview",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:eed771bdc694b123",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c87727bb2f0395e1",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a06e40faebe2eab6",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/performance/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e4a5d46b213a5155",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5b7f34810afa76e6",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0413039ba78bb961",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/building-software/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:22d737b6a5577b03",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ee02f8617933e58c",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:79c3768e40453200",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/pattern-matching",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b91d9d34614d33bd",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:91fdca8942c45ac0",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:302d35d53e041812",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:deb5714170e1d80e",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:dce19efd6ab652c4",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:eddb9cca80120c2b",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:46fd9e2b2d10b414",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:f8434fd2d5990b0a",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d5a898c4dbb6d026",
+      "technology_id": "csharp",
+      "title": "Overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/indexers/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9fb7b50942f2fb13",
+      "technology_id": "csharp",
+      "title": "Overview of LINQ",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:458c9d1e4bac083d",
+      "technology_id": "csharp",
+      "title": "Partial Classes and Methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/partial-classes-and-methods",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:37b5c422b95a20e3",
+      "technology_id": "csharp",
+      "title": "Partition data",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/partitioning-data",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:44edd74dd4b6944e",
+      "technology_id": "csharp",
+      "title": "Pattern matching",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/pattern-matching",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:183d4224045b7d63",
+      "technology_id": "csharp",
+      "title": "Pattern matching basics",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/pattern-matching-basics",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:64ba9b91c7f0a821",
+      "technology_id": "csharp",
+      "title": "Polymorphism",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/polymorphism",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c3cdfaf663ed33e3",
+      "technology_id": "csharp",
+      "title": "Preprocessor directives",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/preprocessor-directives",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:89f16349e8c86639",
+      "technology_id": "csharp",
+      "title": "Private constructors",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/private-constructors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0e8e457bcd068bc4",
+      "technology_id": "csharp",
+      "title": "Process asynchronous tasks as they complete",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/start-multiple-async-tasks-and-process-them-as-they-complete",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:227e5f7215edbd35",
+      "technology_id": "csharp",
+      "title": "Program organization",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/program-organization",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d650dbfaf9aced7f",
+      "technology_id": "csharp",
+      "title": "Programming with strings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/strings/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:3306d409e31c8327",
+      "technology_id": "csharp",
+      "title": "Projection operations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/projection-operations",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:4bb7b4394e59ee81",
+      "technology_id": "csharp",
+      "title": "Properties overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0a27851720943013",
+      "technology_id": "csharp",
+      "title": "Property and positional patterns",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/property-positional-patterns",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0e9c3a0f1c07887d",
+      "technology_id": "csharp",
+      "title": "Quantifier operations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/quantifier-operations",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d676a4c52e067915",
+      "technology_id": "csharp",
+      "title": "Query expression basics",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/get-started/query-expression-basics",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:2c465d564a4562aa",
+      "technology_id": "csharp",
+      "title": "REST Client",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/console-webapiclient",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:33af841e8229a9eb",
+      "technology_id": "csharp",
+      "title": "Raw string literals",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/raw-string-literals",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:610fcd41fd305399",
+      "technology_id": "csharp",
+      "title": "Relational, logical, and parenthesized patterns",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/relational-logical-patterns",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:140847ed1810b158",
+      "technology_id": "csharp",
+      "title": "Relationships to .NET library",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "NET library"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/relationships-between-language-and-library",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bf67857c39727ed4",
+      "technology_id": "csharp",
+      "title": "Resolve nullable warnings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/null-safety/common-tasks/resolve-warnings",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1df2324eede86d89",
+      "technology_id": "csharp",
+      "title": "Restricting Accessor Accessibility",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/restricting-accessor-accessibility",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6efaba9e350e11eb",
+      "technology_id": "csharp",
+      "title": "Runtime async",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/runtime-async",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bcc5ec8c78cb2514",
+      "technology_id": "csharp",
+      "title": "Safely update interfaces with default interface methods",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interface-implementation/default-interface-methods-versions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c24e4918ca1925ff",
+      "technology_id": "csharp",
+      "title": "Search strings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/common-tasks/search",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:59c5f6e0779d853b",
+      "technology_id": "csharp",
+      "title": "Selection statements",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/statements/selection",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d188cde19abf0c94",
+      "technology_id": "csharp",
+      "title": "Semantic analysis",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/get-started/semantic-analysis",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bf20673660991fbc",
+      "technology_id": "csharp",
+      "title": "Set operations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/set-operations",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:8ae8819b2a234cd4",
+      "technology_id": "csharp",
+      "title": "Sort data",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/standard-query-operators/sorting-data",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:2310ebced1fd7e9d",
+      "technology_id": "csharp",
+      "title": "Split strings into substrings",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/common-tasks/split",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:676092c65c9ac8fb",
+      "technology_id": "csharp",
+      "title": "Standard .NET event patterns",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "NET event patterns"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/event-pattern",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b4b8d860902c1bac",
+      "technology_id": "csharp",
+      "title": "Statements overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/statements/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a360862f4a568b6e",
+      "technology_id": "csharp",
+      "title": "Static Classes and Static Class Members",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:df27e2ae1b6f41d2",
+      "technology_id": "csharp",
+      "title": "Static constructors",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-constructors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:41791ad5480039b6",
+      "technology_id": "csharp",
+      "title": "String interpolation",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/interpolation",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a5aa1e1eb0e02f27",
+      "technology_id": "csharp",
+      "title": "Strongly typed delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/delegates-strongly-typed",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:78b142f1b060810c",
+      "technology_id": "csharp",
+      "title": "Structs",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/structs",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:890b54933c879a3f",
+      "technology_id": "csharp",
+      "title": "Syntax Transformation",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/get-started/syntax-transformation",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:636557c79fed6f5b",
+      "technology_id": "csharp",
+      "title": "Syntax analysis",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/get-started/syntax-analysis",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:94fa03ad3b5f5d27",
+      "technology_id": "csharp",
+      "title": "System.Delegate and the delegate keyword",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "Delegate and the delegate keyword"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/delegate-class",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9c77ffae43a65581",
+      "technology_id": "csharp",
+      "title": "Task asynchronous programming model",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/task-asynchronous-programming-model",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1d872d7fe869873d",
+      "technology_id": "csharp",
+      "title": "The .NET Compiler Platform SDK (Roslyn APIs) overview",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "NET Compiler Platform SDK (Roslyn APIs) overview"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:12499f94664fb77d",
+      "technology_id": "csharp",
+      "title": "The updated .NET event pattern",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        "NET event pattern"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/modern-events",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6494c584c81284e8",
+      "technology_id": "csharp",
+      "title": "Top-level statements",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/program-structure/top-level-statements",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:44815349c1aa7eed",
+      "technology_id": "csharp",
+      "title": "Tour of C#",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:697cdda0642971e8",
+      "technology_id": "csharp",
+      "title": "Translate expressions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/expression-trees/expression-trees-translating",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bfab1aac6c522133",
+      "technology_id": "csharp",
+      "title": "Tuples and deconstruction",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/tuples",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:da55a04f138f934b",
+      "technology_id": "csharp",
+      "title": "Tuples and types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/tuples-and-types",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:a96a7df2c7c33de6",
+      "technology_id": "csharp",
+      "title": "Tutorial - Write a custom string interpolation handler",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/performance/interpolated-string-handler",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:1957cba7f4a67c81",
+      "technology_id": "csharp",
+      "title": "Tutorial - reduce allocations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/performance/ref-tutorial",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d110560077b32bbb",
+      "technology_id": "csharp",
+      "title": "Tutorial: Combine C# techniques to generate badge labels",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [
+        " techniques to generate badge labels"
+      ],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/functional-techniques",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:6530e47cdddb7781",
+      "technology_id": "csharp",
+      "title": "Tutorial: Define and use attributes",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/reflection-and-attributes/attribute-tutorial",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:51d3338ba740d079",
+      "technology_id": "csharp",
+      "title": "Tutorial: Writing queries in C#",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/get-started/walkthrough-writing-queries-linq",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c24fc78040586540",
+      "technology_id": "csharp",
+      "title": "Type conversions, casting, and boxing",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/conversions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:56aef255a72d5c62",
+      "technology_id": "csharp",
+      "title": "Type patterns",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/type-patterns",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:293fb603646031fc",
+      "technology_id": "csharp",
+      "title": "Type relationships in LINQ query operations",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/get-started/type-relationships-in-linq-query-operations",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d57f2c3e4149c624",
+      "technology_id": "csharp",
+      "title": "Understand the compiler API model",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/compiler-api-model",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:256a2a75268634f7",
+      "technology_id": "csharp",
+      "title": "Use Variance for Func and Action Generic Delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/using-variance-for-func-and-action-generic-delegates",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c1941d2b2b53b6b4",
+      "technology_id": "csharp",
+      "title": "Use Variance in Delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/using-variance-in-delegates",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:36f2b9914c8b161e",
+      "technology_id": "csharp",
+      "title": "Use Variance in Interfaces for Generic Collections",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/using-variance-in-interfaces-for-generic-collections",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:fc75a7faccc964a7",
+      "technology_id": "csharp",
+      "title": "Use indexed properties in COM interop programming",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/how-to-use-indexed-properties-in-com-interop-programming",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0407b0f70640a9d7",
+      "technology_id": "csharp",
+      "title": "Use named and optional arguments in Office programming",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/how-to-use-named-and-optional-arguments-in-office-programming",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:b859b75c595fab9a",
+      "technology_id": "csharp",
+      "title": "Use platform invoke to play a WAV file",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/how-to-use-platform-invoke-to-play-a-wave-file",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:caafc2b40a1f0409",
+      "technology_id": "csharp",
+      "title": "Use record types",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/records",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:4d61face0b40f8a4",
+      "technology_id": "csharp",
+      "title": "Use string interpolation",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/string-interpolation",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cd638377ce57f82b",
+      "technology_id": "csharp",
+      "title": "Using Delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/using-delegates",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9f4fbf5a854c1d26",
+      "technology_id": "csharp",
+      "title": "Using Indexers",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/indexers/using-indexers",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:bd9abaf434dc188d",
+      "technology_id": "csharp",
+      "title": "Using Properties",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-properties",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:c6b89aa4624ef260",
+      "technology_id": "csharp",
+      "title": "Using constructors",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-constructors",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:d1f817baf6b19473",
+      "technology_id": "csharp",
+      "title": "Using exceptions",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/using-exceptions",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:10e3ad9e9e77b9c0",
+      "technology_id": "csharp",
+      "title": "Using type 'dynamic'",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/using-type-dynamic",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:dc6f84f23fd57aa3",
+      "technology_id": "csharp",
+      "title": "Variance in Delegates",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/variance-in-delegates",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:23e6c4fbf66d58c8",
+      "technology_id": "csharp",
+      "title": "Variance in Generic Interfaces",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/covariance-contravariance/variance-in-generic-interfaces",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:039ac5b6888afc5a",
+      "technology_id": "csharp",
+      "title": "Version compatibility",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/version-update-considerations",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:9f0a494eae6b4efd",
+      "technology_id": "csharp",
+      "title": "Versioning",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/versioning",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e47b67c45e36fc10",
+      "technology_id": "csharp",
+      "title": "Versioning with the Override and New Keywords",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/versioning-with-the-override-and-new-keywords",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:abe0a04c4ffcfa6f",
+      "technology_id": "csharp",
+      "title": "Walkthrough: Creating and using dynamic objects",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/advanced-topics/interop/walkthrough-creating-and-using-dynamic-objects",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:682286b9cc5e6d66",
+      "technology_id": "csharp",
+      "title": "What you can build",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/what-you-can-build",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:0a164894fff117a2",
+      "technology_id": "csharp",
+      "title": "Work with LINQ",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/tutorials/working-with-linq",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:cc7af643222a41d1",
+      "technology_id": "csharp",
+      "title": "Work with a workspace",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/work-with-workspace",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e7d8fde206cd1c70",
+      "technology_id": "csharp",
+      "title": "Work with semantics",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/work-with-semantics",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:5d860febb40ae8d8",
+      "technology_id": "csharp",
+      "title": "Work with syntax",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/roslyn-sdk/work-with-syntax",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:ab3f9db7858cf457",
+      "technology_id": "csharp",
+      "title": "Write LINQ queries",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/linq/get-started/write-linq-queries",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
+    },
+    {
+      "id": "csharp:docs:e2f1051b694c0cfb",
+      "technology_id": "csharp",
+      "title": "nameof operator",
+      "tags": [
+        "documentation",
+        "csharp"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/strings/nameof",
+      "description": "Microsoft C# guide · Open the reference for details and examples."
     }
   ]
 }

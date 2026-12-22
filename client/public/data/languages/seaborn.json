@@ -1,5 +1,5 @@
 {
-  "version": "471c776d2b712699b7c7",
+  "version": "b8cdaa927a949150062f",
   "language": {
     "id": "seaborn",
     "name": "Seaborn",
@@ -12,12 +12,14 @@
       "statistical-graphics",
       "visualization"
     ],
-    "count": 201,
+    "count": 206,
     "version_label": "0.13.2",
     "inventory_sha256": "f7166637d1435a8be200795917d8b091addf5672fce334667311174e6e2948e3",
     "inventory_url": "https://seaborn.pydata.org/objects.inv",
     "api_symbols": 197,
-    "unresolved_signatures": 0
+    "unresolved_signatures": 0,
+    "directory_count": 0,
+    "recipe_count": 5
   },
   "results": [
     {
@@ -4651,6 +4653,126 @@
         "seaborn xkcd palette",
         "seaborn xkcd colors"
       ]
+    },
+    {
+      "id": "seaborn:recipe:guide-bar-count",
+      "technology_id": "seaborn",
+      "title": "Plot totals instead of average bar heights",
+      "syntax": "sns.barplot(x=groups, y=values, estimator=\"sum\", errorbar=None)",
+      "description": "A bar estimates the mean by default. For a total, switch to sum and disable uncertainty bars. The two A observations below give a height of five, not 2.5.",
+      "example": "import seaborn as sns\nax = sns.barplot(x=[\"A\", \"A\", \"B\"], y=[2, 3, 1],\n                 estimator=\"sum\", errorbar=None)\nax.set_ylabel(\"Total units\")",
+      "tags": [
+        "bar charts",
+        "understand"
+      ],
+      "search_phrases": [
+        "barplot wrong values",
+        "sum instead of mean",
+        "remove error bars"
+      ],
+      "category": "bar charts",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.barplot.html",
+      "docs_url": "https://seaborn.pydata.org/generated/seaborn.barplot.html",
+      "source_url": "https://seaborn.pydata.org/generated/seaborn.barplot.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "seaborn:recipe:guide-heat-labels",
+      "technology_id": "seaborn",
+      "title": "Format decimal values in heatmap cells",
+      "syntax": "sns.heatmap(matrix, annot=True, fmt=\".2f\")",
+      "description": "Integer format d is incompatible with floating-point cells. Use fixed-point formatting for the annotations without rounding the underlying matrix.",
+      "example": "import seaborn as sns\nax = sns.heatmap([[1.0, 0.125], [0.125, 1.0]],\n                 annot=True, fmt=\".2f\", vmin=-1, vmax=1, center=0)",
+      "tags": [
+        "heatmaps",
+        "debug"
+      ],
+      "search_phrases": [
+        "unknown format code d for object of type float",
+        "show values on heatmap",
+        "heatmap two decimal places"
+      ],
+      "category": "heatmaps",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.heatmap.html",
+      "docs_url": "https://seaborn.pydata.org/generated/seaborn.heatmap.html",
+      "source_url": "https://seaborn.pydata.org/generated/seaborn.heatmap.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "seaborn:recipe:guide-individual-lines",
+      "technology_id": "seaborn",
+      "title": "Show one line per subject",
+      "syntax": "sns.lineplot(x=x, y=y, units=subject, estimator=None)",
+      "description": "Use units to identify repeated measurements and disable aggregation. The two subjects below get separate lines instead of a single average trajectory.",
+      "example": "import seaborn as sns\nax = sns.lineplot(x=[1, 2, 1, 2], y=[3, 6, 4, 2],\n                  units=[\"A\", \"A\", \"B\", \"B\"], estimator=None)",
+      "tags": [
+        "line charts",
+        "build"
+      ],
+      "search_phrases": [
+        "lineplot averaging duplicate x values",
+        "plot individual trajectories",
+        "disable aggregation"
+      ],
+      "category": "line charts",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.lineplot.html",
+      "docs_url": "https://seaborn.pydata.org/generated/seaborn.lineplot.html",
+      "source_url": "https://seaborn.pydata.org/generated/seaborn.lineplot.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "seaborn:recipe:guide-histogram",
+      "technology_id": "seaborn",
+      "title": "Center histogram bars on integers",
+      "syntax": "sns.histplot(x=values, discrete=True)",
+      "description": "Use discrete bins for small integer counts. Each bar spans one unit and is centered on the observed integer rather than starting at it.",
+      "example": "import seaborn as sns\nax = sns.histplot(x=[0, 1, 1, 2, 2, 2], discrete=True)\nax.set_xlabel(\"Visits\")",
+      "tags": [
+        "histograms",
+        "build"
+      ],
+      "search_phrases": [
+        "one bin per integer",
+        "histogram bars misaligned",
+        "plot discrete counts"
+      ],
+      "category": "histograms",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.histplot.html",
+      "docs_url": "https://seaborn.pydata.org/generated/seaborn.histplot.html",
+      "source_url": "https://seaborn.pydata.org/generated/seaborn.histplot.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "seaborn:recipe:guide-no-bootstrap",
+      "technology_id": "seaborn",
+      "title": "Skip bootstrap work for a quick mean plot",
+      "syntax": "sns.barplot(x=x, y=y, errorbar=None)",
+      "description": "If you only need point estimates during exploration, turn off the default confidence intervals to skip bootstrap resampling. Restore intervals when uncertainty matters.",
+      "example": "import seaborn as sns\nax = sns.barplot(x=[\"A\", \"A\", \"B\", \"B\"],\n                 y=[1, 3, 4, 6], errorbar=None)",
+      "tags": [
+        "bar charts",
+        "optimize"
+      ],
+      "search_phrases": [
+        "slow barplot",
+        "disable bootstrapping",
+        "plot mean without confidence interval"
+      ],
+      "category": "bar charts",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://seaborn.pydata.org/generated/seaborn.barplot.html",
+      "docs_url": "https://seaborn.pydata.org/generated/seaborn.barplot.html",
+      "source_url": "https://seaborn.pydata.org/generated/seaborn.barplot.html",
+      "source_kind": "editorial-recipe"
     }
   ]
 }

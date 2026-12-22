@@ -139,6 +139,8 @@ function phrase(query, topic) {
 
 function rank(row, query, q, tokens) {
     const { title, tags, aliases, intent, text } = row;
+    // Documentation pointers must not displace a worked answer to a curated task.
+    if (row.item.record_type === 'documentation' && (title === query || title === q)) return 95;
     if (title === query) return 120;
     if (title === q) return 110;
     if (intent.includes(q)) return 100;

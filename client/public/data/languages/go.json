@@ -1,5 +1,5 @@
 {
-  "version": "9bde63482972cb842a7e",
+  "version": "0601cda24a253488e82c",
   "generated_at": "2026-12-18T15:24:39.136896+00:00",
   "documentation_version": "1.27",
   "source_manifest": {
@@ -25,7 +25,9 @@
     "aliases": [
       "golang"
     ],
-    "count": 166
+    "count": 357,
+    "directory_count": 186,
+    "recipe_count": 5
   },
   "results": [
     {
@@ -7084,6 +7086,2544 @@
       "search_phrases": [
         "go unicode value"
       ]
+    },
+    {
+      "id": "go:recipe:guide-nil-map",
+      "technology_id": "go",
+      "title": "Initialize a map before assigning keys",
+      "syntax": "m := make(map[string]int)",
+      "description": "A nil map allows reads but not writes. Allocate the map before counting the first occurrence; missing integer values start at zero.",
+      "example": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    counts := make(map[string]int)\n    for _, s := range []string{\"a\", \"b\", \"a\"} {\n        counts[s]++\n    }\n    fmt.Println(counts[\"a\"]) // 2\n}",
+      "tags": [
+        "maps",
+        "debug"
+      ],
+      "search_phrases": [
+        "panic: assignment to entry in nil map",
+        "initialize empty map",
+        "count word occurrences"
+      ],
+      "category": "maps",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://go.dev/blog/maps",
+      "docs_url": "https://go.dev/blog/maps",
+      "source_url": "https://go.dev/blog/maps",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "go:recipe:guide-map-ok",
+      "technology_id": "go",
+      "title": "Distinguish a missing key from zero",
+      "syntax": "value, ok := m[key]",
+      "description": "A one-value lookup gives zero in both cases. Use the second result to tell whether the key exists.",
+      "example": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    stock := map[string]int{\"tea\": 0}\n    n, ok := stock[\"tea\"]\n    fmt.Println(n, ok) // 0 true\n    n, ok = stock[\"jam\"]\n    fmt.Println(n, ok) // 0 false\n}",
+      "tags": [
+        "maps",
+        "understand"
+      ],
+      "search_phrases": [
+        "check if key exists in map",
+        "comma ok idiom",
+        "map returns zero"
+      ],
+      "category": "maps",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://go.dev/blog/maps",
+      "docs_url": "https://go.dev/blog/maps",
+      "source_url": "https://go.dev/blog/maps",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "go:recipe:guide-copy-slice",
+      "technology_id": "go",
+      "title": "Edit a slice without changing its source",
+      "syntax": "dst := make([]int, len(src)); copy(dst, src)",
+      "description": "Slicing alone shares the backing array. Copy the elements into new storage before editing. This is a shallow copy.",
+      "example": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    src := []int{1, 2}\n    dst := make([]int, len(src))\n    copy(dst, src)\n    dst[0] = 9\n    fmt.Println(src, dst) // [1 2] [9 2]\n}",
+      "tags": [
+        "slices",
+        "debug"
+      ],
+      "search_phrases": [
+        "slice changes original array",
+        "clone slice",
+        "copy slice without aliasing"
+      ],
+      "category": "slices",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://go.dev/blog/slices-intro",
+      "docs_url": "https://go.dev/blog/slices-intro",
+      "source_url": "https://go.dev/blog/slices-intro",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "go:recipe:guide-capacity",
+      "technology_id": "go",
+      "title": "Reserve space for appended results",
+      "syntax": "make([]int, 0, len(src))",
+      "description": "Start at length zero and reserve an upper bound to avoid growth during append. A full initial length would leave unwanted zeros before the results.",
+      "example": "package main\n\nimport \"fmt\"\n\nfunc main() {\n    src := []int{1, 2, 4}\n    even := make([]int, 0, len(src))\n    for _, n := range src {\n        if n%2 == 0 { even = append(even, n) }\n    }\n    fmt.Println(even) // [2 4]\n}",
+      "tags": [
+        "slices",
+        "optimize"
+      ],
+      "search_phrases": [
+        "preallocate slice",
+        "append adds extra zeros",
+        "length vs capacity"
+      ],
+      "category": "slices",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://go.dev/blog/slices-intro",
+      "docs_url": "https://go.dev/blog/slices-intro",
+      "source_url": "https://go.dev/blog/slices-intro",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "go:recipe:guide-atoi",
+      "technology_id": "go",
+      "title": "Parse a decimal argument and handle errors",
+      "syntax": "n, err := strconv.Atoi(text)",
+      "description": "Check the error before using the integer. Invalid input is not the same as a valid zero.",
+      "example": "package main\n\nimport \"fmt\"\nimport \"strconv\"\n\nfunc main() {\n    n, err := strconv.Atoi(\"42\")\n    if err != nil {\n        fmt.Println(\"expected an integer\")\n        return\n    }\n    fmt.Println(n) // 42\n}",
+      "tags": [
+        "numbers",
+        "build"
+      ],
+      "search_phrases": [
+        "convert string to int",
+        "strconv.Atoi: parsing",
+        "invalid syntax parsing number"
+      ],
+      "category": "numbers",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://pkg.go.dev/strconv#Atoi",
+      "docs_url": "https://pkg.go.dev/strconv#Atoi",
+      "source_url": "https://pkg.go.dev/strconv#Atoi",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "go:docs:078a55d7ba9eca59",
+      "technology_id": "go",
+      "title": "archive/tar",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/archive/tar@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:dc19c7467ce3e79a",
+      "technology_id": "go",
+      "title": "archive/zip",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/archive/zip@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8b38e3ac8ca98cd3",
+      "technology_id": "go",
+      "title": "bufio",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/bufio@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:9995412db4328845",
+      "technology_id": "go",
+      "title": "builtin",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/builtin@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:bbc84018cfc4b0ce",
+      "technology_id": "go",
+      "title": "bytes",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/bytes@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:73d974b7dfe0657e",
+      "technology_id": "go",
+      "title": "cmp",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/cmp@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:0f47a6f0f8b40e68",
+      "technology_id": "go",
+      "title": "compress/bzip2",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/compress/bzip2@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:99a1c623092b069d",
+      "technology_id": "go",
+      "title": "compress/flate",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/compress/flate@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:ec4ff8001b2ddbb4",
+      "technology_id": "go",
+      "title": "compress/gzip",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/compress/gzip@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f649e2859415dcfe",
+      "technology_id": "go",
+      "title": "compress/lzw",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/compress/lzw@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:547652e1eeb5d8f4",
+      "technology_id": "go",
+      "title": "compress/zlib",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/compress/zlib@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a79c0bd772ffbda7",
+      "technology_id": "go",
+      "title": "container/heap",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/container/heap@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:def64b7b850dd52f",
+      "technology_id": "go",
+      "title": "container/list",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/container/list@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2406bcbee898df14",
+      "technology_id": "go",
+      "title": "container/ring",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/container/ring@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:196fa5137ccd1f31",
+      "technology_id": "go",
+      "title": "context",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/context@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:530e4ba6faac806d",
+      "technology_id": "go",
+      "title": "crypto",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:cb3f36bc0a15c9ae",
+      "technology_id": "go",
+      "title": "crypto/aes",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/aes@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e84bc18d614f025e",
+      "technology_id": "go",
+      "title": "crypto/cipher",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/cipher@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:595243be7a44a989",
+      "technology_id": "go",
+      "title": "crypto/des",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/des@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:eb9acf0d87efe8aa",
+      "technology_id": "go",
+      "title": "crypto/dsa",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/dsa@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:10df37aa844b6f44",
+      "technology_id": "go",
+      "title": "crypto/ecdh",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/ecdh@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b4fc5c17af786feb",
+      "technology_id": "go",
+      "title": "crypto/ecdsa",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/ecdsa@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b0c9df7e4fce090b",
+      "technology_id": "go",
+      "title": "crypto/ed25519",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/ed25519@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:0cff82f9c946565b",
+      "technology_id": "go",
+      "title": "crypto/elliptic",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/elliptic@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:25463adeb7ad40ea",
+      "technology_id": "go",
+      "title": "crypto/fips140",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/fips140@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b20197d5b8e99e2a",
+      "technology_id": "go",
+      "title": "crypto/hkdf",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/hkdf@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:42002d7d2a3eafc4",
+      "technology_id": "go",
+      "title": "crypto/hmac",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/hmac@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:da9655c02322859a",
+      "technology_id": "go",
+      "title": "crypto/hpke",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/hpke@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:6f1a3e5b00e13c87",
+      "technology_id": "go",
+      "title": "crypto/md5",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/md5@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:627ee95ac16b09bf",
+      "technology_id": "go",
+      "title": "crypto/mldsa",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/mldsa@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:77b933f54bc33269",
+      "technology_id": "go",
+      "title": "crypto/mlkem",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/mlkem@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a4c29aa204c17c01",
+      "technology_id": "go",
+      "title": "crypto/mlkem/mlkemtest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/mlkem/mlkemtest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f133856b53d73aa6",
+      "technology_id": "go",
+      "title": "crypto/pbkdf2",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/pbkdf2@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4e26654dbc46a0fa",
+      "technology_id": "go",
+      "title": "crypto/rand",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/rand@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2e33c160d64652d3",
+      "technology_id": "go",
+      "title": "crypto/rc4",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/rc4@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e4ef346c99b4b38e",
+      "technology_id": "go",
+      "title": "crypto/rsa",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/rsa@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4ec7983773fcffe0",
+      "technology_id": "go",
+      "title": "crypto/sha1",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/sha1@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8ddabe1113cb62bd",
+      "technology_id": "go",
+      "title": "crypto/sha256",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/sha256@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c2a05e9bb5dbc6c9",
+      "technology_id": "go",
+      "title": "crypto/sha3",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/sha3@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:0cd2bed2d9cccb12",
+      "technology_id": "go",
+      "title": "crypto/sha512",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/sha512@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:759efef3905ce9a2",
+      "technology_id": "go",
+      "title": "crypto/subtle",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/subtle@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e6cb0bc70a57a777",
+      "technology_id": "go",
+      "title": "crypto/tls",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/tls@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:ab367aa0869baf74",
+      "technology_id": "go",
+      "title": "crypto/x509",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/x509@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:19acbf2cda5c6854",
+      "technology_id": "go",
+      "title": "crypto/x509/pkix",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/crypto/x509/pkix@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c1cb81a934d4ea39",
+      "technology_id": "go",
+      "title": "database/sql",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/database/sql@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:7b8bbe1b91c9ac28",
+      "technology_id": "go",
+      "title": "database/sql/driver",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/database/sql/driver@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:0971a89dac3ba24d",
+      "technology_id": "go",
+      "title": "debug/buildinfo",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/buildinfo@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:803a5125e8f76db3",
+      "technology_id": "go",
+      "title": "debug/dwarf",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/dwarf@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:694350fbf7768353",
+      "technology_id": "go",
+      "title": "debug/elf",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/elf@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2bb82bc0ee433be4",
+      "technology_id": "go",
+      "title": "debug/gosym",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/gosym@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:1fc027dc6a7d0627",
+      "technology_id": "go",
+      "title": "debug/macho",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/macho@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a2dcfc63d09d7881",
+      "technology_id": "go",
+      "title": "debug/pe",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/pe@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f36a5730b84caaf4",
+      "technology_id": "go",
+      "title": "debug/plan9obj",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/debug/plan9obj@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:3df6216a350467f2",
+      "technology_id": "go",
+      "title": "embed",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/embed@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4d55365bd7a177da",
+      "technology_id": "go",
+      "title": "encoding",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2804be977d84ed9d",
+      "technology_id": "go",
+      "title": "encoding/ascii85",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/ascii85@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e805060104288906",
+      "technology_id": "go",
+      "title": "encoding/asn1",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/asn1@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:00c8c882d21023fa",
+      "technology_id": "go",
+      "title": "encoding/base32",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/base32@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:fb7514668158cef6",
+      "technology_id": "go",
+      "title": "encoding/base64",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/base64@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e893a9baf911b54c",
+      "technology_id": "go",
+      "title": "encoding/binary",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/binary@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:40bf705d93bdb10b",
+      "technology_id": "go",
+      "title": "encoding/csv",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/csv@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:01aaa94ffa278cd6",
+      "technology_id": "go",
+      "title": "encoding/gob",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/gob@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:797801bc68e124a0",
+      "technology_id": "go",
+      "title": "encoding/hex",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/hex@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8446e363838d817c",
+      "technology_id": "go",
+      "title": "encoding/json",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/json@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8be3be0d982f9429",
+      "technology_id": "go",
+      "title": "encoding/json/jsontext",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/json/jsontext@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:cc804c5a2aab8a6e",
+      "technology_id": "go",
+      "title": "encoding/json/v2",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/json/v2@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b72d1b29467a799a",
+      "technology_id": "go",
+      "title": "encoding/pem",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/pem@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a393420543f83f70",
+      "technology_id": "go",
+      "title": "encoding/xml",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/encoding/xml@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4af02e3eb3462c1f",
+      "technology_id": "go",
+      "title": "errors",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/errors@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2ab4919a4b40e57c",
+      "technology_id": "go",
+      "title": "expvar",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/expvar@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:121cfc8c485b9d11",
+      "technology_id": "go",
+      "title": "flag",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/flag@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f9900bf606a65430",
+      "technology_id": "go",
+      "title": "fmt",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/fmt@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:cd34368a3aeab6fe",
+      "technology_id": "go",
+      "title": "go/ast",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/ast@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b38e0d8ddf6addbe",
+      "technology_id": "go",
+      "title": "go/build",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/build@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f0e80f0daf0b722a",
+      "technology_id": "go",
+      "title": "go/build/constraint",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/build/constraint@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:62123b638118084c",
+      "technology_id": "go",
+      "title": "go/constant",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/constant@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8d5b713b12e27698",
+      "technology_id": "go",
+      "title": "go/doc",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/doc@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c22a6a22fa162832",
+      "technology_id": "go",
+      "title": "go/doc/comment",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/doc/comment@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a154a55f6a3f4390",
+      "technology_id": "go",
+      "title": "go/format",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/format@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:74805252955658c7",
+      "technology_id": "go",
+      "title": "go/importer",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/importer@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:d77ae725874eff18",
+      "technology_id": "go",
+      "title": "go/parser",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/parser@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:dbc987f39292c3da",
+      "technology_id": "go",
+      "title": "go/printer",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/printer@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e4e79d8ea7104953",
+      "technology_id": "go",
+      "title": "go/scanner",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/scanner@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:6655b3e710e1391d",
+      "technology_id": "go",
+      "title": "go/token",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/token@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b430169b04485cde",
+      "technology_id": "go",
+      "title": "go/types",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/types@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8115837666b4a053",
+      "technology_id": "go",
+      "title": "go/version",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/go/version@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:02866913a574c70c",
+      "technology_id": "go",
+      "title": "hash",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/hash@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c6a1191f1af1e032",
+      "technology_id": "go",
+      "title": "hash/adler32",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/hash/adler32@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:72815e49aeb00567",
+      "technology_id": "go",
+      "title": "hash/crc32",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/hash/crc32@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:d9f3f931d0ec832a",
+      "technology_id": "go",
+      "title": "hash/crc64",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/hash/crc64@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:fa493d42f2f181f6",
+      "technology_id": "go",
+      "title": "hash/fnv",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/hash/fnv@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:57a757d59d38da86",
+      "technology_id": "go",
+      "title": "hash/maphash",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/hash/maphash@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:9b691e85cf4ab562",
+      "technology_id": "go",
+      "title": "html",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/html@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:d07ecb83b085e093",
+      "technology_id": "go",
+      "title": "html/template",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/html/template@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8bee62ad1f4f93bb",
+      "technology_id": "go",
+      "title": "image",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c637049d0f6e8600",
+      "technology_id": "go",
+      "title": "image/color",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image/color@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:37b7be121b9398a2",
+      "technology_id": "go",
+      "title": "image/color/palette",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image/color/palette@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:9bc7cff2551854d8",
+      "technology_id": "go",
+      "title": "image/draw",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image/draw@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:288687d196a5feb1",
+      "technology_id": "go",
+      "title": "image/gif",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image/gif@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:bc952d52f18b0088",
+      "technology_id": "go",
+      "title": "image/jpeg",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image/jpeg@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:d67e722957bea33b",
+      "technology_id": "go",
+      "title": "image/png",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/image/png@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:1fefd66265a9d74d",
+      "technology_id": "go",
+      "title": "index/suffixarray",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/index/suffixarray@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:5c35060b8f2ca1ce",
+      "technology_id": "go",
+      "title": "io",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/io@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:3e80ffb07cdb9911",
+      "technology_id": "go",
+      "title": "io/fs",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/io/fs@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:0f34531909c9fb5f",
+      "technology_id": "go",
+      "title": "io/ioutil",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/io/ioutil@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8ec87c2bff07d9f2",
+      "technology_id": "go",
+      "title": "iter",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/iter@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:7dcb3d7dcb05a05c",
+      "technology_id": "go",
+      "title": "log",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/log@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:9d823c2f7659f468",
+      "technology_id": "go",
+      "title": "log/slog",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/log/slog@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a0bfd3182e9740b2",
+      "technology_id": "go",
+      "title": "log/syslog",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/log/syslog@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:5f61140de2e1c6d3",
+      "technology_id": "go",
+      "title": "maps",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/maps@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:7c0de9915913fac2",
+      "technology_id": "go",
+      "title": "math",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/math@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e65f46ac491df3e3",
+      "technology_id": "go",
+      "title": "math/big",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/math/big@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:abaac00eaa45d32b",
+      "technology_id": "go",
+      "title": "math/bits",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/math/bits@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f0814c2735d55dbc",
+      "technology_id": "go",
+      "title": "math/cmplx",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/math/cmplx@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4ddfaca4e06ed7a1",
+      "technology_id": "go",
+      "title": "math/rand",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/math/rand@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:056c5d291aaddd47",
+      "technology_id": "go",
+      "title": "math/rand/v2",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/math/rand/v2@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:48bac8cccaf0194a",
+      "technology_id": "go",
+      "title": "mime",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/mime@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:88034d1a0d3b01b0",
+      "technology_id": "go",
+      "title": "mime/multipart",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/mime/multipart@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e03c7ee29ac9cf44",
+      "technology_id": "go",
+      "title": "mime/quotedprintable",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/mime/quotedprintable@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2566b979217923f6",
+      "technology_id": "go",
+      "title": "net",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e6e7072d994439b8",
+      "technology_id": "go",
+      "title": "net/http",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:213a965d7ab411a3",
+      "technology_id": "go",
+      "title": "net/http/cgi",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/cgi@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:10dae6f077203a9c",
+      "technology_id": "go",
+      "title": "net/http/cookiejar",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/cookiejar@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2d8c05f30229970e",
+      "technology_id": "go",
+      "title": "net/http/fcgi",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/fcgi@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2f4fd2cecbf8e9a0",
+      "technology_id": "go",
+      "title": "net/http/httptest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/httptest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:83bd8b4c09ae4edf",
+      "technology_id": "go",
+      "title": "net/http/httptrace",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/httptrace@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:d00a947de437db5d",
+      "technology_id": "go",
+      "title": "net/http/httputil",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/httputil@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:67674a8df2e4c7df",
+      "technology_id": "go",
+      "title": "net/http/pprof",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/http/pprof@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:d4bc39440e81d915",
+      "technology_id": "go",
+      "title": "net/mail",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/mail@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:665be6f55cb94650",
+      "technology_id": "go",
+      "title": "net/netip",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/netip@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a496de425d8414da",
+      "technology_id": "go",
+      "title": "net/rpc",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/rpc@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:dbbd3827715fb676",
+      "technology_id": "go",
+      "title": "net/rpc/jsonrpc",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/rpc/jsonrpc@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4e1b67d30e211367",
+      "technology_id": "go",
+      "title": "net/smtp",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/smtp@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e69340fecd506fee",
+      "technology_id": "go",
+      "title": "net/textproto",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/textproto@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:cefeb3c9aeb4b4d8",
+      "technology_id": "go",
+      "title": "net/url",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/net/url@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:b3f4b071c188f35d",
+      "technology_id": "go",
+      "title": "os",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/os@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:ff9ae272c024a7fd",
+      "technology_id": "go",
+      "title": "os/exec",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/os/exec@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:ff1ab6dcadd4ddd7",
+      "technology_id": "go",
+      "title": "os/signal",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/os/signal@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8dc5fc73d86dfa6b",
+      "technology_id": "go",
+      "title": "os/user",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/os/user@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8537f6f3cc5654d0",
+      "technology_id": "go",
+      "title": "path",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/path@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:47de8f252d4f24e4",
+      "technology_id": "go",
+      "title": "path/filepath",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/path/filepath@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:0efe487ecfa08c54",
+      "technology_id": "go",
+      "title": "plugin",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/plugin@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a3ad0388b06d83ef",
+      "technology_id": "go",
+      "title": "reflect",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/reflect@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:3e21dbbd2e42365b",
+      "technology_id": "go",
+      "title": "regexp",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/regexp@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c83b46b6f910fcdb",
+      "technology_id": "go",
+      "title": "regexp/syntax",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/regexp/syntax@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4ddb7589f7f91921",
+      "technology_id": "go",
+      "title": "runtime",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:20dd04aeedcc8b9a",
+      "technology_id": "go",
+      "title": "runtime/cgo",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/cgo@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:e0164b2c88ec226e",
+      "technology_id": "go",
+      "title": "runtime/coverage",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/coverage@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:7f08bbd1b9166a72",
+      "technology_id": "go",
+      "title": "runtime/debug",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/debug@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f7654e64ca89aa0f",
+      "technology_id": "go",
+      "title": "runtime/metrics",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/metrics@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4bab9e1ec68bdd42",
+      "technology_id": "go",
+      "title": "runtime/pprof",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/pprof@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:ffec51626fd09462",
+      "technology_id": "go",
+      "title": "runtime/race",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/race@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:cdf6a4f6a39c3fbf",
+      "technology_id": "go",
+      "title": "runtime/secret",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/secret@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:2a77e22eae8f7dac",
+      "technology_id": "go",
+      "title": "runtime/trace",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/runtime/trace@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c994b30ecf718f2d",
+      "technology_id": "go",
+      "title": "simd",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/simd@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:1f9f3e1219945893",
+      "technology_id": "go",
+      "title": "simd/archsimd",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/simd/archsimd@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:1bfa9970e2b3f2b8",
+      "technology_id": "go",
+      "title": "slices",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/slices@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:06271bc0f4514175",
+      "technology_id": "go",
+      "title": "sort",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/sort@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:35b6b498024aca00",
+      "technology_id": "go",
+      "title": "std",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/std@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:7ac2d19cd6a3901f",
+      "technology_id": "go",
+      "title": "strconv",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/strconv@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:4a00811990c64916",
+      "technology_id": "go",
+      "title": "strings",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/strings@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:83918339dbb1cb47",
+      "technology_id": "go",
+      "title": "structs",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/structs@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:ce376cee8ac6d7c2",
+      "technology_id": "go",
+      "title": "sync",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/sync@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:dec3e8d9560ea159",
+      "technology_id": "go",
+      "title": "sync/atomic",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/sync/atomic@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:58e259f40186884c",
+      "technology_id": "go",
+      "title": "syscall",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/syscall@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:cb3c63b60cbc18ac",
+      "technology_id": "go",
+      "title": "syscall/js",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/syscall/js@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:dfcc31ae6882c48f",
+      "technology_id": "go",
+      "title": "testing",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:523fa6692827a1e7",
+      "technology_id": "go",
+      "title": "testing/cryptotest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing/cryptotest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8a924cfa47a50a8a",
+      "technology_id": "go",
+      "title": "testing/fstest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing/fstest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:a76c6063677d9ec1",
+      "technology_id": "go",
+      "title": "testing/iotest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing/iotest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:10973d692268816f",
+      "technology_id": "go",
+      "title": "testing/quick",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing/quick@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:6cebc878d44c07f1",
+      "technology_id": "go",
+      "title": "testing/slogtest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing/slogtest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:446c4db459a24f58",
+      "technology_id": "go",
+      "title": "testing/synctest",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/testing/synctest@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:de5909d1a950557c",
+      "technology_id": "go",
+      "title": "text/scanner",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/text/scanner@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:3bd5bac8e766ab9c",
+      "technology_id": "go",
+      "title": "text/tabwriter",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/text/tabwriter@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:8d502021d123afaa",
+      "technology_id": "go",
+      "title": "text/template",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/text/template@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:1f67bb758ace42e7",
+      "technology_id": "go",
+      "title": "text/template/parse",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/text/template/parse@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:709a8459e168196e",
+      "technology_id": "go",
+      "title": "time",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/time@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:c68ad33af4f1bba0",
+      "technology_id": "go",
+      "title": "time/tzdata",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/time/tzdata@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:5bf818733d5f5802",
+      "technology_id": "go",
+      "title": "unicode",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/unicode@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:84c83608a08fda58",
+      "technology_id": "go",
+      "title": "unicode/utf16",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/unicode/utf16@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:db2bb26fc16f6d71",
+      "technology_id": "go",
+      "title": "unicode/utf8",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/unicode/utf8@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:db8825f70137e787",
+      "technology_id": "go",
+      "title": "unique",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/unique@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:54c18b4efe134b72",
+      "technology_id": "go",
+      "title": "unsafe",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/unsafe@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:9624236d5dc51778",
+      "technology_id": "go",
+      "title": "uuid",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/uuid@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
+    },
+    {
+      "id": "go:docs:f20f571ed84404e1",
+      "technology_id": "go",
+      "title": "weak",
+      "tags": [
+        "documentation",
+        "go"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://pkg.go.dev/weak@go1.27.5",
+      "description": "Go standard library · Open the reference for details and examples."
     }
   ]
 }

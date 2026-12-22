@@ -1,3 +1,4 @@
+import PageSkeleton from '../components/PageSkeleton';
 import { accountRequest, accountMessage } from '../accountApi';
 import { useEffect, useState } from 'react';
 import { useAuth } from '../context/useAuth';
@@ -18,13 +19,7 @@ export default function Profile() {
         return () => controller.abort();
     }, []);
 
-    if (loading) {
-        return (
-            <div className="text-center my-5">
-                <div className="spinner-border text-success" role="status"></div>
-            </div>
-        );
-    }
+    if (loading) return <PageSkeleton message="Loading profile…" />;
 
     return (
         <div className="row justify-content-center my-5">

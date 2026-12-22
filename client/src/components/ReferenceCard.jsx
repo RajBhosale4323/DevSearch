@@ -8,16 +8,28 @@ const difficultyColors = { beginner: 'success', intermediate: 'warning', advance
 function ReferenceCard({ item, saved, toggleSaved, match, activeTag, setActiveTag, expanded, setExpandedTags }) {
     const color = difficultyColors[item.difficulty] || 'danger';
     const source = item.doc_link || item.docs_url;
-    const visibleTags = expanded ? item.tags : item.tags.slice(0, tagLimit);
-    if (!expanded && item.tags.includes(match) && !visibleTags.includes(match)) {
+    const visibleTags = item.tags.slice(0, tagLimit);
+    if (item.tags.includes(match) && !visibleTags.includes(match)) {
         visibleTags.unshift(match);
     }
+    // Newly revealed buttons follow the disclosure in the tab order.
+    const moreTags = item.tags.slice(tagLimit).filter(tag => !visibleTags.includes(tag));
+    const tagButton = tag => (
+        <button type="button"
+            key={tag}
+            aria-pressed={activeTag === tag}
+            className={`badge tag-pill font-monospace px-2 py-1 ${activeTag === tag ? 'active' : ''}`}
+            onClick={() => setActiveTag(activeTag === tag ? '' : tag)}
+        >
+            #{tag}
+        </button>
+    );
 
     return (
         <div
             className="card syntax-card p-4 shadow-sm"
         >
-            <div className="d-flex justify-content-between align-items-start mb-3">
+            <div className="reference-heading d-flex justify-content-between align-items-start mb-3">
                 <div>
                     <div className="d-flex align-items-center gap-2 mb-1 flex-wrap">
                         <h3 className="h5 fw-bold text-success font-monospace m-0">{item.title}</h3>
@@ -51,15 +63,16 @@ function ReferenceCard({ item, saved, toggleSaved, match, activeTag, setActiveTa
                         href={source}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="btn btn-outline-secondary btn-sm shrink-0"
+                        aria-label={`${item.record_type === 'documentation' ? 'Open docs' : 'Optional source'} for ${item.title} (opens in a new tab)`}
+                        className="btn btn-outline-secondary btn-sm flex-shrink-0"
                     >
-                        Optional source ↗
+                        {item.record_type === 'documentation' ? 'Open docs ↗' : 'Optional source ↗'}
                     </a>
                 )}
             </div>
 
             <button type="button" className="btn btn-sm btn-outline-success align-self-start mb-3"
-                aria-pressed={saved} aria-label={`Bookmark ${item.title}`} onClick={() => toggleSaved(item.id)}>
+                aria-pressed={saved} aria-label={`${saved ? 'Saved' : 'Save'} bookmark: ${item.title}`} onClick={() => toggleSaved(item.id)}>
                 {saved ? '★ Saved' : '☆ Save'}
             </button>
 
@@ -69,25 +82,25 @@ function ReferenceCard({ item, saved, toggleSaved, match, activeTag, setActiveTa
                     <span className="text-secondary small fw-bold text-uppercase d-block mb-1">
                         Syntax
                     </span>
-                    <CodeBlock text={item.syntax} />
+                    <CodeBlock text={item.syntax} label={`syntax for ${item.title}`} />
                 </div>
             )}
 
             {/* Example & Output */}
             {item.example && (
                 <div className="row g-3 mb-3">
-                    <div className="col-md-6">
+                    <div className="col-md-6 d-flex flex-column">
                         <span className="text-secondary small fw-bold text-uppercase d-block mb-1">
                             Example
                         </span>
-                        <CodeBlock text={item.example} example />
+                        <CodeBlock text={item.example} label={`example for ${item.title}`} example />
                     </div>
                     {item.output && (
-                        <div className="col-md-6">
+                        <div className="col-md-6 d-flex flex-column">
                             <span className="text-secondary small fw-bold text-uppercase d-block mb-1">
                                 Output / Returns
                             </span>
-                            <div className="output-box h-100 font-monospace small m-0 d-flex flex-column justify-content-center">
+                            <div className="output-box flex-grow-1 font-monospace small m-0 d-flex flex-column justify-content-center">
                                 <div>
                                     <span className="return-out">Out:</span>{' '}
                                     <span className="text-info">{item.output}</span>
@@ -114,22 +127,14 @@ function ReferenceCard({ item, saved, toggleSaved, match, activeTag, setActiveTa
                     <span className="small text-muted me-1 font-monospace" style={{ fontSize: '0.75rem' }}>
                         Tags:
                     </span>
-                    {visibleTags.map((tag) => (
-                        <button type="button"
-                            key={tag}
-                            aria-pressed={activeTag === tag}
-                            className={`badge tag-pill font-monospace px-2 py-1 ${activeTag === tag ? 'active' : ''}`}
-                            onClick={() => setActiveTag(activeTag === tag ? '' : tag)}
-                        >
-                            #{tag}
-                        </button>
-                    ))}
-                    {item.tags.length > tagLimit && (
+                    {visibleTags.map(tagButton)}
+                    {moreTags.length > 0 && (
                         <button type="button" className="btn btn-link btn-sm p-1" aria-expanded={expanded}
                             onClick={() => setExpandedTags(expanded ? null : item.id)}>
                             {expanded ? 'Fewer tags' : `All ${item.tags.length} tags`}
                         </button>
                     )}
+                    {expanded && moreTags.map(tagButton)}
                 </div>
             )}
         </div>

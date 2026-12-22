@@ -58,6 +58,94 @@ class CatalogueTests(unittest.TestCase):
                     params = ast.parse("def f" + row["syntax"][len(name):] + ": pass").body[0].args
                     cls(**{arg.arg: getattr(sample, arg.arg) for arg in params.args})
 
+    @unittest.skipUnless(
+        all(importlib.util.find_spec(mod) for mod in
+            ("numpy", "pandas", "matplotlib", "seaborn", "bs4", "requests", "jinja2")),
+        "Install the pinned reference requirements to verify local declarations",
+    )
+    def test_reviewed_call_forms(self):
+        from data import api_inventory as api
+
+        for slug, expected in {"numpy": 7, "pandas": 47, "web-scraping": 2, "matplotlib": 37}.items():
+            data = json.loads((PUBLIC / "languages" / f"{slug}.json").read_text())
+            module, pin, *_ = api.SOURCES[slug]
+            self.assertEqual(module.__version__, pin)
+            self.assertEqual(data["language"]["unresolved_signatures"], 0)
+            seen = set()
+            for row in data["results"]:
+                if not row.get("signature_status"):
+                    continue
+                name, kind = row["title"], row["record_type"]
+                obj = api.resolve(name)
+                reviewed = api.reviewed_signature(name, kind, obj)
+                if not reviewed:
+                    continue
+                with self.subTest(name=name):
+                    seen.add(row["id"])
+                    self.assertEqual(api.signature(name, kind), reviewed[:2])
+                    self.assertEqual((row["syntax"], row["signature_status"]), reviewed[:2])
+                    self.assertTrue(row["description"].endswith(reviewed[2]))
+                    self.assertNotIn("(*args, **kwargs)", row["syntax"])
+                    if isinstance(obj, type) and issubclass(obj, BaseException):
+                        for args in ((), ("message",), (1, "details")):
+                            self.assertEqual(obj(*args).args, args)
+                        with self.assertRaises(TypeError):
+                            obj(message="not a keyword")
+            self.assertEqual(len(seen), expected, slug)
+
+        class CustomError(ValueError):
+            def __init__(self, *, code):
+                self.code = code
+
+        self.assertIsNone(api.exception_forms("CustomError", CustomError))
+        self.assertIsNone(api.exception_forms("UnicodeDecodeError", UnicodeDecodeError))
+        self.assertFalse(api.inherits_without_constructor(
+            "matplotlib.backends.backend_webagg.WebAggApplication", ("tornado.web.Application",)
+        ))
+        self.assertIsNone(api.reviewed_signature("matplotlib.testing.conftest.unknown", "function", None))
+
+    @unittest.skipUnless(
+        all(importlib.util.find_spec(mod) for mod in
+            ("numpy", "pandas", "matplotlib", "seaborn", "bs4", "requests", "jinja2")),
+        "Install the pinned reference requirements to verify local declarations",
+    )
+    def test_extension_and_inherited_arguments(self):
+        from data import api_inventory as api
+
+        errors = api.pandas.errors
+        self.assertEqual(errors.OptionError("invalid", name="k", obj=1).obj, 1)
+        self.assertEqual(errors.NumExprClobberingError("invalid", name="k").name, "k")
+        err = errors.DatabaseError(2, "missing", "src", None, "dest")
+        self.assertEqual((err.errno, err.filename, err.filename2), (2, "src", "dest"))
+        c_intp = api.numpy.ctypeslib.c_intp
+        self.assertEqual((c_intp().value, c_intp(-3).value), (0, -3))
+        with self.assertRaises(TypeError):
+            c_intp(1, 2)
+        day, quarter = api.pandas.tseries.offsets.Day, api.pandas.tseries.offsets.QuarterEnd
+        self.assertEqual(day(), day(n=1, normalize=False))
+        with self.assertRaises(ValueError):
+            day(normalize=True)
+        self.assertEqual(quarter(), quarter(n=1, normalize=False, startingMonth=None))
+        self.assertEqual(quarter().startingMonth, 3)
+        self.assertEqual(quarter(2, True, 4).startingMonth, 4)
+        jar = api.requests.cookies.RequestsCookieJar()
+        with self.assertRaises(KeyError):
+            jar.pop("missing")
+        self.assertIsNone(jar.pop(key="missing", default=None))
+        jar["present"] = "value"
+        self.assertEqual(jar.pop("present"), "value")
+        self.assertNotIn("present", jar)
+        mpl = api.matplotlib
+        self.assertEqual(mpl.units.Registry([("key", 1)]), {"key": 1})
+        self.assertEqual(mpl._afm.FontMetricsHeader(FontName="abc"), {"FontName": "abc"})
+        font = mpl.ft2font.FT2Font(str(api.Path(mpl.get_data_path()) / "fonts/ttf/DejaVuSans.ttf"))
+        glyph = font.load_char(65)
+        image = api.numpy.zeros((48, 48), dtype=api.numpy.uint8)
+        font.draw_glyph_to_bitmap(image, 1, 1, glyph, antialiased=True)
+        self.assertTrue(image.any())
+        with self.assertRaises(TypeError):
+            font.draw_glyph_to_bitmap(image, 1, 1, glyph, False)
+
     def test_inventory_counts_and_gaps(self):
         for name in ("numpy", "pandas", "matplotlib", "seaborn", "web-scraping"):
             with self.subTest(topic=name):
