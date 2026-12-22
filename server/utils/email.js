@@ -25,7 +25,7 @@ if (SMTP_HOST && SMTP_USER && SMTP_PASSWORD) {
     });
 }
 
-async function sendEmailAsync(to, subject, text) {
+async function sendEmailAsync(to, subject, text, html) {
     if (!transporter) {
         console.warn('Verification email is not configured.');
         return false;
@@ -36,7 +36,8 @@ async function sendEmailAsync(to, subject, text) {
             from: MAIL_FROM,
             to,
             subject,
-            text
+            text,
+            html
         });
         return true;
     } catch {

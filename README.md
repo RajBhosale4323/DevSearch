@@ -86,6 +86,12 @@ See [`.env.example`](.env.example) for variable names. Keep credentials in an ig
 | `TRUST_PROXY_HOPS` | Defaults to zero for direct Express and one when `VERCEL=1`. Set a hop count only when every request passes through that many trusted proxies and they replace forwarded headers. |
 | `PORT`, `NODE_ENV` | Express port (default 5000) and runtime mode. Set `NODE_ENV=production` on the host, not when installing development tools. |
 
+### Password recovery and changes
+
+- From **Login**, use **Forgot password** for a verified email. Enter the latest six-digit code and confirm the new password. A reset code expires in 10 minutes, allows five incorrect attempts, and is replaced by a resend. Requests for the same account have a 60-second cooldown and a five-email limit per 15-minute window. An unknown address receives the same on-screen response.
+- From **Profile**, change a password by entering the current password and confirming a new one. Both flows require signing in again. Old cookies stop working when the stored password hash changes. Sessions issued before this update also need a fresh login. Authenticated session checks now read the account store.
+- **Required before enabling recovery:** review `server/migrations/password_recovery.sql` and apply it as the database owner in a staging Supabase project first. It assumes a unique case-insensitive email, `users.email_verified` boolean, and a server-only service-role key. It adds a private challenge table and a restricted RPC; the app never runs migrations automatically. Verify SMTP delivery, service-role permissions and password changes in staging. Do not grant the RPC to public client roles. Reverting app code alone does not revert password changes.
+
 ## Test and measure
 
 ```sh

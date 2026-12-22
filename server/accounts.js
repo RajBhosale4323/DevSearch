@@ -2,10 +2,11 @@ const crypto = require('node:crypto');
 const express = require('express');
 const cookieSession = require('cookie-session');
 const rateLimit = require('express-rate-limit');
-const { getLoginAccount, getUser, getEmail, createUser } = require('./utils/supabase');
+const { passwordOperation, getLoginAccount, getUser, getEmail, createUser } = require('./utils/supabase');
 const { verifyPassword, hashPassword } = require('./utils/auth');
 const { sendEmailAsync } = require('./utils/email');
 const registrationCodec = require('./utils/registration');
+const { codeEmail, passwordChangedEmail } = require('./utils/mailTemplates');
 
 const router = express.Router();
 const production = process.env.NODE_ENV === 'production';
@@ -28,8 +29,13 @@ router.use(cookieSession({
     sameSite: 'lax'
 }));
 
-function signIn(req, res, username) {
-    req.session = { user: username, expiresAt: Date.now() + sessionLifetime };
+function binding(purpose, ...values) {
+    return crypto.createHmac('sha256', sessionKey).update(JSON.stringify([purpose, ...values])).digest('hex');
+}
+
+function signIn(req, res, username, passwordHash) {
+    req.session = { user: username, expiresAt: Date.now() + sessionLifetime,
+        revision: binding('session', username, passwordHash) };
     return res.json({ success: true, user: username });
 }
 
@@ -60,8 +66,20 @@ const authLimiter = attempts(20, 'login or registration');
 const otpVerifyLimiter = attempts(10, 'verification');
 const otpResendLimiter = attempts(5, 'resend');
 
-router.get('/auth/me', (req, res) => {
-    const user = req.session.user || null;
+// A changed password invalidates every old signed cookie, not just this browser.
+async function currentSession(req, res, next) {
+    if (req.session.user) {
+        const account = await getLoginAccount(req.session.user);
+        if (!account || account.username !== req.session.user ||
+            req.session.revision !== binding('session', account.username, account.password_hash)) {
+            req.session = null;
+        } else res.locals.account = account;
+    }
+    next();
+}
+
+router.get('/auth/me', currentSession, (req, res) => {
+    const user = req.session?.user || null;
     return res.json({ authenticated: Boolean(user), user });
 });
 
@@ -86,12 +104,12 @@ router.post('/auth/login', authLimiter, async (req, res) => {
     if (!user || !(await verifyPassword(password, user.password_hash))) {
         return res.status(401).json({ error: 'Invalid username, email or password.' });
     }
-    return signIn(req, res, user.username);
+    return signIn(req, res, user.username, user.password_hash);
 });
 
 async function sendCode(req, res, account) {
     const otp = crypto.randomInt(100000, 1000000).toString();
-    const sent = await sendEmailAsync(account.email, 'DevSearch Verification Code', `Your verification code is: ${otp}`);
+    const sent = await deliver(account.email, codeEmail('register', otp));
     if (!sent) return res.status(503).json({ error: 'Could not send verification email. Please try again.' });
     req.session = { pending: registration.seal({
         ...account, otp, attempts: 0, expiresAt: Date.now() + 10 * 60 * 1000
@@ -173,7 +191,72 @@ router.post('/auth/verify_otp', otpVerifyLimiter, pendingRegistration, async (re
 
     const created = await createUser(tempUser.username, tempUser.email, tempUser.password_hash);
     if (!created) return res.status(500).json({ error: 'Registration failed. Please try again.' });
-    return signIn(req, res, tempUser.username);
+    return signIn(req, res, tempUser.username, tempUser.password_hash);
+});
+
+async function deliver(email, message) {
+    try { return await sendEmailAsync(email, message.subject, message.text, message.html); }
+    catch { return false; }
+}
+
+function normalizeEmail(value) {
+    if (typeof value !== 'string') return '';
+    const email = value.trim().toLowerCase();
+    return email.length <= 254 && /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email) ? email : '';
+}
+
+function validPassword(value) {
+    return typeof value === 'string' && value.length >= 8 && value.length <= 128;
+}
+
+const forgotLimit = attempts(5, 'password recovery');
+const resetLimit = attempts(10, 'password reset');
+const changeLimit = attempts(5, 'password change');
+router.post('/auth/forgot-password', forgotLimit, async (req, res) => {
+    const email = normalizeEmail(req.body?.email);
+    if (!email) return res.status(400).json({ error: 'Enter a valid email address.' });
+    const start = Date.now();
+    const code = crypto.randomInt(100000, 1000000).toString();
+    const issued = await passwordOperation('issue', email, binding('reset', email, code));
+    if (issued && !await deliver(email, codeEmail('reset', code))) {
+        console.error('Recovery email delivery failed.');
+    }
+    // Mask short timing differences without depending on background work after a serverless response.
+    await new Promise(resolve => setTimeout(resolve, Math.max(0, 1200 - (Date.now() - start))));
+    return res.json({ success: true, message: 'If the email matches a verified account, check your inbox for a code.' });
+});
+
+async function passwordChanged(req, res, email) {
+    req.session = null;
+    if (!await deliver(email, passwordChangedEmail())) console.error('Password notification delivery failed.');
+    return res.json({ success: true, message: 'Password updated. Sign in with your new password.' });
+}
+
+router.post('/auth/reset-password', resetLimit, async (req, res) => {
+    const { email: raw, otp, newPassword } = req.body || {};
+    const email = normalizeEmail(raw);
+    if (!validPassword(newPassword)) return res.status(400).json({ error: 'Use 8 to 128 characters.' });
+    if (!email || typeof otp !== 'string' || !/^\d{6}$/.test(otp) ||
+        !await passwordOperation('reset', email, binding('reset', email, otp), await hashPassword(newPassword))) {
+        return res.status(400).json({ error: 'Invalid or expired code. Check the latest email or request another code.' });
+    }
+    return passwordChanged(req, res, email);
+});
+
+router.post('/auth/change-password', changeLimit, currentSession, requireAuth, async (req, res) => {
+    const { currentPassword, newPassword } = req.body || {};
+    const account = res.locals.account;
+    if (typeof currentPassword !== 'string' || currentPassword.length > 128 ||
+        !await verifyPassword(currentPassword, account.password_hash)) {
+        return res.status(400).json({ error: 'Current password is incorrect.' });
+    }
+    if (!validPassword(newPassword) || currentPassword === newPassword) {
+        return res.status(400).json({ error: 'Choose a different password of 8 to 128 characters.' });
+    }
+    if (!await passwordOperation('change', account.email.toLowerCase(), account.password_hash, await hashPassword(newPassword))) {
+        return res.status(409).json({ error: 'Account changed. Sign in again.' });
+    }
+    return passwordChanged(req, res, account.email);
 });
 
 router.post('/auth/logout', (req, res) => {
@@ -181,7 +264,7 @@ router.post('/auth/logout', (req, res) => {
     return res.json({ success: true });
 });
 
-router.get('/user/profile', requireAuth, async (req, res) => {
+router.get('/user/profile', currentSession, requireAuth, async (req, res) => {
     const user = await getUser(req.session.user);
     if (!user) {
         return res.status(404).json({ error: 'User not found' });

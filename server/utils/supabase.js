@@ -30,7 +30,18 @@ async function findAccount(field, value, select = 'username,email') {
     return account?.[field]?.toLowerCase() === clean.toLowerCase() ? account : null;
 }
 
-// Password hashes are only needed for login. Preserve username-first lookup for legacy accounts.
+// Keep the service credential and RPC arguments on the server.
+async function passwordOperation(action, email, proof, replacement = null) {
+    if (!AUTH_URL || !AUTH_KEY) throw new Error('Account storage is not configured');
+    const response = await fetch(`${AUTH_URL}/rest/v1/rpc/devsearch_password`, {
+        method: 'POST', headers: supabaseAuthHeaders(), signal: AbortSignal.timeout(10000),
+        body: JSON.stringify({ action_name: action, account_email: email, proof_value: proof, replacement })
+    });
+    if (!response.ok) throw new Error('Password service unavailable');
+    return await response.json() === true;
+}
+
+// Preserve username-first lookup for legacy accounts.
 async function getLoginAccount(identifier) {
     const fields = 'username,email,password_hash';
     const account = await findAccount('username', identifier, fields);
@@ -64,4 +75,4 @@ async function createUser(username, email, passwordHash) {
     }
 }
 
-module.exports = { getLoginAccount, getUser, getEmail, createUser };
+module.exports = { passwordOperation, getLoginAccount, getUser, getEmail, createUser };
