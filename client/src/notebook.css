@@ -1,3 +1,5 @@
+@import './accessibility.css';
+
 /* A single sheet on a quiet desk. Keep reading text upright and reserve handwriting for headings. */
 :root {
     --paper: #fffcf1; --ink-blue: #38499d; --rule: #93abc13b;

@@ -1,23 +1,25 @@
 {
-  "version": "471c776d2b712699b7c7",
+  "version": "b75ac6485404f0bc3732",
   "language": {
     "id": "numpy",
     "name": "NumPy",
     "docs_url": "https://numpy.org/doc/stable/user/quickstart.html",
     "scope_note": "Python library for fast, multidimensional numerical arrays.",
     "coverage_status": "inventory",
-    "coverage_note": "2535 API symbols plus curated lessons. 7 callable signatures need review. Not an exhaustive usage guide.",
+    "coverage_note": "2535 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
     "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
     "aliases": [
       "arrays",
       "numerical-python"
     ],
-    "count": 2555,
+    "count": 2559,
     "version_label": "2.5.5",
     "inventory_sha256": "d16572c0fac3f941a5eb831f393a18418e90429a7f9e439976f2f01a6b3ee877",
     "inventory_url": "https://numpy.org/doc/2.5/objects.inv",
     "api_symbols": 2535,
-    "unresolved_signatures": 7
+    "unresolved_signatures": 0,
+    "recipe_count": 4,
+    "directory_count": 0
   },
   "results": [
     {
@@ -7521,9 +7523,9 @@
       "title": "numpy.ctypeslib.c_intp",
       "technology_id": "numpy",
       "record_type": "class",
-      "syntax": "numpy.ctypeslib.c_intp",
-      "signature_status": "link-only",
-      "description": "Class in numpy.ctypeslib. See linked documentation for parameters.",
+      "syntax": "numpy.ctypeslib.c_intp(value=0, /)",
+      "signature_status": "doc-signature",
+      "description": "Class in numpy.ctypeslib. Signed pointer-sized ctypes integer; pass the initializer positionally.",
       "tags": [
         "c",
         "class",
@@ -10095,9 +10097,9 @@
       "title": "numpy.exceptions.ComplexWarning",
       "technology_id": "numpy",
       "record_type": "exception",
-      "syntax": "numpy.exceptions.ComplexWarning",
-      "signature_status": "link-only",
-      "description": "Exception in numpy.exceptions. See linked documentation for parameters.",
+      "syntax": "numpy.exceptions.ComplexWarning()\nnumpy.exceptions.ComplexWarning(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Exception in numpy.exceptions. Inherits RuntimeWarning.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "complexwarning",
         "exception",
@@ -10118,9 +10120,9 @@
       "title": "numpy.exceptions.DTypePromotionError",
       "technology_id": "numpy",
       "record_type": "exception",
-      "syntax": "numpy.exceptions.DTypePromotionError",
-      "signature_status": "link-only",
-      "description": "Exception in numpy.exceptions. See linked documentation for parameters.",
+      "syntax": "numpy.exceptions.DTypePromotionError()\nnumpy.exceptions.DTypePromotionError(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Exception in numpy.exceptions. Inherits TypeError.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "dtypepromotionerror",
         "exception",
@@ -10141,9 +10143,9 @@
       "title": "numpy.exceptions.RankWarning",
       "technology_id": "numpy",
       "record_type": "exception",
-      "syntax": "numpy.exceptions.RankWarning",
-      "signature_status": "link-only",
-      "description": "Exception in numpy.exceptions. See linked documentation for parameters.",
+      "syntax": "numpy.exceptions.RankWarning()\nnumpy.exceptions.RankWarning(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Exception in numpy.exceptions. Inherits RuntimeWarning.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "exception",
         "exceptions",
@@ -10164,9 +10166,9 @@
       "title": "numpy.exceptions.TooHardError",
       "technology_id": "numpy",
       "record_type": "exception",
-      "syntax": "numpy.exceptions.TooHardError",
-      "signature_status": "link-only",
-      "description": "Exception in numpy.exceptions. See linked documentation for parameters.",
+      "syntax": "numpy.exceptions.TooHardError()\nnumpy.exceptions.TooHardError(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Exception in numpy.exceptions. Inherits RuntimeError.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "exception",
         "exceptions",
@@ -10187,9 +10189,9 @@
       "title": "numpy.exceptions.VisibleDeprecationWarning",
       "technology_id": "numpy",
       "record_type": "exception",
-      "syntax": "numpy.exceptions.VisibleDeprecationWarning",
-      "signature_status": "link-only",
-      "description": "Exception in numpy.exceptions. See linked documentation for parameters.",
+      "syntax": "numpy.exceptions.VisibleDeprecationWarning()\nnumpy.exceptions.VisibleDeprecationWarning(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Exception in numpy.exceptions. Inherits UserWarning.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "exception",
         "exceptions",
@@ -16102,9 +16104,9 @@
       "title": "numpy.linalg.LinAlgError",
       "technology_id": "numpy",
       "record_type": "exception",
-      "syntax": "numpy.linalg.LinAlgError",
-      "signature_status": "link-only",
-      "description": "Exception in numpy.linalg. See linked documentation for parameters.",
+      "syntax": "numpy.linalg.LinAlgError()\nnumpy.linalg.LinAlgError(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Exception in numpy.linalg. Inherits ValueError.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "exception",
         "linalg",
@@ -59811,6 +59813,100 @@
       ],
       "doc_link": "https://numpy.org/doc/2.5/reference/arrays.interface.html#object.__array_struct__",
       "source_version": "2.5.5"
+    },
+    {
+      "id": "numpy:recipe:fix-a-shape-mismatch",
+      "technology_id": "numpy",
+      "title": "Fix a shape mismatch",
+      "syntax": "matrix + offsets[:, None]",
+      "description": "Compare shapes from the right. Dimensions must match or one must be 1. For one offset per row, turn (2,) into (2, 1) before adding to (2, 3).",
+      "example": "import numpy as np\nx = np.zeros((2, 3))\noffsets = np.array([4, 7])\ny = x + offsets[:, None]\nassert y.tolist() == [[4, 4, 4], [7, 7, 7]]",
+      "tags": [
+        "arrays",
+        "debug"
+      ],
+      "search_phrases": [
+        "operands could not be broadcast together",
+        "broadcasting error"
+      ],
+      "category": "arrays",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+      "docs_url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+      "source_url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "numpy:recipe:replace-a-numerical-loop",
+      "technology_id": "numpy",
+      "title": "Replace a numerical loop",
+      "syntax": "squares = x ** 2",
+      "description": "Square a numeric array in one vectorized operation. Compare outputs first, then time both paths on realistic data. Check dtype for overflow.",
+      "example": "import numpy as np\nx = np.arange(5, dtype=float)\nsquares = x ** 2\nnp.testing.assert_allclose(squares, [v*v for v in x])",
+      "tags": [
+        "arrays",
+        "optimize"
+      ],
+      "search_phrases": [
+        "slow python loop",
+        "vectorization"
+      ],
+      "category": "arrays",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://numpy.org/doc/stable/user/basics.ufuncs.html",
+      "docs_url": "https://numpy.org/doc/stable/user/basics.ufuncs.html",
+      "source_url": "https://numpy.org/doc/stable/user/basics.ufuncs.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "numpy:recipe:guide-masked-divide",
+      "technology_id": "numpy",
+      "title": "Divide only where denominators are nonzero",
+      "syntax": "np.divide(a, b, out=out, where=b != 0)",
+      "description": "Initialize a floating-point output with the desired fallback. Masked positions retain that value instead of receiving uninitialized data or triggering division by zero.",
+      "example": "import numpy as np\na = np.array([6, 7])\nb = np.array([2, 0])\nout = np.zeros_like(a, dtype=float)\nnp.divide(a, b, out=out, where=b != 0)\nassert out.tolist() == [3.0, 0.0]",
+      "tags": [
+        "arrays",
+        "debug"
+      ],
+      "search_phrases": [
+        "RuntimeWarning: divide by zero encountered in divide",
+        "safe division replace infinity with zero",
+        "skip zero denominator"
+      ],
+      "category": "arrays",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://numpy.org/doc/stable/reference/generated/numpy.divide.html",
+      "docs_url": "https://numpy.org/doc/stable/reference/generated/numpy.divide.html",
+      "source_url": "https://numpy.org/doc/stable/reference/generated/numpy.divide.html",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "numpy:recipe:guide-reshape",
+      "technology_id": "numpy",
+      "title": "Infer the row count from the number of columns",
+      "syntax": "a.reshape(-1, 3)",
+      "description": "Use a single -1 for the unknown dimension. The total number of elements must still fit exactly, so six values form two rows of three but cannot form rows of four.",
+      "example": "import numpy as np\na = np.arange(6)\nrows = a.reshape(-1, 3)\nassert rows.shape == (2, 3)",
+      "tags": [
+        "arrays",
+        "understand"
+      ],
+      "search_phrases": [
+        "cannot reshape array of size",
+        "what does minus one mean in reshape",
+        "convert flat array to matrix"
+      ],
+      "category": "arrays",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://numpy.org/doc/stable/reference/generated/numpy.reshape.html",
+      "docs_url": "https://numpy.org/doc/stable/reference/generated/numpy.reshape.html",
+      "source_url": "https://numpy.org/doc/stable/reference/generated/numpy.reshape.html",
+      "source_kind": "editorial-recipe"
     }
   ]
 }

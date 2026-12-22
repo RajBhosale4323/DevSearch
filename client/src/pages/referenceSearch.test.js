@@ -74,6 +74,25 @@ const consoleTargets = {
     ruby: 'command', rust: 'MacroInvocation', swift: 'function-call-expression',
 };
 
+test('developer recipes: exact APIs, symptoms and tasks rank first', () => {
+    const js = loadTopic('javascript');
+    for (const [query, title] of [
+        ['localStorage', 'localStorage'], ['sessionStorage', 'sessionStorage'],
+        ['save theme after refresh', 'localStorage'], ['querySelector', 'document.querySelector()'],
+        ["Cannot read properties of null (reading 'addEventListener')", 'document.querySelector()'],
+        ['form reloads on submit', 'event.preventDefault()'], ['addEventListener', 'addEventListener()'],
+        ['fetch 404 not caught', 'Response.ok'], ['too many search requests', 'Debounce search input'],
+        ['trace click handler', 'Trace an event handler'], ['fetch', 'fetch()'],
+    ]) assert.equal(search(js, query)[0]?.title, title, query);
+    assert.equal(search(js, 'localStorage', 'all', 'web storage')[0]?.title, 'localStorage');
+    assert.equal(search(js, 'localStorage', 'all', 'forms').length, 0);
+    for (const [topic, query, title] of [
+        ['numpy', 'operands could not be broadcast together', 'Fix a shape mismatch'],
+        ['pandas', 'dropna removed too many rows', 'Keep rows with optional gaps'],
+        ['python', 'data leakage', 'Split before fitting'],
+    ]) assert.equal(search(loadTopic(topic), query)[0]?.title, title);
+});
+
 function loadTopic(topic) {
     return prepare(JSON.parse(readFileSync(new URL(`${topic}.json`, data), 'utf8')).results, topic);
 }

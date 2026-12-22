@@ -50,6 +50,9 @@ def html(k):
             body = re.sub(r'(?<!-)opt\b', ' (optional)', body)
             yield clean(name), lines(body.replace('⏎', '\n')), urljoin(base, p.a['href'])
     if k == 'rust':
+        # Keep textual qualifiers separate without splitting repetition superscripts.
+        for sub in doc.select('sub.grammar-text'):
+            sub.insert_before(' ')
         for p in doc.select('.grammar-production'):
             body = p.parent.text.split('→', 1)[1]
             yield p.text, lines(body.replace('⏎', '\n')), base+'#'+p['id']

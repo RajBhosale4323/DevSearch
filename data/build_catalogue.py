@@ -22,7 +22,7 @@ ALIASES = {
     "pandas": ["pd"],
     "matplotlib": ["plt", "pyplot"],
     "seaborn": ["sns"],
-    "web-scraping": ["bs4", "beautiful soup", "requests"],
+    "web-scraping": ["bs4", "beautiful soup", "beautifulsoup", "beautifulsoup4", "soup", "scraping", "requests"],
     "go": ["golang"],
 }
 
@@ -188,6 +188,11 @@ if __name__ == "__main__":
         help="Read-only; fail for any unreviewed or stale data",
     )
     args = parser.parse_args()
+    if __package__:
+        from .recipes import sync_recipes
+    else:
+        from recipes import sync_recipes
+    sync_recipes(PUBLIC, check=args.release_check)
     index, report, issues = catalogue()
     target = PUBLIC / "index.json"
     checklist = ROOT / "COVERAGE.md"

@@ -1,24 +1,26 @@
 {
-  "version": "471c776d2b712699b7c7",
+  "version": "31c34e2b93369b3169bc",
   "language": {
     "id": "web-scraping",
     "name": "Web scraping",
     "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/",
     "scope_note": "A safe, step-by-step way to fetch and parse public pages you are authorized to access. Prefer an official API; respect terms, robots guidance and reasonable pacing. Never bypass login, CAPTCHA, rate limits or access controls.",
     "coverage_status": "inventory",
-    "coverage_note": "447 API symbols plus curated lessons. 2 callable signatures need review. Not an exhaustive usage guide.",
+    "coverage_note": "447 API symbols plus curated lessons. 0 callable signatures need review. Not an exhaustive usage guide.",
     "documentation_version_scope": "Pinned runtime; documentation inventory fingerprint recorded.",
     "aliases": [
       "requests",
       "beautifulsoup",
       "scraping"
     ],
-    "count": 458,
+    "count": 496,
     "version_label": "2.34.2 + Beautiful Soup 4.15.0",
     "inventory_sha256": "95ae5afbb0b4966478327f206b6290b5df3d5fe3c67364cd488874498ce60ed4",
     "inventory_url": "https://requests.readthedocs.io/en/latest/objects.inv",
     "api_symbols": 447,
-    "unresolved_signatures": 2
+    "unresolved_signatures": 0,
+    "directory_count": 0,
+    "recipe_count": 38
   },
   "results": [
     {
@@ -9486,9 +9488,9 @@
       "title": "requests.cookies.CookieConflictError",
       "technology_id": "web-scraping",
       "record_type": "class",
-      "syntax": "requests.cookies.CookieConflictError",
-      "signature_status": "link-only",
-      "description": "Class in requests.cookies. See linked documentation for parameters.",
+      "syntax": "requests.cookies.CookieConflictError()\nrequests.cookies.CookieConflictError(message, /, *args)",
+      "signature_status": "doc-signature",
+      "description": "Class in requests.cookies. Inherits RuntimeError.__init__. The first positional value is conventionally a message; all positional values are stored in .args. message is not a keyword.",
       "tags": [
         "class",
         "cookieconflicterror",
@@ -10023,9 +10025,9 @@
       "title": "requests.cookies.RequestsCookieJar.pop",
       "technology_id": "web-scraping",
       "record_type": "method",
-      "syntax": "requests.cookies.RequestsCookieJar.pop",
-      "signature_status": "link-only",
-      "description": "Method in requests.cookies.RequestsCookieJar. See linked documentation for parameters.",
+      "syntax": "requests.cookies.RequestsCookieJar.pop(self, key)\nrequests.cookies.RequestsCookieJar.pop(self, key, default)",
+      "signature_status": "doc-signature",
+      "description": "Method in requests.cookies.RequestsCookieJar. A missing key raises KeyError unless a default is supplied, including None.",
       "tags": [
         "cookies",
         "method",
@@ -10841,6 +10843,1024 @@
       "search_phrases": [
         "python requests get_unicode_from_response"
       ]
+    },
+    {
+      "id": "web-scraping:recipe:soup-constructor",
+      "technology_id": "web-scraping",
+      "title": "BeautifulSoup",
+      "syntax": "soup = BeautifulSoup(html, \"html.parser\")",
+      "description": "Pass markup, bytes or an open file, not a URL. The constructor builds a searchable tree. Naming the parser makes the choice explicit.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<title>Field notes</title>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.title.string)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "parsing",
+        "build"
+      ],
+      "search_phrases": [
+        "BeautifulSoup()",
+        "beautiful soup",
+        "bs4",
+        "beautifulsoup4",
+        "BeautifulSoup constructor",
+        "from bs4 import BeautifulSoup",
+        "initialize soup",
+        "parse HTML string",
+        "html.parser",
+        "BeautifulSoup(response.content, \"html.parser\")"
+      ],
+      "category": "parsing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#making-the-soup",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#making-the-soup",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#making-the-soup",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-install",
+      "technology_id": "web-scraping",
+      "title": "Install beautifulsoup4",
+      "syntax": "python -m pip install beautifulsoup4",
+      "description": "Run the install command in a terminal using the interpreter that runs your script. The package is beautifulsoup4 but the import name is bs4. Restart an open notebook kernel after installing.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p>Ready</p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.p.string)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "parsing",
+        "debug"
+      ],
+      "search_phrases": [
+        "pip install bs4",
+        "install beautiful soup",
+        "ModuleNotFoundError: No module named 'bs4'",
+        "No module named bs4"
+      ],
+      "category": "parsing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#installing-beautiful-soup",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#installing-beautiful-soup",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#installing-beautiful-soup",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-parser",
+      "technology_id": "web-scraping",
+      "title": "FeatureNotFound",
+      "syntax": "BeautifulSoup(html, features=\"html.parser\")",
+      "description": "For HTML, use Python’s built-in parser or install the requested backend in the same environment. For XML install lxml and request \"xml\"; an HTML parser is not an XML substitute.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p>Ready</p>'\nsoup = BeautifulSoup(html, features=\"html.parser\")\nprint(soup.p.name)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "parsing",
+        "debug"
+      ],
+      "search_phrases": [
+        "bs4.exceptions.FeatureNotFound",
+        "Couldn't find a tree builder with the features you requested: lxml",
+        "Do you need to install a parser library",
+        "html5lib",
+        "GuessedAtParserWarning"
+      ],
+      "category": "parsing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#installing-a-parser",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#installing-a-parser",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#installing-a-parser",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-encoding",
+      "technology_id": "web-scraping",
+      "title": "from_encoding",
+      "syntax": "BeautifulSoup(data, \"html.parser\", from_encoding=\"latin-1\")",
+      "description": "If you know the source encoding, supply it with the original bytes before decoding. Inspect original_encoding to see which encoding was used.",
+      "example": "from bs4 import BeautifulSoup\nhtml = b'<p>caf\\xe9</p>'\nsoup = BeautifulSoup(html, \"html.parser\", from_encoding=\"latin-1\")\nprint(soup.original_encoding, soup.p.string)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "parsing",
+        "build"
+      ],
+      "search_phrases": [
+        "mojibake",
+        "wrong encoding",
+        "soup.original_encoding",
+        "response.content vs response.text"
+      ],
+      "category": "parsing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#encodings",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#encodings",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#encodings",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-strainer",
+      "technology_id": "web-scraping",
+      "title": "SoupStrainer",
+      "syntax": "BeautifulSoup(html, \"html.parser\", parse_only=SoupStrainer(\"a\"))",
+      "description": "Build just the matching subtrees when the rest of the document is unnecessary. This can save memory but loses surrounding context. html5lib does not support partial parsing.",
+      "example": "from bs4 import BeautifulSoup\nfrom bs4 import SoupStrainer\nhtml = '<p>Skip</p><nav><a>Keep</a></nav>'\nsoup = BeautifulSoup(html, \"html.parser\", parse_only=SoupStrainer(\"a\"))\nprint(soup.get_text())",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "parsing",
+        "optimize"
+      ],
+      "search_phrases": [
+        "parse_only",
+        "parse only links",
+        "reduce memory usage"
+      ],
+      "category": "parsing",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#parsing-only-part-of-a-document",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#parsing-only-part-of-a-document",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#parsing-only-part-of-a-document",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-find",
+      "technology_id": "web-scraping",
+      "title": "find",
+      "syntax": "soup.find(\"p\", id=\"intro\")",
+      "description": "Return the first matching descendant or None. Pass the tag name and attribute filters separately, not a CSS selector.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p>Note</p><p id=\"intro\">Start</p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.find(\"p\", id=\"intro\"))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.find",
+        "BeautifulSoup.find",
+        "find by id",
+        "find first tag",
+        "find vs find_all"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-find-all",
+      "technology_id": "web-scraping",
+      "title": "find_all",
+      "syntax": "soup.find_all(\"a\", href=True)",
+      "description": "Return a list-like ResultSet in document order. True requires the attribute to exist. No matches gives an empty result, not None.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<a href=\"/a\">Ada</a><a href=\"/b\">Bo</a><a>Draft</a>'\nsoup = BeautifulSoup(html, \"html.parser\")\nfor link in soup.find_all(\"a\", href=True):\n    print(link[\"href\"])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.find_all",
+        "findAll",
+        "soup.findAll",
+        "BeautifulSoup.find_all",
+        "find all links",
+        "extract links"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-class",
+      "technology_id": "web-scraping",
+      "title": "class_",
+      "syntax": "soup.find_all(\"p\", class_=\"note\")",
+      "description": "Use a trailing underscore because class is a Python keyword. One class token matches even when other classes are present. For both classes use .note.hot.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p class=\"hot note\">Read</p><p>Skip</p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.find_all(\"p\", class_=\"note\"))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "find by class",
+        "find_all class",
+        "class syntax error",
+        "search by CSS class"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#searching-by-css-class",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#searching-by-css-class",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#searching-by-css-class",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-attrs",
+      "technology_id": "web-scraping",
+      "title": "Find by data attribute",
+      "syntax": "soup.find(attrs={\"data-id\": \"42\"})",
+      "description": "Pass a dictionary for hyphenated attributes or for an HTML name attribute that would conflict with the tag-name argument.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<input name=\"qty\" data-id=\"42\">'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.find(attrs={\"data-id\": \"42\", \"name\": \"qty\"}))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "attrs",
+        "find by name attribute",
+        "data-*",
+        "custom attributes"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#attrs",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#attrs",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#attrs",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-filters",
+      "technology_id": "web-scraping",
+      "title": "Filter multiple tag names",
+      "syntax": "soup.find_all([\"h1\", \"h2\"])",
+      "description": "A list matches any of the named tags. Keep headings in page order rather than doing one pass per level.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<h1>Map</h1><p>Key</p><h2>Routes</h2>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint([h.string for h in soup.find_all([\"h1\", \"h2\"])])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "find multiple tags",
+        "extract headings",
+        "find_all list"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#a-list",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#a-list",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#a-list",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-regex",
+      "technology_id": "web-scraping",
+      "title": "Find text with a regex",
+      "syntax": "soup.find_all(string=re.compile(\"sale\", re.I))",
+      "description": "With only a string filter the matches are text nodes. Use .parent for the containing tag. Prefer string= over the deprecated text= argument.",
+      "example": "from bs4 import BeautifulSoup\nimport re\nhtml = '<p>Sale today</p><p>Regular</p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nfor node in soup.find_all(string=re.compile(\"sale\", re.I)):\n    print(node.parent)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "find by text",
+        "contains text",
+        "regular expression",
+        "text argument is deprecated",
+        "find string"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#the-string-argument",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#the-string-argument",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#the-string-argument",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-predicate",
+      "technology_id": "web-scraping",
+      "title": "Filter links with a function",
+      "syntax": "soup.find_all(\"a\", href=is_local)",
+      "description": "An attribute callback receives the attribute value, possibly None. A function passed as the first positional argument instead receives a tag.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<a href=\"/a\">Ada</a><a href=\"/b\">Bo</a><a>Draft</a>'\nsoup = BeautifulSoup(html, \"html.parser\")\ndef is_local(value):\n    return value is not None and value.startswith(\"/a\")\nprint(soup.find_all(\"a\", href=is_local))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "find_all lambda",
+        "callable filter",
+        "href starts with"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#a-function",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#a-function",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#a-function",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-recursive",
+      "technology_id": "web-scraping",
+      "title": "recursive=False",
+      "syntax": "soup.ul.find_all(\"li\", recursive=False)",
+      "description": "Limit find or find_all to direct children. Start at the parent tag, not the document root.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<ul><li>A<ul><li>B</li></ul></li></ul>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(len(soup.ul.find_all(\"li\", recursive=False)))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "find direct children only",
+        "ignore nested tags",
+        "non recursive search"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#recursive",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#recursive",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#recursive",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-limit",
+      "technology_id": "web-scraping",
+      "title": "Limit search results",
+      "syntax": "soup.find_all(\"li\", limit=2)",
+      "description": "Stop searching after the requested number of matches instead of collecting all of them and slicing.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<ul><li>A</li> <li id=\"mid\">B</li> <li>C</li></ul>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint([li.string for li in soup.find_all(\"li\", limit=2)])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "optimize"
+      ],
+      "search_phrases": [
+        "find first two elements",
+        "find_all limit"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#limit",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#limit",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#limit",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-select",
+      "technology_id": "web-scraping",
+      "title": "select",
+      "syntax": "soup.select(\"nav > a[href]\")",
+      "description": "Use CSS selectors to get all matching tags. Here > requires a direct child and [href] requires an attribute. A space instead of > also searches deeper.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<nav><a href=\"/a\">Ada</a><a href=\"/b\">Bo</a><a>Draft</a></nav>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint([a.string for a in soup.select(\"nav > a[href]\")])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.select",
+        "BeautifulSoup.select",
+        "css selectors",
+        "querySelectorAll",
+        "find_all vs select",
+        "SoupSieve"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-select-one",
+      "technology_id": "web-scraping",
+      "title": "select_one",
+      "syntax": "soup.select_one(\"#stock .item.new\")",
+      "description": "Get the first tag matching a CSS selector or None. Adjacent class selectors require both classes on the same tag, regardless of order.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<div id=\"stock\"><p class=\"new item\">Pen</p></div>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.select_one(\"#stock .item.new\"))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.select_one",
+        "BeautifulSoup.select_one",
+        "querySelector",
+        "find multiple classes",
+        "find vs select_one"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-missing",
+      "technology_id": "web-scraping",
+      "title": "Guard a missing tag",
+      "syntax": "tag.get_text(strip=True) if tag is not None else \"\"",
+      "description": "Check a single result before reading it. If the field is required, inspect the input markup and selector rather than silently accepting the fallback.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<article>Draft</article>'\nsoup = BeautifulSoup(html, \"html.parser\")\ntag = soup.find(\"h1\")\nprint(tag.get_text(strip=True) if tag is not None else \"Untitled\")",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "debug"
+      ],
+      "search_phrases": [
+        "AttributeError: 'NoneType' object has no attribute 'text'",
+        "'NoneType' object has no attribute 'get_text'",
+        "NoneType object has no attribute get_text",
+        "find returns None",
+        "select_one returns None"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#miscellaneous",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#miscellaneous",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#miscellaneous",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-resultset",
+      "technology_id": "web-scraping",
+      "title": "ResultSet has no attribute",
+      "syntax": "for tag in soup.find_all(\"a\"): print(tag.get_text())",
+      "description": "find_all and select return collections, not individual tags. Loop over the matches or use find for one optional result.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<a href=\"/a\">Ada</a><a href=\"/b\">Bo</a><a>Draft</a>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint([a.get_text() for a in soup.find_all(\"a\")])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "search",
+        "debug"
+      ],
+      "search_phrases": [
+        "ResultSet object has no attribute text",
+        "ResultSet object has no attribute find_all",
+        "You’re probably treating a list of elements like a single element"
+      ],
+      "category": "search",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#miscellaneous",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#miscellaneous",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#miscellaneous",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-get-text",
+      "technology_id": "web-scraping",
+      "title": "get_text",
+      "syntax": "soup.get_text(\" \", strip=True)",
+      "description": "Join descendant text with a separator. strip=True trims each piece and skips empty pieces; .text uses the default settings.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.p.get_text(\" \", strip=True))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "text",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.get_text",
+        "getText",
+        "extract text from HTML",
+        "remove html tags",
+        "soup.text",
+        "innerText"
+      ],
+      "category": "text",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#get-text",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#get-text",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#get-text",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-string",
+      "technology_id": "web-scraping",
+      "title": "Tag.string",
+      "syntax": "soup.p.string",
+      "description": "A single text child, even through a chain of single nested tags, can supply .string. Mixed children give None. Use get_text for combined text.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.p.string, soup.b.string)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "text",
+        "understand"
+      ],
+      "search_phrases": [
+        ".string is None",
+        "text vs string",
+        "NavigableString"
+      ],
+      "category": "text",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#string",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#string",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#string",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-strings",
+      "technology_id": "web-scraping",
+      "title": "stripped_strings",
+      "syntax": "list(soup.stripped_strings)",
+      "description": "Iterate trimmed, nonempty chunks without joining them. Use .strings if you need the original whitespace.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(list(soup.p.stripped_strings))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "text",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.stripped_strings",
+        "split text nodes",
+        "remove whitespace"
+      ],
+      "category": "text",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#strings-and-stripped-strings",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#strings-and-stripped-strings",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#strings-and-stripped-strings",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-comment",
+      "technology_id": "web-scraping",
+      "title": "Find HTML comments",
+      "syntax": "soup.find_all(string=lambda s: isinstance(s, Comment))",
+      "description": "Comments are special string nodes. Filter by type to distinguish them from visible paragraph text.",
+      "example": "from bs4 import BeautifulSoup\nfrom bs4 import Comment\nhtml = '<p>Map<!--revision 2--></p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint([str(c) for c in soup.find_all(string=lambda s: isinstance(s, Comment))])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "text",
+        "build"
+      ],
+      "search_phrases": [
+        "bs4.Comment",
+        "extract comments"
+      ],
+      "category": "text",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#Comment",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#Comment",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#Comment",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-get",
+      "technology_id": "web-scraping",
+      "title": "Tag.get",
+      "syntax": "tag.get(\"href\", \"\")",
+      "description": "Indexing an absent attribute raises KeyError. Use get for a fallback or has_attr to distinguish absence from an empty value.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<a href=\"/a\">Ada</a><a href=\"/b\">Bo</a><a>Draft</a>'\nsoup = BeautifulSoup(html, \"html.parser\")\nfor a in soup.find_all(\"a\"):\n    print(a.has_attr(\"href\"), a.get(\"href\", \"missing\"))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "attributes",
+        "debug"
+      ],
+      "search_phrases": [
+        "get href",
+        "a.get",
+        "has_attr",
+        "KeyError: 'href'",
+        "missing attribute"
+      ],
+      "category": "attributes",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#Tag.attrs",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#Tag.attrs",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#Tag.attrs",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-classes",
+      "technology_id": "web-scraping",
+      "title": "Tag.attrs",
+      "syntax": "tag.get_attribute_list(\"class\")",
+      "description": "Inspect .attrs for the attribute mapping. HTML class values normally form a list; get_attribute_list also wraps a single value such as id in a list.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p id=\"one\" class=\"note hot\">Read</p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.p.attrs)\nprint(soup.p.get_attribute_list(\"id\"))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "attributes",
+        "build"
+      ],
+      "search_phrases": [
+        "get all attributes",
+        "get classes",
+        "get_attribute_list",
+        "class list"
+      ],
+      "category": "attributes",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#multi-valued-attributes",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#multi-valued-attributes",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#multi-valued-attributes",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-images",
+      "technology_id": "web-scraping",
+      "title": "Extract image URLs",
+      "syntax": "soup.select(\"img[src]\")",
+      "description": "Read src and optional alt text as a pair from each image. Relative paths remain relative. This does not fetch the images.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<img src=\"pen.jpg\" alt=\"Pen\"><img src=\"map.jpg\">'\nsoup = BeautifulSoup(html, \"html.parser\")\nfor image in soup.select(\"img[src]\"):\n    print(image[\"src\"], image.get(\"alt\", \"\"))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "attributes",
+        "build"
+      ],
+      "search_phrases": [
+        "scrape images",
+        "get img src",
+        "extract alt text"
+      ],
+      "category": "attributes",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#css-selectors",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-table",
+      "technology_id": "web-scraping",
+      "title": "Extract HTML table rows",
+      "syntax": "row.find_all([\"th\", \"td\"], recursive=False)",
+      "description": "Read header and data cells within each row of a simple table. This preserves empty cells but does not expand rowspan or colspan.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<table><tr><th>Item</th><th>Qty</th></tr><tr><td>Pen</td><td>2</td></tr></table>'\nsoup = BeautifulSoup(html, \"html.parser\")\nfor row in soup.select(\"table tr\"):\n    cells = row.find_all([\"th\", \"td\"], recursive=False)\n    print([cell.get_text(\" \", strip=True) for cell in cells])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "extraction",
+        "build"
+      ],
+      "search_phrases": [
+        "scrape table",
+        "parse html table",
+        "tr td th"
+      ],
+      "category": "extraction",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-children",
+      "technology_id": "web-scraping",
+      "title": "contents and children",
+      "syntax": "list(soup.p.children)",
+      "description": "contents is a list of direct children; children is an iterator over them. Both include text nodes, including whitespace.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.p.contents[0])\nprint(list(soup.p.children))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "navigation",
+        "build"
+      ],
+      "search_phrases": [
+        "tag.contents",
+        "tag.children",
+        "iterate children"
+      ],
+      "category": "navigation",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#contents-and-children",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#contents-and-children",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#contents-and-children",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-descendants",
+      "technology_id": "web-scraping",
+      "title": "descendants",
+      "syntax": "for node in soup.p.descendants: print(node)",
+      "description": "Walk the whole subtree, including strings. Filter by Tag when only elements are useful.",
+      "example": "from bs4 import BeautifulSoup\nfrom bs4 import Tag\nhtml = '<p><b>Hot <i>tea</i></b></p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint([n.name for n in soup.p.descendants if isinstance(n, Tag)])",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "navigation",
+        "build"
+      ],
+      "search_phrases": [
+        "children vs descendants",
+        "walk tree",
+        "nested tags"
+      ],
+      "category": "navigation",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#descendants",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#descendants",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#descendants",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-parent",
+      "technology_id": "web-scraping",
+      "title": "find_parent",
+      "syntax": "soup.a.find_parent(\"article\")",
+      "description": "Use parent for one level, parents to iterate ancestors, or find_parent to locate the nearest matching ancestor. find_parents collects all matches.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<article><p><a>Read</a></p></article>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.a.parent.name)\nprint(soup.a.find_parent(\"article\").name)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "navigation",
+        "build"
+      ],
+      "search_phrases": [
+        "tag.parent",
+        "tag.parents",
+        "find_parents",
+        "closest ancestor"
+      ],
+      "category": "navigation",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-parents-and-find-parent",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-parents-and-find-parent",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-parents-and-find-parent",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-siblings",
+      "technology_id": "web-scraping",
+      "title": "find_next_sibling",
+      "syntax": "tag.find_next_sibling(\"li\")",
+      "description": "Raw next_sibling and previous_sibling can be whitespace. Search sideways for a matching tag without leaving the parent.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<ul><li>A</li> <li id=\"mid\">B</li> <li>C</li></ul>'\nsoup = BeautifulSoup(html, \"html.parser\")\ntag = soup.find(id=\"mid\")\nprint(tag.find_previous_sibling(\"li\").string, tag.find_next_sibling(\"li\").string)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "navigation",
+        "build"
+      ],
+      "search_phrases": [
+        "find_previous_sibling",
+        "next_sibling",
+        "previous_sibling",
+        "skip whitespace siblings"
+      ],
+      "category": "navigation",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-next-siblings-and-find-next-sibling",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-next-siblings-and-find-next-sibling",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-next-siblings-and-find-next-sibling",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-order",
+      "technology_id": "web-scraping",
+      "title": "find_next",
+      "syntax": "tag.find_next(\"p\")",
+      "description": "Search forward in document order, including descendants and other branches. Use find_previous to move backward. Unlike siblings these matches need not share a parent.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<h2>Map</h2><div><p>West</p></div>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.h2.find_next(\"p\").string, soup.p.find_previous(\"h2\").string)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "navigation",
+        "build"
+      ],
+      "search_phrases": [
+        "find_previous",
+        "document order",
+        "next element after heading"
+      ],
+      "category": "navigation",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all-next-and-find-next",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all-next-and-find-next",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#find-all-next-and-find-next",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-remove",
+      "technology_id": "web-scraping",
+      "title": "decompose",
+      "syntax": "tag.decompose()",
+      "description": "Remove and destroy an unwanted subtree before extracting text. Do not reuse the removed node.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<main>Map<aside>Ad</aside></main>'\nsoup = BeautifulSoup(html, \"html.parser\")\nfor ad in soup.select(\"aside\"):\n    ad.decompose()\nprint(soup.get_text())",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "editing",
+        "build"
+      ],
+      "search_phrases": [
+        "remove tag and contents",
+        "remove ads",
+        "delete element"
+      ],
+      "category": "editing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#decompose",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#decompose",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#decompose",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-extract",
+      "technology_id": "web-scraping",
+      "title": "extract",
+      "syntax": "saved = tag.extract()",
+      "description": "Detach a subtree and keep the returned object for reuse. Unlike decompose, extract leaves the detached tag intact.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nsaved = soup.b.extract()\nprint(saved, soup.p)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "editing",
+        "build"
+      ],
+      "search_phrases": [
+        "extract vs decompose",
+        "detach tag"
+      ],
+      "category": "editing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#extract",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#extract",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#extract",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-unwrap",
+      "technology_id": "web-scraping",
+      "title": "unwrap",
+      "syntax": "tag.unwrap()",
+      "description": "Remove the surrounding tag but leave its children in place. smooth merges adjacent text nodes left by edits.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nsoup.b.unwrap()\nsoup.p.smooth()\nprint(soup.p)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "editing",
+        "build"
+      ],
+      "search_phrases": [
+        "remove tag keep text",
+        "smooth"
+      ],
+      "category": "editing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#unwrap",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#unwrap",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#unwrap",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-replace",
+      "technology_id": "web-scraping",
+      "title": "replace_with",
+      "syntax": "tag.replace_with(\"new text\")",
+      "description": "Replace a node with plain text or a new tag. A string containing angle brackets is text, not parsed markup.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nsoup.b.replace_with(\"balloon\")\nprint(soup.p)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "editing",
+        "build"
+      ],
+      "search_phrases": [
+        "replace HTML element",
+        "replace text"
+      ],
+      "category": "editing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#replace-with",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#replace-with",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#replace-with",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-new",
+      "technology_id": "web-scraping",
+      "title": "new_tag",
+      "syntax": "link = soup.new_tag(\"a\", href=\"/map\")",
+      "description": "Create a detached tag, set its text, then append it to a parent. Creating it alone does not change the document.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<nav></nav>'\nsoup = BeautifulSoup(html, \"html.parser\")\nlink = soup.new_tag(\"a\", href=\"/map\")\nlink.string = \"Map\"\nsoup.nav.append(link)\nprint(soup.nav)",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "editing",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.new_tag",
+        "append tag",
+        "create link"
+      ],
+      "category": "editing",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#navigablestring-and-new-tag",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#navigablestring-and-new-tag",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#navigablestring-and-new-tag",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-pretty",
+      "technology_id": "web-scraping",
+      "title": "prettify",
+      "syntax": "soup.prettify()",
+      "description": "Indent the tree for inspection. The added whitespace can change text layout; use str(soup) for compact serialization.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.prettify())",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "output",
+        "build"
+      ],
+      "search_phrases": [
+        "soup.prettify",
+        "format HTML",
+        "pretty print"
+      ],
+      "category": "output",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#pretty-printing",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#pretty-printing",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#pretty-printing",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "web-scraping:recipe:soup-inner",
+      "technology_id": "web-scraping",
+      "title": "decode_contents",
+      "syntax": "soup.p.decode_contents()",
+      "description": "Serialize the markup inside a tag without its wrapper. Use str(tag) to keep the wrapper or get_text to discard markup.",
+      "example": "from bs4 import BeautifulSoup\nhtml = '<p> Red <b>kite</b> </p>'\nsoup = BeautifulSoup(html, \"html.parser\")\nprint(soup.p.decode_contents())\nprint(str(soup.p))",
+      "tags": [
+        "beautifulsoup",
+        "bs4",
+        "output",
+        "build"
+      ],
+      "search_phrases": [
+        "innerHTML",
+        "outerHTML",
+        "get inner html"
+      ],
+      "category": "output",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#non-pretty-printing",
+      "docs_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#non-pretty-printing",
+      "source_url": "https://www.crummy.com/software/BeautifulSoup/bs4/doc/#non-pretty-printing",
+      "source_kind": "editorial-recipe"
     }
   ]
 }

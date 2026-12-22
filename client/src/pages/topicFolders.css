@@ -1,0 +1,8 @@
+.topic-folder { margin-block: .7rem; background: #ffffffa8; border: 1px solid #c6d0d9; border-radius: 10px; }
+.topic-folder summary { cursor: pointer; color: var(--ink-blue); padding: 1rem; overflow-wrap: anywhere; }
+.topic-folder summary svg { margin: 0 .6rem 0 .2rem; vertical-align: middle; }
+.topic-folder summary span { margin-inline-start: .8rem; color: #45576e; font-size: .86rem; white-space: nowrap; }
+.topic-folder[open] summary { border-bottom: 1px dashed #b6c4cc; }
+.topic-folder .topic-grid { padding: 1.2rem .8rem; }
+.topic-folder .slip-body { min-width: 0; overflow-wrap: anywhere; }
+.topic-folder summary:focus-visible { outline: 3px solid var(--ink-blue); outline-offset: 2px; }

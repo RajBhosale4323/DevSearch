@@ -23,23 +23,41 @@
 .slip-body strong::after { background: var(--tape); transform: scaleX(0); }
 .topic-slip:is(:hover, :focus-visible) strong::after { transform: scaleX(1); }
 
-/* The optional launch sheet follows the speed chosen in Settings. */
-.language-launch-overlay {
-    background: linear-gradient(90deg, #2032431c, transparent 6%), var(--sheet-lines), var(--paper);
-    color: var(--ink-blue);
-    box-shadow: 8px 0 24px #20324333;
-    transform-origin: left center;
-    opacity: 0;
+/* Share the paper, density and grid preferences of the destination. */
+.skeleton-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: var(--pad) 16px;
+    background: var(--card-bg);
+    border: 1px solid var(--rule);
+    border-radius: 4px 9px 5px 4px;
 }
-.language-launch-overlay.is-expanded { opacity: 1; }
-.language-launch-overlay.is-exiting { opacity: 0; }
+.skeleton-bar {
+    height: .8rem;
+    border-radius: .35rem;
+    background: var(--ink-blue);
+    opacity: .14;
+}
+.skeleton-title { width: min(70%, 19rem); height: 2rem; }
+.skeleton-field { height: 2.75rem; margin: 1.5rem 0; }
+.skeleton-icon { width: 2.5rem; height: 2.5rem; }
+#loading-overlay { display: flex; background: #20324380; }
+.loading-note {
+    width: min(90%, 24rem);
+    padding: 2rem;
+    border-radius: .5rem;
+    background: var(--sheet-lines), var(--paper);
+    color: var(--ink-blue);
+    font: 700 1.25rem var(--hand);
+    text-align: center;
+}
 
+@keyframes breathe-ink { to { opacity: .24; } }
+@keyframes reveal-page { from { opacity: .8; } }
 @keyframes write-line { from { transform: scaleX(0); } }
 @keyframes open-sheet {
     from { transform: perspective(1600px) rotateY(7deg); }
-}
-@keyframes turn-leaf {
-    from { transform: perspective(1800px) rotateY(74deg); opacity: .45; }
 }
 @keyframes settle-tape {
     from { transform: translateY(-4px) rotate(-12deg) scaleX(.85); }
@@ -52,14 +70,14 @@
         & main h1::after, & .book-nav a.active::after {
             animation: write-line 340ms var(--settle);
         }
-        /* Never transform the long search page or an ancestor of the fixed overlay. */
-        & main > :is(.settings-desk, .ml-tools, .row), & .topic-index:not(:has(.language-launch-overlay)) > .desk-head {
-            transform-origin: left top;
-            animation: open-sheet 280ms var(--settle);
+        /* Never hide content or move the search field while the route settles. */
+        & main > :not(.page-skeleton), & .loading-note {
+            animation: reveal-page 180ms ease-out;
         }
-        & .language-launch-overlay {
-            animation: turn-leaf var(--launch-duration, 460ms) var(--settle);
-            transition: opacity 160ms ease;
+        & .skeleton-bar { animation: breathe-ink 850ms ease-in-out infinite alternate; }
+        & .topic-index > .desk-head, & .topic-heading {
+            transform-origin: left top;
+            animation: open-sheet var(--launch-duration, 280ms) var(--settle);
         }
         & .topic-slip::after {
             transform-origin: left;

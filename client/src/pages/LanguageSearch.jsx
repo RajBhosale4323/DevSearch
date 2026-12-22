@@ -1,3 +1,5 @@
+import PageSkeleton from '../components/PageSkeleton';
+import { getLaunchDuration, readLaunchSpeed } from './languageLaunchSettings';
 import { useTransition, useMemo, useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
@@ -45,14 +47,7 @@ export default function LanguageSearch() {
     }, [langKey, setCurrentLanguage, attempt]);
 
     if (!error && topic?.meta.id !== langKey) {
-        return (
-            <div className="text-center my-5 py-5">
-                <div className="spinner-border text-success" role="status">
-                    <span className="visually-hidden">Loading syntax references...</span>
-                </div>
-                <p className="text-secondary mt-3">Loading {language} reference...</p>
-            </div>
-        );
+        return <PageSkeleton variant="reference" message={`Loading ${language} reference…`} />;
     }
 
     if (error) {
@@ -97,6 +92,7 @@ function topicIndex(entries, langKey) {
 }
 
 function TopicSearch({ scope, languageMeta, entries }) {
+    const [launchDuration] = useState(() => getLaunchDuration(readLaunchSpeed()));
     const bookmarks = useBookmarks(scope);
     const { name: langName, id: langKey } = languageMeta;
     const pageSize = Number(preferences().batch);
@@ -145,12 +141,13 @@ function TopicSearch({ scope, languageMeta, entries }) {
     return (
         <div className="desk d-flex flex-column gap-4 my-2">
             {/* Header */}
-            <div className="text-center">
+            <div className="text-center topic-heading" style={{ '--launch-duration': `${launchDuration}ms` }}>
                 <h1 className="h3 fw-bold text-dark mb-1">
                     <TopicIcon id={langKey} /> {langName} notes
                 </h1>
                 <p className="text-secondary small mb-3">
                     Search syntax, examples, outputs and tags in this topic
+                    {languageMeta.directory_count > 0 && <> · {languageMeta.directory_count.toLocaleString('en-US')} documentation links (separate from worked cards)</>}
                 </p>
             </div>
             <div className="alert alert-info py-2 small mb-0" role="status">
@@ -270,6 +267,7 @@ function TopicSearch({ scope, languageMeta, entries }) {
 
             {/* Search Results / Cheatsheet Cards */}
             <div className="d-flex flex-column gap-4" id="cards-container" aria-busy={pending}>
+                <h2 className="visually-hidden">Reference results</h2>
                 {filteredEntries.slice(0, limit).map(item => (
                     <ReferenceCard key={item.id} item={item} match={match}
                         saved={bookmarks.ids.includes(item.id)} toggleSaved={bookmarks.toggle}

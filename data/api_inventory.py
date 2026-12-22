@@ -1,6 +1,8 @@
 """Index official Sphinx symbols; obtain call signatures from pinned packages."""
 
 import ast
+from collections.abc import MutableMapping
+import ctypes
 from functools import lru_cache
 import hashlib
 from pathlib import Path
@@ -194,6 +196,157 @@ def local_signature(name, kind, obj):
     return None
 
 
+# Exact inherited declarations from pinned source and the API pages in
+# VERIFICATION.md. Never extrapolate to other subclasses or versions.
+_DIRECTIVE = "(name, arguments, options, content, lineno, content_offset, block_text, state, state_machine)"
+_MPL_DOCS = {
+    "sphinxext.figmpl_directive.FigureMpl": (('Figure',), _DIRECTIVE),
+    "sphinxext.figmpl_directive.figmplnode": (('nodes.General', 'nodes.Element'), "(rawsource='', *children, **attributes)"),
+    "sphinxext.mathmpl.MathDirective": (('Directive',), _DIRECTIVE),
+    "sphinxext.plot_directive.PlotDirective": (('Directive',), _DIRECTIVE),
+    "backends.backend_cairo.FigureCanvasCairo": (('FigureCanvasBase',), "(figure=None)"),
+    "backends.backend_nbagg.NavigationIPy": (('NavigationToolbar2WebAgg',), "(canvas)"),
+    "backends.backend_tkagg.FigureCanvasTkAgg": (('FigureCanvasAgg', 'FigureCanvasTk'), "(figure=None, master=None)"),
+    "backends.backend_tkcairo.FigureCanvasTkCairo": (('FigureCanvasCairo', 'FigureCanvasTk'), "(figure=None, master=None)"),
+    "backends.backend_webagg.FigureManagerWebAgg": (('core.FigureManagerWebAgg',), "(canvas, num)"),
+    **{
+        "backends.backend_webagg.WebAggApplication." + handler: (
+            ("tornado.websocket.WebSocketHandler" if handler == "WebSocket" else "tornado.web.RequestHandler",),
+            "(application, request, **kwargs)",
+        )
+        for handler in ("Download", "FavIcon", "MplJs", "WebSocket")
+    },
+}
+
+
+def inherits_without_constructor(name, bases):
+    for module, path in MPL_SOURCE.items():
+        if not name.startswith(module + "."):
+            continue
+        body = declarations(path)
+        for part in name.removeprefix(module + ".").split("."):
+            matches = [n for n in body if isinstance(n, ast.ClassDef) and n.name == part]
+            if len(matches) != 1 or matches[0].decorator_list or matches[0].keywords:
+                return False
+            cls = matches[0]
+            body = cls.body
+        return (tuple(ast.unparse(b) for b in cls.bases) == bases
+                and not any(getattr(n, "name", None) in {"__init__", "__new__"} for n in body))
+    return False
+
+
+def exception_forms(name, obj):
+    """Describe positional call forms only for verified built-in constructor pairs."""
+    if type(obj) is not type or not issubclass(obj, BaseException):
+        return None
+    owner = getattr(obj.__init__, "__objclass__", None)
+    if owner not in {
+        Exception, RuntimeError, TypeError, ValueError, KeyError, AssertionError,
+        Warning, UserWarning, RuntimeWarning, FutureWarning, DeprecationWarning,
+        PendingDeprecationWarning, NameError, AttributeError, OSError,
+    } or obj.__init__ is not owner.__init__:
+        return None
+    # OptionError inherits AttributeError's initializer but KeyError's allocator.
+    allocator = KeyError if obj is pandas.errors.OptionError else owner
+    if obj.__new__ is not allocator.__new__:
+        return None
+    if owner is OSError:
+        return (f"{name}([arg])\n{name}(errno, strerror[, filename[, winerror[, filename2]]], /)",
+                "doc-signature", "Inherits OSError. Brackets mark optional positional arguments; winerror is Windows-specific.")
+    keywords = {NameError: "name=None", AttributeError: "name=None, obj=None"}.get(owner)
+    empty = f"(*, {keywords})" if keywords else "()"
+    extra = f", {keywords}" if keywords else ""
+    return (f"{name}{empty}\n{name}(message, /, *args{extra})", "doc-signature",
+            f"Inherits {owner.__name__}.__init__. The first positional value is conventionally a message; "
+            "all positional values are stored in .args. message is not a keyword.")
+
+
+def reviewed_signature(name, kind, obj):
+    """Return syntax, evidence category and usage note for reviewed exceptions to inspection."""
+    if kind in {"class", "exception"}:
+        forms = exception_forms(name, obj)
+        if forms:
+            return forms
+    if kind == "class" and name == "numpy.ctypeslib.c_intp" and obj is ctypes.c_ssize_t:
+        return name + "(value=0, /)", "doc-signature", "Signed pointer-sized ctypes integer; pass the initializer positionally."
+    if kind == "class" and pandas.__version__ == "3.1.2" and name.startswith("pandas."):
+        if obj is pandas.tseries.offsets.Day:
+            return name + "(n=1, normalize=False)", "source-signature", "Day rejects normalize=True."
+        if obj is pandas.tseries.offsets.QuarterEnd:
+            return (name + "(n=1, normalize=False, startingMonth=None)", "source-signature",
+                    "Omitting startingMonth or passing None selects March (3).")
+    if name == "requests.cookies.RequestsCookieJar.pop" and obj is MutableMapping.pop:
+        # Two real overloads rather than the address of MutableMapping's sentinel.
+        return (f"{name}(self, key)\n{name}(self, key, default)", "doc-signature",
+                "A missing key raises KeyError unless a default is supplied, including None.")
+    if not name.startswith("matplotlib.") or matplotlib.__version__ != "3.11.2":
+        return None
+    key = name.removeprefix("matplotlib.")
+    if kind == "class" and key in _MPL_DOCS:
+        bases, params = _MPL_DOCS[key]
+        if not inherits_without_constructor(name, bases):
+            return None
+        if bases[-1] == "FigureCanvasTk":
+            path = Path(matplotlib.__file__).parent / "backends/_backend_tk.py"
+            if source_parameters(path, ["FigureCanvasTk", "__init__"], True) != params:
+                return None
+            return name + params, "source-signature", "Inherits FigureCanvasTk's constructor."
+        if bases == ("NavigationToolbar2WebAgg",):
+            base = matplotlib.backends.backend_webagg_core.NavigationToolbar2WebAgg
+            return name + str(inspect.signature(base)), "signature", "Inherits NavigationToolbar2WebAgg's constructor."
+        return name + params, "doc-signature", "Inherited constructor documented by Matplotlib 3.11.2."
+    if key in {"_afm.FontMetricsHeader", "units.Registry"} and obj is not None:
+        if obj.__init__ is dict.__init__ and obj.__new__ is dict.__new__:
+            note = "Accepts a mapping or iterable of key/value pairs, like dict."
+            if key == "_afm.FontMetricsHeader":
+                note = "TypedDict with optional fields: " + ", ".join(sorted(obj.__optional_keys__)) + "."
+            return f"{name}(**kwargs)\n{name}(mapping_or_iterable, /, **kwargs)", "doc-signature", note
+    if key == "sphinxext.plot_directive.PlotError":
+        path = MPL_SOURCE["matplotlib.sphinxext.plot_directive"]
+        if any(isinstance(n, ast.ClassDef) and ast.unparse(n) == "class PlotError(RuntimeError):\n    pass"
+               for n in declarations(path)):
+            return exception_forms(name, RuntimeError)
+    if key in {"backends.backend_nbagg.FigureCanvasNbAgg", "backends.backend_webagg.FigureCanvasWebAgg"}:
+        # Both inherit the unchanged WebAggCore forwarding constructor.
+        core = matplotlib.backends.backend_webagg_core.FigureCanvasWebAggCore
+        base = "core.FigureCanvasWebAggCore" if key.endswith("WebAgg") else "FigureCanvasWebAggCore"
+        if (inherits_without_constructor(name, (base,))
+                and "super().__init__(*args, **kwargs)" in inspect.getsource(core.__init__)
+                and core.__mro__[1].__init__ is matplotlib.backend_bases.FigureCanvasBase.__init__):
+            return (name + str(inspect.signature(core.__mro__[1])), "source-signature",
+                    "Effective constructor: FigureCanvasWebAggCore forwards to FigureCanvasBase.")
+    if key.startswith("backends.backend_cairo.FigureCanvasCairo.print_"):
+        fmt = key.rsplit("_", 1)[1]
+        path = MPL_SOURCE["matplotlib.backends.backend_cairo"]
+        body = declared_args(path, ["FigureCanvasCairo"], False)
+        binding = "print_rgba" if fmt == "raw" else f"functools.partialmethod(_save, '{fmt}')"
+        if fmt in {"pdf", "ps", "svg", "svgz", "raw"} and any(
+            isinstance(n, ast.Assign) and ast.unparse(n) == f"print_{fmt} = {binding}" for n in body or []
+        ):
+            params = "(self, fobj)" if fmt == "raw" else "(self, fobj, *, orientation='portrait')"
+            return name + params, "doc-signature", "Cairo output method; the format is already bound."
+    if key in {"backends.backend_ps.FigureCanvasPS.print_ps", "backends.backend_ps.FigureCanvasPS.print_eps"}:
+        cls = matplotlib.backends.backend_ps.FigureCanvasPS
+        method = getattr(cls, key.rsplit(".", 1)[1])
+        return name + str(inspect.signature(method)), "signature", "PostScript format is bound by partialmethod."
+    if key == "collections.PathCollection.legend_elements":
+        path = Path(matplotlib.__file__).parent / "collections.py"
+        params = source_parameters(path, ["PathCollection", "legend_elements"], False)
+        if params:
+            return name + params, "source-signature", "The default func is the identity function."
+    if key == "ft2font.FT2Font.draw_glyph_to_bitmap":
+        return (name + "(self, image, x, y, glyph, *, antialiased=True)", "doc-signature",
+                "Pass antialiased by keyword. Use a two-dimensional uint8 buffer for image.")
+    if key in {"testing.conftest.pd", "testing.conftest.xr", "testing.conftest.text_placeholders"}:
+        path = MPL_SOURCE["matplotlib.testing.conftest"]
+        for node in declarations(path):
+            if (isinstance(node, ast.FunctionDef) and node.name == key.rsplit(".", 1)[1]
+                    and [ast.unparse(d) for d in node.decorator_list] == ["pytest.fixture"]):
+                return (name + "(" + ast.unparse(node.args) + ")", "source-signature",
+                        "pytest fixture declaration. Request the fixture by name in a test; do not call it directly.")
+    return None
+
+
 def signature(name, kind):
     # The runtime repr of sys.stdout depends on the test runner's capture stream.
     if name == "matplotlib.cbook.print_cycles":
@@ -237,6 +390,9 @@ def signature(name, kind):
         first = (inspect.getdoc(obj) or "").split("\n")[0]
         if first.startswith(name.split(".")[-1] + "(") and ")" in first:
             return name + first[first.index("(") :], "doc-signature"
+    reviewed = reviewed_signature(name, kind, obj)
+    if reviewed:
+        return reviewed[:2]
     return local_signature(name, kind, obj) or (name, "link-only")
 
 
@@ -326,6 +482,10 @@ def append_api(slug, dataset):
             description += " See linked documentation for parameters."
         elif status == "stub-signature":
             description += " From the pandas type stub; ... marks an unspecified default."
+        elif status != "symbol":
+            reviewed = reviewed_signature(name, kind, resolve(name))
+            if reviewed and reviewed[:2] == (syntax, status):
+                description += " " + reviewed[2]
         records.append(
             dict(
                 id=f"{slug}:api:{kind}:{name}",

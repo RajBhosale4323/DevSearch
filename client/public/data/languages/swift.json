@@ -1,5 +1,5 @@
 {
-  "version": "2217c9beff6b72902937",
+  "version": "8e552273823a31662537",
   "generated_at": "2026-12-18T15:24:39.136896+00:00",
   "documentation_version": "6.4 beta",
   "source_manifest": {
@@ -25,7 +25,9 @@
     "coverage_status": "partial-grammar-index",
     "source_snapshot": "swift-sha256:1833c6cb8d443a006ef3",
     "aliases": [],
-    "count": 399
+    "count": 442,
+    "directory_count": 39,
+    "recipe_count": 4
   },
   "results": [
     {
@@ -16901,6 +16903,609 @@
         "swift willset didset",
         "swift property observers"
       ]
+    },
+    {
+      "id": "swift:recipe:guide-unwrap",
+      "technology_id": "swift",
+      "title": "Unwrap a parsed integer safely",
+      "syntax": "if let n = Int(text)",
+      "description": "A failed conversion returns nil. Bind the value only in the success branch rather than force-unwrapping input that might be invalid.",
+      "example": "let text = \"42px\"\nif let n = Int(text) {\n    print(n)\n} else {\n    print(\"Not an integer\")\n}",
+      "tags": [
+        "optionals",
+        "debug"
+      ],
+      "search_phrases": [
+        "unexpectedly found nil while unwrapping an Optional value",
+        "convert String to Int",
+        "if let optional binding"
+      ],
+      "category": "optionals",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/TheBasics.md",
+      "docs_url": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/TheBasics.md",
+      "source_url": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/TheBasics.md",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "swift:recipe:guide-dict-update",
+      "technology_id": "swift",
+      "title": "Insert or replace a dictionary entry",
+      "syntax": "scores.updateValue(value, forKey: key)",
+      "description": "updateValue returns the previous value as an optional. A nil previous value means this key was newly inserted here.",
+      "example": "var scores = [\"Ana\": 7]\nif let old = scores.updateValue(9, forKey: \"Ana\") {\n    print(old) // 7\n}",
+      "tags": [
+        "dictionaries",
+        "build"
+      ],
+      "search_phrases": [
+        "get old dictionary value",
+        "update dictionary by key",
+        "replace existing entry"
+      ],
+      "category": "dictionaries",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/CollectionTypes.md",
+      "docs_url": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/CollectionTypes.md",
+      "source_url": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/CollectionTypes.md",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "swift:recipe:guide-set-membership",
+      "technology_id": "swift",
+      "title": "Keep only values common to two sets",
+      "syntax": "left.intersection(right)",
+      "description": "Intersection returns the distinct elements found in both sets. Sort the result before displaying it if order matters.",
+      "example": "let left: Set<Int> = [3, 2, 2, 1]\nlet right: Set<Int> = [2, 3, 4]\nprint(left.intersection(right).sorted()) // [2, 3]",
+      "tags": [
+        "sets",
+        "understand"
+      ],
+      "search_phrases": [
+        "find common elements",
+        "set intersection",
+        "why set order changes"
+      ],
+      "category": "sets",
+      "record_type": "recipe",
+      "difficulty": "beginner",
+      "doc_link": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/CollectionTypes.md",
+      "docs_url": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/CollectionTypes.md",
+      "source_url": "https://github.com/swiftlang/swift-book/blob/main/TSPL.docc/LanguageGuide/CollectionTypes.md",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "swift:recipe:guide-capacity",
+      "technology_id": "swift",
+      "title": "Reserve array storage for known input",
+      "syntax": "items.reserveCapacity(count)",
+      "description": "Reserve enough space once before appending. This does not create elements or make index zero valid on an empty array.",
+      "example": "var items: [Int] = []\nitems.reserveCapacity(100)\nfor i in 0..<100 { items.append(i) }\nprint(items.count) // 100",
+      "tags": [
+        "arrays",
+        "optimize"
+      ],
+      "search_phrases": [
+        "preallocate array",
+        "reduce array reallocations",
+        "reserve capacity before append"
+      ],
+      "category": "arrays",
+      "record_type": "recipe",
+      "difficulty": "intermediate",
+      "doc_link": "https://developer.apple.com/documentation/swift/array/reservecapacity(_:)",
+      "docs_url": "https://developer.apple.com/documentation/swift/array/reservecapacity(_:)",
+      "source_url": "https://developer.apple.com/documentation/swift/array/reservecapacity(_:)",
+      "source_kind": "editorial-recipe"
+    },
+    {
+      "id": "swift:docs:0aeebbb8bab93723",
+      "technology_id": "swift",
+      "title": "Adopting Common Protocols",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/adopting-common-protocols",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:4dba46bb721a792b",
+      "technology_id": "swift",
+      "title": "Adopting strict concurrency in Swift 6 apps",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/adoptingswift6",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:c5ac90a164a32162",
+      "technology_id": "swift",
+      "title": "Array",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/array",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:541f1f2b60dc1ec2",
+      "technology_id": "swift",
+      "title": "Basic Behaviors",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/basic-behaviors",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:01a429986ce75fe9",
+      "technology_id": "swift",
+      "title": "C Interoperability",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/c-interoperability",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:e5be4fcf9becab45",
+      "technology_id": "swift",
+      "title": "Calling APIs Across Language Boundaries",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/callingapisacrosslanguageboundaries",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:f6dd78a70aef8165",
+      "technology_id": "swift",
+      "title": "Choosing Between Structures and Classes",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/choosing-between-structures-and-classes",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:0912f76f9bd38a5e",
+      "technology_id": "swift",
+      "title": "Cocoa Design Patterns",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/cocoa-design-patterns",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:4743674ca990b1c6",
+      "technology_id": "swift",
+      "title": "Collection",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/collection",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:60d1a9e26bf2601c",
+      "technology_id": "swift",
+      "title": "Collections",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/collections",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:bd50f65c384ba1c9",
+      "technology_id": "swift",
+      "title": "Concurrency",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/concurrency",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:849b58e516bdbfb2",
+      "technology_id": "swift",
+      "title": "Debugging and Reflection",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/debugging-and-reflection",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:ef62aa2c7e444fdf",
+      "technology_id": "swift",
+      "title": "Deprecated",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/deprecated",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:54c25173a58c50d0",
+      "technology_id": "swift",
+      "title": "Dictionary",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/dictionary",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:1ec9fd67fc6728a2",
+      "technology_id": "swift",
+      "title": "Double",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/double",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:f5c44aa2d76fc52f",
+      "technology_id": "swift",
+      "title": "Encoding, Decoding, and Serialization",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/encoding-decoding-and-serialization",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:dd515e40ea709113",
+      "technology_id": "swift",
+      "title": "Equatable",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/equatable",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:3d1c36369f7732f3",
+      "technology_id": "swift",
+      "title": "Imported C and Objective-C APIs",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/imported-c-and-objective-c-apis",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:5554dd2797766147",
+      "technology_id": "swift",
+      "title": "Initialization with Literals",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/initialization-with-literals",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:33eb58483dfdef08",
+      "technology_id": "swift",
+      "title": "Input and Output",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/input-and-output",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:ca316ecbe701e428",
+      "technology_id": "swift",
+      "title": "Int",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/int",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:71f39fcb0dc9336f",
+      "technology_id": "swift",
+      "title": "Key-Path Expressions",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/key-path-expressions",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:7d6941cf9dab67f7",
+      "technology_id": "swift",
+      "title": "Macros",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/macros",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:d511946838535d49",
+      "technology_id": "swift",
+      "title": "Maintaining State in Your Apps",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/maintaining-state-in-your-apps",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:8781ce3bfa3e109a",
+      "technology_id": "swift",
+      "title": "Manual Memory Management",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/manual-memory-management",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:6f16b5ecf00c80be",
+      "technology_id": "swift",
+      "title": "Migrating Your Objective-C Code to Swift",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/migrating-your-objective-c-code-to-swift",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:beab71e11b331f5e",
+      "technology_id": "swift",
+      "title": "Mixing Languages in an Xcode project",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/mixinglanguagesinanxcodeproject",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:3e02d50deeed6f93",
+      "technology_id": "swift",
+      "title": "Numbers and Basic Values",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/numbers-and-basic-values",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:e6f17d8dbe0a1df0",
+      "technology_id": "swift",
+      "title": "Objective-C and C Code Customization",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/objective-c-and-c-code-customization",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:ee9ed620676ffd26",
+      "technology_id": "swift",
+      "title": "Objective-C interoperability",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/objective-c-interoperability",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:ec04579858f9b581",
+      "technology_id": "swift",
+      "title": "Operator Declarations",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/operator-declarations",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:b98ec268ed15973d",
+      "technology_id": "swift",
+      "title": "Preventing Timing Problems When Using Closures",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/preventing-timing-problems-when-using-closures",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:dbdf0e3036762915",
+      "technology_id": "swift",
+      "title": "Set",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/set",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:55f394a0f157e5d9",
+      "technology_id": "swift",
+      "title": "String",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/string",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:c06e4a21236bfd36",
+      "technology_id": "swift",
+      "title": "Strings and Text",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/strings-and-text",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:8aab1550bc0d381f",
+      "technology_id": "swift",
+      "title": "Time",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/time-and-duration",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:f4a169f940057b9f",
+      "technology_id": "swift",
+      "title": "Type Casting and Existential Types",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/type-casting-and-existential-types",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:c4a68ad0bdbfec68",
+      "technology_id": "swift",
+      "title": "abs(_:)",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/abs(_:)",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
+    },
+    {
+      "id": "swift:docs:50822fd3c1c7e911",
+      "technology_id": "swift",
+      "title": "print(_:separator:terminator:)",
+      "tags": [
+        "documentation",
+        "swift"
+      ],
+      "aliases": [],
+      "record_type": "documentation",
+      "doc_link": "https://developer.apple.com/documentation/swift/print(_:separator:terminator:)",
+      "description": "Apple Swift documentation · Open the reference for details and examples."
     }
   ]
 }

@@ -1,6 +1,25 @@
 # DevSearch
 
-DevSearch is a searchable notebook for programming. Pick a topic, type a question or a piece of syntax, and copy an example or open its source. The checked-in catalogue has **31,393 entries across 24 topics**. These are reference cards, not a claim of complete coverage. See [the coverage report](data/COVERAGE.md) for gaps.
+DevSearch helps you debug errors, understand unfamiliar snippets, build features and find performance problems. Browse **24 topics** or open **Dev tools** from the navigation bar. Search runs in your browser.
+
+The catalogue contains **64,822 searchable entries**: 31,540 reference and recipe cards plus 33,282 links to official documentation across 11 topics. Links take you to the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 24 topics still need independent review before release.
+
+## Developer tools (`/developer-tools`)
+
+Choose the topic first. Paste a short example or try a built-in Python sample, then run one of these checks:
+
+| Tool | Try this | What you get |
+| --- | --- | --- |
+| Fix my error | Web Scraping: `ModuleNotFoundError: No module named 'bs4'` | A matching diagnostic or recipe and a suggested fix. |
+| Explain my code | Python: `def double(x): return x * 2` | Line-by-line notes for recognized patterns. |
+| Build a feature | JavaScript: `save theme after refresh` | A recipe, template or related references to get started. |
+| Optimize my code | SQL: `SELECT * FROM orders` | Potential waste and what to measure before changing code. |
+
+The tools use local pattern checks and keyword search, not a language model or a full parser. They cannot inspect your repository or benchmark your code. Inputs are limited to 12,000 characters. The app does not run, upload or save pasted tool input to search history. Remove secrets anyway. Check any suggested change against your own tests.
+
+## Browse the notebook
+
+Open **Topics** and expand Web & UI, Backend & databases, Python, data & ML, Systems, or Applications & mobile. Turn **Folders** off for a flat list. Searching opens matching folders. Search `bs4` to find Web Scraping, with 38 Beautiful Soup recipes for parsing, selecting elements and handling missing tags. JavaScript includes 30 browser recipes, including `localStorage`, DOM events and `fetch` error handling. Another 75 guides cover 22 topics.
 
 Try `how to find size for array/list/vector` in Python, then switch to JavaScript and try `log`. Use `/` or `Ctrl+K` to focus search and `Escape` to clear it. You can combine a tag with a difficulty filter, browse Python syntax, and change the page size, appearance or motion in Settings.
 
@@ -45,7 +64,8 @@ You can build, run tests and inspect `/data/index.json` without credentials. The
 | Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the index and downloads only the selected topic. The JSON is public. |
 | Search | `referenceSearch.js`, `sentenceSearch.js`, `quickAnswer.js` in `client/src/pages/` | Prepares an index once per open topic, ranks results in the browser and shows examples for clear matches. Typing does not call Supabase or an AI model. |
 | Result cards | `client/src/components/ReferenceCard.jsx`, `CodeBlock.jsx` | Displays syntax, tags, examples, output and source links. Copy feedback belongs to each snippet. |
-| CSV and model guidance | `client/src/pages/MLTools.jsx`, `mlTools.js` | Cleans CSVs and suggests starting models locally. No dataset upload, training or accuracy prediction. |
+| Developer tools | `client/src/pages/DeveloperTools.jsx`, `developerTools.js` | Checks pasted text locally and looks up related references in the selected topic. |
+| CSV and model guidance (`/tools`) | `client/src/pages/MLTools.jsx`, `mlTools.js` | Cleans CSVs and suggests starting models locally. No dataset upload, training or accuracy prediction. |
 | Server | `server/server.js`, `server/accounts.js`, `server/security.js`, `server/publicFiles.js` | Connects the account API, browser protections and static files. `api/index.js` exports the same app for Vercel. |
 | Data maintenance | `data/` | Builds and checks references offline. The legacy `data/reference.sqlite` backup is not used by the app. |
 
@@ -86,9 +106,11 @@ For a manual check, try registration, email verification, login, profile and log
 
 ## Before hosting
 
+`npm run start:server` runs `server/server.js` directly. The `require.main === module` guard starts a listener only in that case. Vercel imports the exported Express app through `api/index.js`, so it does not open a second listener. In development only, the API trusts `localhost` and `127.0.0.1` on ports 5173 and 5000. Production does not add those exceptions. Same-origin requests work without an extra `ALLOWED_ORIGIN` entry.
+
 Build the client with `npm run build`. To serve the build and API from Express behind HTTPS, run `NODE_ENV=production npm run start:server` with the variables above. Keep both `client/dist` and `client/public/data` available. On Vercel, `vercel.json` routes API requests to `api/index.js` and other page routes to the SPA.
 
-- Use HTTPS. Production cookies are `Secure`, `HttpOnly`, and `SameSite=Lax`. Sessions expire after seven days. Registration codes expire after ten minutes. Account responses use `private, no-store`.
+- Use HTTPS. Production cookies are `Secure`, `HttpOnly`, and `SameSite=Lax`. Sessions expire seven days after sign-in, not seven days after the last click. The server also checks the expiry timestamp. Registration codes expire after ten minutes. Account responses use `private, no-store`.
 - Express compresses public responses. It revalidates the index and unversioned data and caches matching per-topic revisions and fingerprinted assets for a year. Vercel static data uses revalidation. Publish data and its matching index together.
 - The built-in request limits are **per process**. Before running multiple instances, configure shared rate limiting and shared verification state for consistent attempt limits and one-time code consumption. Check the real proxy chain, cookie behavior, database constraints, email delivery and expected traffic in staging.
 - Run the catalogue release check below. An unreviewed topic or stale manifest fails the check even if app tests pass. Nothing in these commands deploys the app.
@@ -116,9 +138,15 @@ python data/build_catalogue.py --release-check
 
 Run the builders offline from production traffic: the Python generator writes an intermediate index. The final catalogue builder regenerates the index and `data/COVERAGE.md`. Each topic is loaded only when opened. The API inventories include symbol-only entries where signatures are unavailable; these are **not** verified full coverage. Run the release check before merging or publishing. Review snapshots may contain open gaps; the check is not a Git hook. Independent reviews in `data/reviews/<topic>.json` must record the source URL, version, dataset SHA-256, source-derived expected IDs and `full_syntax_verified` decision. Never derive the expected list from the generated output itself.
 
+### Updating guides and documentation links
+
+Edit `data/recipes.py`, `data/developer_guides.py` or `data/soup_cards.py` for worked examples. `data/documentation.py` defines the upstream indexes; `data/documentation_index.json` stores the extracted names and targets. To refresh those links, download each reviewed index into a separate directory using its topic ID as the filename, then pass that directory to `python data/documentation.py`. Skip that step for ordinary recipe changes.
+
+Run `python data/build_catalogue.py` to merge supplements and rebuild the manifest. Run `python -m unittest data.test_soup_cards data.test_catalogue data.polyglot.test_polyglot` and `npm test`. Check that links, grammar rules and recipes are counted separately. Never edit `client/dist` directly.
+
 ## Python reference coverage
 
-The generated static reference is pinned to **Python 3.15.3** and indexed from the official, versioned Python documentation. It contains **1,004 records**:
+The generated static reference is pinned to **Python 3.15.3** and indexed from the official, versioned Python documentation. Its **1,004 base records** are listed below, before three supplemental recipes and 7,483 documentation links:
 
 | Record family | Count |
 |---|---:|
@@ -134,4 +162,4 @@ The generated static reference is pinned to **Python 3.15.3** and indexed from t
 
 Records carry tags, stable IDs, Python version metadata, source links, signatures, and version/deprecation notes where documented. Selected examples and expected output are included; the formal grammar and source links cover forms for which a short example would be misleading. The full standard library module APIs, third-party packages, and CPython C API are out of scope. This is a versioned reference index, not a claim that every standard-library API is included.
 
-Each data record links directly to its official Python documentation page. The versioned sources include the [Language Reference](https://docs.python.org/3.15/reference/), [full grammar](https://docs.python.org/3.15/reference/grammar.html), [built-in functions](https://docs.python.org/3.15/builtins/functions.html), [built-in types](https://docs.python.org/3.15/builtins/stdtypes.html), and [built-in exceptions](https://docs.python.org/3.15/builtins/exceptions.html).
+Base records link to the official Python documentation. The versioned sources include the [Language Reference](https://docs.python.org/3.15/reference/), [full grammar](https://docs.python.org/3.15/reference/grammar.html), [built-in functions](https://docs.python.org/3.15/builtins/functions.html), [built-in types](https://docs.python.org/3.15/builtins/stdtypes.html), and [built-in exceptions](https://docs.python.org/3.15/builtins/exceptions.html).

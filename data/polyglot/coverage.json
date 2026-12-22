@@ -11715,7 +11715,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "527a361d5fb829c1e6ff246e6f09e533569ecb1014441250e08dab7d70809b86"
+          "syntax_sha256": "978494c2481e07702c0dda9ac1e40d3729dd436b422978fb96037f5df7907ec8"
         },
         "CallExpression": {
           "id": "rust-grammar-callexpression-b99b961d",
@@ -11834,7 +11834,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "4e6bcb7d9bc97f0fd5a882c3562924d28bb40882c938b56a2e2b8e4e9bb99425"
+          "syntax_sha256": "78279c2b20d742a3a47252d291209a1a12b552ce766ab029a412e0533c0bbb7c"
         },
         "ConfigurationAll": {
           "id": "rust-grammar-configurationall-d8a11fbb",
@@ -12415,7 +12415,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": true,
-          "syntax_sha256": "83073b2da02327344a3a50f574ae24ece4340ab782f773b9a0f2af57013bf8d0"
+          "syntax_sha256": "35e32ccc76868e6a76f05e53175d6a5ca95e711c4d5724fb1dded50dfd739b68"
         },
         "LF": {
           "id": "rust-grammar-lf-53a36375",
@@ -12443,7 +12443,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "f5377cc512848120d0ea7069c62a48f68ac0f24779fa5d5daa273031a4ea6d59"
+          "syntax_sha256": "101009633a6389d3944e6c061cf35ff5e7a00b897fa54ba61b68621fa15d6ffc"
         },
         "LINE_DOC_COMMENT_CONTENT": {
           "id": "rust-grammar-line-doc-comment-content-f1703c91",
@@ -12478,14 +12478,14 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "7f2e14bdf8fa6e30b67a9f324ef005adeb6b1a8f62bb74696129900647912672"
+          "syntax_sha256": "5ceb63d852ec69cceae460de32506bc01f66c06b13f41f73e64ebb65a7711a34"
         },
         "LetStatement": {
           "id": "rust-grammar-letstatement-7d21db0e",
           "occurrences": 1,
           "distinct_forms": 1,
           "example": true,
-          "syntax_sha256": "9223c384e3c3d895749d82e74c84b555bf61795dced29d45e5667080441ccc8b"
+          "syntax_sha256": "4895e2624693589bfcbd811394bd0329e504adee904f6caa0c94d3ef5d17dd48"
         },
         "Lifetime": {
           "id": "rust-grammar-lifetime-bdcd897a",
@@ -12576,7 +12576,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "4715ead5ffb0aaddf636a4f18209fba32a1386be1ba11589e78a137d708d6898"
+          "syntax_sha256": "06b232f2e68c577574b38fc291b7132ae27ebdaacfb6c90ddb34f30ad2a3927a"
         },
         "MacroMatcher": {
           "id": "rust-grammar-macromatcher-380dbe85",
@@ -12597,7 +12597,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "6cb44bbbd6388be8863d63b56d1b2dcd12ebef93ef5ce34c0645f167e73d8a74"
+          "syntax_sha256": "fcac9d420a00f08ac9f192794ecbc53feaa661edbd52bd7c8bb4bc92bd7154fc"
         },
         "MacroRule": {
           "id": "rust-grammar-macrorule-a52981b9",
@@ -12681,14 +12681,14 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "f7b23b571588875fe0425fcd290cca4c9c073c65128c190101b09d033946b7e9"
+          "syntax_sha256": "5a831d68ff3e4b54c9d147006c0b248e8aa190fc7ca51e92b6a0a9a2c440ffef"
         },
         "MatchGuardScrutinee": {
           "id": "rust-grammar-matchguardscrutinee-8dab667e",
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "3757a3beefecfb75729f68d00e640d6c3b0cf7d76887ecfd0c4a16d174fca70f"
+          "syntax_sha256": "5d871f7203be39ac5f807688567699a08779fd8ccfb6120ec26d9238711b33d2"
         },
         "MaybeNamedFunctionParameters": {
           "id": "rust-grammar-maybenamedfunctionparameters-0e823dae",
@@ -12786,7 +12786,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "cc4101051816db91dfca95ce5fcc0c0a82c20b9c62eebaa254848c2897a10a59"
+          "syntax_sha256": "5927aa88a4cb27a6ef8987a7cfdf2e6b19b5eb004a1123390f1bf4f1cfda61fc"
         },
         "NUL": {
           "id": "rust-grammar-nul-ae6de182",
@@ -13101,28 +13101,28 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "0d6fbe70706aec11890d69165cdf26a3c844e0dacbada22f95ec66e3656a22c3"
+          "syntax_sha256": "6a02955f73bf966c650ba99371bf04efb1b8242c2dc67f763c222e769cce5594"
         },
         "RESERVED_TOKEN_LIFETIME": {
           "id": "rust-grammar-reserved-token-lifetime-6c059e29",
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "1460cf0005bc983fea51baea64a1dbc2d7a8d1a67588baae650625ed626e18bd"
+          "syntax_sha256": "ce38016774fe4a2627ef67f4ac8a84d75828000aa72c354edc84429ef0b9c885"
         },
         "RESERVED_TOKEN_POUND": {
           "id": "rust-grammar-reserved-token-pound-b0294e18",
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "2e579db80fd5a4db5873b1085aae4c07055f5b5016902061486636b78b1a63c2"
+          "syntax_sha256": "0de4722c71eb162740ba3b0b46ea61dcf5c008b298db6621f8d3f1544a5540e3"
         },
         "RESERVED_TOKEN_SINGLE_QUOTE": {
           "id": "rust-grammar-reserved-token-single-quote-482f9deb",
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "c2536c28de51d656944bfa4800c0284c5b6f6cf3ffe08dad53900685938ff2aa"
+          "syntax_sha256": "76c2adf742217c2cb632fe8ba4fc0269bcff5887cf26e0751bf09c7ad4e03d69"
         },
         "RangeExclusivePattern": {
           "id": "rust-grammar-rangeexclusivepattern-d9e56359",
@@ -13297,7 +13297,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "1e933bb65bbf9f0b0c7e3fa8572b71440ec75e8828344e2429b5a6fbcf4e2c7f"
+          "syntax_sha256": "516eb1c0becb7a9506b5ca149d7b94d5f2de9fdf5c7c418220ed829e6b2a4604"
         },
         "SUFFIX_NO_E": {
           "id": "rust-grammar-suffix-no-e-6943fce3",
@@ -13311,7 +13311,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "922788c0131621388821523cfa0c18acd3b533fc17e0b5ac7882475f25f87360"
+          "syntax_sha256": "a975210df95029352039d6a1a7a52b5e987c312f30aeaf1ea103375bb3fe3ec1"
         },
         "SelfParam": {
           "id": "rust-grammar-selfparam-ff957ece",
@@ -13500,7 +13500,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "d78c2eccd1f43ff5e38660e674591edae7f3036b014cd46e70f337d1f58dd4ea"
+          "syntax_sha256": "8a7e82d318da04fa2d3f8f5e40c39c265b1d8437792999058bce2d679daaef2c"
         },
         "Trait": {
           "id": "rust-grammar-trait-28e3e479",
@@ -13717,7 +13717,7 @@
           "occurrences": 1,
           "distinct_forms": 1,
           "example": false,
-          "syntax_sha256": "4598724d3dc19ef74cf20492511a08254744c7dd54dd99c6a0032f6e62a64c32"
+          "syntax_sha256": "4016242640feac143365b3a27ed1b8234cfb47bb3834f7ae91adc4c8fef4db07"
         },
         "UnderscoreExpression": {
           "id": "rust-grammar-underscoreexpression-3e41596e",

@@ -38,7 +38,10 @@ class IndexTests(unittest.TestCase):
                 self.assertEqual(lang['version'], report['version'])
                 self.assertEqual(d['documentation_version'], lang['version'])
                 self.assertEqual(d['source_manifest']['sha256'], report['sha256'])
-                self.assertEqual({count}, {len(rows), lang['count'], report['indexed'], report['distinct_names']})
+                self.assertEqual(len(rows), lang['count'])
+                self.assertEqual(count + lang['recipe_count'] + lang['directory_count'], len(rows))
+                rows = [row for row in rows if row['record_type'] == 'grammar_rule']
+                self.assertEqual({count}, {len(rows), report['indexed'], report['distinct_names']})
                 self.assertEqual(report['source_occurrences'], occurrences)
                 self.assertEqual(sum(v['occurrences'] for v in report['rules'].values()), occurrences)
                 self.assertEqual({r['title'] for r in rows}, set(report['rules']))

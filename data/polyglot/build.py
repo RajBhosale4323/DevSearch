@@ -119,10 +119,20 @@ def main():
             raise ValueError(f'{key}: review upstream version')
     stamp = datetime.now(timezone.utc).isoformat() if args.refresh else json.loads(LOCK.read_bytes())['generated_at']
     report: dict = dict(generated_at=stamp, unit='Distinct named productions in selected sources; not language completeness.', languages={})
+    import sys
+    sys.path.insert(0, str(HERE.parent))
+    from recipes import attach, supplements
+    extras = supplements()
+    phrases = json.loads((HERE/'search_phrases.json').read_bytes())
     files = {}
     for k in META:
         payload, summary = make(k, stamp)
         report['languages'][k] = summary
+        for row in payload['results']:
+            if row['id'] in phrases:
+                row['search_phrases'] = phrases[row['id']]
+        if k in extras:
+            attach(payload, extras[k])
         files[OUT/(k+'.json')] = encode(payload)
         print(k, summary['source_occurrences'], 'occurrences;', summary['indexed'], 'rules')
     if args.refresh:
