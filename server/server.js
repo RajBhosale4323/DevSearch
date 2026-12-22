@@ -11,6 +11,7 @@ const accounts = require('./accounts');
 const { browserHeaders, protectApi, apiCors, proxyHops } = require('./security');
 const { files, notFound } = require('./publicFiles');
 
+// if backend not working
 function accountError(error, req, res, next) {
     if (res.headersSent) return next(error);
     if ([400, 413, 415].includes(error.status)) {
