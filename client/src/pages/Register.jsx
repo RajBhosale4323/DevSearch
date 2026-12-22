@@ -81,7 +81,23 @@ export default function Register() {
                             </div>
                         )}
 
-                        <form onSubmit={handleSubmit}>
+                        <form id="sign-up" name="sign-up" onSubmit={handleSubmit}>
+                            <div className="mb-3">
+                                <label htmlFor="register-email" className="form-label text-muted small text-uppercase fw-bold">Email</label>
+                                <input
+                                    type="email"
+                                    id="register-email"
+                                    name="email"
+                                    maxLength={254}
+                                    autoComplete="email"
+                                    autoFocus
+                                    value={email}
+                                    onChange={(e) => setEmail(e.target.value)}
+                                    required
+                                    placeholder="your@email.com"
+                                    className="form-control py-2"
+                                />
+                            </div>
                             <div className="mb-3">
                                 <label htmlFor="register-username" className="form-label text-muted small text-uppercase fw-bold">Username</label>
                                 <input
@@ -94,23 +110,8 @@ export default function Register() {
                                     required
                                     placeholder="Choose a username"
                                     className="form-control py-2"
-                                    autoComplete="off"
-                                    autoFocus
-                                />
-                            </div>
-                            <div className="mb-3">
-                                <label htmlFor="register-email" className="form-label text-muted small text-uppercase fw-bold">Email</label>
-                                <input
-                                    type="email"
-                                    id="register-email"
-                                    name="email"
-                                    maxLength={254}
-                                    autoComplete="email"
-                                    value={email}
-                                    onChange={(e) => setEmail(e.target.value)}
-                                    required
-                                    placeholder="your@email.com"
-                                    className="form-control py-2"
+                                    autoComplete="username"
+                                    autoCapitalize="none"
                                 />
                             </div>
                             <div className="mb-3">

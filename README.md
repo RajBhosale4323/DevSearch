@@ -6,16 +6,17 @@ The catalogue contains **64,822 searchable entries**: 31,540 reference and recip
 
 ## Developer tools (`/developer-tools`)
 
-Choose the topic first. Paste a short example or try a built-in Python sample, then run one of these checks:
+Choose a topic, paste code or select local files. **Fix my error** combines error-message search with parser diagnostics and call-site arguments. **Transform** maps functions, imports, callers and potential optimizations in one view. Try `function add(a,b){return a+b}` followed by `add(10)` in JavaScript. Supplying fewer arguments is legal JavaScript, but can indicate a logic mistake.
 
-| Tool | Try this | What you get |
-| --- | --- | --- |
-| Fix my error | Web Scraping: `ModuleNotFoundError: No module named 'bs4'` | A matching diagnostic or recipe and a suggested fix. |
-| Explain my code | Python: `def double(x): return x * 2` | Line-by-line notes for recognized patterns. |
-| Build a feature | JavaScript: `save theme after refresh` | A recipe, template or related references to get started. |
-| Optimize my code | SQL: `SELECT * FROM orders` | Potential waste and what to measure before changing code. |
+The deep parser supports JS, JSX, TS, TSX and Python. Other topics retain text-based checks. Click a source location to highlight the definition or add a missing relative import to update the map. Only selected files are available. Dynamic calls, imports and aliases may not resolve; static analysis does not run code or measure performance. Pasted snippets are limited to 12,000 characters. Select up to 40 files (96 KiB each, 512 KiB total). Remove secrets before selecting files. Files stay in memory and are not uploaded to the app server.
 
-The tools use local pattern checks and keyword search, not a language model or a full parser. They cannot inspect your repository or benchmark your code. Inputs are limited to 12,000 characters. The app does not run, upload or save pasted tool input to search history. Remove secrets anyway. Check any suggested change against your own tests.
+In **Settings → Browser model**, enable local guidance on a supported device. This is off by default. The browser manages model availability; a separate user action starts a required model download. Use **Generate locally** after analyzing code. Only an excerpt of the selected source and diagnostics is included. No remote AI fallback is configured.
+
+## AI / ML workspace (`/tools`)
+
+Load a CSV or try the sample, then choose a prediction goal and target. Preview cleaning steps and apply or undo them. Auto clean trims cells and removes empty and duplicate rows. Choose missing-value and outlier policies separately. Export the cleaned CSV or Python recipe. Charts adapt to column types and can switch between applied edits and original data. Each chart offers PNG, SVG and Python code. Depending on the columns, you can get histograms, category counts, scatter plots, correlation heatmaps, date trends, box plots, missing-value counts and target distributions.
+
+Model Lab generates a Python script and Jupyter notebook for classification, regression, clustering, text classification or forecasting. Training starts from the original CSV, not the cleaning preview. Inspect feature choices for leakage. Run the export in your own Python environment, then enter scores for optimization guidance. Training does not run on the DevSearch server.
 
 ## Browse the notebook
 
@@ -64,8 +65,9 @@ You can build, run tests and inspect `/data/index.json` without credentials. The
 | Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the index and downloads only the selected topic. The JSON is public. |
 | Search | `referenceSearch.js`, `sentenceSearch.js`, `quickAnswer.js` in `client/src/pages/` | Prepares an index once per open topic, ranks results in the browser and shows examples for clear matches. Typing does not call Supabase or an AI model. |
 | Result cards | `client/src/components/ReferenceCard.jsx`, `CodeBlock.jsx` | Displays syntax, tags, examples, output and source links. Copy feedback belongs to each snippet. |
-| Developer tools | `client/src/pages/DeveloperTools.jsx`, `developerTools.js` | Checks pasted text locally and looks up related references in the selected topic. |
-| CSV and model guidance (`/tools`) | `client/src/pages/MLTools.jsx`, `mlTools.js` | Cleans CSVs and suggests starting models locally. No dataset upload, training or accuracy prediction. |
+| Developer tools | `client/src/pages/DeveloperTools.jsx`, `ProjectInspector.jsx`, `codeParser.js`, `projectMap.js` | Checks syntax and arguments, maps selected files and highlights possible optimizations. |
+| Browser model | `client/src/pages/BrowserModel.jsx`, `browserModel.js` | Optional on-device explanations using the browser’s `LanguageModel` API. |
+| AI / ML workspace (`/tools`) | `client/src/pages/MLTools.jsx`, `dataPrep.js`, `DataCharts.jsx`, `ModelLab.jsx` | Profiles CSVs, previews cleaning, renders downloadable charts and exports training scripts and notebooks. |
 | Server | `server/server.js`, `server/accounts.js`, `server/security.js`, `server/publicFiles.js` | Connects the account API, browser protections and static files. `api/index.js` exports the same app for Vercel. |
 | Data maintenance | `data/` | Builds and checks references offline. The legacy `data/reference.sqlite` backup is not used by the app. |
 

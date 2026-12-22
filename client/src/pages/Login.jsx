@@ -68,7 +68,7 @@ export default function Login() {
                             </div>
                         )}
 
-                        <form onSubmit={handleSubmit}>
+                        <form id="sign-in" name="sign-in" onSubmit={handleSubmit}>
                             <div className="mb-3">
                                 <label htmlFor="login-username" className="form-label text-muted small text-uppercase fw-bold">Username or Email</label>
                                 <input

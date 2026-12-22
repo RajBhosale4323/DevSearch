@@ -1,0 +1,13 @@
+.inspector {min-width:0; overflow-wrap:anywhere;}
+.inspector fieldset {min-width:0;}
+.inspector label,.inspector summary {font-weight:600;}
+.trace-controls {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:.85rem 0;}
+.trace-controls select {min-width:0;max-width:100%;padding:.35rem;border:1px solid #8594a3;border-radius:6px;}
+.trace-section {border-left:3px solid #456a73;padding:.9rem 1rem;margin-block:1rem;background:#f7fafb;color:#233347;}
+.trace-section h3 {font-size:1.1rem;}
+.trace-module,.trace-section li,.trace-section details {padding-block:.4rem;}
+.trace-link {background:transparent;color:#155a75;text-decoration:underline;border:0;padding:0;text-align:left;overflow-wrap:anywhere;}
+.trace-link:focus-visible,.trace-section summary:focus-visible {outline:3px solid #155a75;outline-offset:3px;}
+.trace-warning {padding:.5rem;color:#6b380b;background:#fff1dc;}
+.inspector textarea {font-size:.92rem;line-height:1.55;tab-size:4;}
+.inspector pre {max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;}

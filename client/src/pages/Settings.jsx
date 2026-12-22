@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { BrowserModelSettings } from './BrowserModel.jsx';
+import { setModelEnabled } from './browserModel.js';
 import { settings, preferences, normalize, save } from '../preferences';
 import { DEFAULT_LAUNCH_SPEED, LAUNCH_SPEEDS, readLaunchSpeed, writeLaunchSpeed } from './languageLaunchSettings';
 
@@ -35,7 +37,10 @@ export default function Settings() {
                 <h2>Python · Lists</h2>
                 <p>Keep the first three items.</p>
                 <pre><code>first_three = items[:3]</code></pre>
-                <button className="paper-btn" onClick={() => update(normalize(), DEFAULT_LAUNCH_SPEED)}>
+                <button className="paper-btn" onClick={() => {
+                    update(normalize(), DEFAULT_LAUNCH_SPEED);
+                    if (!setModelEnabled(false)) setSaved(false);
+                }}>
                     Restore defaults
                 </button>
             </aside>
@@ -71,6 +76,7 @@ export default function Settings() {
                         )}
                     </fieldset>
                 ))}
+                <BrowserModelSettings onSave={setSaved} />
             </div>
         </section>
     );

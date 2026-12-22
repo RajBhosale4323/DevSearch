@@ -1,46 +1,42 @@
 .ml-tools {
-    max-width: 960px;
+    max-width: 1040px;
     margin-inline: auto;
     overflow-wrap: anywhere;
 }
 
 .ml-tools .card,
-.ml-tools .card:hover {
-    transform: none;
+.ml-tools .card:hover { transform: none; }
+.ml-tools > :is(section, div) { margin-block: var(--gap, 18px); scroll-margin-top: 1rem; }
+.ml-tools .ml-panel { padding: clamp(12px, 3vw, 26px); border: 1px solid #c5ccda; border-radius: 12px; }
+.ml-tools .ml-panel h2 { color: var(--ink-blue); }
+.ml-tools input[type="file"] { flex: 1 1 18rem; min-width: 0; }
+.ml-tools .ml-summary { color: var(--ink-blue); font-weight: bold; margin-bottom: 0; }
+.ml-tools .ml-fields, .ml-tools .ml-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 12px;
+    margin: 6px 0 14px;
 }
-
-.ml-tools input[type="file"] {
-    flex: 1 1 18rem;
-    min-width: 0;
-}
-
-.ml-tools .ml-summary {
-    color: var(--ink-blue);
-    font-weight: bold;
-    margin-bottom: 0;
-}
-
-.ml-tools .table-responsive {
-    max-height: 24rem;
-    overflow: auto;
-}
-
-.ml-tools :is(th, td) {
-    font: 0.85rem/1.5 'JetBrains Mono', monospace;
-    min-width: 7rem;
+.ml-tools .ml-fields label { min-width: 0; font-weight: 600; }
+.ml-tools .ml-fields :is(input, select) { margin-top: 4px; font-weight: 400; text-overflow: ellipsis; }
+.ml-tools .ml-metrics { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ml-tools .ml-metrics div { padding: 10px; background: #edf3fb; border-radius: 8px; font-size: .9rem; }
+.ml-tools .ml-metrics strong { display: block; font: 700 1.55rem var(--hand, sans-serif); color: var(--ink-blue); }
+.ml-tools .ml-table, .ml-tools .ml-panel pre { max-height: 24rem; overflow: auto; max-width: 100%; }
+.ml-tools .ml-panel pre { margin-top: .5rem; background: #f4f6fb; padding: 12px; }
+.ml-tools .ml-table :is(th, td) {
+    font: .85rem/1.5 monospace;
+    min-width: 6rem;
     max-width: 22rem;
     white-space: pre-wrap;
 }
-
-.ml-tools th {
-    position: sticky;
-    top: 0;
-    background: var(--sticky-blue);
-    font-weight: bold;
+.ml-tools .ml-table th { position: sticky; top: 0; background: #deebfa; font-weight: bold; }
+.ml-tools .ml-note { padding: .85rem 1rem; background: #fff9cf; border-left: 4px solid #e7b83e; margin: .8rem 0; }
+.ml-tools ul.ml-note { padding-left: 2rem; }
+.ml-tools :is(button, a, summary, input, select, [tabindex]):focus-visible { outline: 3px solid var(--ink-blue); outline-offset: 2px; }
+@media (max-width: 620px) {
+    .ml-tools .ml-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-
-.ml-tools .ml-note {
-    padding: 1rem;
-    background: #fff9cf;
-    border-left: 5px solid var(--sticky-yellow);
+@media (prefers-reduced-motion: reduce) {
+    .ml-tools .ml-panel * { transition: none; animation: none; }
 }

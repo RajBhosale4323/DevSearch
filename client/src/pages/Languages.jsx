@@ -102,7 +102,7 @@ export default function Languages() {
         <section className="desk topic-index">
             <header className="desk-head">
                 <div><span className="folio">DevSearch / Index</span><h1>My code notebook</h1>
-                    <Link to="/developer-tools" className="btn btn-sm btn-success me-2">Fix · Explain · Build · Optimize →</Link>
+                    <Link to="/developer-tools" className="btn btn-sm btn-success me-2">Fix my error · Transform →</Link>
                     <Link to="/study" className="btn btn-sm btn-outline-success">Compare syntax &amp; understand errors →</Link>
                 </div>
                 <label className="topic-finder">
