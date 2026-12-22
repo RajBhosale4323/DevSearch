@@ -3,8 +3,8 @@ import { generateGuidance, modelAvailability, modelEnabled, setModelEnabled, sub
 
 const messages = {
     checking: 'Checking for a local model…',
-    unsupported: 'This browser does not expose the built-in LanguageModel API. Use a supported browser on HTTPS or localhost.',
-    unavailable: 'The browser model is unavailable on this device or blocked by browser settings.',
+    unsupported: 'Rule-based guidance available. This browser does not provide built-in AI here.',
+    unavailable: 'Rule-based guidance available. Built-in AI is unavailable on this device.',
     downloadable: 'Your browser needs to download a model. This may use several GB of data and disk space.',
     downloading: 'Your browser is already downloading the model. You can wait for it here.',
     available: 'The local model is ready.',
@@ -23,25 +23,34 @@ function useModelStatus() {
 
 export function BrowserModelSettings({ onSave }) {
     const enabled = useSyncExternalStore(subscribeModel, modelEnabled, () => false);
-    const [status] = useModelStatus();
+    const [status, setStatus] = useModelStatus();
+    const [failed, setFailed] = useState(false);
     return (
         <fieldset>
             <legend>Browser model</legend>
             <label>
                 Local guidance in Developer tools
-                <input type="checkbox" checked={enabled} disabled={!enabled && status === 'unsupported'}
-                    onChange={event => { const saved = setModelEnabled(event.target.checked); onSave?.(saved); }} />
+                <input type="checkbox" checked={enabled} className="form-check-input flex-shrink-0" aria-describedby="guidance-description"
+                    onChange={event => { const saved = setModelEnabled(event.target.checked); setFailed(!saved); onSave?.(saved); }} />
             </label>
-            <small>Off by default. Only the preference is saved. Prompts stay on this device, with no cloud fallback. Turning this on does not download a model.</small>
+            <small id="guidance-description">{enabled ? 'On' : 'Off'} · Get a step-by-step walkthrough from the code parser. Browser AI is optional. Only this preference is saved; switching it on does not download a model.</small>
+            {failed && <p role="alert">Could not save this preference. Check site storage permissions.</p>}
             <p role="status" className="mt-2 mb-0">{messages[status]}</p>
+            <button className="btn btn-sm btn-outline-secondary mt-2" disabled={status==='checking'} type="button"
+                onClick={async ()=>{setStatus('checking');setStatus(await modelAvailability());}}>Check AI availability</button>
         </fieldset>
     );
 }
 
-export default function BrowserModel({ prompt }) {
+export default function BrowserModel({ prompt, steps }) {
     const enabled = useSyncExternalStore(subscribeModel, modelEnabled, () => false);
     if (!enabled || !prompt?.trim()) return null;
-    return <Guidance key={prompt} prompt={prompt} />;
+    return <div className="trace-guide">
+        <h3>Local walkthrough</h3>
+        <small>Rule-based · Not AI-generated</small>
+        <ol>{steps?.map((step,i)=><li key={i}>{step}</li>)}</ol>
+        <Guidance key={prompt} prompt={prompt} />
+    </div>;
 }
 
 function Guidance({ prompt }) {
@@ -87,9 +96,10 @@ function Guidance({ prompt }) {
         setNotice('Request cancelled.');
     }
 
+    if (status === 'unsupported' || status === 'unavailable') return <small>Built-in AI unavailable. No code was sent to a server.</small>;
     return (
         <section className="card p-3 mt-3">
-            <h2 className="h5">Local guidance</h2>
+            <h2 className="h5">Optional browser AI</h2>
             <small>Runs in your browser. No cloud fallback. Check suggestions before using them.</small>
             <p role="status" className="my-2">{progress || (text ? 'Guidance ready.' : messages[status])} {notice}</p>
             {text && <div className="mb-2" style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere' }}>{text}</div>}

@@ -3,6 +3,8 @@ import { analyze } from './developerTools';
 import { parseFile } from './codeParser';
 import { collectFiles, connect, supported } from './projectMap';
 import BrowserModel from './BrowserModel';
+import TraceTree from './TraceTree';
+import { walkthrough } from './traceTree';
 import './projectInspector.css';
 
 const extensions = { javascript:'js', typescript:'ts', nodejs:'js', expressjs:'js', react:'jsx', python:'py', numpy:'py', pandas:'py', 'web-scraping':'py', matplotlib:'py', seaborn:'py' };
@@ -123,44 +125,34 @@ export default function ProjectInspector({ mode, topicId, input, onEdit, onRevie
             <div className="trace-controls">
                 <button className="btn btn-success" disabled={!source.trim() && !(fix && diagnostic.trim())} onClick={()=>review()}>{busy ? 'Reading…' : fix ? 'Find a fix' : 'Map project'}</button>
                 <button className="btn btn-outline-dark" onClick={()=>{setSelection('');setFiles({});setDiagnostic('');setNotice('');setLine(null);onEdit('');}}>Clear</button>
-                {!source && !diagnostic && <button className="btn btn-outline-dark" onClick={()=>{setExtension('py');onEdit('def total(price, tax):\n    return price + tax\n\nprint(total(25))');}}>Try Python example</button>}
+                {!source && !diagnostic && <button className="btn btn-outline-dark" onClick={()=>{setExtension('py');onEdit(fix ? 'def total(price, tax):\n    return price + tax\n\nprint(total(25))' : 'def checkout(price):\n    return price + tax(price)\n\ndef tax(price):\n    return price * 0.05\n\nprint(checkout(100))');}}>Try Python example</button>}
             </div>
         </fieldset>
         {result && <>
             <h2 className="h4">{fix ? 'Diagnostic report' : 'Project map'}</h2>
             <p role="status">{result.graph.size} parsed files · {Array.from(result.graph.values()).reduce((n,f)=>n+f.functions.length,0)} functions · static analysis only. Dynamic calls and aliases may be unresolved.</p>
+            {current && !fix && <TraceTree key={path} graph={result.graph} file={current} jump={focus} advanced={advanced}/>}
+            <BrowserModel key={`guide:${path}`} prompt={prompt} steps={walkthrough(current,findings)}/>
             {current && <>
-                <div className="trace-section"><h3>Syntax &amp; diagnostics · {current.path}</h3>
+                <details className="trace-section" open={fix || current.issues.length>0}><summary>Diagnostics · {current.issues.length} · {current.path}</summary>
                     {!current.issues.length && <p>No parser issues reported. Runtime errors are still possible.</p>}
                     {current.issues.slice(0,50).map((issue,i)=><p className="trace-warning" key={i}><button className="trace-link" onClick={()=>focus(path,issue.line)}>Line {issue.line}{issue.column ? `:${issue.column}` : ''}</button> · {issue.message}</p>)}
-                </div>
-                <div className="trace-section"><h3>File connections</h3>
+                </details>
+                <details className="trace-section" open={current.imports.some(entry=>entry.state==='missing')}><summary>File connections · {result.graph.size}</summary>
                     {Array.from(result.graph.values()).map(file=><div key={file.path} className="trace-module">
                         <button className="trace-link" onClick={()=>focus(file.path)}>{file.path}</button> · {file.functions.length} functions
                         {file.imports.map((imp,i)=><div key={i}>↳ {imp.source} · {imp.target ? <button className="trace-link" onClick={()=>focus(imp.target)}>{imp.target}</button> : <>{imp.state} {imp.state==='missing' && <button className="trace-link" onClick={()=>{expected.current=imp.hint;picker.current.click();}}>+ Add {imp.hint || 'file'}</button>}</>}
                             {advanced && ` (${imp.names.join(', ')})`}</div>)}
                     </div>)}
-                </div>
-                <div className="trace-section"><h3>Calls &amp; arguments</h3>
+                </details>
+                <details className="trace-section" open={fix}><summary>Calls &amp; arguments · {current.edges.length}</summary>
                     {current.edges.length ? <ul>{current.edges.slice(0,150).map((edge,i)=><Arguments key={i} edge={edge} jump={focus}/>)}</ul> : <p>No direct calls found.</p>}
                     {current.edges.length>150 && <small>Showing the first 150 calls.</small>}
-                </div>
-                <div className="trace-section"><h3>Function explorer</h3>
-                    {!current.functions.length && <p>No function declarations found in this file.</p>}
-                    {current.functions.map((fn,i)=><details key={`${path}-${i}`} open={i===0}>
-                        <summary>{fn.name}({fn.params.join(', ')}) · L{fn.line}</summary>
-                        <button className="trace-link" onClick={()=>focus(path,fn.line)}>Highlight definition</button>
-                        <p>Calls: {fn.calls.map(c=>c.name).join(', ') || 'No direct calls detected'}<br/>Returns: {fn.returns.join('; ') || 'No return expression detected'}</p>
-                        {advanced && <p>Lines {fn.line}–{fn.endLine} · {fn.required} required · {fn.variadic ? 'variadic' : 'fixed signature'}</p>}
-                        <strong>Used by</strong>
-                        {current.incoming.filter(edge=>edge.definition===fn).map((edge,j)=><button className="trace-link ms-2" key={j} onClick={()=>focus(edge.from,edge.line)}>{edge.caller} · {edge.from}:{edge.line}</button>)}
-                        {!current.incoming.some(edge=>edge.definition===fn) && ' No direct caller resolved in this selection.'}
-                    </details>)}
-                </div>
+                </details>
             </>}
             {!current && <p>Text checks only. Select a supported parser or add a source file for syntax checks.</p>}
             {children(findings, performance)}
-            <BrowserModel key={path} prompt={prompt}/>
+
         </>}
     </section>;
 }

@@ -81,7 +81,7 @@ export function connect(files) {
                 }
             }
             const match = options.length === 1 ? options[0] : null;
-            const edge = { ...call, from: mod.path, caller: owner?.name || 'module', to: match?.path,
+            const edge = { ...call, from: mod.path, owner, caller: owner?.name || 'module', to: match?.path,
                 definition: match?.fn, ambiguous: options.length > 1 };
             mod.edges.push(edge);
             if (match) modules.get(match.path).incoming.push(edge);
