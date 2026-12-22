@@ -1,6 +1,6 @@
 import { accountMessage, accountRequest } from '../accountApi';
 import { useState } from 'react';
-import { Link, useNavigate, Navigate } from 'react-router-dom';
+import { Link, useNavigate, Navigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import LoadingOverlay from '../components/LoadingOverlay';
 
@@ -12,6 +12,7 @@ export default function Login() {
 
     const { user, login } = useAuth();
     const navigate = useNavigate();
+    const [params] = useSearchParams();
 
     if (user) {
         return <Navigate to="/languages" replace />;
@@ -56,6 +57,11 @@ export default function Login() {
                             <p className="text-secondary small">Enter your credentials to start your session</p>
                         </div>
 
+                        {params.get('password') === 'updated' && !error && (
+                            <div role="status" className="alert alert-success py-2 small">
+                                Password updated. Sign in with your new password.
+                            </div>
+                        )}
                         {error && (
                             <div className="alert alert-danger py-2 small" role="alert">
                                 {error}
@@ -93,6 +99,9 @@ export default function Login() {
                                     placeholder="••••••••"
                                     className="form-control py-2"
                                 />
+                            </div>
+                            <div className="text-end mb-3">
+                                <Link to="/forgot-password" className="text-success small fw-bold">Forgot password?</Link>
                             </div>
                             <button
                                 type="submit"

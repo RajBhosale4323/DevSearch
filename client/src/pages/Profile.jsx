@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import PageSkeleton from '../components/PageSkeleton';
 import { accountRequest, accountMessage } from '../accountApi';
 import { useEffect, useState } from 'react';
@@ -37,6 +38,9 @@ export default function Profile() {
                             <span className="fs-6">{profile.email}</span>
                         </div>
                     )}
+                    <Link to="/change-password" className="btn btn-outline-secondary align-self-start">
+                        Change password
+                    </Link>
                 </div>
             </div>
         </div>
