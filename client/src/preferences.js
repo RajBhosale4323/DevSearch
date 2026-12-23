@@ -1,3 +1,5 @@
+import { motionPresets } from './pages/motionPresets.js';
+
 export const settings = {
     paper: ['Paper', 'Ruled', 'Grid', 'Dots', 'Plain'],
     tone: ['Page color', 'Ivory', 'White', 'Mint', 'Lilac'],
@@ -10,6 +12,10 @@ export const settings = {
     batch: ['Results per page', '30', '15', '60'],
     wrap: ['Long code lines', 'Wrap', 'Scroll'],
     motion: ['Page animations', 'System', 'Off'],
+    turn: ['Page style', ...motionPresets.map(preset => preset.label)],
+    hover: ['Card movement', 'Lift', 'Tilt', 'Pop', 'Drift', 'Still'],
+    accent: ['Heading accent', 'Pen', 'Marker', 'Dashes', 'None'],
+    response: ['Button feedback', 'Playful', 'Subtle', 'Still'],
 };
 const key = 'devsearch.notebook.v1';
 export function normalize(raw) {
@@ -26,6 +32,7 @@ export function preferences() {
 }
 export function apply(values) {
     current = normalize(values);
+    document.documentElement.dataset.effect = motionPresets.find(preset => preset.label === current.turn).effect;
     for (const [name, value] of Object.entries(current)) document.documentElement.dataset[name] = value;
 }
 export function save(values) {

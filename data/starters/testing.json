@@ -1,0 +1,1282 @@
+{
+  "eslint": {
+    "name": "ESLint",
+    "aliases": [
+      "js lint",
+      "eslint cli"
+    ],
+    "docs": "https://eslint.org/docs/latest/use/command-line-interface",
+    "about": "Check JavaScript against project rules with the ESLint CLI and flat config.",
+    "cards": [
+      {
+        "id": "lint",
+        "title": "eslint",
+        "queries": [
+          "lint one javascript file",
+          "check js folder",
+          "show javascript problems without fixing them",
+          "scan source directory for lint errors"
+        ],
+        "syntax": "eslint src/index.js",
+        "example": "eslint src",
+        "detail": "Run from a configured project with ESLint on PATH. Without --fix, lint findings are printed rather than applied."
+      },
+      {
+        "id": "config",
+        "title": "eslint --print-config",
+        "queries": [
+          "show effective rules",
+          "why is a lint rule enabled",
+          "which rules apply to this file",
+          "see eslint settings for a path"
+        ],
+        "syntax": "eslint --print-config src/app.js",
+        "example": "eslint --print-config tests/math.test.js",
+        "detail": "Print the configuration for one file without linting it. Use the actual path because file patterns affect which rules apply."
+      },
+      {
+        "id": "warnings",
+        "title": "eslint --max-warnings",
+        "queries": [
+          "fail on warnings",
+          "lint warning budget",
+          "limit number of lint warnings",
+          "allow some warnings but no errors"
+        ],
+        "syntax": "eslint --max-warnings 0 src",
+        "example": "eslint --max-warnings 2 src/index.js",
+        "detail": "A warning count above the limit makes the command fail. Errors still fail even if warnings are within budget."
+      },
+      {
+        "id": "json",
+        "title": "eslint --format json",
+        "queries": [
+          "print lint report as json",
+          "machine readable eslint output",
+          "get rule ids in json",
+          "eslint file results as json array"
+        ],
+        "syntax": "eslint --format json src",
+        "example": "eslint -f json src/math.js",
+        "detail": "Print a JSON array of file results. Check messages for individual rule IDs and locations."
+      }
+    ]
+  },
+  "postman": {
+    "name": "Postman",
+    "aliases": [
+      "newman",
+      "postman collections",
+      "postman tests",
+      "Postman / Newman"
+    ],
+    "docs": "https://learning.postman.com/docs/",
+    "about": "Write Postman sandbox assertions and inspect the Newman collection runner locally.",
+    "cards": [
+      {
+        "id": "test",
+        "title": "pm.test",
+        "queries": [
+          "write first postman test",
+          "name an assertion",
+          "group postman checks under one name",
+          "label test results in postman"
+        ],
+        "syntax": "pm.test('Sum', () => pm.expect(1 + 2).to.equal(3));",
+        "example": "pm.test('Trim label', () => pm.expect(' tea '.trim()).to.equal('tea'));",
+        "detail": "In a Postman script, the callback groups assertions under a result name. Use a distinct name so a failure is easy to locate."
+      },
+      {
+        "id": "deep",
+        "title": "pm.expect().to.eql",
+        "queries": [
+          "compare json objects",
+          "deep equality arrays",
+          "match nested values in postman",
+          "does array order matter in postman"
+        ],
+        "syntax": "pm.expect({ n: 1 }).to.eql({ n: 1 });",
+        "example": "pm.expect(['a', 'b'].slice(1)).to.eql(['b']);",
+        "detail": "In the sandbox, eql compares nested values rather than object identity. Array order still matters."
+      },
+      {
+        "id": "variables",
+        "title": "pm.variables.get",
+        "queries": [
+          "read a collection variable in a script",
+          "postman variable undefined",
+          "which postman variable takes priority",
+          "local variable hides collection value"
+        ],
+        "syntax": "pm.variables.get('label');",
+        "example": "const size = pm.variables.get('pageSize') ?? '10';",
+        "detail": "Read the nearest matching variable in scope. A local value can hide a collection value, and the fallback handles a missing variable."
+      },
+      {
+        "id": "newman",
+        "title": "newman run --help",
+        "queries": [
+          "show newman collection options",
+          "newman reporter flags",
+          "list available newman subcommands",
+          "look up newman run arguments"
+        ],
+        "syntax": "newman run --help",
+        "example": "newman --help",
+        "detail": "With Newman on PATH, run help lists collection options and top-level help lists commands. Neither executes a collection."
+      },
+      {
+        "id": "version",
+        "title": "newman --version",
+        "queries": [
+          "check newman version",
+          "which newman release is installed",
+          "show local newman build number",
+          "newman executable version on path"
+        ],
+        "syntax": "newman --version",
+        "example": "newman -v",
+        "detail": "Print the version of the Newman executable on PATH. This is separate from the Postman desktop version."
+      }
+    ]
+  },
+  "pytest": {
+    "name": "pytest",
+    "aliases": [
+      "py.test",
+      "python unit tests"
+    ],
+    "docs": "https://docs.pytest.org/en/stable/",
+    "about": "Discover, select and parameterize Python tests with pytest.",
+    "cards": [
+      {
+        "id": "select",
+        "title": "pytest -k",
+        "queries": [
+          "run tests matching a name",
+          "exclude slow tests by name",
+          "filter python tests by keyword",
+          "skip pytest names containing slow"
+        ],
+        "syntax": "python -m pytest -k parse",
+        "example": "python -m pytest -k 'parse and not slow'",
+        "detail": "Select collected tests by keyword expression. Quote expressions with spaces so the shell passes one argument."
+      },
+      {
+        "id": "collect",
+        "title": "pytest --collect-only",
+        "queries": [
+          "list python tests",
+          "debug no tests collected",
+          "preview pytest cases without running them",
+          "which tests did pytest discover"
+        ],
+        "syntax": "python -m pytest --collect-only",
+        "example": "python -m pytest --collect-only -q tests",
+        "detail": "List discovered tests without running their bodies. Collection still imports test modules, so use a trusted project."
+      },
+      {
+        "id": "param",
+        "title": "pytest.mark.parametrize",
+        "queries": [
+          "test multiple inputs",
+          "pytest table driven tests",
+          "reuse python test with different arguments",
+          "one pytest case per data row"
+        ],
+        "syntax": "import pytest\n@pytest.mark.parametrize('n', [1, 2])\ndef test_positive(n):\n    assert n > 0",
+        "example": "import pytest\n@pytest.mark.parametrize('text,size', [('', 0), ('hi', 2)])\ndef test_size(text, size):\n    assert len(text) == size",
+        "detail": "Save in a test_*.py module to collect one case per row. Parameter names must match the function arguments."
+      },
+      {
+        "id": "raises",
+        "title": "pytest.raises",
+        "queries": [
+          "assert python exception",
+          "check error message",
+          "match python exception text with regex",
+          "fail if python function never raises"
+        ],
+        "syntax": "import pytest\nwith pytest.raises(ValueError):\n    int('x')",
+        "example": "import pytest\ndef test_empty():\n    with pytest.raises(IndexError, match='out of range'):\n        [][0]",
+        "detail": "The context fails if the expected exception is absent. The optional match argument is a regular expression, not a literal string."
+      },
+      {
+        "id": "fixture",
+        "title": "pytest.fixture",
+        "queries": [
+          "share test setup",
+          "fixture not found",
+          "pass fixture into python test",
+          "where do shared pytest fixtures go"
+        ],
+        "syntax": "import pytest\n@pytest.fixture\ndef items():\n    return []",
+        "example": "import pytest\n@pytest.fixture\ndef menu():\n    return ['tea']\n\ndef test_menu(menu):\n    assert 'tea' in menu",
+        "detail": "Request a fixture by its function name in the test signature. Put shared fixtures in a visible conftest.py or the same test module."
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Tools"
+    ]
+  },
+  "playwright": {
+    "name": "Playwright",
+    "aliases": [
+      "playwright test",
+      "pw test"
+    ],
+    "docs": "https://playwright.dev/docs/intro",
+    "about": "Test in-memory HTML with Playwright Test for Node.js using a locally available browser.",
+    "cards": [
+      {
+        "id": "content",
+        "title": "page.setContent",
+        "queries": [
+          "load html without a server",
+          "playwright inline page",
+          "render html string in playwright",
+          "set test page markup directly"
+        ],
+        "syntax": "await page.setContent('<p>Hello</p>');",
+        "example": "import { test, expect } from '@playwright/test';\ntest('heading', async ({ page }) => {\n  await page.setContent('<h1>Menu</h1>');\n  await expect(page.locator('h1')).toHaveText('Menu');\n});",
+        "detail": "Set the page markup inside an async test. Use self-contained HTML to avoid loading external resources."
+      },
+      {
+        "id": "role",
+        "title": "page.getByRole",
+        "queries": [
+          "find button by accessible name",
+          "playwright strict mode violation",
+          "playwright locator matches multiple buttons",
+          "pick one button by role"
+        ],
+        "syntax": "page.getByRole('button', { name: 'Save' });",
+        "example": "await page.setContent('<button>Print</button>');\nawait page.getByRole('button', { name: 'Print', exact: true }).click();",
+        "detail": "Use the page fixture in an async Playwright test. A click needs one matching element, so narrow the name if several buttons match."
+      },
+      {
+        "id": "fill",
+        "title": "locator.fill",
+        "queries": [
+          "type into form field",
+          "replace input text",
+          "overwrite existing text in playwright",
+          "fill textbox without individual keystrokes"
+        ],
+        "syntax": "await page.getByLabel('City').fill('Pune');",
+        "example": "await page.setContent('<label>Fruit<input></label>');\nawait page.getByLabel('Fruit').fill('Pear');",
+        "detail": "In a test with page, fill replaces the current value and dispatches an input event. It does not simulate each keystroke."
+      },
+      {
+        "id": "count",
+        "title": "expect().toHaveCount",
+        "queries": [
+          "assert number of list items",
+          "wait for elements to appear",
+          "wait for exact list size",
+          "retry playwright element count assertion"
+        ],
+        "syntax": "await expect(page.locator('li')).toHaveCount(2);",
+        "example": "await page.setContent('<ul><li>Tea</li></ul>');\nawait expect(page.getByRole('listitem')).toHaveCount(1);",
+        "detail": "Use Playwright Test's expect with the page fixture. Await the assertion so it can retry until the count matches or time runs out."
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Tools",
+      "Web"
+    ]
+  },
+  "junit": {
+    "name": "JUnit",
+    "aliases": [
+      "junit jupiter",
+      "junit 5"
+    ],
+    "docs": "https://docs.junit.org/current/user-guide/",
+    "about": "Write Java unit tests with the JUnit Jupiter API used in JUnit 5 and 6.",
+    "cards": [
+      {
+        "id": "test",
+        "title": "@Test",
+        "queries": [
+          "write a java unit test",
+          "jupiter test not discovered",
+          "which annotation marks a jupiter test",
+          "can junit test methods be private"
+        ],
+        "syntax": "@org.junit.jupiter.api.Test void check() {}",
+        "example": "import org.junit.jupiter.api.Test;\nimport static org.junit.jupiter.api.Assertions.assertTrue;\nclass TextTest {\n  @Test void blank() { assertTrue(\" \".trim().isEmpty()); }\n}",
+        "detail": "The Jupiter engine discovers annotated methods in a test class. Use a non-private void method, not the older JUnit 4 annotation."
+      },
+      {
+        "id": "equals",
+        "title": "Assertions.assertEquals",
+        "queries": [
+          "compare expected and actual java",
+          "floating point tolerance",
+          "junit expected value goes first",
+          "allow small difference between java doubles"
+        ],
+        "syntax": "org.junit.jupiter.api.Assertions.assertEquals(4, 2 + 2);",
+        "example": "org.junit.jupiter.api.Assertions.assertEquals(0.3, 0.1 + 0.2, 1e-9);",
+        "detail": "Inside a test method, put the expected value first. For doubles, the third numeric argument sets the allowed absolute difference."
+      },
+      {
+        "id": "throws",
+        "title": "Assertions.assertThrows",
+        "queries": [
+          "expect java exception",
+          "test invalid number parsing",
+          "check exception from java lambda",
+          "does junit accept exception subclasses"
+        ],
+        "syntax": "org.junit.jupiter.api.Assertions.assertThrows(IllegalArgumentException.class, () -> Integer.parseInt(\"x\"));",
+        "example": "org.junit.jupiter.api.Assertions.assertThrows(IndexOutOfBoundsException.class, () -> \"a\".charAt(2));",
+        "detail": "Pass a lambda inside the test so Jupiter can catch the exception. Subclasses of the requested type also match."
+      },
+      {
+        "id": "values",
+        "title": "@ValueSource",
+        "queries": [
+          "run one java test for several values",
+          "junit parameterized strings",
+          "feed strings into a jupiter test",
+          "single argument per junit test case"
+        ],
+        "syntax": "@org.junit.jupiter.params.provider.ValueSource(ints = {1, 2})",
+        "example": "import org.junit.jupiter.params.ParameterizedTest;\nimport org.junit.jupiter.params.provider.ValueSource;\nimport static org.junit.jupiter.api.Assertions.assertFalse;\nclass WordTest {\n  @ParameterizedTest @ValueSource(strings = {\"tea\", \"milk\"})\n  void nonempty(String word) { assertFalse(word.isEmpty()); }\n}",
+        "detail": "With Jupiter Params available, pair ValueSource with ParameterizedTest. Each invocation receives a single value of the declared type."
+      }
+    ]
+  },
+  "jest": {
+    "name": "Jest",
+    "aliases": [
+      "jestjs",
+      "jest expect"
+    ],
+    "docs": "https://jestjs.io/docs/getting-started",
+    "about": "Write JavaScript unit tests in Jest test files with the default injected globals.",
+    "cards": [
+      {
+        "id": "equal",
+        "title": "expect().toEqual",
+        "queries": [
+          "compare objects in jest",
+          "toBe fails for arrays",
+          "match nested object values in jest",
+          "jest compare contents instead of references"
+        ],
+        "syntax": "expect([1]).toEqual([1]);",
+        "example": "test('pair', () => { expect('a:b'.split(':')).toEqual(['a', 'b']); });",
+        "detail": "Compare nested values instead of requiring the same object reference. Use toStrictEqual if missing keys and undefined keys must differ."
+      },
+      {
+        "id": "each",
+        "title": "test.each",
+        "queries": [
+          "run jest with multiple inputs",
+          "jest test table",
+          "separate jest case for each row",
+          "map jest columns to callback arguments"
+        ],
+        "syntax": "test.each([1, 2])('positive %i', n => expect(n).toBeGreaterThan(0));",
+        "example": "test.each([[2, 3, 5], [0, 1, 1]])('%i + %i = %i', (a, b, sum) => { expect(a + b).toBe(sum); });",
+        "detail": "Each row creates a separate test. Match callback parameters to the column order so failures identify the right inputs."
+      },
+      {
+        "id": "mock",
+        "title": "jest.fn",
+        "queries": [
+          "mock a callback",
+          "check function arguments",
+          "record callback calls in jest",
+          "see what jest mock received"
+        ],
+        "syntax": "const callback = jest.fn();",
+        "example": "test('notify', () => { const notify = jest.fn(); notify('ready'); expect(notify).toHaveBeenCalledWith('ready'); });",
+        "detail": "The mock records calls even without an implementation. Create it inside the test to avoid retaining calls from earlier tests."
+      },
+      {
+        "id": "rejects",
+        "title": "expect().rejects",
+        "queries": [
+          "assert rejected promise",
+          "jest async error test",
+          "check promise rejection reason in jest",
+          "wait for promise failure assertion"
+        ],
+        "syntax": "await expect(Promise.reject(new Error('bad'))).rejects.toThrow('bad');",
+        "example": "test('missing', async () => { await expect(Promise.reject(new Error('empty'))).rejects.toThrow(/empty/); });",
+        "detail": "The matcher checks the rejection reason and fails on fulfillment. Await or return the assertion so Jest waits for it."
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Tools",
+      "Web"
+    ]
+  },
+  "vitest": {
+    "name": "Vitest",
+    "aliases": [
+      "vite test",
+      "vi mocks"
+    ],
+    "docs": "https://vitest.dev/api/",
+    "about": "Use explicit imports in JavaScript or TypeScript test files run by Vitest.",
+    "cards": [
+      {
+        "id": "test",
+        "title": "test",
+        "queries": [
+          "write first vitest test",
+          "test is not defined",
+          "import vitest helpers without globals",
+          "register a named vitest case"
+        ],
+        "syntax": "import { test, expect } from 'vitest';\ntest('one', () => expect(1).toBe(1));",
+        "example": "import { test, expect } from 'vitest';\ntest('trim', () => expect(' hi '.trim()).toBe('hi'));",
+        "detail": "Register a named case in a .test.js file. Import the helpers unless the project enables globals."
+      },
+      {
+        "id": "each",
+        "title": "test.each",
+        "queries": [
+          "parameterize vitest inputs",
+          "repeat test for table rows",
+          "show input values in vitest titles",
+          "vitest case name placeholders for rows"
+        ],
+        "syntax": "import { test, expect } from 'vitest';\ntest.each([2, 4])('even %i', n => expect(n % 2).toBe(0));",
+        "example": "import { test, expect } from 'vitest';\ntest.each([['hi', 2], ['', 0]])('length of %s', (s, n) => expect(s.length).toBe(n));",
+        "detail": "Vitest runs one case per row. Include a format placeholder in the title to distinguish inputs."
+      },
+      {
+        "id": "fn",
+        "title": "vi.fn",
+        "queries": [
+          "make a mock function",
+          "vitest count calls",
+          "why vitest mock returns undefined",
+          "track callback invocations with vitest"
+        ],
+        "syntax": "import { vi } from 'vitest';\nconst greet = vi.fn();",
+        "example": "import { test, expect, vi } from 'vitest';\ntest('once', () => { const log = vi.fn(); log(1); expect(log).toHaveBeenCalledTimes(1); });",
+        "detail": "A mock records each invocation. Without an implementation it returns undefined, not the first argument."
+      },
+      {
+        "id": "throw",
+        "title": "expect().toThrow",
+        "queries": [
+          "test synchronous error",
+          "vitest expected function to throw",
+          "wrap throwing function for vitest",
+          "error escapes before vitest assertion"
+        ],
+        "syntax": "import { expect } from 'vitest';\nexpect(() => JSON.parse('{')).toThrow();",
+        "example": "import { test, expect } from 'vitest';\ntest('invalid array', () => expect(() => new Array(-1)).toThrow(RangeError));",
+        "detail": "Wrap the failing operation in a function. Calling it before expect lets the error escape the assertion."
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Tools",
+      "Web"
+    ]
+  },
+  "sonarqube": {
+    "name": "SonarQube",
+    "aliases": [
+      "SonarCloud",
+      "sonarqube cloud",
+      "sonar scanner",
+      "SonarQube / SonarCloud"
+    ],
+    "docs": "https://docs.sonarsource.com/sonarqube-server/",
+    "about": "Inspect the local SonarScanner CLI and existing SonarQube Server analysis metadata without starting analysis.",
+    "cards": [
+      {
+        "id": "help",
+        "title": "sonar-scanner --help",
+        "queries": [
+          "show sonar cli options",
+          "sonarscanner usage",
+          "standalone sonar launcher flag reference",
+          "list local sonarscanner arguments"
+        ],
+        "syntax": "sonar-scanner --help",
+        "example": "sonar-scanner -h",
+        "detail": "Show local launcher options with the standalone CLI on PATH. This does not display Maven or Gradle plugin options."
+      },
+      {
+        "id": "version",
+        "title": "sonar-scanner --version",
+        "queries": [
+          "check scanner version",
+          "sonar cli release",
+          "which sonarscanner is installed locally",
+          "sonar scanner version not server version"
+        ],
+        "syntax": "sonar-scanner --version",
+        "example": "sonar-scanner -v",
+        "detail": "Read the local scanner version without analyzing a project. The scanner and server have separate release numbers."
+      },
+      {
+        "id": "metadata",
+        "title": "report-task.txt",
+        "queries": [
+          "find previous sonar task id",
+          "read scanner project key",
+          "where does sonarscanner save task details",
+          "locate previous sonar submission metadata"
+        ],
+        "syntax": "grep '^ceTaskId=' .scannerwork/report-task.txt",
+        "example": "grep '^projectKey=' .scannerwork/report-task.txt",
+        "detail": "Read metadata left by a previous standalone CLI run from the project root. A task ID confirms submission, not a passing quality gate."
+      }
+    ]
+  },
+  "sentry": {
+    "name": "Sentry",
+    "aliases": [
+      "sentry-cli",
+      "sentry releases"
+    ],
+    "docs": "https://docs.sentry.io/cli/",
+    "about": "Explore the installed Sentry CLI locally without authentication, uploads or API requests.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "sentry-cli --version",
+        "queries": [
+          "check sentry cli version",
+          "identify sentry executable release",
+          "which sentry client is installed",
+          "show local sentry tool version"
+        ],
+        "syntax": "sentry-cli --version",
+        "example": "sentry-cli --help",
+        "detail": "The version flag identifies the local client. Top-level help shows which command groups that build provides."
+      },
+      {
+        "id": "releases",
+        "title": "sentry-cli releases --help",
+        "queries": [
+          "find sentry release commands",
+          "release list flags",
+          "sentry releases subcommand reference",
+          "look up sentry release list syntax"
+        ],
+        "syntax": "sentry-cli releases --help",
+        "example": "sentry-cli releases list --help",
+        "detail": "Inspect release command usage locally. Keeping --help on list avoids fetching release records."
+      },
+      {
+        "id": "maps",
+        "title": "sentry-cli sourcemaps --help",
+        "queries": [
+          "show source map commands",
+          "sentry sourcemaps inject options",
+          "sentry source map flag reference",
+          "local help for sourcemaps inject"
+        ],
+        "syntax": "sentry-cli sourcemaps --help",
+        "example": "sentry-cli sourcemaps inject --help",
+        "detail": "Review source map options for the installed CLI. With --help, inject does not rewrite any bundles."
+      }
+    ]
+  },
+  "selenium": {
+    "name": "Selenium",
+    "aliases": [
+      "selenium webdriver",
+      "selenium python"
+    ],
+    "docs": "https://www.selenium.dev/documentation/webdriver/",
+    "about": "Use Selenium 4 Python bindings with an existing local WebDriver session named driver and self-contained HTML.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "driver.get",
+        "queries": [
+          "open inline html in selenium",
+          "test page without web server",
+          "load data url with webdriver",
+          "display html string in selenium tab"
+        ],
+        "syntax": "driver.get('data:text/html,<p>Hi</p>')",
+        "example": "driver.get('data:text/html,<title>Menu</title>')\nassert driver.title == 'Menu'",
+        "detail": "Navigate the active tab to a data URL in a browser that supports it. Encode reserved URL characters such as # in more complex markup."
+      },
+      {
+        "id": "find",
+        "title": "driver.find_element",
+        "queries": [
+          "find element by id",
+          "selenium no such element",
+          "get first matching element in selenium",
+          "does selenium return none when missing"
+        ],
+        "syntax": "from selenium.webdriver.common.by import By\ndriver.find_element(By.ID, 'name')",
+        "example": "from selenium.webdriver.common.by import By\ndriver.get('data:text/html,<h1>Tea</h1>')\nassert driver.find_element(By.TAG_NAME, 'h1').text == 'Tea'",
+        "detail": "Return the first matching element in the current document. A missing match raises NoSuchElementException rather than returning None."
+      },
+      {
+        "id": "many",
+        "title": "driver.find_elements",
+        "queries": [
+          "count matching elements",
+          "selenium css selector list",
+          "collect all webdriver matches in order",
+          "selenium returns empty element list"
+        ],
+        "syntax": "from selenium.webdriver.common.by import By\nrows = driver.find_elements(By.CSS_SELECTOR, 'tbody tr')",
+        "example": "from selenium.webdriver.common.by import By\ndriver.get('data:text/html,<ul><li>A</li><li>B</li></ul>')\nassert len(driver.find_elements(By.CSS_SELECTOR, 'ul li')) == 2",
+        "detail": "Collect all matches in document order. An empty list means no elements matched, so check its length before indexing."
+      },
+      {
+        "id": "keys",
+        "title": "WebElement.send_keys",
+        "queries": [
+          "type text into selenium input",
+          "read current input value",
+          "selenium appends instead of replacing text",
+          "get textbox value after typing"
+        ],
+        "syntax": "field.send_keys('Tea')",
+        "example": "from selenium.webdriver.common.by import By\ndriver.get('data:text/html,<input>')\nfield = driver.find_element(By.TAG_NAME, 'input')\nfield.send_keys('Pear')\nassert field.get_property('value') == 'Pear'",
+        "detail": "Send keystrokes to an editable element. Existing text is not automatically cleared, and the current value is a property rather than element text."
+      }
+    ]
+  },
+  "datadog": {
+    "name": "Datadog",
+    "aliases": [
+      "datadog agent",
+      "dd agent"
+    ],
+    "docs": "https://docs.datadoghq.com/agent/configuration/agent-commands/",
+    "about": "Inspect the local Datadog Agent 7 CLI on Linux without restarting services or sending diagnostics.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "datadog-agent version",
+        "queries": [
+          "check datadog agent version",
+          "local agent build info",
+          "which datadog agent is installed",
+          "datadog agent version output options"
+        ],
+        "syntax": "datadog-agent version",
+        "example": "datadog-agent version --help",
+        "detail": "The version command identifies the installed Agent binary. Its help describes available output options without needing a running daemon."
+      },
+      {
+        "id": "status",
+        "title": "datadog-agent status --help",
+        "queries": [
+          "find agent status flags",
+          "datadog status usage",
+          "datadog agent status command reference",
+          "look up status options without host details"
+        ],
+        "syntax": "datadog-agent status --help",
+        "example": "datadog-agent help status",
+        "detail": "Inspect local status command usage without dumping host details. Help alone cannot confirm that the Agent is running."
+      },
+      {
+        "id": "check",
+        "title": "datadog-agent check --help",
+        "queries": [
+          "show integration check options",
+          "datadog check command syntax",
+          "datadog single check argument reference",
+          "local help for agent integration checks"
+        ],
+        "syntax": "datadog-agent check --help",
+        "example": "datadog-agent help check",
+        "detail": "Read the syntax for a single integration check. These help forms do not execute the integration or contact its target."
+      }
+    ]
+  },
+  "xunit": {
+    "name": "xUnit.net",
+    "aliases": [
+      "xunit.net",
+      "xunit csharp"
+    ],
+    "docs": "https://api.xunit.net/v3/4.0.4/",
+    "about": "Write C# tests with the xUnit.net v3 attributes and assertion library.",
+    "cards": [
+      {
+        "id": "fact",
+        "title": "[Fact]",
+        "queries": [
+          "write xunit test",
+          "csharp parameterless test",
+          "mark one method as xunit test",
+          "xunit attribute for tests without arguments"
+        ],
+        "syntax": "[Xunit.Fact] public void Sum() => Xunit.Assert.Equal(3, 1 + 2);",
+        "example": "using Xunit;\npublic class TextTests {\n    [Fact] public void Trim() => Assert.Equal(\"hi\", \" hi \".Trim());\n}",
+        "detail": "Mark a single test method in a test class. Use a theory instead if the framework should supply input arguments."
+      },
+      {
+        "id": "theory",
+        "title": "[Theory] [InlineData]",
+        "queries": [
+          "run xunit with multiple values",
+          "xunit theory missing test data",
+          "pass inline arguments to xunit theory",
+          "match theory parameters to data rows"
+        ],
+        "syntax": "[Xunit.Theory, Xunit.InlineData(2)] public void Even(int n) => Xunit.Assert.Equal(0, n % 2);",
+        "example": "using Xunit;\npublic class SizeTests {\n    [Theory]\n    [InlineData(\"\", 0)]\n    [InlineData(\"hi\", 2)]\n    public void Length(string text, int size) => Assert.Equal(size, text.Length);\n}",
+        "detail": "Each InlineData row supplies one set of theory arguments. Match the number and types of values to the method parameters."
+      },
+      {
+        "id": "throws",
+        "title": "Assert.Throws<T>",
+        "queries": [
+          "expect csharp exception",
+          "xunit exact exception type",
+          "xunit rejects derived exception types",
+          "test throwing delegate in xunit"
+        ],
+        "syntax": "Xunit.Assert.Throws<System.FormatException>(() => { int.Parse(\"x\"); });",
+        "example": "using Xunit;\npublic class ParseTests {\n    [Fact] public void TooLarge() => Assert.Throws<System.OverflowException>(() => { byte.Parse(\"256\"); });\n}",
+        "detail": "Pass a delegate that performs the failing action. Throws requires the exact exception type, not a derived exception."
+      }
+    ]
+  },
+  "nunit": {
+    "name": "NUnit",
+    "aliases": [
+      "nunit framework",
+      "nunit csharp"
+    ],
+    "docs": "https://docs.nunit.org/articles/nunit/intro.html",
+    "about": "Write C# tests with NUnit 4 attributes and constraint-based assertions.",
+    "cards": [
+      {
+        "id": "test",
+        "title": "[Test]",
+        "queries": [
+          "create an nunit test",
+          "nunit test method attribute",
+          "mark void method for nunit discovery",
+          "nunit synchronous test return type"
+        ],
+        "syntax": "[NUnit.Framework.Test] public void Check() { NUnit.Framework.Assert.That(true); }",
+        "example": "using NUnit.Framework;\npublic class WordTests {\n    [Test] public void Upper() => Assert.That(\"hi\".ToUpperInvariant(), Is.EqualTo(\"HI\"));\n}",
+        "detail": "Mark a method for discovery in an NUnit test project. A simple synchronous test should return void."
+      },
+      {
+        "id": "cases",
+        "title": "[TestCase]",
+        "queries": [
+          "supply nunit test inputs",
+          "nunit expectedresult example",
+          "return calculated value from nunit case",
+          "multiple nunit cases on one method"
+        ],
+        "syntax": "[NUnit.Framework.TestCase(2, ExpectedResult = 4)] public int Double(int n) => n * 2;",
+        "example": "using NUnit.Framework;\npublic class MathTests {\n    [TestCase(2, ExpectedResult = 4)]\n    [TestCase(3, ExpectedResult = 9)]\n    public int Square(int n) => n * n;\n}",
+        "detail": "Each attribute defines a case. When using ExpectedResult, return the calculated value rather than declaring a void method."
+      },
+      {
+        "id": "constraint",
+        "title": "Assert.That",
+        "queries": [
+          "compare nunit values",
+          "nunit decimal tolerance",
+          "nunit actual value comes first",
+          "allow small numeric difference in nunit"
+        ],
+        "syntax": "Assert.That(2 + 2, Is.EqualTo(4));",
+        "example": "using NUnit.Framework;\npublic class NumberTests {\n    [Test] public void Sum() => Assert.That(0.1 + 0.2, Is.EqualTo(0.3).Within(1e-9));\n}",
+        "detail": "Pass the actual value first and the constraint second. Within allows a small numeric difference for floating-point calculations."
+      }
+    ]
+  },
+  "cypress": {
+    "name": "Cypress",
+    "aliases": [
+      "cypress io",
+      "cy commands"
+    ],
+    "docs": "https://docs.cypress.io/api/table-of-contents",
+    "about": "Use Cypress commands in a local spec with the built-in Mocha and Chai globals, without visiting a site.",
+    "cards": [
+      {
+        "id": "wrap",
+        "title": "cy.wrap",
+        "queries": [
+          "assert a plain object in cypress",
+          "wrap promise result",
+          "start cypress chain with javascript value",
+          "wait for promise before cypress assertion"
+        ],
+        "syntax": "cy.wrap(3).should('equal', 3)",
+        "example": "it('resolves', () => { cy.wrap(Promise.resolve('tea')).should('equal', 'tea') })",
+        "detail": "Wrap a value as the subject of a command chain. Cypress waits for a wrapped promise to resolve before asserting."
+      },
+      {
+        "id": "its",
+        "title": ".its",
+        "queries": [
+          "check nested property",
+          "cypress array length",
+          "read property from cypress subject",
+          "access nested keys with dots"
+        ],
+        "syntax": "cy.wrap([1, 2]).its('length').should('eq', 2)",
+        "example": "it('reads city', () => { cy.wrap({ home: { city: 'Pune' } }).its('home.city').should('eq', 'Pune') })",
+        "detail": "Read a property from the previous subject. Dots indicate nested keys, and the next assertion receives the property value."
+      },
+      {
+        "id": "then",
+        "title": ".then",
+        "queries": [
+          "transform cypress subject",
+          "use previous command value",
+          "return new value to cypress chain",
+          "cypress callback without retries"
+        ],
+        "syntax": "cy.wrap(2).then(n => n * 2)",
+        "example": "it('trims', () => { cy.wrap(' hi ').then(s => s.trim()).should('eq', 'hi') })",
+        "detail": "A returned synchronous value becomes the next subject. The callback runs once rather than retrying like a should callback."
+      },
+      {
+        "id": "stub",
+        "title": "cy.stub",
+        "queries": [
+          "fake a callback in cypress",
+          "assert stub called once",
+          "create callable sinon stub in cypress",
+          "verify one cypress callback invocation"
+        ],
+        "syntax": "const done = cy.stub()",
+        "example": "it('calls done', () => { const done = cy.stub(); done(); expect(done).to.have.been.calledOnce })",
+        "detail": "Create a synchronous Sinon stub inside a test. Unlike a queued Cypress command, it can be called immediately."
+      }
+    ]
+  },
+  "testcontainers": {
+    "name": "Testcontainers",
+    "aliases": [
+      "testcontainers java",
+      "docker testcontainers"
+    ],
+    "docs": "https://java.testcontainers.org/features/creating_container/",
+    "about": "Define Java GenericContainer settings in memory without starting Docker workloads or pulling images.",
+    "cards": [
+      {
+        "id": "define",
+        "title": "GenericContainer",
+        "queries": [
+          "declare java test container",
+          "testcontainers image tag",
+          "define container without starting it",
+          "choose tagged image for java container"
+        ],
+        "syntax": "new org.testcontainers.containers.GenericContainer<>(\"redis:7-alpine\");",
+        "example": "var cache = new org.testcontainers.containers.GenericContainer<>(\"redis:7.2-alpine\");",
+        "detail": "Inside a Java 10+ method with Testcontainers on the classpath, construct a definition only. A tagged image name does not mean the container is running."
+      },
+      {
+        "id": "ports",
+        "title": "withExposedPorts",
+        "queries": [
+          "set testcontainer port",
+          "container port versus host port",
+          "declare internal port before container startup",
+          "when is mapped host port known"
+        ],
+        "syntax": "cache.withExposedPorts(6379);",
+        "example": "var web = new org.testcontainers.containers.GenericContainer<>(\"nginx:alpine\").withExposedPorts(80);",
+        "detail": "Configure the internal port on a Java container definition. The host port is not known until startup; this snippet does not start it."
+      },
+      {
+        "id": "env",
+        "title": "withEnv",
+        "queries": [
+          "configure container environment variable",
+          "testcontainers timezone setting",
+          "set variable inside container not host",
+          "pass timezone to java container definition"
+        ],
+        "syntax": "cache.withEnv(\"TZ\", \"UTC\");",
+        "example": "var app = new org.testcontainers.containers.GenericContainer<>(\"alpine:3.20\").withEnv(\"LANG\", \"C\");",
+        "detail": "Set a variable on the Java container definition, not in the host environment. Whether it has an effect depends on the image's program."
+      }
+    ]
+  },
+  "jacoco": {
+    "name": "JaCoCo",
+    "aliases": [
+      "java code coverage",
+      "jacococli"
+    ],
+    "docs": "https://www.jacoco.org/jacoco/trunk/doc/cli.html",
+    "about": "Inspect existing Java bytecode and coverage data with a local JaCoCo CLI JAR named jacococli.jar.",
+    "cards": [
+      {
+        "id": "exec",
+        "title": "execinfo",
+        "queries": [
+          "read jacoco exec file",
+          "inspect execution data sessions",
+          "show recorded jacoco probe counts",
+          "list sessions from binary coverage file"
+        ],
+        "syntax": "java -jar jacococli.jar execinfo jacoco.exec",
+        "example": "java -jar jacococli.jar execinfo target/jacoco.exec",
+        "detail": "Print session and class probe information from an existing binary data file. Probe counts are not source line coverage percentages."
+      },
+      {
+        "id": "class",
+        "title": "classinfo",
+        "queries": [
+          "inspect compiled class coverage metadata",
+          "jacoco show methods",
+          "list methods from java bytecode",
+          "verbose jacoco class structure details"
+        ],
+        "syntax": "java -jar jacococli.jar classinfo target/classes",
+        "example": "java -jar jacococli.jar classinfo --verbose target/classes/Calculator.class",
+        "detail": "Inspect compiled class structure, with extra method details in verbose mode. This reads bytecode, not a record of which tests ran."
+      },
+      {
+        "id": "help",
+        "title": "report --help",
+        "queries": [
+          "show jacoco report formats",
+          "find classfiles option",
+          "jacoco report input flag reference",
+          "list jacoco cli subcommands"
+        ],
+        "syntax": "java -jar jacococli.jar report --help",
+        "example": "java -jar jacococli.jar --help",
+        "detail": "Report help lists inputs and output options; top-level help lists subcommands. Neither writes a coverage report."
+      }
+    ]
+  },
+  "coderabbit": {
+    "name": "CodeRabbit",
+    "aliases": [
+      "coderabbit ai",
+      "coderabbit yaml"
+    ],
+    "docs": "https://docs.coderabbit.ai/reference/configuration",
+    "about": "Read CodeRabbit review settings as .coderabbit.yaml fragments without starting a review.",
+    "cards": [
+      {
+        "id": "profile",
+        "title": "reviews.profile",
+        "queries": [
+          "understand coderabbit review style",
+          "chill versus assertive",
+          "which setting controls coderabbit comment frequency",
+          "where does review profile go"
+        ],
+        "syntax": "reviews:\n  profile: chill",
+        "example": "reviews:\n  profile: assertive",
+        "detail": "The profile controls how readily the reviewer comments. Read this key under reviews, not at the YAML root."
+      },
+      {
+        "id": "summary",
+        "title": "reviews.high_level_summary",
+        "queries": [
+          "understand pull request summary setting",
+          "coderabbit summary disabled",
+          "pr overview off but comments remain",
+          "which setting controls coderabbit pr overview"
+        ],
+        "syntax": "reviews:\n  high_level_summary: true",
+        "example": "reviews:\n  high_level_summary: false",
+        "detail": "This boolean controls the high-level summary. A false value does not by itself disable all review comments."
+      },
+      {
+        "id": "auto",
+        "title": "reviews.auto_review.enabled",
+        "queries": [
+          "check automatic review setting",
+          "why no automatic pr review",
+          "where is automatic review enabled flag",
+          "spot disabled automatic reviews in yaml"
+        ],
+        "syntax": "reviews:\n  auto_review:\n    enabled: false",
+        "example": "reviews: {auto_review: {enabled: false}}",
+        "detail": "Both YAML forms describe disabled automatic reviews. Look for enabled inside auto_review rather than directly under reviews."
+      }
+    ]
+  },
+  "browserstack": {
+    "name": "BrowserStack",
+    "aliases": [
+      "browserstack automate",
+      "browserstack sdk"
+    ],
+    "docs": "https://www.browserstack.com/docs/automate/selenium/",
+    "about": "Interpret BrowserStack Automate Selenium SDK browserstack.yml fragments locally without opening a remote session.",
+    "cards": [
+      {
+        "id": "platforms",
+        "title": "platforms",
+        "queries": [
+          "read browserstack browser matrix",
+          "desktop os version yaml",
+          "list browser and operating system combinations",
+          "why quote numeric os versions"
+        ],
+        "syntax": "platforms:\n  - os: Windows\n    osVersion: '11'\n    browserName: Chrome",
+        "example": "platforms:\n  - os: Windows\n    osVersion: '10'\n    browserName: Firefox",
+        "detail": "Each list item describes one target combination. Quote numeric operating system versions so YAML reads them as strings."
+      },
+      {
+        "id": "browser",
+        "title": "browserVersion",
+        "queries": [
+          "select latest browser version",
+          "browserstack previous browser release",
+          "browserstack one version behind latest",
+          "does latest minus 1 stay fixed"
+        ],
+        "syntax": "platforms:\n  - browserName: Chrome\n    browserVersion: latest",
+        "example": "platforms:\n  - os: Windows\n    osVersion: '11'\n    browserName: Chrome\n    browserVersion: latest-1",
+        "detail": "The latest-1 selector refers to the preceding supported browser version. It moves with releases rather than pinning a fixed build."
+      },
+      {
+        "id": "build",
+        "title": "projectName / buildName",
+        "queries": [
+          "identify browserstack build label",
+          "group automate results by project",
+          "browserstack project name versus build name",
+          "build labels versus individual session names"
+        ],
+        "syntax": "projectName: Checkout\nbuildName: Unit checks",
+        "example": "projectName: Catalogue\nbuildName: Search filters",
+        "detail": "These top-level labels group results by project and build. They are not individual session names or proof that a build ran."
+      }
+    ]
+  },
+  "codecov": {
+    "name": "Codecov",
+    "aliases": [
+      "codecov yaml",
+      "coverage status"
+    ],
+    "docs": "https://docs.codecov.com/docs/commit-status",
+    "about": "Interpret Codecov coverage status settings in local codecov.yml excerpts without uploading a report.",
+    "cards": [
+      {
+        "id": "project",
+        "title": "coverage.status.project",
+        "queries": [
+          "read overall coverage target",
+          "codecov auto target meaning",
+          "use base coverage as project goal",
+          "fixed 85 percent project coverage target"
+        ],
+        "syntax": "coverage:\n  status:\n    project:\n      default:\n        target: auto",
+        "example": "coverage:\n  status:\n    project:\n      default:\n        target: 85%",
+        "detail": "Project status considers overall coverage within the check's scope. An automatic target uses base coverage, while 85% is fixed."
+      },
+      {
+        "id": "patch",
+        "title": "coverage.status.patch",
+        "queries": [
+          "check coverage on changed lines",
+          "patch versus project coverage",
+          "measure test coverage for new code",
+          "which diff lines count toward coverage"
+        ],
+        "syntax": "coverage:\n  status:\n    patch:\n      default:\n        target: 90%",
+        "example": "coverage:\n  status:\n    patch:\n      default:\n        target: 100%",
+        "detail": "Patch status evaluates coverable lines in the diff. A high project percentage does not guarantee the new lines are covered."
+      },
+      {
+        "id": "threshold",
+        "title": "threshold",
+        "queries": [
+          "understand codecov coverage tolerance",
+          "allowed coverage drop",
+          "how far below target can coverage fall",
+          "half a percentage point coverage margin"
+        ],
+        "syntax": "coverage:\n  status:\n    project:\n      default:\n        threshold: 1%",
+        "example": "coverage:\n  status:\n    project:\n      default:\n        target: auto\n        threshold: 0.5%",
+        "detail": "Threshold allows coverage to fall below the target by a specified margin. A 0.5% threshold means half a percentage point, not a target of 0.5%."
+      }
+    ]
+  },
+  "mocha": {
+    "name": "Mocha",
+    "aliases": [
+      "mochajs",
+      "mocha bdd"
+    ],
+    "docs": "https://mochajs.org/",
+    "about": "Write Node.js CommonJS tests with Mocha's default BDD interface and built-in strict assertions.",
+    "cards": [
+      {
+        "id": "suite",
+        "title": "describe / it",
+        "queries": [
+          "write mocha test suite",
+          "group node tests",
+          "describe is not defined in node",
+          "nest mocha cases inside a suite"
+        ],
+        "syntax": "describe('Math', () => { it('adds', () => require('node:assert/strict').equal(1 + 1, 2)); });",
+        "example": "const assert = require('node:assert/strict');\ndescribe('Text', () => {\n  it('trims spaces', () => assert.equal(' hi '.trim(), 'hi'));\n});",
+        "detail": "Mocha provides describe for suites and it for cases when it loads a test file. Running the file directly with Node does not provide those globals."
+      },
+      {
+        "id": "before",
+        "title": "beforeEach",
+        "queries": [
+          "reset data before each test",
+          "mocha setup hook",
+          "fresh array for every mocha case",
+          "prevent shared data between mocha tests"
+        ],
+        "syntax": "let items;\nbeforeEach(() => { items = []; });",
+        "example": "const assert = require('node:assert/strict');\ndescribe('Queue', () => {\n  let queue;\n  beforeEach(() => { queue = ['tea']; });\n  it('takes first', () => assert.equal(queue.shift(), 'tea'));\n  it('starts full', () => assert.equal(queue.length, 1));\n});",
+        "detail": "The hook runs before every case in its scope. Assign a fresh array so mutations cannot leak into another case."
+      },
+      {
+        "id": "async",
+        "title": "it(name, async fn)",
+        "queries": [
+          "wait for promise in mocha",
+          "resolution method is overspecified",
+          "mocha async test without done callback",
+          "can mocha combine done and promises"
+        ],
+        "syntax": "it('resolves', async () => { await Promise.resolve(); });",
+        "example": "const assert = require('node:assert/strict');\nit('reads number', async () => {\n  const value = await Promise.resolve(7);\n  assert.equal(value, 7);\n});",
+        "detail": "Mocha waits for the promise returned by an async test. Do not also accept a done callback in that test."
+      },
+      {
+        "id": "grep",
+        "title": "mocha --grep",
+        "queries": [
+          "run mocha by title",
+          "filter test names with regex",
+          "select mocha cases by parent suite",
+          "match full mocha titles by pattern"
+        ],
+        "syntax": "mocha --grep 'Queue'",
+        "example": "mocha --grep 'trims|splits' test/text.test.cjs",
+        "detail": "Run matching cases in a trusted local suite with Mocha on PATH. The regular expression matches the full title, including parent suites."
+      }
+    ]
+  },
+  "codeql": {
+    "name": "CodeQL",
+    "aliases": [
+      "codeql cli",
+      "github codeql"
+    ],
+    "docs": "https://docs.github.com/en/code-security/codeql-cli/codeql-cli-manual",
+    "about": "Check the local CodeQL CLI version and read command help without creating databases or running queries.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "codeql version",
+        "queries": [
+          "check codeql release",
+          "codeql version json",
+          "identify installed codeql toolchain",
+          "machine readable codeql release number"
+        ],
+        "syntax": "codeql version",
+        "example": "codeql version --format=json",
+        "detail": "Display the installed toolchain version. Use the JSON format for a local script rather than parsing the human-readable banner."
+      },
+      {
+        "id": "help",
+        "title": "codeql --help",
+        "queries": [
+          "list codeql commands",
+          "codeql version flags",
+          "browse local codeql command groups",
+          "look up codeql version display formats"
+        ],
+        "syntax": "codeql --help",
+        "example": "codeql version --help",
+        "detail": "Top-level help lists command groups. Version help shows supported display formats without inspecting a project."
+      },
+      {
+        "id": "format",
+        "title": "codeql query format --help",
+        "queries": [
+          "find ql formatting options",
+          "codeql formatter help",
+          "codeql query formatter flag reference",
+          "list local codeql query subcommands"
+        ],
+        "syntax": "codeql query format --help",
+        "example": "codeql query --help",
+        "detail": "Read formatter usage or its parent command index. Neither help invocation opens a query file or changes formatting."
+      }
+    ]
+  },
+  "snyk": {
+    "name": "Snyk Code",
+    "aliases": [
+      "snyk",
+      "snyk cli",
+      "snyk code"
+    ],
+    "docs": "https://docs.snyk.io/developer-tools/snyk-cli/commands",
+    "about": "Identify the installed Snyk CLI and navigate local help for Snyk Code without testing or uploading source.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "snyk --version",
+        "queries": [
+          "check snyk cli version",
+          "installed snyk release",
+          "which snyk executable version is on path",
+          "show local snyk tool version"
+        ],
+        "syntax": "snyk --version",
+        "example": "snyk -v",
+        "detail": "Print the version of the executable on PATH. This identifies the CLI, not a cloud service version."
+      },
+      {
+        "id": "help",
+        "title": "snyk help",
+        "queries": [
+          "list snyk cli commands",
+          "snyk command usage",
+          "browse top level snyk reference",
+          "which commands does local snyk support"
+        ],
+        "syntax": "snyk help",
+        "example": "snyk --help",
+        "detail": "Display the top-level command reference. Check the available command names for the installed release before interpreting project documentation."
+      },
+      {
+        "id": "code",
+        "title": "snyk code --help",
+        "queries": [
+          "find snyk code help",
+          "snyk code command group",
+          "snyk code subcommand reference",
+          "look up local snyk code options"
+        ],
+        "syntax": "snyk code --help",
+        "example": "snyk help code",
+        "detail": "Request help for the Code command group rather than a project operation. Help text does not indicate whether an account has Code enabled."
+      }
+    ]
+  }
+}

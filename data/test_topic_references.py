@@ -31,7 +31,8 @@ class TopicDataTests(unittest.TestCase):
             ["python", *TOPICS],
         )
         self.assertTrue((ROOT / "languages/python.json").exists())
-        self.assertEqual(self.index["languages"][0]["count"], 1004)
+        python = self.index["languages"][0]
+        self.assertEqual(python["count"] - python["directory_count"] - python["recipe_count"], 1004)
 
     def test_record_schema_unique_ids_sources_and_coverage(self):
         minimum_counts = {"numpy": 20, "pandas": 25}
@@ -53,6 +54,11 @@ class TopicDataTests(unittest.TestCase):
                 self.assertTrue(record["tags"])
                 if "signature_status" in record:
                     self.assertTrue(record["syntax"])
+                    continue
+                if record["id"].startswith(f"{topic}:recipe:"):
+                    self.assertEqual(record["record_type"], "recipe")
+                    self.assertTrue(record["description"] and record["search_phrases"] and record["example"])
+                    self.assertRegex(record["example"], r"\bassert(?: |_[a-z_]+\()")
                     continue
                 self.assertTrue(record["search_text"])
                 self.assertTrue(
@@ -190,7 +196,7 @@ class TopicDataTests(unittest.TestCase):
                 with redirect_stdout(output):
                     exec(compile(record["example"], record["id"], "exec"), {})
                 self.assertEqual(
-                    output.getvalue().strip(), record["output"].strip(), record["id"]
+                    output.getvalue().strip(), record.get("output", "").strip(), record["id"]
                 )
 
 

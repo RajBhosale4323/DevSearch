@@ -1,7 +1,7 @@
 import PageSkeleton from '../components/PageSkeleton';
 import { getLaunchDuration, readLaunchSpeed } from './languageLaunchSettings';
 import { useTransition, useMemo, useState, useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useLocation, useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import CodeBlock from '../components/CodeBlock';
 import ReferenceCard from '../components/ReferenceCard';
@@ -96,7 +96,11 @@ function TopicSearch({ scope, languageMeta, entries }) {
     const bookmarks = useBookmarks(scope);
     const { name: langName, id: langKey } = languageMeta;
     const pageSize = Number(preferences().batch);
-    const [searchQuery, setSearchQuery] = useState('');
+    const { state } = useLocation();
+    const [searchQuery, setSearchQuery] = useState(() => {
+        const title = state?.taskTitle;
+        return title && entries.some(entry => entry.title === title) ? title : '';
+    });
     const [pending, startTransition] = useTransition();
     const [difficulty, setDifficulty] = useState('all');
     const [expandedTags, setExpandedTags] = useState(null);
@@ -119,6 +123,8 @@ function TopicSearch({ scope, languageMeta, entries }) {
     };
 
     const { rows, tags } = topicIndex(entries, langKey);
+    const examples = useMemo(() => entries.filter(entry => entry.id.startsWith(`${langKey}:recipe:`)
+        && entry.search_phrases?.[0]).slice(0, 3).map(entry => entry.search_phrases[0]), [entries, langKey]);
     const typedTag = tagText.trim().toLowerCase().replace(/^#(?=\w)/, '');
     const activeTag = tags.includes(typedTag) ? typedTag : '';
     const suggestedTags = useMemo(() => suggestTags(tags, typedTag), [tags, typedTag]);
@@ -195,6 +201,15 @@ function TopicSearch({ scope, languageMeta, entries }) {
                     <p className="small text-secondary mt-2 mb-0">
                         Best matches first. Use a slash for alternatives, like <code>array/list/vector</code>.
                     </p>
+                    {!activeTag && !bookmarks.onlySaved && difficulty === 'all' && !pythonSyntaxOnly && examples.length > 0 && (
+                        <div className="task-examples" role="group" aria-label="Try a search">
+                            <span>Try</span>
+                            {examples.map(text => <button type="button" key={text} onClick={() => {
+                                updateField(text);
+                                searchInputRef.current?.focus();
+                            }}>{text}</button>)}
+                        </div>
+                    )}
                     <NotebookTools topic={langKey} scope={scope} bookmarks={bookmarks}
                         query={searchQuery} onSearch={updateField} />
                     {answer && !pending && (

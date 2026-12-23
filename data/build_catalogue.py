@@ -6,9 +6,18 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 
+if __package__:
+    from . import starters
+else:
+    import starters
+
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT.parent / "client/public/data"
 TOPICS = "python numpy pandas web-scraping matplotlib seaborn c cpp csharp java go rust kotlin swift php ruby javascript typescript html css react nodejs expressjs sql".split()
+STARTERS = starters.read_topics()
+if set(TOPICS) & STARTERS.keys():
+    raise ValueError('Starter id conflicts with an existing topic')
+TOPICS.extend(STARTERS)
 ALIASES = {
     "javascript": ["js", "ecmascript"],
     "typescript": ["ts"],
@@ -93,13 +102,14 @@ def check_inventory(meta, rows):
 
 def catalogue():
     languages = []
+    tasks = {}
     issues = []
     checks = [
         "# DevSearch syntax coverage",
         "",
         "A symbol inventory is not proof of full syntax coverage. A checked release needs a pinned source, a verified list of expected constructs, a matching generated dataset and review of gaps.",
         "",
-        "| Topic | Version / scope | Cards | Distinct tags | Release check |",
+        "| Topic | Version / scope | Entries (including documentation) | Distinct tags | Release check |",
         "|---|---|---:|---:|---|",
     ]
     gaps = []
@@ -116,6 +126,9 @@ def catalogue():
         if meta["id"] != slug or not rows or meta.get("count", len(rows)) != len(rows):
             raise ValueError(f"Invalid metadata for {slug}")
         tags = check_records(slug, rows)
+        # A compact task finder: no snippets, examples or vendor inventories on the grid.
+        tasks[slug] = [[row["title"], *row.get("search_phrases", [])] for row in rows
+                       if row["id"].startswith(f"{slug}:recipe:")]
         version = (
             meta.get("version_label")
             or meta.get("version")
@@ -174,7 +187,7 @@ def catalogue():
         json.dumps(languages, sort_keys=True).encode()
     ).hexdigest()[:20]
     return (
-        dict(version=version, languages=languages, topics=languages[1:]),
+        dict(version=version, languages=languages, topics=languages[1:], tasks=tasks),
         "\n".join(checks) + "\n",
         issues,
     )
@@ -189,10 +202,13 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
     if __package__:
-        from .recipes import sync_recipes
+        from .documentation import make_rows
+        from .recipes import attach, sync_recipes
     else:
-        from recipes import sync_recipes
+        from documentation import make_rows
+        from recipes import attach, sync_recipes
     sync_recipes(PUBLIC, check=args.release_check)
+    starters.sync_starters(PUBLIC, STARTERS, attach, make_rows, check=args.release_check)
     index, report, issues = catalogue()
     target = PUBLIC / "index.json"
     checklist = ROOT / "COVERAGE.md"

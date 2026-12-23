@@ -8,7 +8,9 @@ function validLanguages(list) {
         typeof topic?.id === 'string' && /^[a-z0-9_-]+$/.test(topic.id) &&
         typeof topic.name === 'string' && Number.isInteger(topic.count) &&
         (topic.scope_note == null || typeof topic.scope_note === 'string') &&
-        (topic.aliases == null || Array.isArray(topic.aliases))
+        (topic.aliases == null || (Array.isArray(topic.aliases) && topic.aliases.every(a => typeof a === 'string'))) &&
+        (topic.folder == null || typeof topic.folder === 'string') &&
+        (topic.sections == null || (Array.isArray(topic.sections) && topic.sections.every(s => typeof s === 'string')))
     );
 }
 
@@ -42,14 +44,16 @@ async function download(url, label) {
 }
 
 async function fetchIndex() {
-    const { version, languages } = await download('/data/index.json', 'topics') ?? {};
-    if (typeof version !== 'string' || !validLanguages(languages)) {
+    const { version, languages, tasks = {} } = await download('/data/index.json', 'topics') ?? {};
+    if (typeof version !== 'string' || !validLanguages(languages) || !tasks || typeof tasks !== 'object'
+        || !Object.values(tasks).every(group => Array.isArray(group) && group.every(task =>
+            Array.isArray(task) && task.length && task.every(text => typeof text === 'string')))) {
         throw new CatalogueError('invalid', 'Invalid topic index.');
     }
     try {
         window.localStorage.setItem(storageKey, JSON.stringify({ schema: 2, version, languages }));
     } catch { /* Keep using the in-memory index. */ }
-    return { version, languages };
+    return { version, languages, tasks };
 }
 
 // Navigating from the grid to a topic should not fetch the same index twice.

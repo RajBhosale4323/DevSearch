@@ -1,8 +1,10 @@
 # DevSearch
 
-DevSearch helps you debug errors, understand unfamiliar snippets, build features and find performance problems. Browse **24 topics** or open **Dev tools** from the navigation bar. Search runs in your browser.
+DevSearch helps you debug errors, understand unfamiliar snippets, build features and find performance problems. Browse **188 topics** or open **Dev tools** from the navigation bar. Search runs in your browser.
 
-The catalogue contains **64,822 searchable entries**: 31,540 reference and recipe cards plus 33,282 links to official documentation across 11 topics. Links take you to the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 24 topics still need independent review before release.
+The catalogue contains **83,365 searchable entries**: 32,166 reference and recipe cards plus 51,199 links to official documentation across 39 topics. Links open the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 188 topics still need independent review before release.
+
+The **164 starter guides** add 626 examples and 17,917 documentation links to the original 24 topics. They cover common tasks, not complete APIs. See the [selection criteria and refresh instructions](data/starters/README.md). These guides expand the catalogue, not the set of languages that Dev tools parses.
 
 ## Developer tools (`/developer-tools`)
 
@@ -22,7 +24,9 @@ Model Lab generates a Python script and Jupyter notebook for classification, reg
 
 ## Browse the notebook
 
-Open **Topics** and expand Web & UI, Backend & databases, Python, data & ML, Systems, or Applications & mobile. Turn **Folders** off for a flat list. Searching opens matching folders. Search `bs4` to find Web Scraping, with 38 Beautiful Soup recipes for parsing, selecting elements and handling missing tags. JavaScript includes 30 browser recipes, including `localStorage`, DOM events and `fetch` error handling. Another 75 guides cover 22 topics.
+Open **Topics** and filter by Languages, Libraries, Tools, Databases, Web or Data & ML. Try `sklearn` → `split dataset`, `Docker` → `list containers`, or `Git` → `see staged changes`. Turn **Folders** off for a flat list. Searching opens matching folders. Search `bs4` to find Web Scraping, with 38 Beautiful Soup recipes for parsing, selecting elements and handling missing tags. JavaScript includes 30 browser recipes, including `localStorage`, DOM events and `fetch` error handling. Another 75 guides cover 22 topics.
+
+You can also search across topics by task: try `list running containers`, `react unique key prop` or `python list index out of range`. **Jump to a result** opens a topic at a known reference title. The grid checks selected task phrases and error wording, not all 83,365 records. It does not prefetch every topic. The selected topic searches its own full data. Try the example buttons to learn useful queries. A small typo dictionary helps with English phrases like `lenght of list`; it leaves API paths and operators alone.
 
 Try `how to find size for array/list/vector` in Python, then switch to JavaScript and try `log`. Use `/` or `Ctrl+K` to focus search and `Escape` to clear it. You can combine a tag with a difficulty filter, browse Python syntax, and change the page size, appearance or motion in Settings.
 
@@ -31,7 +35,7 @@ Try `how to find size for array/list/vector` in Python, then switch to JavaScrip
 - **Compare & debug** (`/study`) shows side-by-side examples for Python, JavaScript, Java and C++, plus searchable error explanations. Examples are displayed, not executed.
 - **Save** bookmarks a card. **Saved only** combines with your current filters. History is off by default: opt in on a topic to keep the last six paused searches. Clear history also turns recording off. These lists stay in this browser under your username and topic, not in Supabase. Logging out does not erase browser storage. Avoid sensitive searches on shared devices.
 - **Local intent lab** is an optional nearest-centroid experiment for Python, pandas and JavaScript. It uses a small set of labeled phrases, not a language model. It suggests a search without changing normal ranking or sending text to an external service.
-- Page turns follow the launch setting. System reduced motion and Motion Off override animation. Results appear without a stagger.
+- **Settings → Motion studio** offers 12 heading styles, including Page turn, Flip, Spring, Stamp and Ink fade. Pick a style and replay it in the notebook miniature. Card movement, heading accents and button feedback are independent. The existing Instant topic-opening default remains; choosing another preset from Instant selects 230 ms. The preview still demonstrates a style at 460 ms while Instant is selected. Off and device reduced motion disable effects. No timed navigation or per-result entrance animations.
 
 For the catalogue evidence and outstanding release requirements, see [verification notes](data/VERIFICATION.md).
 
@@ -64,7 +68,7 @@ You can build, run tests and inspect `/data/index.json` without credentials. The
 | Area | Start here | What it does |
 | --- | --- | --- |
 | Pages and sign-in | `client/src/App.jsx`, `client/src/context/AuthContext.jsx`, `client/src/accountApi.js` | Loads pages on demand, checks the session, and handles account requests. |
-| Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the index and downloads only the selected topic. The JSON is public. |
+| Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the topic and task index and downloads only the selected topic. The JSON is public. |
 | Search | `referenceSearch.js`, `sentenceSearch.js`, `quickAnswer.js` in `client/src/pages/` | Prepares an index once per open topic, ranks results in the browser and shows examples for clear matches. Typing does not call Supabase or an AI model. |
 | Result cards | `client/src/components/ReferenceCard.jsx`, `CodeBlock.jsx` | Displays syntax, tags, examples, output and source links. Copy feedback belongs to each snippet. |
 | Developer tools | `client/src/pages/DeveloperTools.jsx`, `ProjectInspector.jsx`, `codeParser.js`, `projectMap.js` | Checks syntax and arguments, maps selected files and highlights possible optimizations. |
@@ -152,7 +156,7 @@ Run the builders offline from production traffic: the Python generator writes an
 
 Edit `data/recipes.py`, `data/developer_guides.py` or `data/soup_cards.py` for worked examples. `data/documentation.py` defines the upstream indexes; `data/documentation_index.json` stores the extracted names and targets. To refresh those links, download each reviewed index into a separate directory using its topic ID as the filename, then pass that directory to `python data/documentation.py`. Skip that step for ordinary recipe changes.
 
-Run `python data/build_catalogue.py` to merge supplements and rebuild the manifest. Run `python -m unittest data.test_soup_cards data.test_catalogue data.polyglot.test_polyglot` and `npm test`. Check that links, grammar rules and recipes are counted separately. Never edit `client/dist` directly.
+Run `python data/build_catalogue.py` to merge supplements and rebuild the manifest. Run `python -m unittest data.test_soup_cards data.test_catalogue data.test_starters data.polyglot.test_polyglot` and `npm test`. Check that links, grammar rules and recipes are counted separately. Never edit `client/dist` directly.
 
 ## Python reference coverage
 

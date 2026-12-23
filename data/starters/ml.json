@@ -1,0 +1,998 @@
+{
+  "scikit-learn": {
+    "name": "scikit-learn",
+    "aliases": [
+      "sklearn",
+      "scikit learn",
+      "scikitlearn",
+      "machine learning",
+      "classification",
+      "regression",
+      "machine learning library"
+    ],
+    "docs": "https://scikit-learn.org/stable/user_guide.html",
+    "about": "Small supervised learning examples. Check the API on toy inputs, not model quality.",
+    "cards": [
+      {
+        "id": "split",
+        "title": "train_test_split",
+        "queries": [
+          "split dataset",
+          "train test split",
+          "divide training and test data",
+          "keep labels aligned when splitting rows",
+          "preserve class proportions in test set",
+          "split data into training and test sets",
+          "train test data split",
+          "make a train test split",
+          "split dataset into train and test",
+          "split x and y"
+        ],
+        "syntax": "train_test_split(X, y, test_size=0.2, random_state=7)",
+        "example": "from sklearn.model_selection import train_test_split\nX, y = [[1], [2], [3], [4]], [0, 0, 1, 1]\na, b, c, d = train_test_split(X, y, test_size=2, stratify=y, random_state=7)\nassert len(a) == len(b) == 2 and sorted(d) == [0, 1]",
+        "detail": "Split features and labels together. Stratify to preserve classes when each split has enough rows. Use a time-aware split for ordered observations."
+      },
+      {
+        "id": "scale",
+        "title": "StandardScaler",
+        "queries": [
+          "standardize features",
+          "scale training data",
+          "feature scaling",
+          "center features around zero",
+          "scale new rows using training statistics",
+          "normalize features with standard scaler",
+          "zero mean unit variance"
+        ],
+        "syntax": "scaler.fit_transform(X_train)",
+        "example": "from sklearn.preprocessing import StandardScaler\nscaler = StandardScaler().fit([[1], [3]])\nassert scaler.transform([[2]]).item() == 0",
+        "detail": "Fit only on training data, then transform new rows with the learned mean and scale. A point at the training mean becomes zero."
+      },
+      {
+        "id": "linear",
+        "title": "LinearRegression",
+        "queries": [
+          "linear regression",
+          "fit line",
+          "predict number",
+          "fit straight line to one feature",
+          "single feature shape for linear regression",
+          "fit a linear regression model",
+          "train linear model"
+        ],
+        "syntax": "LinearRegression().fit(X, y)",
+        "example": "from sklearn.linear_model import LinearRegression\nmodel = LinearRegression().fit([[1], [2], [3]], [2, 4, 6])\nassert abs(model.predict([[4]])[0] - 8) < 1e-8",
+        "detail": "Each sample is a row, even with just one feature. This line doubles the input; a perfect fit here says nothing about real-world accuracy."
+      },
+      {
+        "id": "classify",
+        "title": "LogisticRegression",
+        "queries": [
+          "binary classification",
+          "predict class",
+          "predict which of two classes",
+          "match probability columns to class labels"
+        ],
+        "syntax": "LogisticRegression().fit(X, y)",
+        "example": "from sklearn.linear_model import LogisticRegression\nmodel = LogisticRegression().fit([[-2], [-1], [1], [2]], [0, 0, 1, 1])\nassert model.predict([[3]]).item() == 1",
+        "detail": "Learn class labels rather than continuous values. Read classes_ before interpreting the columns of predict_proba."
+      },
+      {
+        "id": "pipeline",
+        "title": "make_pipeline",
+        "queries": [
+          "prevent data leakage",
+          "combine preprocessing and model",
+          "pipeline",
+          "chain scaler and predictor",
+          "fit scaler separately for each fold",
+          "avoid preprocessing leakage",
+          "scale features inside pipeline"
+        ],
+        "syntax": "make_pipeline(transformer, estimator)",
+        "example": "from sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.linear_model import Ridge\nmodel = make_pipeline(StandardScaler(), Ridge())\nmodel.fit([[1], [2], [3]], [3, 5, 7])\nassert model.predict([[4]]).shape == (1,)",
+        "detail": "Keep scaling and prediction together. Pass the unfitted pipeline to cross-validation so each fold learns its own preprocessing.",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "score",
+        "title": "accuracy_score",
+        "queries": [
+          "calculate accuracy",
+          "classification accuracy",
+          "fraction of predictions that match labels",
+          "what proportion did the classifier get right",
+          "what percentage of predictions are correct",
+          "evaluate model accuracy"
+        ],
+        "syntax": "accuracy_score(y_true, y_pred)",
+        "example": "from sklearn.metrics import accuracy_score\nassert accuracy_score([1, 0, 0, 1], [1, 1, 0, 1]) == 0.75",
+        "detail": "Count correct predictions as a fraction. For uneven classes, inspect per-class recall too."
+      },
+      {
+        "id": "cluster",
+        "title": "KMeans",
+        "queries": [
+          "cluster points",
+          "k means",
+          "unsupervised learning",
+          "group nearby points without labels",
+          "do cluster numbers indicate rank"
+        ],
+        "syntax": "KMeans(n_clusters=2, random_state=0)",
+        "example": "from sklearn.cluster import KMeans\nlabels = KMeans(n_clusters=2, random_state=0, n_init=5).fit_predict([[0], [1], [8], [9]])\nassert labels[0] == labels[1] != labels[2]",
+        "detail": "Group nearby points without target labels. Cluster numbers have no intrinsic order, so compare membership rather than a specific numeric ID.",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "pytorch": {
+    "name": "PyTorch",
+    "aliases": [
+      "torch",
+      "pytorch",
+      "deep learning",
+      "neural networks",
+      "tensors",
+      "ai ml"
+    ],
+    "docs": "https://docs.pytorch.org/docs/2.16/index.html",
+    "about": "CPU tensor operations, gradients, training steps and inference.",
+    "cards": [
+      {
+        "id": "tensor",
+        "title": "torch.tensor",
+        "queries": [
+          "create tensor",
+          "list to tensor",
+          "make a floating point tensor",
+          "read a two by two tensor shape",
+          "convert list to tensor",
+          "turn list into tensor",
+          "create a tensor from list"
+        ],
+        "syntax": "torch.tensor(data, dtype=torch.float32)",
+        "example": "import torch\nx = torch.tensor([[1, 2], [3, 4]], dtype=torch.float32)\nassert tuple(x.shape) == (2, 2)",
+        "detail": "Choose a floating dtype before training. Read shape from left to right: two rows with two values each."
+      },
+      {
+        "id": "reshape",
+        "title": "torch.reshape",
+        "queries": [
+          "reshape tensor",
+          "flatten batch",
+          "infer one tensor dimension",
+          "rearrange six elements into rows",
+          "change the dimensions of a tensor",
+          "change dimensions of tensor",
+          "change tensor shape",
+          "torch reshape example",
+          "flatten tensor into rows"
+        ],
+        "syntax": "torch.reshape(x, (2, -1))",
+        "example": "import torch\nx = torch.arange(6)\ny = torch.reshape(x, (2, -1))\nassert y.shape == (2, 3)",
+        "detail": "Use one inferred dimension. The new shape must still account for all six elements."
+      },
+      {
+        "id": "matmul",
+        "title": "torch.matmul",
+        "queries": [
+          "matrix multiplication",
+          "shapes cannot be multiplied",
+          "which matrix dimensions must match",
+          "multiply matrices not individual elements",
+          "matrix shapes do not match",
+          "mat1 and mat2 shapes cannot be multiplied"
+        ],
+        "syntax": "torch.matmul(x, weights)",
+        "example": "import torch\nx = torch.ones(2, 3)\nw = torch.ones(3, 4)\nassert (x @ w).shape == (2, 4)",
+        "detail": "For matrices, match the left column count with the right row count. The @ operator multiplies matrices, not element-by-element pairs."
+      },
+      {
+        "id": "gradient",
+        "title": "Tensor.backward",
+        "queries": [
+          "compute gradient",
+          "autograd",
+          "backpropagation",
+          "differentiate a squared tensor value",
+          "why do backward gradients add up"
+        ],
+        "syntax": "loss.backward()",
+        "example": "import torch\nx = torch.tensor(3.0, requires_grad=True)\n(x ** 2).backward()\nassert x.grad.item() == 6",
+        "detail": "Differentiate the scalar square. Gradients accumulate, so reset them between independent training steps.",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "layer",
+        "title": "nn.Linear",
+        "queries": [
+          "dense layer",
+          "linear layer",
+          "input features",
+          "two outputs per sample",
+          "transform last dimension without changing batch size"
+        ],
+        "syntax": "torch.nn.Linear(in_features, out_features)",
+        "example": "import torch\nlayer = torch.nn.Linear(3, 2)\nassert layer(torch.ones(4, 3)).shape == (4, 2)",
+        "detail": "The layer transforms the last dimension and preserves the batch size. Four samples now have two outputs each."
+      },
+      {
+        "id": "step",
+        "title": "optim.SGD",
+        "queries": [
+          "optimizer step",
+          "training loop",
+          "zero gradients",
+          "update one parameter with sgd",
+          "move a parameter toward zero"
+        ],
+        "syntax": "optimizer.zero_grad(); loss.backward(); optimizer.step()",
+        "example": "import torch\nx = torch.nn.Parameter(torch.tensor(2.0))\nopt = torch.optim.SGD([x], lr=0.1)\nopt.zero_grad()\nloss = x.square()\nloss.backward()\nopt.step()\nassert x.item() < 2",
+        "detail": "For this one-parameter loss, a small gradient step moves the value toward zero. The optimizer only changes parameters it was given.",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "eval",
+        "title": "torch.inference_mode",
+        "queries": [
+          "disable gradients",
+          "evaluate model",
+          "inference",
+          "run predictions without tracking gradients",
+          "does eval turn off gradient tracking",
+          "turn off gradients during prediction",
+          "inference vs eval"
+        ],
+        "syntax": "with torch.inference_mode():",
+        "example": "import torch\nmodel = torch.nn.Linear(2, 1).eval()\nwith torch.inference_mode():\n    score = model(torch.ones(1, 2))\nassert not score.requires_grad",
+        "detail": "Use eval to change training-specific layer behavior. Inference mode separately avoids gradient tracking.",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "tensorflow": {
+    "name": "TensorFlow",
+    "aliases": [
+      "tf",
+      "tensorflow",
+      "deep learning",
+      "neural networks",
+      "ai ml"
+    ],
+    "docs": "https://www.tensorflow.org/api_docs/python/tf",
+    "about": "TensorFlow 2 eager tensors and automatic differentiation.",
+    "cards": [
+      {
+        "id": "constant",
+        "title": "tf.constant",
+        "queries": [
+          "create tensor",
+          "constant tensor",
+          "nested lists to dense tensor",
+          "do tensor rows need equal lengths"
+        ],
+        "syntax": "tf.constant(values)",
+        "example": "import tensorflow as tf\nx = tf.constant([[1, 2], [3, 4]])\nassert x.shape.as_list() == [2, 2]",
+        "detail": "Construct a tensor from a rectangular nested list. Rows need matching lengths for a dense tensor."
+      },
+      {
+        "id": "reshape",
+        "title": "tf.reshape",
+        "queries": [
+          "reshape tensor",
+          "change dimensions",
+          "change tensor shape without reordering values",
+          "infer dimension from element count"
+        ],
+        "syntax": "tf.reshape(x, [2, -1])",
+        "example": "import tensorflow as tf\nx = tf.reshape(tf.range(6), [2, -1])\nassert x.shape.as_list() == [2, 3]",
+        "detail": "Infer a dimension from the element count. A reshape changes indexing, not the data order."
+      },
+      {
+        "id": "mean",
+        "title": "tf.reduce_mean",
+        "queries": [
+          "average values",
+          "row mean",
+          "average across columns for each row",
+          "keep fractional averages in tensor rows"
+        ],
+        "syntax": "tf.reduce_mean(x, axis=1)",
+        "example": "import tensorflow as tf\nx = tf.constant([[1., 3.], [2., 6.]])\nassert tf.reduce_mean(x, axis=1).numpy().tolist() == [2., 4.]",
+        "detail": "Reduce across columns for one average per row. Start with floating values to preserve fractions."
+      },
+      {
+        "id": "grad",
+        "title": "tf.GradientTape",
+        "queries": [
+          "compute gradient",
+          "automatic differentiation",
+          "record loss operations for differentiation",
+          "where to calculate loss with gradient tape"
+        ],
+        "syntax": "tape.gradient(loss, variable)",
+        "example": "import tensorflow as tf\nx = tf.Variable(3.)\nwith tf.GradientTape() as tape:\n    loss = x * x\nassert float(tape.gradient(loss, x)) == 6",
+        "detail": "Compute the loss inside the tape context so the operations leading to it are recorded.",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "keras": {
+    "name": "Keras",
+    "aliases": [
+      "tf.keras",
+      "keras 3",
+      "deep learning"
+    ],
+    "docs": "https://keras.io/api/",
+    "about": "Build and inspect Keras 3 models with a configured backend.",
+    "cards": [
+      {
+        "id": "dense",
+        "title": "Dense",
+        "queries": [
+          "fully connected layer",
+          "dense layer",
+          "map three inputs to four outputs",
+          "four neurons for three input features"
+        ],
+        "syntax": "keras.layers.Dense(units)",
+        "example": "import keras\nlayer = keras.layers.Dense(4)\nassert layer(keras.ops.ones((2, 3))).shape == (2, 4)",
+        "detail": "Each of two examples has three inputs and four outputs. The weights are untrained."
+      },
+      {
+        "id": "model",
+        "title": "Sequential",
+        "queries": [
+          "build neural network",
+          "sequential model",
+          "sequential input shape without batch size",
+          "model with three weights and one bias"
+        ],
+        "syntax": "keras.Sequential(layers)",
+        "example": "import keras\nmodel = keras.Sequential([keras.Input((3,)), keras.layers.Dense(1)])\nassert model.count_params() == 4",
+        "detail": "This layer learns three weights and one bias. The input shape excludes the batch dimension."
+      },
+      {
+        "id": "compile",
+        "title": "Model.compile",
+        "queries": [
+          "choose loss",
+          "compile model",
+          "set optimizer and regression loss",
+          "does compiling start model training"
+        ],
+        "syntax": "model.compile(optimizer='adam', loss='mse')",
+        "example": "import keras\nmodel = keras.Sequential([keras.Input((2,)), keras.layers.Dense(1)])\nmodel.compile(optimizer='adam', loss='mse')\nassert model.optimizer is not None",
+        "detail": "Configure an optimizer and a regression loss. Compiling does not train the model; fit is a separate step.",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "scipy": {
+    "name": "SciPy",
+    "aliases": [
+      "scientific python",
+      "scientific computing",
+      "scipy.stats"
+    ],
+    "docs": "https://docs.scipy.org/doc/scipy/reference/",
+    "about": "Numerical integration, linear systems and descriptive statistics.",
+    "cards": [
+      {
+        "id": "solve",
+        "title": "scipy.linalg.solve",
+        "queries": [
+          "solve linear equations",
+          "linear system",
+          "solve matrix equation without inverse",
+          "find unknowns in simultaneous linear equations"
+        ],
+        "syntax": "solve(A, b)",
+        "example": "from scipy.linalg import solve\nx = solve([[2, 0], [0, 4]], [6, 8])\nassert x.tolist() == [3., 2.]",
+        "detail": "Solve Ax = b without computing an explicit inverse. The square matrix must be nonsingular."
+      },
+      {
+        "id": "quad",
+        "title": "scipy.integrate.quad",
+        "queries": [
+          "integrate function",
+          "area under curve",
+          "calculate a definite integral numerically",
+          "what is the second integration result"
+        ],
+        "syntax": "quad(f, lower, upper)",
+        "example": "from scipy.integrate import quad\narea, error = quad(lambda t: t * t, 0, 1)\nassert abs(area - 1/3) < 1e-9",
+        "detail": "Integrate a scalar function over an interval. The second result estimates absolute numerical error, not sample uncertainty."
+      },
+      {
+        "id": "zscore",
+        "title": "scipy.stats.zscore",
+        "queries": [
+          "standard score",
+          "normalize values",
+          "standard deviations from the mean",
+          "z scores for identical values"
+        ],
+        "syntax": "zscore(data)",
+        "example": "from scipy.stats import zscore\nassert zscore([1., 2., 3.])[1] == 0",
+        "detail": "Express each observation relative to the mean and standard deviation. A constant array has no spread to divide by."
+      },
+      {
+        "id": "root",
+        "title": "scipy.optimize.brentq",
+        "queries": [
+          "find root",
+          "solve equation",
+          "locate where a function crosses zero",
+          "choose opposite sign endpoints for brentq"
+        ],
+        "syntax": "brentq(f, a, b)",
+        "example": "from scipy.optimize import brentq\nroot = brentq(lambda x: x*x - 2, 1, 2)\nassert abs(root**2 - 2) < 1e-9",
+        "detail": "Bracket the root of a continuous function by choosing endpoints with opposite signs."
+      }
+    ]
+  },
+  "polars": {
+    "name": "Polars",
+    "aliases": [
+      "pl",
+      "python dataframe",
+      "lazyframe"
+    ],
+    "docs": "https://docs.polars.io/api/python/stable/reference/",
+    "about": "Column expressions and lazy execution with Python Polars.",
+    "cards": [
+      {
+        "id": "frame",
+        "title": "pl.DataFrame",
+        "queries": [
+          "create dataframe",
+          "dict to dataframe",
+          "build table from equal length lists",
+          "does dataframe shape show rows first"
+        ],
+        "syntax": "pl.DataFrame(data)",
+        "example": "import polars as pl\ndf = pl.DataFrame({'name': ['Ada', 'Mia'], 'score': [8, 9]})\nassert df.shape == (2, 2)",
+        "detail": "Use equal-length lists for columns. Shape reports row count first, then column count."
+      },
+      {
+        "id": "filter",
+        "title": "DataFrame.filter",
+        "queries": [
+          "filter rows",
+          "select rows by condition",
+          "keep rows matching a boolean expression",
+          "do null conditions keep rows"
+        ],
+        "syntax": "df.filter(pl.col('score') > 7)",
+        "example": "import polars as pl\ndf = pl.DataFrame({'score': [3, 8, 5]})\nassert df.filter(pl.col('score') > 7).height == 1",
+        "detail": "A Boolean expression keeps matching rows. Null predicates do not count as true."
+      },
+      {
+        "id": "group",
+        "title": "DataFrame.group_by",
+        "queries": [
+          "group by",
+          "sum by category",
+          "total a column for each key",
+          "combine matching records into category totals"
+        ],
+        "syntax": "df.group_by('team').agg(pl.col('points').sum())",
+        "example": "import polars as pl\ndf = pl.DataFrame({'team': ['a', 'a'], 'points': [2, 5]})\nout = df.group_by('team').agg(pl.col('points').sum())\nassert out['points'].item() == 7",
+        "detail": "Combine records with the same key and sum one column. Do not assume groups arrive in sorted order."
+      },
+      {
+        "id": "lazy",
+        "title": "LazyFrame.collect",
+        "queries": [
+          "lazy query",
+          "materialize dataframe",
+          "run a deferred dataframe query",
+          "turn lazyframe into dataframe"
+        ],
+        "syntax": "query.collect()",
+        "example": "import polars as pl\nq = pl.DataFrame({'x': [1, 2]}).lazy().select(pl.col('x') * 2)\nassert q.collect()['x'].to_list() == [2, 4]",
+        "detail": "Build the query first. Collect executes its plan and returns a DataFrame."
+      }
+    ]
+  },
+  "plotly": {
+    "name": "Plotly",
+    "aliases": [
+      "px",
+      "plotly express",
+      "interactive charts",
+      "graph objects"
+    ],
+    "docs": "https://plotly.com/python/",
+    "about": "Construct interactive Python figures without opening a browser.",
+    "cards": [
+      {
+        "id": "scatter",
+        "title": "px.scatter",
+        "queries": [
+          "scatter plot",
+          "scatter chart",
+          "plot two numeric columns as dots",
+          "interactive chart of unconnected xy points"
+        ],
+        "syntax": "px.scatter(x=x, y=y)",
+        "example": "import plotly.express as px\nfig = px.scatter(x=[1, 2], y=[4, 9])\nassert fig.data[0].mode == 'markers'",
+        "detail": "Plot a pair of numeric series as points. Call fig.show() in a compatible notebook to inspect the interactive chart."
+      },
+      {
+        "id": "bar",
+        "title": "px.bar",
+        "queries": [
+          "bar chart",
+          "plot categories",
+          "draw one bar per category",
+          "compare labeled values with bars"
+        ],
+        "syntax": "px.bar(x=labels, y=values)",
+        "example": "import plotly.express as px\nfig = px.bar(x=['Tea', 'Jam'], y=[4, 6])\nassert fig.data[0].type == 'bar'",
+        "detail": "Give each label a matching value. Aggregate repeated categories first if you need one bar per category."
+      },
+      {
+        "id": "line",
+        "title": "px.line",
+        "queries": [
+          "line chart",
+          "plot trend",
+          "connect points in date order",
+          "why does my line go backwards"
+        ],
+        "syntax": "px.line(x=time, y=values)",
+        "example": "import plotly.express as px\nfig = px.line(x=[1, 2, 3], y=[3, 2, 5], title='Daily notes')\nassert fig.layout.title.text == 'Daily notes'",
+        "detail": "Plotly connects points in the supplied order. Sort timestamps before plotting a time series."
+      }
+    ]
+  },
+  "pillow": {
+    "name": "Pillow",
+    "aliases": [
+      "pil",
+      "image processing",
+      "python imaging library"
+    ],
+    "docs": "https://pillow.readthedocs.io/en/stable/reference/Image.html",
+    "about": "Work with small images in memory using PIL.Image.",
+    "cards": [
+      {
+        "id": "new",
+        "title": "Image.new",
+        "queries": [
+          "create image",
+          "blank canvas",
+          "make blank image with specific dimensions",
+          "check top left pixel without saving"
+        ],
+        "syntax": "Image.new('RGB', size, color)",
+        "example": "from PIL import Image\nim = Image.new('RGB', (4, 3), 'red')\nassert im.getpixel((0, 0)) == (255, 0, 0)",
+        "detail": "Specify width before height. Check the top-left pixel without saving a file."
+      },
+      {
+        "id": "resize",
+        "title": "Image.resize",
+        "queries": [
+          "resize image",
+          "change image size",
+          "resize picture without stretching it",
+          "does resizing change the original image"
+        ],
+        "syntax": "im.resize((width, height))",
+        "example": "from PIL import Image\nim = Image.new('RGB', (8, 4))\nsmall = im.resize((4, 2))\nassert small.size == (4, 2) and im.size == (8, 4)",
+        "detail": "Resize returns a new image. Preserve the aspect ratio to avoid stretching it."
+      },
+      {
+        "id": "crop",
+        "title": "Image.crop",
+        "queries": [
+          "crop image",
+          "extract region",
+          "cut out a rectangle by coordinates",
+          "does crop include the right edge"
+        ],
+        "syntax": "im.crop((left, top, right, bottom))",
+        "example": "from PIL import Image\nim = Image.new('RGB', (8, 6))\nassert im.crop((1, 2, 5, 5)).size == (4, 3)",
+        "detail": "The right and lower boundaries are excluded. Subtract coordinates to check the resulting dimensions."
+      }
+    ]
+  },
+  "opencv": {
+    "name": "OpenCV",
+    "aliases": [
+      "cv2",
+      "computer vision",
+      "opencv-python"
+    ],
+    "docs": "https://github.com/opencv/opencv/tree/4.x/doc/py_tutorials/py_imgproc",
+    "about": "OpenCV Python image operations on NumPy arrays.",
+    "cards": [
+      {
+        "id": "gray",
+        "title": "cv2.cvtColor",
+        "queries": [
+          "grayscale image",
+          "bgr to gray",
+          "remove color from a bgr photo",
+          "which channel order for grayscale conversion"
+        ],
+        "syntax": "cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)",
+        "example": "import cv2, numpy as np\nimage = np.zeros((3, 4, 3), dtype=np.uint8)\ngray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)\nassert gray.shape == (3, 4)",
+        "detail": "OpenCV commonly loads color as BGR. Match the conversion code to the input channel order."
+      },
+      {
+        "id": "resize",
+        "title": "cv2.resize",
+        "queries": [
+          "resize image",
+          "scale image",
+          "does resize take width first",
+          "numpy shape versus resize dimensions"
+        ],
+        "syntax": "cv2.resize(image, (width, height))",
+        "example": "import cv2, numpy as np\nim = np.zeros((6, 8), dtype=np.uint8)\nassert cv2.resize(im, (4, 3)).shape == (3, 4)",
+        "detail": "The size argument is width then height, while the NumPy shape gives rows then columns."
+      },
+      {
+        "id": "threshold",
+        "title": "cv2.threshold",
+        "queries": [
+          "binary mask",
+          "threshold image",
+          "turn pixels above cutoff white",
+          "which threshold output contains the mask"
+        ],
+        "syntax": "cv2.threshold(gray, cutoff, 255, cv2.THRESH_BINARY)",
+        "example": "import cv2, numpy as np\ngray = np.array([[50, 150]], dtype=np.uint8)\n_, mask = cv2.threshold(gray, 100, 255, cv2.THRESH_BINARY)\nassert mask.tolist() == [[0, 255]]",
+        "detail": "Values above the threshold become white. Read the second returned value for the mask itself."
+      }
+    ]
+  },
+  "xgboost": {
+    "name": "XGBoost",
+    "aliases": [
+      "xgb",
+      "gradient boosting",
+      "boosted trees"
+    ],
+    "docs": "https://xgboost.readthedocs.io/en/stable/python/python_api.html",
+    "about": "Small CPU examples with the native Python API.",
+    "cards": [
+      {
+        "id": "matrix",
+        "title": "DMatrix",
+        "queries": [
+          "prepare training data",
+          "create matrix",
+          "pair training rows with labels in dmatrix",
+          "do dmatrix features go in columns"
+        ],
+        "syntax": "xgb.DMatrix(X, label=y)",
+        "example": "import xgboost as xgb\ndata = xgb.DMatrix([[1], [2]], label=[2, 4])\nassert data.num_row() == 2 and data.num_col() == 1",
+        "detail": "Rows are examples, columns are features. Give one label per training row."
+      },
+      {
+        "id": "train",
+        "title": "xgb.train",
+        "queries": [
+          "train model",
+          "boosting rounds",
+          "fit regression with two boosting rounds",
+          "train a regressor for two rounds"
+        ],
+        "syntax": "xgb.train(params, data, num_boost_round=2)",
+        "example": "import xgboost as xgb\ndata = xgb.DMatrix([[1], [2], [3]], label=[2, 4, 6])\nmodel = xgb.train({'objective': 'reg:squarederror', 'nthread': 1}, data, 2)\nassert model.num_boosted_rounds() == 2",
+        "detail": "Fit two rounds for a regression example. This checks training mechanics only; reserve unseen rows for evaluation.",
+        "difficulty": "intermediate"
+      },
+      {
+        "id": "predict",
+        "title": "Booster.predict",
+        "queries": [
+          "predict values",
+          "inference",
+          "predict on one new row",
+          "check booster prediction output shape"
+        ],
+        "syntax": "model.predict(data)",
+        "example": "import xgboost as xgb\nrows = xgb.DMatrix([[1], [2]], label=[0, 1])\nmodel = xgb.train({'objective': 'reg:squarederror', 'nthread': 1}, rows, 1)\nassert model.predict(xgb.DMatrix([[3]])).shape == (1,)",
+        "detail": "Predict one new row with the same feature layout. Check the result shape before using it downstream.",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "transformers": {
+    "name": "Hugging Face Transformers",
+    "aliases": [
+      "huggingface",
+      "transformers",
+      "bert",
+      "nlp",
+      "llm"
+    ],
+    "docs": "https://huggingface.co/docs/transformers/en/model_doc/bert",
+    "about": "Tiny BERT configurations and random weights. No checkpoint downloads or meaningful predictions.",
+    "cards": [
+      {
+        "id": "config",
+        "title": "BertConfig",
+        "queries": [
+          "configure bert",
+          "hidden size",
+          "split hidden dimension evenly across attention heads",
+          "does bert config contain trained weights"
+        ],
+        "syntax": "BertConfig(hidden_size=16, num_attention_heads=2)",
+        "example": "from transformers import BertConfig\ncfg = BertConfig(hidden_size=16, num_attention_heads=2, num_hidden_layers=1)\nassert cfg.hidden_size % cfg.num_attention_heads == 0",
+        "detail": "Each attention head needs an equal slice of the hidden dimension. A config stores settings, not trained weights."
+      },
+      {
+        "id": "model",
+        "title": "BertModel",
+        "queries": [
+          "create tiny model",
+          "hidden states",
+          "read bert output tensor dimensions",
+          "inspect token vectors from untrained bert"
+        ],
+        "syntax": "model = BertModel(config)",
+        "example": "import torch\nfrom transformers import BertConfig, BertModel\ncfg = BertConfig(vocab_size=32, hidden_size=16, num_attention_heads=2, num_hidden_layers=1, intermediate_size=32)\nmodel = BertModel(cfg).eval()\nwith torch.no_grad():\n    out = model(input_ids=torch.tensor([[2, 3]]))\nassert out.last_hidden_state.shape == (1, 2, 16)",
+        "detail": "Read batch, token and hidden dimensions in that order. This tiny random model illustrates shapes, not language understanding."
+      },
+      {
+        "id": "mask",
+        "title": "attention_mask",
+        "queries": [
+          "mask padding",
+          "ignore pad tokens",
+          "exclude padding from attention",
+          "build attention mask for zero padding"
+        ],
+        "syntax": "attention_mask = input_ids.ne(pad_id).long()",
+        "example": "import torch\nids = torch.tensor([[5, 3, 0]])\nmask = ids.ne(0).long()\nassert mask.tolist() == [[1, 1, 0]]",
+        "detail": "Here zero is the chosen padding ID. In a real BERT pipeline, use the attention mask produced by its matching tokenizer."
+      }
+    ]
+  },
+  "requests": {
+    "name": "Requests",
+    "aliases": [
+      "python requests",
+      "http requests",
+      "requests library",
+      "python http client"
+    ],
+    "docs": "https://requests.readthedocs.io/en/latest/user/quickstart/",
+    "about": "Build HTTP requests and inspect responses in Python. The examples do not contact a server.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "requests.get",
+        "queries": [
+          "get request",
+          "http get",
+          "set timeout",
+          "separate connection and read timeouts",
+          "does get timeout limit total runtime"
+        ],
+        "syntax": "requests.get(url, timeout=5)",
+        "example": "import requests\ndef fetch_text(url):\n    response = requests.get(url, timeout=(3, 10))\n    response.raise_for_status()\n    return response.text",
+        "detail": "Pass a trusted URL when calling the function. Set separate connection and read timeouts; they are not a total runtime limit."
+      },
+      {
+        "id": "params",
+        "title": "Request.prepare",
+        "queries": [
+          "query parameters",
+          "encode url",
+          "build query string from dictionary",
+          "preview url without sending request"
+        ],
+        "syntax": "requests.Request('GET', url, params=params).prepare()",
+        "example": "import requests\nreq = requests.Request('GET', 'https://example.org/', params={'q': 'ice tea'})\nassert req.prepare().url.endswith('?q=ice+tea')",
+        "detail": "Prepare a URL without sending anything. Pass a dictionary rather than manually joining query strings."
+      },
+      {
+        "id": "status",
+        "title": "raise_for_status",
+        "queries": [
+          "check response status",
+          "http error",
+          "handle 404",
+          "raise an exception for 404",
+          "http status error versus timeout"
+        ],
+        "syntax": "response.raise_for_status()",
+        "example": "import requests\nresponse = requests.Response()\nresponse.status_code = 404\ntry:\n    response.raise_for_status()\nexcept requests.HTTPError as exc:\n    assert exc.response.status_code == 404",
+        "detail": "This local response demonstrates the HTTPError path. A network timeout is a different exception."
+      },
+      {
+        "id": "json",
+        "title": "Response.json",
+        "queries": [
+          "parse json response",
+          "json decode error",
+          "fallback for invalid json body",
+          "check status before decoding json"
+        ],
+        "syntax": "payload = response.json()",
+        "example": "import requests\ndef read_data(response):\n    response.raise_for_status()\n    try:\n        return response.json()\n    except requests.exceptions.JSONDecodeError:\n        return None",
+        "detail": "Check the status first. Use a fallback only if missing or invalid JSON is acceptable to the caller."
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Web"
+    ]
+  },
+  "pydantic": {
+    "name": "Pydantic",
+    "aliases": [
+      "base model",
+      "data validation",
+      "python typing",
+      "python schema"
+    ],
+    "docs": "https://docs.pydantic.dev/latest/concepts/models/",
+    "about": "Validate typed data in Python with Pydantic v2.",
+    "cards": [
+      {
+        "id": "model",
+        "title": "BaseModel",
+        "queries": [
+          "create model",
+          "validate object",
+          "convert numeric strings during validation",
+          "stop automatic number conversion with strict types"
+        ],
+        "syntax": "class User(BaseModel):",
+        "example": "from pydantic import BaseModel\nclass User(BaseModel):\n    age: int\nassert User(age='20').age == 20",
+        "detail": "Default validation can convert a numeric string. Choose strict types if that conversion is unwanted."
+      },
+      {
+        "id": "dump",
+        "title": "model_dump",
+        "queries": [
+          "convert model to dict",
+          "serialize model",
+          "export model fields as python dictionary",
+          "get field values without json text"
+        ],
+        "syntax": "user.model_dump()",
+        "example": "from pydantic import BaseModel\nclass User(BaseModel):\n    name: str\nassert User(name='Ada').model_dump() == {'name': 'Ada'}",
+        "detail": "Export field values as a Python dictionary. Use model_dump_json for JSON text."
+      },
+      {
+        "id": "field",
+        "title": "Field",
+        "queries": [
+          "reject negative numbers",
+          "validation error",
+          "require value strictly above minimum",
+          "identify which field failed validation"
+        ],
+        "syntax": "Field(gt=0)",
+        "example": "from pydantic import BaseModel, Field, ValidationError\nclass Order(BaseModel):\n    units: int = Field(gt=0)\ntry:\n    Order(units=0)\nexcept ValidationError as exc:\n    assert exc.errors()[0]['loc'] == ('units',)",
+        "detail": "The lower bound is exclusive. Inspect the location in a validation error to identify the offending field.",
+        "source": "https://docs.pydantic.dev/latest/concepts/fields/"
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Web",
+      "Data & ML"
+    ]
+  },
+  "jupyter": {
+    "name": "Jupyter",
+    "aliases": [
+      "notebook",
+      "jupyter lab",
+      "jupyterlab",
+      "ipython",
+      "ipynb"
+    ],
+    "docs": "https://ipython.readthedocs.io/en/stable/interactive/magics.html",
+    "about": "IPython kernel commands for notebook cells. These are not plain .py syntax.",
+    "cards": [
+      {
+        "id": "versions",
+        "title": "%pip",
+        "queries": [
+          "check library version",
+          "wrong kernel",
+          "package version in active notebook kernel",
+          "notebook and terminal show different versions"
+        ],
+        "syntax": "%pip show PACKAGE",
+        "example": "%pip show numpy",
+        "detail": "Query the package in the current kernel environment. This can differ from the Python in a separate terminal."
+      },
+      {
+        "id": "time",
+        "title": "%timeit",
+        "queries": [
+          "time code",
+          "benchmark cell",
+          "measure execution time over repeated runs",
+          "benchmark a short calculation in notebook"
+        ],
+        "syntax": "%timeit expression",
+        "example": "%timeit sum(range(100))",
+        "detail": "Repeat a short calculation for timing. Avoid operations with side effects because they run many times."
+      },
+      {
+        "id": "vars",
+        "title": "%whos",
+        "queries": [
+          "list variables",
+          "inspect notebook state",
+          "show notebook variables by type",
+          "inspect variables left from earlier cells"
+        ],
+        "syntax": "%whos",
+        "example": "%whos list",
+        "detail": "Display variables of the requested type in the kernel namespace. A rerun may still see old values from earlier cells."
+      }
+    ],
+    "sections": [
+      "Tools",
+      "Data & ML"
+    ]
+  },
+  "streamlit": {
+    "name": "Streamlit",
+    "aliases": [
+      "st",
+      "python dashboard",
+      "data apps"
+    ],
+    "docs": "https://docs.streamlit.io/develop/api-reference",
+    "about": "Snippets for a Streamlit Python app. UI actions can rerun the script.",
+    "cards": [
+      {
+        "id": "title",
+        "title": "st.title",
+        "queries": [
+          "add heading",
+          "page title",
+          "show main heading above app content",
+          "title inside app not browser tab"
+        ],
+        "syntax": "st.title(text)",
+        "example": "import streamlit as st\nst.title('Study planner')",
+        "detail": "Place a visible heading near the top of the script. This is different from the browser tab title."
+      },
+      {
+        "id": "slider",
+        "title": "st.slider",
+        "queries": [
+          "number input",
+          "select range",
+          "set default slider position",
+          "read selected slider value after rerun"
+        ],
+        "syntax": "st.slider(label, min_value, max_value)",
+        "example": "import streamlit as st\nminutes = st.slider('Minutes', 5, 60, 20)\nst.write(minutes)",
+        "detail": "Use the returned value when the script reruns. The fourth argument sets the initial selection."
+      },
+      {
+        "id": "table",
+        "title": "st.dataframe",
+        "queries": [
+          "show dataframe",
+          "display table",
+          "display matching columns in app",
+          "preview tabular data on page"
+        ],
+        "syntax": "st.dataframe(data)",
+        "example": "import streamlit as st\nst.dataframe({'day': ['Mon', 'Tue'], 'minutes': [20, 30]})",
+        "detail": "Provide columns with matching lengths. Use a small sample first when inspecting large tables."
+      }
+    ]
+  }
+}
