@@ -1,0 +1,865 @@
+{
+  "aws": {
+    "name": "AWS",
+    "aliases": [
+      "Amazon Web Services",
+      "Amazon Web Services (AWS)",
+      "aws cli",
+      "cloud computing"
+    ],
+    "docs": "https://docs.aws.amazon.com/cli/latest/reference/",
+    "about": "Explore Amazon Web Services commands locally with AWS CLI v2 help.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "aws --version",
+        "queries": [
+          "check installed aws cli",
+          "aws v1 or v2",
+          "which aws cli release am i using",
+          "find aws cli major version"
+        ],
+        "syntax": "aws --version",
+        "example": "aws help",
+        "detail": "Check the major version before following a CLI guide. The top-level help lists the services available in that installation."
+      },
+      {
+        "id": "s3-ls",
+        "title": "aws s3 ls help",
+        "queries": [
+          "learn to list bucket files",
+          "s3 recursive listing flags",
+          "s3 listing help for nested folders",
+          "which s3 flag includes subfolders"
+        ],
+        "syntax": "aws s3 help",
+        "example": "aws s3 ls help",
+        "detail": "Open the listing reference without reading a bucket. Look for --recursive to include keys under nested prefixes."
+      },
+      {
+        "id": "ec2-describe",
+        "title": "aws ec2 describe-instances help",
+        "queries": [
+          "find virtual machine filters",
+          "ec2 instance state name",
+          "ec2 status filter syntax help",
+          "is ec2 instance state a flag"
+        ],
+        "syntax": "aws ec2 help",
+        "example": "aws ec2 describe-instances help",
+        "detail": "Read the instance lookup options locally. Search for instance-state-name under --filters rather than treating it as a standalone flag."
+      },
+      {
+        "id": "lambda-list",
+        "title": "aws lambda list-functions help",
+        "queries": [
+          "learn to list serverless functions",
+          "lambda pagination options",
+          "lambda max items versus page size",
+          "lambda function listing total limit flag"
+        ],
+        "syntax": "aws lambda help",
+        "example": "aws lambda list-functions help",
+        "detail": "Review how function listings are paginated. The --max-items option limits total output, while --page-size controls each service request."
+      }
+    ]
+  },
+  "azure": {
+    "name": "Azure",
+    "aliases": [
+      "Microsoft Azure",
+      "Microsoft Azure (Azure)",
+      "azure cli",
+      "az cli"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest",
+    "about": "Use Microsoft Azure CLI built-in help to inspect resource commands without signing in.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "az version",
+        "queries": [
+          "check azure cli version",
+          "show az component versions",
+          "which az release is installed",
+          "quote hyphenated azure cli version field"
+        ],
+        "syntax": "az version",
+        "example": "az version --query '\"azure-cli\"' --output tsv",
+        "detail": "Read installed component versions. In a POSIX shell the inner double quotes keep the hyphenated field name intact for JMESPath."
+      },
+      {
+        "id": "groups",
+        "title": "az group list --help",
+        "queries": [
+          "how to list resource groups",
+          "az group tag filter",
+          "resource group listing options in az",
+          "which flag matches resource group tags"
+        ],
+        "syntax": "az group --help",
+        "example": "az group list --help",
+        "detail": "Inspect the group listing options without querying a subscription. Look for --tag to narrow a listing by resource group tags."
+      },
+      {
+        "id": "vm",
+        "title": "az vm show --help",
+        "queries": [
+          "look up a virtual machine by name",
+          "azure vm resource id arguments",
+          "az vm lookup by id syntax",
+          "azure vm name and group options"
+        ],
+        "syntax": "az vm --help",
+        "example": "az vm show --help",
+        "detail": "Review the arguments for one VM. Check the --ids alternative if you have a full resource ID instead of a name and resource group."
+      },
+      {
+        "id": "storage",
+        "title": "az storage blob list --help",
+        "queries": [
+          "learn to list container files",
+          "azure blob prefix option",
+          "blob listing container name argument",
+          "azure blob prefix versus wildcard help"
+        ],
+        "syntax": "az storage blob --help",
+        "example": "az storage blob list --help",
+        "detail": "Find the container and prefix arguments in local help. A prefix matches the beginning of a blob name, not a wildcard pattern."
+      }
+    ]
+  },
+  "cloudflare": {
+    "name": "Cloudflare",
+    "aliases": [
+      "wrangler",
+      "cloudflare workers",
+      "cloudflare pages"
+    ],
+    "docs": "https://developers.cloudflare.com/workers/wrangler/commands/",
+    "about": "Browse Cloudflare Workers, Pages and storage commands with an installed Wrangler CLI.",
+    "cards": [
+      {
+        "id": "dev",
+        "title": "wrangler dev --help",
+        "queries": [
+          "find local worker preview options",
+          "wrangler dev port",
+          "wrangler worker server flag reference",
+          "worker preview port busy which option"
+        ],
+        "syntax": "wrangler --help",
+        "example": "wrangler dev --help",
+        "detail": "Read the development server flags without starting it. Check --port if another app uses the default port."
+      },
+      {
+        "id": "pages",
+        "title": "wrangler pages dev --help",
+        "queries": [
+          "preview a static site locally",
+          "pages build output directory",
+          "wrangler pages preview folder argument",
+          "pages preview project root or build folder"
+        ],
+        "syntax": "wrangler pages --help",
+        "example": "wrangler pages dev --help",
+        "detail": "Inspect how Pages accepts a directory of built assets. The output directory may differ from the project root."
+      },
+      {
+        "id": "kv",
+        "title": "wrangler kv key list --help",
+        "queries": [
+          "learn to list workers kv keys",
+          "kv namespace binding flag",
+          "kv binding versus namespace id help",
+          "wrangler key listing project alias option"
+        ],
+        "syntax": "wrangler kv --help",
+        "example": "wrangler kv key list --help",
+        "detail": "Review the key listing arguments without reading stored data. Compare --binding with --namespace-id to distinguish a project alias from a namespace identifier."
+      },
+      {
+        "id": "r2",
+        "title": "wrangler r2 bucket --help",
+        "queries": [
+          "find object storage commands",
+          "r2 bucket list usage",
+          "wrangler bucket subcommand reference",
+          "r2 listing help buckets not objects"
+        ],
+        "syntax": "wrangler r2 bucket --help",
+        "example": "wrangler r2 bucket list --help",
+        "detail": "Open the bucket listing reference. Bucket names identify storage containers, not the object keys inside them."
+      }
+    ]
+  },
+  "gcp": {
+    "name": "Google Cloud",
+    "aliases": [
+      "Google Cloud Platform",
+      "GCP",
+      "gcloud cli"
+    ],
+    "docs": "https://cloud.google.com/sdk/gcloud/reference",
+    "about": "Read Google Cloud CLI command references and query language guides locally.",
+    "cards": [
+      {
+        "id": "compute",
+        "title": "gcloud compute instances list --help",
+        "queries": [
+          "find virtual machine listing options",
+          "gcloud compute zones filter",
+          "gcloud instance list zone argument",
+          "which flag limits vm listings by zone"
+        ],
+        "syntax": "gcloud compute instances --help",
+        "example": "gcloud compute instances list --help",
+        "detail": "Inspect the VM listing flags without fetching instances. Look for --zones to limit a listing to particular zones."
+      },
+      {
+        "id": "storage",
+        "title": "gcloud storage ls --help",
+        "queries": [
+          "learn to browse cloud buckets",
+          "gcs recursive object listing",
+          "gcloud bucket url syntax examples",
+          "gcloud storage subfolder listing flag"
+        ],
+        "syntax": "gcloud storage --help",
+        "example": "gcloud storage ls --help",
+        "detail": "Read the storage URL and listing examples. Check how --recursive changes the treatment of nested object names."
+      },
+      {
+        "id": "filters",
+        "title": "gcloud topic filters",
+        "queries": [
+          "filter gcloud results by name",
+          "gcloud filter expression operators",
+          "gcloud filter quoting rules",
+          "gcloud comparison syntax help"
+        ],
+        "syntax": "gcloud topic --help",
+        "example": "gcloud topic filters",
+        "detail": "Open the local expression guide for --filter. Quote an entire expression so the shell does not interpret comparison operators as redirection."
+      },
+      {
+        "id": "formats",
+        "title": "gcloud topic formats",
+        "queries": [
+          "choose columns in gcloud output",
+          "gcloud format table versus value",
+          "gcloud field projection guide",
+          "gcloud table layout syntax help"
+        ],
+        "syntax": "gcloud topic formats",
+        "example": "gcloud topic projections",
+        "detail": "Read about output formats and field selection. A projection picks fields, while a format such as table controls how they appear."
+      }
+    ]
+  },
+  "terraform": {
+    "name": "Terraform",
+    "aliases": [
+      "hashicorp terraform",
+      "terraform cli",
+      "infrastructure as code"
+    ],
+    "docs": "https://developer.hashicorp.com/terraform/cli/commands",
+    "about": "Inspect Terraform CLI capabilities and check local HCL files without applying infrastructure changes.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "terraform version",
+        "queries": [
+          "check installed terraform release",
+          "terraform version json",
+          "show terraform cli platform",
+          "terraform release number field in json"
+        ],
+        "syntax": "terraform version",
+        "example": "terraform version -json",
+        "detail": "Show the CLI version and platform. Use the terraform_version field in JSON when checking a version constraint."
+      },
+      {
+        "id": "fmt",
+        "title": "terraform fmt -check",
+        "queries": [
+          "check formatting without writing",
+          "terraform fmt check subfolders",
+          "which terraform files need reformatting",
+          "terraform formatting check nonzero exit"
+        ],
+        "syntax": "terraform fmt -check",
+        "example": "terraform fmt -check -recursive",
+        "detail": "Run in a configuration directory to list files that need formatting without rewriting them. A nonzero exit can indicate formatting differences."
+      },
+      {
+        "id": "validate",
+        "title": "terraform validate",
+        "queries": [
+          "check terraform configuration errors",
+          "validate json diagnostics",
+          "check terraform files for internal consistency",
+          "does terraform validation check remote resources"
+        ],
+        "syntax": "terraform validate",
+        "example": "terraform validate -json",
+        "detail": "Use an already initialized directory with required modules and providers installed. Validation checks internal consistency, not whether remote resources exist."
+      },
+      {
+        "id": "providers",
+        "title": "terraform providers",
+        "queries": [
+          "show provider requirements",
+          "which module needs a provider",
+          "trace terraform provider dependency",
+          "view provider tree by module"
+        ],
+        "syntax": "terraform providers -help",
+        "example": "terraform providers",
+        "detail": "Run the example in an initialized project with local state only. Follow the module tree to find where a provider requirement originates."
+      }
+    ]
+  },
+  "podman": {
+    "name": "Podman",
+    "aliases": [
+      "podman cli",
+      "libpod",
+      "rootless containers"
+    ],
+    "docs": "https://docs.podman.io/en/latest/Commands.html",
+    "about": "Inspect containers, images, pods and disk usage on a local Podman engine.",
+    "cards": [
+      {
+        "id": "ps",
+        "title": "podman ps",
+        "queries": [
+          "show running containers",
+          "missing stopped podman containers",
+          "check podman container exit status",
+          "include exited containers in podman list"
+        ],
+        "syntax": "podman ps",
+        "example": "podman ps --all --filter status=exited",
+        "detail": "The default view shows running containers. Include --all to find stopped containers and check their exit status."
+      },
+      {
+        "id": "images",
+        "title": "podman images",
+        "queries": [
+          "list local container images",
+          "show image repository and tag",
+          "why do image tags share ids",
+          "which images are already on disk"
+        ],
+        "syntax": "podman images",
+        "example": "podman images --format '{{.Repository}}:{{.Tag}}'",
+        "detail": "List locally stored images without pulling anything. An image can have several tags, so multiple rows may share an ID."
+      },
+      {
+        "id": "pods",
+        "title": "podman pod ps",
+        "queries": [
+          "list local pods",
+          "show containers inside pod",
+          "which containers belong to each pod",
+          "why are standalone containers missing from pods"
+        ],
+        "syntax": "podman pod ps",
+        "example": "podman pod ps --ctr-names",
+        "detail": "Display pods and the names of their member containers. Standalone containers do not appear in a pod listing."
+      },
+      {
+        "id": "disk",
+        "title": "podman system df",
+        "queries": [
+          "check container disk usage",
+          "podman image space breakdown",
+          "podman storage totals by resource type",
+          "why podman image sizes overlap"
+        ],
+        "syntax": "podman system df",
+        "example": "podman system df --verbose",
+        "detail": "Inspect storage usage by resource type. Shared image layers mean that adding individual image sizes can overstate disk usage."
+      }
+    ]
+  },
+  "helm": {
+    "name": "Helm",
+    "aliases": [
+      "helm charts",
+      "kubernetes package manager"
+    ],
+    "docs": "https://helm.sh/docs/helm/",
+    "about": "Inspect and render local Kubernetes charts with Helm using a chart directory named chart.",
+    "cards": [
+      {
+        "id": "chart",
+        "title": "helm show chart",
+        "queries": [
+          "read chart metadata",
+          "helm version versus appVersion",
+          "find local chart package version",
+          "where is the helm app version"
+        ],
+        "syntax": "helm show chart ./chart",
+        "example": "helm show chart .",
+        "detail": "Read Chart.yaml from the given chart directory. Run the example inside the chart and distinguish its package version from appVersion."
+      },
+      {
+        "id": "values",
+        "title": "helm show values",
+        "queries": [
+          "see chart default settings",
+          "find helm values key",
+          "read bundled helm values file",
+          "chart defaults not installed release values"
+        ],
+        "syntax": "helm show values ./chart",
+        "example": "helm show values .",
+        "detail": "Run inside a sample chart to view its default values.yaml. These are not the effective settings of an installed release."
+      },
+      {
+        "id": "lint",
+        "title": "helm lint",
+        "queries": [
+          "check chart for mistakes",
+          "treat helm warnings as errors",
+          "validate local helm chart structure",
+          "fail chart checks on warnings"
+        ],
+        "syntax": "helm lint ./chart",
+        "example": "helm lint ./chart --strict",
+        "detail": "Check local chart structure and templates. Strict mode fails on warnings as well as errors."
+      },
+      {
+        "id": "template",
+        "title": "helm template",
+        "queries": [
+          "preview kubernetes manifests offline",
+          "render one helm template",
+          "preview only the helm service yaml",
+          "render chart locally without installing"
+        ],
+        "syntax": "helm template demo ./chart",
+        "example": "helm template demo ./chart --show-only templates/service.yaml",
+        "detail": "Render a trusted sample chart locally with dependencies already present. The example requires a service template at that exact chart-relative path."
+      }
+    ]
+  },
+  "ansible": {
+    "name": "Ansible",
+    "aliases": [
+      "ansible core",
+      "ansible playbook",
+      "ansible cli"
+    ],
+    "docs": "https://docs.ansible.com/projects/ansible/latest/command_guide/command_line_tools.html",
+    "about": "Inspect ansible-core documentation, inline inventories and local playbooks without running tasks.",
+    "cards": [
+      {
+        "id": "doc",
+        "title": "ansible-doc",
+        "queries": [
+          "look up module parameters",
+          "ansible debug module example syntax",
+          "show compact ansible module snippet",
+          "read installed debug module documentation"
+        ],
+        "syntax": "ansible-doc ansible.builtin.debug",
+        "example": "ansible-doc -s ansible.builtin.debug",
+        "detail": "Read documentation from the installed module. The -s option provides a compact playbook snippet rather than executing the module."
+      },
+      {
+        "id": "inventory",
+        "title": "ansible-inventory --graph",
+        "queries": [
+          "see host groups",
+          "ansible inline inventory trailing comma",
+          "print ansible inventory as a tree",
+          "ansible treats single host as filename"
+        ],
+        "syntax": "ansible-inventory -i 'localhost,' --graph",
+        "example": "ansible-inventory -i 'web1,web2,' --graph",
+        "detail": "Display the group tree without connecting to hosts. The comma tells Ansible to interpret a single host as a list rather than a filename."
+      },
+      {
+        "id": "syntax",
+        "title": "ansible-playbook --syntax-check",
+        "queries": [
+          "check playbook yaml without running",
+          "ansible playbook parse error",
+          "will my ansible playbook parse",
+          "validate playbook syntax without executing tasks"
+        ],
+        "syntax": "ansible-playbook -i 'localhost,' --syntax-check site.yml",
+        "example": "ansible-playbook -i 'localhost,' --syntax-check demo.yml",
+        "detail": "Use an existing trusted local playbook with its roles available. A successful parse does not verify runtime variables or task results."
+      },
+      {
+        "id": "tasks",
+        "title": "ansible-playbook --list-tasks",
+        "queries": [
+          "preview playbook task names",
+          "list ansible tasks by tag",
+          "which playbook tasks match this tag",
+          "dynamic includes missing from task preview"
+        ],
+        "syntax": "ansible-playbook -i 'localhost,' --list-tasks site.yml",
+        "example": "ansible-playbook -i 'localhost,' --list-tasks --tags setup site.yml",
+        "detail": "Use a local site.yml targeting localhost or all. The example narrows the preview by tag; dynamically included tasks may not appear."
+      }
+    ]
+  },
+  "firebase": {
+    "name": "Firebase",
+    "aliases": [
+      "firebase tools",
+      "firebase cli",
+      "google firebase"
+    ],
+    "docs": "https://firebase.google.com/docs/cli",
+    "about": "Explore installed Firebase CLI features through local command help without starting emulators or accessing a project.",
+    "cards": [
+      {
+        "id": "emulators",
+        "title": "firebase emulators:start --help",
+        "queries": [
+          "find firebase emulator options",
+          "run only firestore emulator flag",
+          "firebase emulator selection flag help",
+          "which option picks individual emulators"
+        ],
+        "syntax": "firebase --help",
+        "example": "firebase emulators:start --help",
+        "detail": "Inspect emulator startup options without starting a process. Look for --only to choose a subset of emulators."
+      },
+      {
+        "id": "projects",
+        "title": "firebase projects:list --help",
+        "queries": [
+          "how to list firebase projects",
+          "firebase project listing syntax",
+          "firebase project id listing reference",
+          "firebase cli help for projects not apps"
+        ],
+        "syntax": "firebase help projects:list",
+        "example": "firebase projects:list --help",
+        "detail": "Display the project listing usage rather than requesting account data. Project IDs identify whole projects, not individual apps."
+      },
+      {
+        "id": "apps",
+        "title": "firebase apps:list --help",
+        "queries": [
+          "find firebase app listing options",
+          "firebase android ios platform filter",
+          "firebase app list platform argument position",
+          "firebase registered apps command help"
+        ],
+        "syntax": "firebase help apps:list",
+        "example": "firebase apps:list --help",
+        "detail": "Read the supported platform argument for listing registered apps. Check the positional argument before assuming it is a named flag."
+      },
+      {
+        "id": "hosting",
+        "title": "firebase hosting:sites:list --help",
+        "queries": [
+          "learn to list hosting sites",
+          "firebase multisite commands",
+          "firebase hosting site listing arguments",
+          "firebase cli help for multiple hosting sites"
+        ],
+        "syntax": "firebase help hosting:sites:list",
+        "example": "firebase hosting:sites:list --help",
+        "detail": "Show how the CLI addresses Hosting sites without fetching them. One Firebase project can contain multiple sites."
+      }
+    ],
+    "sections": [
+      "Tools",
+      "Databases",
+      "Web"
+    ]
+  },
+  "vercel": {
+    "name": "Vercel",
+    "aliases": [
+      "vercel cli",
+      "vc cli"
+    ],
+    "docs": "https://vercel.com/docs/cli",
+    "about": "Inspect Vercel CLI command options locally without linking or deploying a project.",
+    "cards": [
+      {
+        "id": "dev",
+        "title": "vercel dev --help",
+        "queries": [
+          "find local preview options",
+          "vercel dev change port",
+          "vercel local server listen option",
+          "vercel preview port busy which flag"
+        ],
+        "syntax": "vercel --help",
+        "example": "vercel dev --help",
+        "detail": "Open development server help without starting the app. Look for --listen when the default port is busy."
+      },
+      {
+        "id": "list",
+        "title": "vercel list --help",
+        "queries": [
+          "learn to list deployments",
+          "vercel ls project filter",
+          "vercel deployment history command aliases",
+          "vercel deployment list project argument syntax"
+        ],
+        "syntax": "vercel list --help",
+        "example": "vercel ls --help",
+        "detail": "Check the deployment listing arguments using either command name. The optional project argument narrows the listing to one project."
+      },
+      {
+        "id": "inspect",
+        "title": "vercel inspect --help",
+        "queries": [
+          "find deployment details command",
+          "vercel inspect build logs option",
+          "vercel deployment identifier argument help",
+          "vercel build output versus metadata flags"
+        ],
+        "syntax": "vercel help inspect",
+        "example": "vercel inspect --help",
+        "detail": "Read the accepted deployment identifiers and flags without fetching a deployment. Look for --logs to distinguish build output from deployment metadata."
+      }
+    ]
+  },
+  "digitalocean": {
+    "name": "DigitalOcean",
+    "aliases": [
+      "doctl",
+      "digital ocean",
+      "digitalocean cli"
+    ],
+    "docs": "https://docs.digitalocean.com/reference/doctl/reference/",
+    "about": "Browse DigitalOcean resource commands with local doctl help.",
+    "cards": [
+      {
+        "id": "droplets",
+        "title": "doctl compute droplet list --help",
+        "queries": [
+          "learn to list droplets",
+          "doctl droplet output columns",
+          "doctl droplet format flag reference",
+          "which droplet fields does doctl support"
+        ],
+        "syntax": "doctl compute droplet --help",
+        "example": "doctl compute droplet list --help",
+        "detail": "Review virtual machine listing options without querying an account. Check the supported column names under --format."
+      },
+      {
+        "id": "regions",
+        "title": "doctl compute region list --help",
+        "queries": [
+          "find datacenter listing command",
+          "digitalocean region slug field",
+          "doctl region short name help",
+          "digitalocean region listing arguments"
+        ],
+        "syntax": "doctl compute region --help",
+        "example": "doctl compute region list --help",
+        "detail": "Read the region listing reference. A slug is the short identifier used in commands rather than the full display name."
+      },
+      {
+        "id": "clusters",
+        "title": "doctl kubernetes cluster list --help",
+        "queries": [
+          "how to list managed clusters",
+          "doks cluster list flags",
+          "doctl managed kubernetes listing reference",
+          "doctl command help for clusters not pods"
+        ],
+        "syntax": "doctl kubernetes cluster --help",
+        "example": "doctl kubernetes cluster list --help",
+        "detail": "Inspect the managed cluster listing flags locally. This command group describes clusters, not the pods running inside them."
+      }
+    ]
+  },
+  "hetzner": {
+    "name": "Hetzner Cloud",
+    "aliases": [
+      "hetzner",
+      "hcloud",
+      "hetzner cloud cli"
+    ],
+    "docs": "https://github.com/hetznercloud/cli/blob/main/README.md",
+    "about": "Explore Hetzner Cloud resource commands using the installed hcloud CLI help.",
+    "cards": [
+      {
+        "id": "servers",
+        "title": "hcloud server list --help",
+        "queries": [
+          "learn to list cloud servers",
+          "hcloud label selector option",
+          "hetzner server listing filter help",
+          "hcloud server selector labels or names"
+        ],
+        "syntax": "hcloud server --help",
+        "example": "hcloud server list --help",
+        "detail": "Inspect server listing filters without retrieving servers. Check --selector for matching labels rather than server names."
+      },
+      {
+        "id": "types",
+        "title": "hcloud server-type list --help",
+        "queries": [
+          "find available vm size command",
+          "hetzner server type columns",
+          "hcloud machine specifications listing options",
+          "hetzner hardware configurations command reference"
+        ],
+        "syntax": "hcloud server-type --help",
+        "example": "hcloud server-type list --help",
+        "detail": "Read the options for listing machine specifications. Server types describe hardware configurations, not running instances."
+      },
+      {
+        "id": "locations",
+        "title": "hcloud location list --help",
+        "queries": [
+          "look up cloud location command",
+          "hcloud location output format",
+          "hetzner geographic site listing flags",
+          "hcloud locations versus datacenters command help"
+        ],
+        "syntax": "hcloud location --help",
+        "example": "hcloud location list --help",
+        "detail": "View supported location listing options locally. Use the location group for geographic sites rather than individual datacenters."
+      }
+    ]
+  },
+  "netlify": {
+    "name": "Netlify",
+    "aliases": [
+      "netlify cli",
+      "netlify dev"
+    ],
+    "docs": "https://cli.netlify.com/",
+    "about": "Read Netlify CLI help for local development, functions and site discovery without connecting an account.",
+    "cards": [
+      {
+        "id": "dev",
+        "title": "netlify dev --help",
+        "queries": [
+          "find local development flags",
+          "netlify port versus targetPort",
+          "netlify browser proxy port flag",
+          "netlify app server port option"
+        ],
+        "syntax": "netlify --help",
+        "example": "netlify dev --help",
+        "detail": "Inspect preview options without launching a server. The proxy port is where the browser connects; the target port belongs to the app server."
+      },
+      {
+        "id": "functions",
+        "title": "netlify functions:serve --help",
+        "queries": [
+          "find local function server options",
+          "netlify functions directory flag",
+          "netlify custom handler folder option",
+          "netlify function preview argument reference"
+        ],
+        "syntax": "netlify functions --help",
+        "example": "netlify functions:serve --help",
+        "detail": "Check the local functions server arguments without executing project code. Look for the functions directory option if handlers live outside the default folder."
+      },
+      {
+        "id": "sites",
+        "title": "netlify sites:list --help",
+        "queries": [
+          "how to list netlify sites",
+          "netlify sites list options",
+          "netlify account site listing syntax",
+          "netlify site directory versus linked site help"
+        ],
+        "syntax": "netlify sites --help",
+        "example": "netlify sites:list --help",
+        "detail": "Read the site listing usage without requesting account data. Listing sites is distinct from checking which site a local folder is linked to."
+      }
+    ]
+  },
+  "kubernetes": {
+    "name": "Kubernetes",
+    "aliases": [
+      "k8s",
+      "kubectl",
+      "kube"
+    ],
+    "docs": "https://kubernetes.io/docs/reference/kubectl/generated/",
+    "about": "Check kubectl and preview Kubernetes resource manifests locally with client-side dry runs.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "kubectl version --client",
+        "queries": [
+          "check kubectl version offline",
+          "avoid server connection refused",
+          "show kubectl client release only",
+          "kubectl version without contacting cluster"
+        ],
+        "syntax": "kubectl version --client",
+        "example": "kubectl version --client -o yaml",
+        "detail": "Print the installed client version without querying a cluster. This does not establish which version a cluster runs."
+      },
+      {
+        "id": "namespace",
+        "title": "kubectl create namespace",
+        "queries": [
+          "generate namespace yaml",
+          "kubectl ns client dry run",
+          "preview namespace without creating it",
+          "check namespace name in dry run",
+          "preview namespace configuration",
+          "create namespace dry run"
+        ],
+        "syntax": "kubectl create namespace demo --dry-run=client -o yaml",
+        "example": "kubectl create namespace sandbox --dry-run=client -o json",
+        "detail": "Preview a namespace object without creating it. Check metadata.name; namespaces themselves are cluster-scoped."
+      },
+      {
+        "id": "pod",
+        "title": "kubectl run",
+        "queries": [
+          "generate a single pod manifest",
+          "kubectl run add labels",
+          "preview pod without starting container",
+          "check app label in pod yaml"
+        ],
+        "syntax": "kubectl run web --image=nginx:alpine --dry-run=client -o yaml",
+        "example": "kubectl run preview --image=nginx:alpine --labels=app=preview --dry-run=client -o yaml",
+        "detail": "Generate a Pod definition without pulling the image or starting a container. Check metadata.labels for the app label."
+      },
+      {
+        "id": "deployment",
+        "title": "kubectl create deployment",
+        "queries": [
+          "generate deployment yaml",
+          "set replica count in kubectl",
+          "preview deployment with multiple replicas",
+          "find pod template in deployment manifest"
+        ],
+        "syntax": "kubectl create deployment web --image=nginx:alpine --dry-run=client -o yaml",
+        "example": "kubectl create deployment demo --image=nginx:alpine --replicas=2 --dry-run=client -o yaml",
+        "detail": "Preview a Deployment rather than a standalone Pod. Check spec.replicas for the desired count and spec.template for the Pod definition."
+      },
+      {
+        "id": "configmap",
+        "title": "kubectl create configmap",
+        "queries": [
+          "make configmap from literal values",
+          "multiple configmap key value pairs",
+          "preview configmap data without a file",
+          "repeat literal option for each configmap key"
+        ],
+        "syntax": "kubectl create configmap ui --from-literal=theme=dark --dry-run=client -o yaml",
+        "example": "kubectl create configmap display --from-literal=theme=light --from-literal=lang=en --dry-run=client -o yaml",
+        "detail": "Preview plain configuration strings under data. Repeat --from-literal for each key and keep sensitive values out of ConfigMaps."
+      }
+    ]
+  }
+}

@@ -31,11 +31,16 @@ export const intents = {
     },
     csharp: {
         'invocation_expression': [...output, 'console.writeline'],
-        for_statement: ['for loop'], foreach_statement: [...loop, 'foreach loop'],
+        for_statement: ['for loop'], foreach_statement: ['iterate over collection', 'foreach loop'],
         while_statement: ['while loop'], method_declaration: ['define method', 'create method'],
         array_creation_expression: ['create array'],
     },
     css: {
+        ':hover': ['button:hover', 'a:hover', 'hover effect', 'button hover', 'change button color on hover',
+            'change background on hover', 'mouse over button', 'style a link on hover', 'hover pseudo class', 'on mouse over'],
+        hover: ['@media (hover: hover)', 'hover media query', 'check if device supports hover', 'hover on touch screen'],
+        ':focus-visible': ['keyboard focus ring', 'show focus when tabbing', 'keyboard focus style'],
+        ':active': ['style a pressed button', 'button while pressed'],
         'log()': ['log', ...logarithm],
         'place-items': ['center div', 'center element', 'center horizontally and vertically', 'grid centering'],
         'align-items': ['center div vertically', 'flexbox cross axis'],
@@ -64,13 +69,13 @@ export const intents = {
     },
     java: {
         'MethodInvocation': [...output, 'system.out.println'],
-        ForStatement: ['for loop'], EnhancedForStatement: [...loop, 'for each loop', 'iterate array'],
+        ForStatement: ['for loop'], EnhancedForStatement: ['iterate over collection', 'for each loop', 'iterate array'],
         MethodDeclaration: ['define method', 'create method'],
         ClassDeclaration: ['define class'], ArrayCreationExpression: ['create array'],
     },
     javascript: {
         Statements: ['statement grammar'], Tokens: ['lexical tokens'],
-        type: ['data type'], undefined: ['undefined value'],
+        type: ['data type'], undefined: ['undefined variable value'], 'undefined value': ['undefined value'],
         'Math.log ( x )': [...logarithm, 'math.log', 'natural log'],
         'console.log()': [...output, 'console.log'],
         'Set ( [ iterable ] )': [...duplicates, 'new set', 'dedupe array', 'remove duplicate elements from array', 'remove duplicates from array'],
@@ -99,7 +104,8 @@ export const intents = {
         'matplotlib.pyplot.scatter': ['scatter plot'], 'matplotlib.pyplot.hist': ['histogram'],
     },
     nodejs: {
-        'console.log([data][, ...args])': [...output, 'console.log'],
+        'console.log([data][, ...args])': [...output.filter(word => word !== 'hello world'), 'console.log'],
+        'Hello world': ['hello world'],
         'fs.readFile(path[, options], callback)': ['read file', 'load text file', 'async file read'],
         'fs.writeFile(file, data[, options], callback)': ['write file', 'write text file', 'save text file'],
         'http.createServer([options][, requestListener])': ['create http server', 'start web server'],
@@ -129,7 +135,7 @@ export const intents = {
     },
     php: {
         'echo_expr_list': [...output, 'echo'],
-        for_statement: ['for loop'], foreach_statement: [...loop, 'foreach loop', 'iterate array'],
+        for_statement: ['for loop'], foreach_statement: ['iterate over collection', 'foreach loop', 'iterate array'],
         while_statement: ['while loop'], function_declaration_statement: fn, if_stmt: condition,
     },
     python: {
@@ -214,3 +220,161 @@ export const intents = {
         'Step 7 — Paginate politely': ['pagination', 'scrape multiple pages'],
     },
 };
+// Everyday tasks and error text, scoped to checked titles (not words in sample code).
+const everyday = {
+    "python": {
+        "IndexError": ["list index out of range", "tuple index out of range", "index out of bounds", "indexerror list index out of range"],
+        "ModuleNotFoundError": ["no module named", "modulenotfounderror no module named", "module not found", "missing python package"],
+        "FileNotFoundError": ["no such file or directory", "cannot find file", "file not found"],
+        "NameError": ["name is not defined", "variable not defined", "undefined name"],
+        "IndentationError": ["expected an indented block", "unexpected indent", "unindent does not match any outer indentation level"],
+        "ValueError": ["invalid literal for int", "could not convert string to float", "too many values to unpack", "not enough values to unpack"],
+        "TypeError": ["unsupported operand type", "object is not callable", "object is not iterable", "object is not subscriptable"],
+        "KeyError": ["key not found", "missing dictionary key", "key error"],
+        "list.sort": ["sort list in place", "sort without extra list"],
+        "sorted": ["sort without changing original", "sort list without modifying it", "sort in ascending order", "sorted copy"],
+        "len": ["how long is my list", "length of list", "count list items", "count characters in string", "number of items in list", "list size"],
+        "str.split": ["separate words", "split text by comma", "convert text into list", "break string into words"],
+        "dict.fromkeys": ["remove duplicates keep original order", "unique list in order", "dedup list without sorting", "remove repeated items keeping order"],
+        "dict.get": ["avoid keyerror", "dictionary default if key missing"],
+        "Grammar: function_def": ["write a function", "make reusable function", "def function syntax"],
+        "enumerate": ["get index and value", "index while looping"],
+        "sequence.append": ["add element at end of list", "insert item at end of list", "append element to list"],
+        "int": ["text to integer", "turn digits into number", "parse number from text"],
+        "str": ["number to text", "convert number to string"],
+    },
+    "javascript": {
+        "Response.ok": ["fetch does not reject 404", "fetch failed status code", "fetch catch not working", "request returned 500", "check http response status"],
+        "AbortController": ["stop pending request", "cancel api request", "abort fetch request"],
+        "event.preventDefault()": ["page refreshes on form submit", "stop form reload", "prevent page refresh"],
+        "localStorage.setItem()": ["save value in browser", "persist data after refresh", "store data in local storage"],
+        "localStorage.getItem()": ["read from local storage", "get saved value after reload"],
+        "Debounce search input": ["search on every keystroke", "debounce input", "delay search until typing stops"],
+        "Array.prototype.map()": ["convert each array item", "apply function to every element", "loop and return new array"],
+        "Array.prototype.reduce()": ["add all numbers in array", "sum array values", "total of array"],
+        "Array.prototype.filter()": ["remove items by condition", "filter list by property", "keep matching rows"],
+        "JSON.parse ( text [ , reviver ] )": ["turn json string into object", "decode json text", "deserialize json", "parse json response"],
+        "JSON.stringify ( value [ , replacer [ , space ] ] )": ["turn object into json string", "encode object as json", "serialize object to json", "object to text"],
+        "document.querySelector()": ["get element by class", "select element by id", "find first dom element"],
+        "addEventListener()": ["listen to clicks", "handle button click", "attach event handler"],
+        "navigator.clipboard.writeText()": ["copy text to clipboard", "copy button"],
+    },
+    "react": {
+        "Give each rendered list item a stable key": ["unique key prop", "each child in a list should have a unique key prop", "missing key warning", "render array with keys", "list key warning"],
+        "Apply multiple increments in one event": ["counter only goes up once", "multiple state updates", "set state twice", "batch state changes"],
+        "useState(initialState)": ["create a counter", "increment counter", "change value on click", "add state to component", "usestate example"],
+        "useEffect(setup, dependencies?)": ["effect runs twice", "fetch on mount", "cleanup function", "effect dependencies", "useeffect example", "useeffect infinite loop"],
+        "useRef(initialValue)": ["focus input", "remember value without rerender", "access dom node"],
+        "useMemo(calculateValue, dependencies)": ["avoid expensive recalculation", "cache filtered list"],
+        "useContext(SomeContext)": ["avoid prop drilling", "consume context", "share state across components"],
+    },
+    "pandas": {
+        "pandas.read_csv": ["load csv into df", "csv to dataframe", "open csv", "read csv into dataframe", "import spreadsheet csv"],
+        "pandas.DataFrame.tail": ["last rows", "last five rows", "preview end of dataframe"],
+        "pandas.DataFrame.to_csv": ["write csv without index", "df to csv", "save table as csv"],
+        "pandas.DataFrame.drop_duplicates": ["dedupe data frame", "remove repeated records", "drop duplicate rows"],
+        "pandas.DataFrame.dropna": ["delete empty rows", "remove null rows", "drop empty columns", "clean missing rows"],
+        "pandas.DataFrame.fillna": ["replace null values", "fill nan with zero", "fill nulls with 0"],
+        "pandas.DataFrame.shape": ["number of records in dataframe", "df dimensions", "how many columns", "how many rows"],
+        "Locate invalid numeric text": ["invalid numeric values", "unable to parse string", "find non numeric rows"],
+        "Detect duplicate lookup keys during a merge": ["merge creates extra rows", "merge keys are not unique", "rows duplicated after join"],
+    },
+    "numpy": {
+        "Fix a shape mismatch": ["operands could not be broadcast together", "array shape mismatch", "broadcasting error"],
+        "numpy.reshape": ["cannot reshape array of size", "convert 1d array to 2d", "reshape matrix"],
+        "numpy.mean": ["average of numbers", "mean along axis"],
+        "numpy.concatenate": ["join arrays together", "combine arrays along axis"],
+        "Divide only where denominators are nonzero": ["divide by zero encountered in divide", "avoid division by zero"],
+    },
+    "css": {
+        "place-items": ["center a div", "put box in middle", "center both axes", "center with grid"],
+        "Allow a flex item to shrink below its content width": ["text overflows flexbox", "flex child will not shrink", "flex item overflow"],
+        "Fit responsive columns without breakpoints": ["responsive card grid", "auto fit columns", "responsive grid layout"],
+        "border-radius": ["make image round", "round button corners"],
+    },
+    "html": {
+        "Connect a visible label to a field": ["label for input", "click label to focus input", "accessible form label"],
+        "Stop a secondary button from submitting a form": ["button reloads page", "button submits form unexpectedly", "non submit button"],
+        "a": ["add a link", "link to another page"],
+        "img": ["put picture on page", "image tag syntax"],
+    },
+    "sql": {
+        "Find rows where a value is missing": ["column is null", "equal null not working", "find null rows"],
+        "Select the newest row per customer": ["latest record per group", "most recent row per user", "latest row per id"],
+        "Keep unmatched rows when filtering a left join": ["left join losing rows", "left join behaves like inner join"],
+        "Joined Tables": ["match rows from different tables", "join tables by id"],
+        "The GROUP BY and HAVING Clauses": ["group and count", "find repeated records", "count rows per group"],
+        "DISTINCT": ["show distinct values", "unique records only"],
+        "Sorting Rows (ORDER BY)": ["sort ascending", "sort descending"],
+    },
+    "expressjs": {
+        "Parse a JSON request before reading its fields": ["req.body is undefined", "undefined request body", "cannot read json body"],
+        "Read an ID from a route segment": ["get id from url", "access route params"],
+        "Return JSON for unmatched routes": ["custom 404 response", "handle missing routes"],
+        "Catch errors after route handlers": ["error handling middleware", "catch route errors"],
+    },
+    "nodejs": {
+        "Join file path segments for the host OS": ["combine directory and filename", "path join example"],
+        "Await an error-first callback API": ["convert callback to promise", "promisify callback"],
+        "http.createServer([options][, requestListener])": ["make web server", "create server without express"],
+        "fs.readFile(path[, options], callback)": ["read local text file", "load file contents"],
+    },
+    "matplotlib": {
+        "Save a figure": ["save plot as png", "export figure", "save image to disk"],
+        "Save a figure before opening a blocking window": ["saved plot is blank", "empty image after show"],
+        "Keep subplot indexing consistent with one panel": ["axes object is not subscriptable", "subplot indexing error"],
+    },
+    "seaborn": {
+        "seaborn.heatmap": ["heatmap of correlations", "visualize correlation table"],
+        "Plot totals instead of average bar heights": ["bar chart shows mean instead of sum", "sum on barplot"],
+    },
+    "web-scraping": {
+        "find_all": ["extract all links", "find all tags", "select multiple elements"],
+        "FeatureNotFound": ["could not find a tree builder", "parser not installed"],
+        "Install beautifulsoup4": ["no module named bs4", "install bs4"],
+    },
+    "java": {
+        "Compare string contents instead of references": ["string equality not working", "compare two strings", "equals vs double equals"],
+        "Handle invalid decimal input": ["numberformatexception", "parse integer safely"],
+    },
+    "cpp": {
+        "Reserve space without adding elements": ["vector size zero after reserve", "reserve vs resize"],
+        "Remove matching elements from a vector": ["erase items by condition", "filter vector"],
+    },
+    "c": {
+        "Read a line with spaces into a fixed buffer": ["read full line", "scanf stops at space"],
+        "Count elements before passing an array to a function": ["array size in function", "sizeof array length"],
+    },
+    "go": {
+        "Initialize a map before assigning keys": ["assignment to entry in nil map", "map not initialized"],
+        "Distinguish a missing key from zero": ["map lookup ok", "contains key"],
+    },
+    "kotlin": {
+        "Read a property from a nullable value": ["safe call operator", "nullable property access"],
+    },
+    "ruby": {
+        "Read nested keys through an array": ["dig into nested hash", "safe nested lookup"],
+    },
+    "php": {
+        "Distinguish invalid JSON from JSON null": ["json decode failed", "how to detect invalid json"],
+    },
+    "swift": {
+        "Unwrap a parsed integer safely": ["safe optional binding", "string to optional integer"],
+    },
+    "rust": {
+        "Use a string again after a function call": ["borrow of moved value", "use of moved value", "pass string by reference"],
+    },
+    "csharp": {
+        "Validate an integer without throwing": ["tryparse example", "convert string safely to int"],
+    },
+    "typescript": {
+        "Call a string method on a union safely": ["narrow string or number", "typeof type guard", "property trim does not exist"],
+        "Derive a smaller object type": ["pick fields from type", "pick subset of properties"],
+    },
+};
+
+for (const [topic, entries] of Object.entries(everyday)) {
+    for (const [title, phrases] of Object.entries(entries)) {
+        intents[topic][title] = [...new Set([...(intents[topic][title] ?? []), ...phrases])];
+    }
+}

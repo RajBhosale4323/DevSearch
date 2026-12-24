@@ -1,0 +1,833 @@
+{
+  "reactrouter": {
+    "name": "React Router",
+    "aliases": [
+      "react-router",
+      "react-router-dom",
+      "routing",
+      "react router dom",
+      "react routing"
+    ],
+    "docs": "https://reactrouter.com/start/declarative/routing",
+    "about": "Declarative routing with React Router 7. Render route components inside a router.",
+    "cards": [
+      {
+        "id": "route",
+        "title": "Route",
+        "queries": [
+          "define route",
+          "add page",
+          "dynamic route",
+          "match note pages by id",
+          "one route for different note numbers"
+        ],
+        "syntax": "<Route path=\"/notes/:id\" element={<Note />} />",
+        "example": "import { BrowserRouter, Routes, Route } from 'react-router';\nexport default function App() {\n  return <BrowserRouter><Routes>\n    <Route path=\"/notes/:id\" element={<p>Note</p>} />\n  </Routes></BrowserRouter>;\n}",
+        "detail": "Visit /notes/7 to match the dynamic id segment. Routes chooses a matching branch for the current location."
+      },
+      {
+        "id": "link",
+        "title": "Link",
+        "queries": [
+          "navigate to page",
+          "link without reload",
+          "open page link in another tab",
+          "keyboard friendly page links",
+          "go to another page",
+          "click link without refresh"
+        ],
+        "syntax": "<Link to=\"/notes\">Notes</Link>",
+        "example": "import { Link } from 'react-router';\nexport function Menu() {\n  return <Link to=\"/notes/7\">Read the note</Link>;\n}",
+        "detail": "Use a link for ordinary navigation so keyboard users can also open it in another tab.",
+        "source": "https://reactrouter.com/api/components/Link"
+      },
+      {
+        "id": "params",
+        "title": "useParams",
+        "queries": [
+          "read route parameter",
+          "get id from url",
+          "url params",
+          "why is note id a string",
+          "check for missing route id",
+          "how to get route params",
+          "get dynamic id from url",
+          "read path params",
+          "useparams example"
+        ],
+        "syntax": "const { id } = useParams();",
+        "example": "import { useParams } from 'react-router';\nexport function Note() {\n  const { id } = useParams();\n  return <p>Note {id}</p>;\n}",
+        "detail": "With /notes/:id, the value is a string. An absent parameter can be undefined; validate it before using it as a number.",
+        "source": "https://reactrouter.com/api/hooks/useParams"
+      },
+      {
+        "id": "navigate",
+        "title": "useNavigate",
+        "queries": [
+          "redirect after submit",
+          "go back",
+          "programmatic navigation",
+          "change pages from click handler",
+          "return to previous page on click",
+          "navigate on button click",
+          "use navigate hook"
+        ],
+        "syntax": "const navigate = useNavigate();",
+        "example": "import { useNavigate } from 'react-router';\nexport function Back() {\n  const go = useNavigate();\n  return <button onClick={() => go('/notes')}>Notes</button>;\n}",
+        "detail": "Call the hook while rendering the component, then use the returned function in a handler. Use a known route if there may be no previous page.",
+        "source": "https://reactrouter.com/api/hooks/useNavigate"
+      },
+      {
+        "id": "outlet",
+        "title": "Outlet",
+        "queries": [
+          "nested routes",
+          "child route not showing",
+          "display child page inside parent layout",
+          "where does nested page render",
+          "nested page is blank",
+          "child component missing"
+        ],
+        "syntax": "<Outlet />",
+        "example": "import { Outlet } from 'react-router';\nexport function Layout() {\n  return <main><h1>Notes</h1><Outlet /></main>;\n}",
+        "detail": "A parent layout needs an outlet where its matched child element should appear.",
+        "source": "https://reactrouter.com/api/components/Outlet",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "redux": {
+    "name": "Redux Toolkit",
+    "aliases": [
+      "redux",
+      "rtk",
+      "react redux",
+      "redux toolkit",
+      "state management"
+    ],
+    "docs": "https://redux-toolkit.js.org/api/configureStore",
+    "about": "Redux Toolkit and React Redux patterns for predictable state updates.",
+    "cards": [
+      {
+        "id": "slice",
+        "title": "createSlice",
+        "queries": [
+          "create slice",
+          "add reducer",
+          "increment counter",
+          "return new count from reducer",
+          "slice with number as initial state"
+        ],
+        "syntax": "createSlice({ name, initialState, reducers })",
+        "example": "import { createSlice } from '@reduxjs/toolkit';\nconst counter = createSlice({ name: 'counter', initialState: 0,\n  reducers: { increment: n => n + 1 } });\nconsole.log(counter.reducer(1, counter.actions.increment()));",
+        "detail": "This reducer returns a new number. With a primitive state, returning the replacement matters because there is no object to mutate.",
+        "source": "https://redux-toolkit.js.org/api/createSlice"
+      },
+      {
+        "id": "store",
+        "title": "configureStore",
+        "queries": [
+          "create store",
+          "setup redux",
+          "inspect store after sending action",
+          "set up single number store"
+        ],
+        "syntax": "configureStore({ reducer })",
+        "example": "import { configureStore } from '@reduxjs/toolkit';\nconst store = configureStore({ reducer: (n = 0, action) =>\n  action.type === 'plus' ? n + 1 : n });\nstore.dispatch({ type: 'plus' });\nconsole.log(store.getState());",
+        "detail": "Dispatch a plain action, then inspect the resulting state. This example stores a single number."
+      },
+      {
+        "id": "select",
+        "title": "useSelector",
+        "queries": [
+          "read state",
+          "get store value",
+          "display redux count in component",
+          "pick one field from redux state"
+        ],
+        "syntax": "useSelector(state => state.count)",
+        "example": "import { useSelector } from 'react-redux';\nexport function Count() {\n  const count = useSelector(s => s.count);\n  return <span>{count}</span>;\n}",
+        "detail": "Mount below a Provider whose store has a count field. Select only the value the component needs.",
+        "source": "https://react-redux.js.org/api/hooks"
+      },
+      {
+        "id": "dispatch",
+        "title": "useDispatch",
+        "queries": [
+          "dispatch action",
+          "update state",
+          "send redux action from component",
+          "action type does not match reducer"
+        ],
+        "syntax": "const dispatch = useDispatch();",
+        "example": "import { useDispatch } from 'react-redux';\nexport function Plus() {\n  const dispatch = useDispatch();\n  return <button onClick={() => dispatch({ type: 'plus' })}>+</button>;\n}",
+        "detail": "Render inside a Provider. The reducer must handle the same action type or nothing changes.",
+        "source": "https://react-redux.js.org/api/hooks",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "zustand": {
+    "name": "Zustand",
+    "aliases": [
+      "react store",
+      "zustand state",
+      "state management"
+    ],
+    "docs": "https://zustand.docs.pmnd.rs/reference/apis/create",
+    "about": "Small React stores and subscriptions with Zustand.",
+    "cards": [
+      {
+        "id": "create",
+        "title": "create",
+        "queries": [
+          "create store",
+          "global state",
+          "share counter across components",
+          "update count using latest store value"
+        ],
+        "syntax": "create((set) => ({ count: 0 }))",
+        "example": "import { create } from 'zustand';\nconst useCart = create(set => ({ count: 0,\n  add: () => set(s => ({ count: s.count + 1 })) }));\nuseCart.getState().add();\nconsole.log(useCart.getState().count);",
+        "detail": "Create the store outside components. The updater reads the current count instead of closing over an old value."
+      },
+      {
+        "id": "select",
+        "title": "Selector",
+        "queries": [
+          "read state",
+          "subscribe to field",
+          "watch only the cart count",
+          "ignore changes to other cart fields"
+        ],
+        "syntax": "useCart(s => s.count)",
+        "example": "export function Badge() {\n  const count = useCart(s => s.count);\n  return <span>{count}</span>;\n}",
+        "detail": "With the useCart store in scope, select just the count. Other fields can change without changing this selected value."
+      },
+      {
+        "id": "subscribe",
+        "title": "subscribe",
+        "queries": [
+          "listen for changes",
+          "unsubscribe",
+          "watch store outside react",
+          "stop receiving store updates"
+        ],
+        "syntax": "const stop = store.subscribe(listener);",
+        "example": "import { create } from 'zustand';\nconst useName = create(() => ({ name: 'Ada' }));\nconst stop = useName.subscribe(s => console.log(s.name));\nuseName.setState({ name: 'Mia' });\nstop();",
+        "detail": "Watch state outside React. Keep and call the cleanup function when you no longer need updates."
+      }
+    ]
+  },
+  "tanstack-query": {
+    "name": "TanStack Query",
+    "aliases": [
+      "react query",
+      "react-query",
+      "tanstack query",
+      "server state"
+    ],
+    "docs": "https://tanstack.com/query/latest/docs/framework/react/overview",
+    "about": "React Query v5: cache requests and invalidate stale results. Hooks need a QueryClientProvider.",
+    "cards": [
+      {
+        "id": "query",
+        "title": "useQuery",
+        "queries": [
+          "fetch data",
+          "cache api response",
+          "run local async function as query",
+          "fetch http errors not reaching query"
+        ],
+        "syntax": "useQuery({ queryKey, queryFn })",
+        "example": "import { useQuery } from '@tanstack/react-query';\nexport function Count() {\n  const q = useQuery({ queryKey: ['notes'], queryFn: async () => ['tea'] });\n  if (q.isPending) return 'Loading';\n  return q.isError ? 'Failed' : q.data.length;\n}",
+        "detail": "Start with a local async function. When switching to fetch, throw for non-OK HTTP responses so errors reach the error state."
+      },
+      {
+        "id": "key",
+        "title": "queryKey",
+        "queries": [
+          "cache key",
+          "refetch when id changes",
+          "cache each note separately",
+          "different note ids showing same data"
+        ],
+        "syntax": "queryKey: ['note', id]",
+        "example": "const noteQuery = id => ({\n  queryKey: ['note', id],\n  queryFn: async () => ({ id })\n});\nconsole.log(noteQuery(7).queryKey);",
+        "detail": "Put changing inputs in the key. Otherwise different notes can share the same cached result.",
+        "source": "https://tanstack.com/query/latest/docs/framework/react/guides/query-keys"
+      },
+      {
+        "id": "invalidate",
+        "title": "invalidateQueries",
+        "queries": [
+          "refresh cache",
+          "invalidate query",
+          "mark matching queries stale",
+          "trigger refetch through existing query client"
+        ],
+        "syntax": "client.invalidateQueries({ queryKey: ['notes'] })",
+        "example": "import { QueryClient } from '@tanstack/react-query';\nconst client = new QueryClient();\nclient.setQueryData(['notes'], ['tea']);\nawait client.invalidateQueries({ queryKey: ['notes'] });",
+        "detail": "In an ES module, mark a matching cache entry stale. In an app, use the provider's existing client so active observers can refetch.",
+        "source": "https://tanstack.com/query/latest/docs/framework/react/guides/query-invalidation"
+      }
+    ]
+  },
+  "axios": {
+    "name": "Axios",
+    "aliases": [
+      "http client",
+      "ajax",
+      "axiosjs",
+      "react axios"
+    ],
+    "docs": "https://axios-http.com/docs/intro",
+    "about": "Axios requests, response data and network errors. Use your own API for the relative paths.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "axios.get",
+        "queries": [
+          "get request",
+          "fetch data",
+          "query parameters",
+          "pass url parameters in request config",
+          "read response data after awaiting get",
+          "call api with query params",
+          "axios get example"
+        ],
+        "syntax": "axios.get(url, { params })",
+        "example": "import axios from 'axios';\nconst response = await axios.get('/api/notes', { params: { page: 2 } });\nconsole.log(response.data);",
+        "detail": "In a browser module, pass query parameters in the config object. Read data from the response, not directly from the promise.",
+        "source": "https://axios-http.com/docs/example"
+      },
+      {
+        "id": "post",
+        "title": "axios.post",
+        "queries": [
+          "post request",
+          "send json",
+          "request body",
+          "where does post payload go",
+          "pass json as second argument",
+          "send data to api",
+          "submit json body"
+        ],
+        "syntax": "axios.post(url, data, config)",
+        "example": "import axios from 'axios';\nasync function saveNote(title) {\n  const { data } = await axios.post('/api/notes', { title });\n  return data;\n}",
+        "detail": "The second argument is the request body. This function sends nothing until called; use a local test API for writes.",
+        "source": "https://axios-http.com/docs/post_example"
+      },
+      {
+        "id": "instance",
+        "title": "axios.create",
+        "queries": [
+          "set base url",
+          "request timeout",
+          "reuse defaults across api calls",
+          "preview full url without sending request"
+        ],
+        "syntax": "axios.create({ baseURL, timeout })",
+        "example": "import axios from 'axios';\nconst api = axios.create({ baseURL: '/api', timeout: 3000 });\nconsole.log(api.getUri({ url: '/notes' }));",
+        "detail": "Set shared defaults once. Inspect the composed URL without sending a request. Timeout is measured in milliseconds.",
+        "source": "https://axios-http.com/docs/instance"
+      },
+      {
+        "id": "errors",
+        "title": "axios.isAxiosError",
+        "queries": [
+          "handle errors",
+          "request failed with status code 404",
+          "network error has no response",
+          "check if axios error has status",
+          "axios error response undefined",
+          "network error no response"
+        ],
+        "syntax": "axios.isAxiosError(error)",
+        "example": "import axios from 'axios';\nfunction reason(error) {\n  if (!axios.isAxiosError(error)) return 'Unexpected error';\n  return error.response?.status ?? 'No response';\n}\nconsole.log(reason(new Error('example')));",
+        "detail": "An HTTP error can have a response. A network failure may not, so avoid reading response.status unconditionally.",
+        "source": "https://axios-http.com/docs/handling_errors"
+      }
+    ]
+  },
+  "lodash": {
+    "name": "Lodash",
+    "aliases": [
+      "lodash.js",
+      "js utilities",
+      "underscore utilities"
+    ],
+    "docs": "https://lodash.com/docs/4.18.1",
+    "about": "Use Lodash 4 helpers for arrays, objects and event handlers.",
+    "cards": [
+      {
+        "id": "uniq",
+        "title": "_.uniq",
+        "queries": [
+          "remove duplicates",
+          "unique array",
+          "keep first copy of repeated values",
+          "why identical looking objects stay separate"
+        ],
+        "syntax": "_.uniq(values)",
+        "example": "import _ from 'lodash';\nconsole.log(_.uniq([3, 1, 3, 2]));",
+        "detail": "Keep the first occurrence of each value. Distinct object references are not merged by matching fields."
+      },
+      {
+        "id": "group",
+        "title": "_.groupBy",
+        "queries": [
+          "group by key",
+          "group objects",
+          "collect records by shared property",
+          "make arrays for each field value"
+        ],
+        "syntax": "_.groupBy(items, key)",
+        "example": "import _ from 'lodash';\nconst rows = [{ team: 'A' }, { team: 'B' }, { team: 'A' }];\nconsole.log(_.groupBy(rows, 'team').A.length);",
+        "detail": "Each key maps to an array of matching records. Check a group exists before reading its length in real data."
+      },
+      {
+        "id": "chunk",
+        "title": "_.chunk",
+        "queries": [
+          "split array into groups",
+          "batch items",
+          "break list into pairs",
+          "keep odd item in last pair group"
+        ],
+        "syntax": "_.chunk(items, size)",
+        "example": "import _ from 'lodash';\nconsole.log(_.chunk([1, 2, 3, 4, 5], 2));",
+        "detail": "Divide into pairs without padding the final group. The last chunk has one item here."
+      },
+      {
+        "id": "get",
+        "title": "_.get",
+        "queries": [
+          "read nested property",
+          "default value",
+          "fallback for missing object path",
+          "why does fallback not replace null"
+        ],
+        "syntax": "_.get(object, path, fallback)",
+        "example": "import _ from 'lodash';\nconsole.log(_.get({ user: {} }, 'user.name', 'Guest'));",
+        "detail": "A missing path yields the fallback. An explicit null is not undefined and will not be replaced."
+      },
+      {
+        "id": "debounce",
+        "title": "_.debounce",
+        "queries": [
+          "debounce search",
+          "too many requests",
+          "wait until typing stops before searching",
+          "cancel a pending search call"
+        ],
+        "syntax": "_.debounce(fn, wait)",
+        "example": "import _ from 'lodash';\nconst show = _.debounce(console.log, 150);\nshow('re');\nshow('react');\nshow.flush();",
+        "detail": "Keep one debounced function instead of recreating it for every keypress. Flush runs the pending call immediately; cancel discards it."
+      }
+    ]
+  },
+  "zod": {
+    "name": "Zod",
+    "aliases": [
+      "schema validation",
+      "typescript validation",
+      "forms"
+    ],
+    "docs": "https://zod.dev/basics",
+    "about": "Validate unknown input with Zod 4 before using it.",
+    "cards": [
+      {
+        "id": "parse",
+        "title": "z.object",
+        "queries": [
+          "validate object",
+          "parse schema",
+          "check object fields against schema",
+          "throw validation error for invalid object"
+        ],
+        "syntax": "z.object({ name: z.string() })",
+        "example": "import { z } from 'zod';\nconst User = z.object({ name: z.string().min(1) });\nconsole.log(User.parse({ name: 'Ada' }));",
+        "detail": "Parse returns validated data. Invalid input throws a ZodError, so prefer safeParse when failure is expected."
+      },
+      {
+        "id": "safe",
+        "title": "safeParse",
+        "queries": [
+          "handle validation errors",
+          "validate without throwing",
+          "check validation success before reading data",
+          "get validation errors without try catch"
+        ],
+        "syntax": "schema.safeParse(input)",
+        "example": "import { z } from 'zod';\nconst r = z.number().safeParse('7');\nconsole.log(r.success ? r.data : r.error.issues[0].code);",
+        "detail": "Check success before reading data. A string of digits is still a string until converted."
+      },
+      {
+        "id": "coerce",
+        "title": "z.coerce.number",
+        "queries": [
+          "string to number",
+          "numeric form field",
+          "convert form text into a number",
+          "prevent blank input becoming zero"
+        ],
+        "syntax": "z.coerce.number().int()",
+        "example": "import { z } from 'zod';\nconst age = z.string().trim().min(1).pipe(z.coerce.number().int().positive());\nconsole.log(age.parse(' 21 '));",
+        "detail": "Reject empty input before conversion. JavaScript otherwise converts an empty string to zero.",
+        "source": "https://zod.dev/api"
+      },
+      {
+        "id": "optional",
+        "title": "optional",
+        "queries": [
+          "optional field",
+          "missing property",
+          "allow undefined in object field",
+          "optional field not accepting null"
+        ],
+        "syntax": "z.string().optional()",
+        "example": "import { z } from 'zod';\nconst note = z.object({ label: z.string().optional() });\nconsole.log(note.safeParse({}).success);",
+        "detail": "An optional field accepts undefined. Use nullable if the API explicitly sends null.",
+        "source": "https://zod.dev/api"
+      }
+    ]
+  },
+  "react-hook-form": {
+    "name": "React Hook Form",
+    "aliases": [
+      "react hook form",
+      "rhf",
+      "form validation"
+    ],
+    "docs": "https://react-hook-form.com/docs/useform",
+    "about": "Register inputs and show field errors from a React form.",
+    "cards": [
+      {
+        "id": "register",
+        "title": "register",
+        "queries": [
+          "register input",
+          "connect field",
+          "spread registration props onto input",
+          "custom onchange stops form updates"
+        ],
+        "syntax": "<input {...register('title')} />",
+        "example": "import { useForm } from 'react-hook-form';\nexport function Title() {\n  const { register } = useForm();\n  return <input aria-label=\"Title\" {...register('title')} />;\n}",
+        "detail": "Spread all registration props onto the input. Replacing the returned onChange can disconnect updates."
+      },
+      {
+        "id": "submit",
+        "title": "handleSubmit",
+        "queries": [
+          "submit form",
+          "validate on submit",
+          "submit callback runs during render",
+          "empty required inputs block submit handler"
+        ],
+        "syntax": "<form onSubmit={handleSubmit(save)}>",
+        "example": "import { useForm } from 'react-hook-form';\nexport function Note() {\n  const { register, handleSubmit } = useForm();\n  return <form onSubmit={handleSubmit(data => console.log(data.title))}>\n    <input aria-label=\"Title\" {...register('title', { required: true })} />\n    <button>Check</button>\n  </form>;\n}",
+        "detail": "Pass the callback to handleSubmit instead of calling it while rendering. Empty required fields prevent the success handler."
+      },
+      {
+        "id": "errors",
+        "title": "formState.errors",
+        "queries": [
+          "show error message",
+          "required field",
+          "display validation text beside input",
+          "read field message from form state"
+        ],
+        "syntax": "formState.errors.title?.message",
+        "example": "const { register, formState: { errors } } = useForm();\nconst field = register('title', { required: 'Add a title' });\nconst message = errors.title?.message;",
+        "detail": "Inside a component with useForm imported, spread field onto the input and render message near it. Subscribe to errors while rendering."
+      }
+    ]
+  },
+  "tailwindcss": {
+    "name": "Tailwind CSS",
+    "aliases": [
+      "tailwind",
+      "tailwind css",
+      "tw",
+      "utility css"
+    ],
+    "docs": "https://tailwindcss.com/docs/installation/using-vite",
+    "about": "Utility classes for a page that already loads Tailwind CSS.",
+    "cards": [
+      {
+        "id": "center",
+        "title": "place-items-center",
+        "queries": [
+          "center a div",
+          "center content",
+          "align middle",
+          "center grid item on both axes",
+          "vertical centering needs full screen height"
+        ],
+        "syntax": "grid place-items-center",
+        "example": "<main class=\"grid min-h-screen place-items-center\">\n  <p>Ready</p>\n</main>",
+        "detail": "The grid fills at least the screen height. Without extra space there is no visible vertical centering.",
+        "source": "https://tailwindcss.com/docs/place-items"
+      },
+      {
+        "id": "flex",
+        "title": "flex",
+        "queries": [
+          "put items in row",
+          "space between",
+          "push row items to opposite ends",
+          "align items vertically in flex row"
+        ],
+        "syntax": "flex items-center justify-between",
+        "example": "<nav class=\"flex items-center justify-between gap-3\">\n  <span>Notes</span><button>New</button>\n</nav>",
+        "detail": "Align items on the cross axis and place free space between them on the main axis.",
+        "source": "https://tailwindcss.com/docs/justify-content"
+      },
+      {
+        "id": "responsive",
+        "title": "md:grid-cols-2",
+        "queries": [
+          "responsive grid",
+          "two columns",
+          "mobile first",
+          "one column on mobile two on medium",
+          "switch grid to two columns at md"
+        ],
+        "syntax": "grid grid-cols-1 md:grid-cols-2",
+        "example": "<section class=\"grid grid-cols-1 gap-4 md:grid-cols-2\">\n  <div>One</div><div>Two</div>\n</section>",
+        "detail": "Start with one column. At the configured medium breakpoint and wider, switch to two columns.",
+        "source": "https://tailwindcss.com/docs/responsive-design"
+      },
+      {
+        "id": "hover",
+        "title": "hover:",
+        "queries": [
+          "button hover",
+          "focus style",
+          "change button appearance on mouseover",
+          "highlight button when tabbing"
+        ],
+        "syntax": "hover:bg-indigo-700",
+        "example": "<button class=\"rounded bg-indigo-600 px-3 py-2 text-white hover:bg-indigo-700 focus-visible:outline-2\">Save</button>",
+        "detail": "Pair a pointer hover state with a visible keyboard focus style. In React JSX use className instead of class.",
+        "source": "https://tailwindcss.com/docs/hover-focus-and-other-states"
+      }
+    ]
+  },
+  "bootstrap": {
+    "name": "Bootstrap",
+    "aliases": [
+      "bootstrap 5",
+      "bootstrap css",
+      "bs5"
+    ],
+    "docs": "https://getbootstrap.com/docs/5.3/getting-started/introduction/",
+    "about": "Bootstrap 5.3 markup for responsive components. Include its stylesheet first.",
+    "cards": [
+      {
+        "id": "grid",
+        "title": ".row",
+        "queries": [
+          "responsive columns",
+          "two columns",
+          "stack half width columns on phones",
+          "split row equally from medium up"
+        ],
+        "syntax": ".row > .col-md-6",
+        "example": "<div class=\"container\"><div class=\"row g-3\">\n  <div class=\"col-md-6\">Left</div>\n  <div class=\"col-md-6\">Right</div>\n</div></div>",
+        "detail": "Equal half-width columns start at the medium breakpoint. Narrow screens stack these columns.",
+        "source": "https://getbootstrap.com/docs/5.3/layout/grid/"
+      },
+      {
+        "id": "button",
+        "title": ".btn",
+        "queries": [
+          "primary button",
+          "style button",
+          "combine base and variant button classes",
+          "prevent styled button submitting form"
+        ],
+        "syntax": "class=\"btn btn-primary\"",
+        "example": "<button type=\"button\" class=\"btn btn-outline-primary\">Preview</button>",
+        "detail": "Keep the base button class and add one variant. An explicit button type prevents accidental form submission.",
+        "source": "https://getbootstrap.com/docs/5.3/components/buttons/"
+      },
+      {
+        "id": "alert",
+        "title": ".alert",
+        "queries": [
+          "success message",
+          "show alert",
+          "display green confirmation banner",
+          "announce routine updates with polite status"
+        ],
+        "syntax": "class=\"alert alert-success\"",
+        "example": "<div class=\"alert alert-success\" role=\"status\">Draft saved</div>",
+        "detail": "Use a polite status for routine updates. Include the meaning in the text rather than relying on green alone.",
+        "source": "https://getbootstrap.com/docs/5.3/components/alerts/"
+      }
+    ]
+  },
+  "mui": {
+    "name": "Material UI",
+    "aliases": [
+      "mui",
+      "material ui",
+      "material-ui",
+      "@mui/material"
+    ],
+    "docs": "https://mui.com/material-ui/getting-started/usage/",
+    "about": "React components from @mui/material with the default styling engine installed.",
+    "cards": [
+      {
+        "id": "button",
+        "title": "Button",
+        "queries": [
+          "contained button",
+          "primary button",
+          "give material button a solid background",
+          "choose filled button variant"
+        ],
+        "syntax": "<Button variant=\"contained\">Save</Button>",
+        "example": "import Button from '@mui/material/Button';\nexport function Save() {\n  return <Button variant=\"contained\" type=\"button\">Save</Button>;\n}",
+        "detail": "The variant sets visual emphasis. Choose the button type explicitly inside forms.",
+        "source": "https://mui.com/material-ui/react-button/"
+      },
+      {
+        "id": "field",
+        "title": "TextField",
+        "queries": [
+          "labeled input",
+          "form error",
+          "show correction below text input",
+          "add helper text to invalid field"
+        ],
+        "syntax": "<TextField label=\"Title\" />",
+        "example": "import TextField from '@mui/material/TextField';\nexport function Title() {\n  return <TextField label=\"Title\" error helperText=\"Add a title\" />;\n}",
+        "detail": "Show a specific correction with helperText instead of relying on error color alone.",
+        "source": "https://mui.com/material-ui/react-text-field/"
+      },
+      {
+        "id": "stack",
+        "title": "Stack",
+        "queries": [
+          "space components",
+          "horizontal layout",
+          "arrange stack children side by side",
+          "use theme spacing between components"
+        ],
+        "syntax": "<Stack direction=\"row\" spacing={2} />",
+        "example": "import Stack from '@mui/material/Stack';\nexport function Labels() {\n  return <Stack direction=\"row\" spacing={2}><span>A</span><span>B</span></Stack>;\n}",
+        "detail": "Space children using the theme scale, not a fixed pixel count. The default direction without this prop is vertical.",
+        "source": "https://mui.com/material-ui/react-stack/"
+      }
+    ]
+  },
+  "d3": {
+    "name": "D3.js",
+    "aliases": [
+      "d3js",
+      "d3.js",
+      "charts",
+      "data visualization"
+    ],
+    "docs": "https://d3js.org/api",
+    "about": "Scale and summarize numbers for a chart with D3.",
+    "cards": [
+      {
+        "id": "scale",
+        "title": "scaleLinear",
+        "queries": [
+          "map values to pixels",
+          "linear scale",
+          "convert data domain to screen coordinates",
+          "find pixel position of domain midpoint"
+        ],
+        "syntax": "d3.scaleLinear(domain, range)",
+        "example": "import { scaleLinear } from 'd3';\nconst x = scaleLinear([0, 10], [0, 200]);\nconsole.log(x(5));",
+        "detail": "Map data units to a pixel range. A midpoint in the domain maps to the midpoint in the range."
+      },
+      {
+        "id": "extent",
+        "title": "extent",
+        "queries": [
+          "min and max",
+          "data range",
+          "find smallest and largest numbers together",
+          "get numeric domain endpoints from array"
+        ],
+        "syntax": "d3.extent(values)",
+        "example": "import { extent } from 'd3';\nconsole.log(extent([8, 2, 5]));",
+        "detail": "Read both endpoints for a numeric domain. Convert numeric text first to avoid comparing strings."
+      },
+      {
+        "id": "group",
+        "title": "group",
+        "queries": [
+          "group data",
+          "group by category",
+          "collect words by first letter",
+          "look up letter group in map"
+        ],
+        "syntax": "d3.group(rows, key)",
+        "example": "import { group } from 'd3';\nconst groups = group(['tea', 'toast', 'jam'], s => s[0]);\nconsole.log(groups.get('t'));",
+        "detail": "Group items by their first character. Use get on the resulting map, not property access."
+      }
+    ]
+  },
+  "threejs": {
+    "name": "Three.js",
+    "aliases": [
+      "three.js",
+      "three",
+      "3d",
+      "webgl"
+    ],
+    "docs": "https://threejs.org/docs/pages/Scene.html",
+    "about": "Build the pieces of a 3D scene in JavaScript. Displaying it also needs a renderer.",
+    "cards": [
+      {
+        "id": "scene",
+        "title": "Scene",
+        "queries": [
+          "create scene",
+          "add object",
+          "check objects in scene children",
+          "adding object does not draw it"
+        ],
+        "syntax": "new THREE.Scene()",
+        "example": "import { Scene, Group } from 'three';\nconst scene = new Scene();\nscene.add(new Group());\nconsole.log(scene.children.length);",
+        "detail": "A scene holds objects; adding one does not draw it. Inspect the children first to confirm the scene graph.",
+        "source": "https://threejs.org/docs/pages/Scene.html"
+      },
+      {
+        "id": "camera",
+        "title": "PerspectiveCamera",
+        "queries": [
+          "create camera",
+          "perspective view",
+          "which direction does camera face",
+          "update camera aspect ratio after resize"
+        ],
+        "syntax": "new PerspectiveCamera(fov, aspect, near, far)",
+        "example": "import { PerspectiveCamera } from 'three';\nconst camera = new PerspectiveCamera(60, 16 / 9, 0.1, 100);\ncamera.position.z = 5;",
+        "detail": "The camera initially looks toward negative Z. Match its aspect ratio to the viewport and update its projection after a resize.",
+        "source": "https://threejs.org/docs/pages/PerspectiveCamera.html"
+      },
+      {
+        "id": "mesh",
+        "title": "Mesh",
+        "queries": [
+          "create cube",
+          "box geometry",
+          "combine cube geometry with material",
+          "color a box without lights"
+        ],
+        "syntax": "new Mesh(geometry, material)",
+        "example": "import { BoxGeometry, Mesh, MeshBasicMaterial } from 'three';\nconst box = new Mesh(new BoxGeometry(1, 1, 1),\n  new MeshBasicMaterial({ color: 0x336699 }));\nconsole.log(box.geometry.type);",
+        "detail": "Combine geometry with a material. This basic material does not require lights to show its color.",
+        "source": "https://threejs.org/docs/pages/Mesh.html"
+      }
+    ]
+  }
+}

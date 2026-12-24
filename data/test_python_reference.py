@@ -1,4 +1,4 @@
-"""Tests for the generated Python-only reference files."""
+"""Verify the pinned Python reference separately from its editorial supplements."""
 
 from __future__ import annotations
 
@@ -24,15 +24,30 @@ class PythonReferenceDataTests(unittest.TestCase):
     def setUpClass(cls):
         cls.index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
         cls.dataset = json.loads(PYTHON_PATH.read_text(encoding="utf-8"))
-        cls.records = cls.dataset["results"]
+        cls.all_rows = cls.dataset["results"]
+        cls.records = [r for r in cls.all_rows if not r["id"].startswith(("python:docs:", "python:recipe:"))]
         cls.by_id = {record["id"]: record for record in cls.records}
 
     def test_index_contains_only_selected_topics_and_counts_match(self):
         ids = [language["id"] for language in self.index["languages"]]
         self.assertEqual(ids[:3], ["python", "numpy", "pandas"])
         self.assertEqual([topic["id"] for topic in self.index["topics"]], ids[1:])
-        self.assertEqual(self.dataset["language"]["count"], len(self.records))
-        self.assertEqual(self.index["languages"][0]["count"], len(self.records))
+        meta = self.dataset["language"]
+        self.assertEqual(len(self.records), 1004)
+        self.assertEqual(len(self.all_rows), len({r["id"] for r in self.all_rows}))
+        self.assertEqual(meta["count"], len(self.all_rows))
+        self.assertEqual(self.index["languages"][0]["count"], len(self.all_rows))
+        for prefix, kind, key in (("docs", "documentation", "directory_count"), ("recipe", "recipe", "recipe_count")):
+            rows = [r for r in self.all_rows if r["id"].startswith(f"python:{prefix}:")]
+            self.assertEqual(len(rows), meta[key])
+            for row in rows:
+                self.assertEqual(row["record_type"], kind)
+                self.assertEqual(row["technology_id"], "python")
+                self.assertTrue(row["doc_link"].startswith("https://"))
+                self.assertTrue(row["description"] and row["tags"] and row["title"])
+                if kind == "recipe":
+                    self.assertTrue(row["search_phrases"] and row["syntax"] and row["example"])
+                    compile(row["example"], row["id"], "exec")
         self.assertEqual(self.dataset["documentation_version"], "3.15.3")
 
     def test_public_language_directory_has_only_selected_topics(self):

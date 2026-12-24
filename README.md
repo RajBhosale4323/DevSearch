@@ -1,34 +1,49 @@
 # DevSearch
 
-DevSearch helps you debug errors, understand unfamiliar snippets, build features and find performance problems. Browse **24 topics** or open **Dev tools** from the navigation bar. Search runs in your browser.
+DevSearch helps you debug errors, understand unfamiliar snippets, build features and find performance problems. Browse **188 topics** or open **Dev tools** from the navigation bar. Search runs in your browser.
 
-The catalogue contains **64,822 searchable entries**: 31,540 reference and recipe cards plus 33,282 links to official documentation across 11 topics. Links take you to the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 24 topics still need independent review before release.
+The catalogue contains **83,381 searchable entries**: 32,182 reference and recipe cards plus 51,199 links to official documentation across 39 topics. Links open the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 188 topics still need independent review before release.
+
+The **164 starter guides** add 642 example cards and 17,917 documentation links to the original 24 topics. They cover common tasks, not complete APIs. See the [selection criteria and refresh instructions](data/starters/README.md). These guides expand the catalogue, not the set of languages that Dev tools parses.
 
 ## Developer tools (`/developer-tools`)
 
-Choose the topic first. Paste a short example or try a built-in Python sample, then run one of these checks:
+Choose a topic, paste code or select local files. **Fix my error** combines error-message search with parser diagnostics and call-site arguments. **Transform** maps functions, imports, callers and potential optimizations in one view. Try `function add(a,b){return a+b}` followed by `add(10)` in JavaScript. Supplying fewer arguments is legal JavaScript, but can indicate a logic mistake.
 
-| Tool | Try this | What you get |
-| --- | --- | --- |
-| Fix my error | Web Scraping: `ModuleNotFoundError: No module named 'bs4'` | A matching diagnostic or recipe and a suggested fix. |
-| Explain my code | Python: `def double(x): return x * 2` | Line-by-line notes for recognized patterns. |
-| Build a feature | JavaScript: `save theme after refresh` | A recipe, template or related references to get started. |
-| Optimize my code | SQL: `SELECT * FROM orders` | Potential waste and what to measure before changing code. |
+The deep parser supports JS, JSX, TS, TSX and Python. Other topics retain text-based checks. Click a source location to highlight the definition or add a missing relative import to update the map. Only selected files are available. Dynamic calls, imports and aliases may not resolve; static analysis does not run code or measure performance. Pasted snippets are limited to 12,000 characters. Select up to 40 files (96 KiB each, 512 KiB total). Remove secrets before selecting files. Files stay in memory and are not uploaded to the app server.
 
-The tools use local pattern checks and keyword search, not a language model or a full parser. They cannot inspect your repository or benchmark your code. Inputs are limited to 12,000 characters. The app does not run, upload or save pasted tool input to search history. Remove secrets anyway. Check any suggested change against your own tests.
+In **Transform**, choose a function and switch between **Calls** and **Called by**. Expand branches and select a source link to highlight a line. This is a static map, not execution order. Cycles stop at the repeated function; large trees are limited to six levels of calls and 80 links.
+
+**Settings → Browser model → Local guidance** adds a rule-based walkthrough even without browser AI. It defaults to off and does not start a download. On compatible devices, use **Generate locally** for optional AI guidance from a source excerpt and diagnostics. Model downloads require a separate action. No cloud fallback.
+
+## AI / ML workspace (`/tools`)
+
+Load a CSV or try the sample, then choose a prediction goal and target. Preview cleaning steps and apply or undo them. Auto clean trims cells and removes empty and duplicate rows. Choose missing-value and outlier policies separately. Export the cleaned CSV or Python recipe. Charts adapt to column types and can switch between applied edits and original data. Each chart offers PNG, SVG and Python code. Depending on the columns, you can get histograms, category counts, scatter plots, correlation heatmaps, date trends, box plots, missing-value counts and target distributions.
+
+Model Lab generates a Python script and Jupyter notebook for classification, regression, clustering, text classification or forecasting. Training starts from the original CSV, not the cleaning preview. Inspect feature choices for leakage. Run the export in your own Python environment, then enter scores for optimization guidance. Training does not run on the DevSearch server.
 
 ## Browse the notebook
 
-Open **Topics** and expand Web & UI, Backend & databases, Python, data & ML, Systems, or Applications & mobile. Turn **Folders** off for a flat list. Searching opens matching folders. Search `bs4` to find Web Scraping, with 38 Beautiful Soup recipes for parsing, selecting elements and handling missing tags. JavaScript includes 30 browser recipes, including `localStorage`, DOM events and `fetch` error handling. Another 75 guides cover 22 topics.
+Open **Topics** and filter by Languages, Libraries, Tools, Databases, Web or Data & ML. Try `sklearn` → `split dataset`, `Docker` → `list containers`, or `Git` → `see staged changes`. Turn **Folders** off for a flat list. Searching opens matching folders. Search `bs4` to find Web Scraping, with 38 Beautiful Soup recipes for parsing, selecting elements and handling missing tags. JavaScript includes 30 browser recipes, including `localStorage`, DOM events and `fetch` error handling. Another 75 guides cover 22 topics.
+
+You can also search across topics by task: try `list running containers`, `react unique key prop` or `python list index out of range`. **Jump to a result** opens a topic at a known reference title. The grid checks selected task phrases and error wording, not all 83,381 records. It does not prefetch every topic. The selected topic searches its own full data. Try the example buttons to learn useful queries. A small typo dictionary helps with English phrases like `lenght of list`; it leaves API paths and operators alone.
 
 Try `how to find size for array/list/vector` in Python, then switch to JavaScript and try `log`. Use `/` or `Ctrl+K` to focus search and `Escape` to clear it. You can combine a tag with a difficulty filter, browse Python syntax, and change the page size, appearance or motion in Settings.
+
+### Explore a card
+
+Select a result’s title, its body, or **Explore**. **Basics** explains the entry. **Example** shows a practical snippet, expected result or verification step where available. **Advanced** lists details and related lessons. **Resources** keeps the original source and adds a learning guide and topic manual. A link-only result labels any other topic example as a separate lesson. Use the arrow keys to switch tabs and Escape to close without changing the query. Save, tags, Copy and source links still act independently.
+
+Try `git remote add origin` in Git or GitHub. The example uses this repository’s HTTPS address. It is a local configuration example, not a push: inspect `git remote -v` before changing any remote. In CSS, try `button hover` and Tab to the example button. Compare `:hover` with `@media (hover: hover)` and `:focus-visible`. DevSearch only renders a fixed demonstration; it does not run pasted code.
+
+Choose **Topics → Resources** to browse guides and manuals without opening each topic. The guide notes, pitfalls, practice IDs and URLs live in `data/learning.json`; run `python data/build_catalogue.py` after edits. `data/starters/git_basics.json` supplies Git commands under both Git and GitHub. Detailed annotations and live-demo associations are keyed by stable IDs in `client/src/pages/cardLessons.js` so they do not overwrite versioned reference data.
 
 ## Notebook tools
 
 - **Compare & debug** (`/study`) shows side-by-side examples for Python, JavaScript, Java and C++, plus searchable error explanations. Examples are displayed, not executed.
 - **Save** bookmarks a card. **Saved only** combines with your current filters. History is off by default: opt in on a topic to keep the last six paused searches. Clear history also turns recording off. These lists stay in this browser under your username and topic, not in Supabase. Logging out does not erase browser storage. Avoid sensitive searches on shared devices.
 - **Local intent lab** is an optional nearest-centroid experiment for Python, pandas and JavaScript. It uses a small set of labeled phrases, not a language model. It suggests a search without changing normal ranking or sending text to an external service.
-- Page turns follow the launch setting. System reduced motion and Motion Off override animation. Results appear without a stagger.
+- **Settings → Motion studio** offers 12 heading styles, including Page turn, Flip, Spring, Stamp and Ink fade. Pick a style and replay it in the notebook miniature. Card movement, heading accents and button feedback are independent. The existing Instant topic-opening default remains; choosing another preset from Instant selects 230 ms. The preview still demonstrates a style at 460 ms while Instant is selected. Off and device reduced motion disable effects. No timed navigation or per-result entrance animations.
 
 For the catalogue evidence and outstanding release requirements, see [verification notes](data/VERIFICATION.md).
 
@@ -61,11 +76,12 @@ You can build, run tests and inspect `/data/index.json` without credentials. The
 | Area | Start here | What it does |
 | --- | --- | --- |
 | Pages and sign-in | `client/src/App.jsx`, `client/src/context/AuthContext.jsx`, `client/src/accountApi.js` | Loads pages on demand, checks the session, and handles account requests. |
-| Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the index and downloads only the selected topic. The JSON is public. |
+| Topics | `client/src/pages/catalogue.js`, `client/public/data/` | Reads the topic and task index and downloads only the selected topic. The JSON is public. |
 | Search | `referenceSearch.js`, `sentenceSearch.js`, `quickAnswer.js` in `client/src/pages/` | Prepares an index once per open topic, ranks results in the browser and shows examples for clear matches. Typing does not call Supabase or an AI model. |
 | Result cards | `client/src/components/ReferenceCard.jsx`, `CodeBlock.jsx` | Displays syntax, tags, examples, output and source links. Copy feedback belongs to each snippet. |
-| Developer tools | `client/src/pages/DeveloperTools.jsx`, `developerTools.js` | Checks pasted text locally and looks up related references in the selected topic. |
-| CSV and model guidance (`/tools`) | `client/src/pages/MLTools.jsx`, `mlTools.js` | Cleans CSVs and suggests starting models locally. No dataset upload, training or accuracy prediction. |
+| Developer tools | `client/src/pages/DeveloperTools.jsx`, `ProjectInspector.jsx`, `codeParser.js`, `projectMap.js` | Checks syntax and arguments, maps selected files and highlights possible optimizations. |
+| Browser model | `client/src/pages/BrowserModel.jsx`, `browserModel.js` | Optional on-device explanations using the browser’s `LanguageModel` API. |
+| AI / ML workspace (`/tools`) | `client/src/pages/MLTools.jsx`, `dataPrep.js`, `DataCharts.jsx`, `ModelLab.jsx` | Profiles CSVs, previews cleaning, renders downloadable charts and exports training scripts and notebooks. |
 | Server | `server/server.js`, `server/accounts.js`, `server/security.js`, `server/publicFiles.js` | Connects the account API, browser protections and static files. `api/index.js` exports the same app for Vercel. |
 | Data maintenance | `data/` | Builds and checks references offline. The legacy `data/reference.sqlite` backup is not used by the app. |
 
@@ -148,7 +164,7 @@ Run the builders offline from production traffic: the Python generator writes an
 
 Edit `data/recipes.py`, `data/developer_guides.py` or `data/soup_cards.py` for worked examples. `data/documentation.py` defines the upstream indexes; `data/documentation_index.json` stores the extracted names and targets. To refresh those links, download each reviewed index into a separate directory using its topic ID as the filename, then pass that directory to `python data/documentation.py`. Skip that step for ordinary recipe changes.
 
-Run `python data/build_catalogue.py` to merge supplements and rebuild the manifest. Run `python -m unittest data.test_soup_cards data.test_catalogue data.polyglot.test_polyglot` and `npm test`. Check that links, grammar rules and recipes are counted separately. Never edit `client/dist` directly.
+Run `python data/build_catalogue.py` to merge supplements and rebuild the manifest. Run `python -m unittest data.test_soup_cards data.test_catalogue data.test_starters data.polyglot.test_polyglot` and `npm test`. Check that links, grammar rules and recipes are counted separately. Never edit `client/dist` directly.
 
 ## Python reference coverage
 

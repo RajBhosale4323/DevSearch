@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { isSourceLink, loadIndex, loadTopic } from './catalogue';
 import { prepare } from './referenceSearch';
-import { analyze, maxLength, references, tools } from './developerTools';
+import ProjectInspector from './ProjectInspector';
+import { analyze, references } from './developerTools';
 
 function ReferenceNotes({ topic, initialQuery }) {
     const [query, setQuery] = useState(initialQuery || '');
@@ -34,12 +35,12 @@ function ReferenceNotes({ topic, initialQuery }) {
     );
 }
 
-function Findings({ result }) {
+function Findings({ result, title }) {
     return (
         <section className="card p-3 mt-4 text-break">
-            <h2 className="h4">Review notes</h2>
+            <h2 className="h4">{title}</h2>
             {result.notes.map(({ line, title, body, before, example }) => (
-                <div key={line || title} className="border-top pt-3">
+                <div key={`${line}-${title}`} className="border-top pt-3">
                     <h3 className="h5">{line && `Line ${line} · `}{title}</h3>
                     <p>{body}</p>
                     {before && <><strong>Example before</strong><pre className="p-2 bg-light">{before}</pre></>}
@@ -61,7 +62,12 @@ export default function DeveloperTools() {
     const [topic, setTopic] = useState(null);
     const [failure, setFailure] = useState('');
     const [attempt, setAttempt] = useState(0);
-    const [, label, action, sample] = tools[mode];
+    const modes = { fix: 'Fix my error', transform: 'Transform' };
+    function review(data) {
+        const rows = topic?.meta.id === data.typed ? topic.rows : [];
+        const summary = analyze(mode === 'fix' ? 'fix' : 'explain', data.text, data.typed, rows) || data.summary;
+        setResult({ ...data, summary });
+    }
 
     // Only public catalogue identifiers cross the network boundary.
     useEffect(() => {
@@ -95,10 +101,10 @@ export default function DeveloperTools() {
     return (
         <div className="desk mx-auto">
             <h1>Developer tools</h1>
-            <p>Your text stays in this tab. DevSearch never runs, uploads or saves it to history. Only public topic data is downloaded. Remove secrets before pasting.</p>
+            <p>Analyze code locally without running it. Files stay in this tab. Remove secrets first. Changing topics clears file selections; browser AI is optional.</p>
             <div className="row g-2 mb-4" role="group" aria-label="Choose a tool">
-                {Object.entries(tools).map(([key, [name]]) => (
-                    <div key={key} className="col-6 col-lg-3">
+                {Object.entries(modes).map(([key, name]) => (
+                    <div key={key} className="col-6">
                         <button className={`btn w-100 h-100 ${mode === key ? 'btn-dark' : 'btn-outline-dark'}`}
                             aria-pressed={mode === key} onClick={() => { setMode(key); setResult(null); }}>{name}</button>
                     </div>
@@ -116,20 +122,15 @@ export default function DeveloperTools() {
                 </div>
                 {failure && <p role="alert">References unavailable. {failure} Local checks still work.{' '}
                     <button className="btn btn-outline-dark btn-sm" onClick={() => { setFailure(''); setAttempt(n => n + 1); }}>Retry</button></p>}
-                <label className="form-label fw-bold" htmlFor="tool-input">{label}</label>
-                <textarea id="tool-input" className="form-control font-monospace" rows={mode === 'build' ? 3 : 7}
-                    autoComplete="off" autoCorrect="off" autoCapitalize="off" spellCheck={false} maxLength={maxLength}
-                    value={input} onChange={event => update(event.target.value)} aria-describedby="tool-limit" />
-                <small id="tool-limit" className="my-2">{input.length} / {maxLength} characters · Pattern checks, not a parser. Results can miss context. Examples are illustrative, not tested against your project.</small>
-                <div className="d-flex flex-wrap gap-2">
-                    <button className="btn btn-success" disabled={!input.trim()} onClick={() => setResult(analyze(mode, input, id, topic?.rows))}>{action}</button>
-                    {input ? <button className="btn btn-outline-dark" onClick={() => update('')}>Clear</button> :
-                        <button className="btn btn-outline-dark" onClick={() => { selectTopic('python'); update(sample); }}>Try Python example</button>}
-                </div>
+                <ProjectInspector key={id} mode={mode} topicId={id} input={input} onEdit={update} result={result}
+                    onClear={() => setResult(null)} onReview={review}>
+                    {(notes, performance) => <>
+                        {notes && <Findings result={notes} title={mode === 'fix' ? 'Review notes' : 'How it works'} />}
+                        {performance && <Findings result={performance} title="Optimization opportunities" />}
+                    </>}
+                </ProjectInspector>
             </div>
-            <div role="status" className="visually-hidden">{result && 'Review notes ready below.'}</div>
-            {result && <Findings result={result} />}
-            {result && topic && <ReferenceNotes topic={topic} initialQuery={result.query} />}
+            {result && topic && <ReferenceNotes key={`${id}-${result.summary?.query}`} topic={topic} initialQuery={result.summary?.query} />}
         </div>
     );
 }

@@ -6,9 +6,18 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 
+if __package__:
+    from . import starters
+else:
+    import starters
+
 ROOT = Path(__file__).resolve().parent
 PUBLIC = ROOT.parent / "client/public/data"
 TOPICS = "python numpy pandas web-scraping matplotlib seaborn c cpp csharp java go rust kotlin swift php ruby javascript typescript html css react nodejs expressjs sql".split()
+STARTERS = starters.read_topics()
+if set(TOPICS) & STARTERS.keys():
+    raise ValueError('Starter id conflicts with an existing topic')
+TOPICS.extend(STARTERS)
 ALIASES = {
     "javascript": ["js", "ecmascript"],
     "typescript": ["ts"],
@@ -33,8 +42,10 @@ CALLABLE = {"function", "class", "method", "classmethod", "staticmethod", "excep
 
 
 def https_source(value):
-    return (isinstance(value, str) and value.startswith("https://")
-            and bool(urlsplit(value).hostname))
+    if not isinstance(value, str) or not value.startswith("https://"):
+        return False
+    parsed = urlsplit(value)
+    return bool(parsed.hostname) and '@' not in parsed.netloc and not any(c.isspace() for c in parsed.netloc)
 
 
 def check_api(row, slug):
@@ -91,15 +102,30 @@ def check_inventory(meta, rows):
     return missing
 
 
+def check_guide(slug, guide, meta, rows):
+    if not all(isinstance(guide.get(field), str) and guide[field].strip()
+               for field in ('intro', 'pitfall', 'try', 'example')):
+        raise ValueError(f'{slug}: missing learning notes')
+    if not https_source(guide.get('learn')) or not https_source(meta.get('docs_url')) or guide['learn'] == meta['docs_url']:
+        raise ValueError(f'{slug}: expected a guide and a distinct manual')
+    example = next((row for row in rows if row['id'] == guide['example']), None)
+    if not example or not example.get('example') or example.get('record_type') == 'documentation':
+        raise ValueError(f'{slug}: missing practice example, expected a worked card')
+
+
 def catalogue():
+    guides = json.loads((ROOT / 'learning.json').read_bytes())
+    if set(guides) != set(TOPICS):
+        raise ValueError('The set of guides must match the published topics')
     languages = []
+    tasks = {}
     issues = []
     checks = [
         "# DevSearch syntax coverage",
         "",
         "A symbol inventory is not proof of full syntax coverage. A checked release needs a pinned source, a verified list of expected constructs, a matching generated dataset and review of gaps.",
         "",
-        "| Topic | Version / scope | Cards | Distinct tags | Release check |",
+        "| Topic | Version / scope | Entries (including documentation) | Distinct tags | Release check |",
         "|---|---|---:|---:|---|",
     ]
     gaps = []
@@ -116,6 +142,10 @@ def catalogue():
         if meta["id"] != slug or not rows or meta.get("count", len(rows)) != len(rows):
             raise ValueError(f"Invalid metadata for {slug}")
         tags = check_records(slug, rows)
+        check_guide(slug, guides[slug], meta, rows)
+        # A compact task finder: no snippets, examples or vendor inventories on the grid.
+        tasks[slug] = [[row["title"], *row.get("search_phrases", [])] for row in rows
+                       if row["id"].startswith(f"{slug}:recipe:")]
         version = (
             meta.get("version_label")
             or meta.get("version")
@@ -171,10 +201,10 @@ def catalogue():
         for slug, names in gaps:
             checks.extend(["", f"### {slug}", "", *(f"- `{name}`" for name in names)])
     version = hashlib.sha256(
-        json.dumps(languages, sort_keys=True).encode()
+        json.dumps([languages, guides, tasks], sort_keys=True).encode()
     ).hexdigest()[:20]
     return (
-        dict(version=version, languages=languages, topics=languages[1:]),
+        dict(version=version, languages=languages, topics=languages[1:], tasks=tasks, guides=guides),
         "\n".join(checks) + "\n",
         issues,
     )
@@ -189,10 +219,13 @@ if __name__ == "__main__":
     )
     args = parser.parse_args()
     if __package__:
-        from .recipes import sync_recipes
+        from .documentation import make_rows
+        from .recipes import attach, sync_recipes
     else:
-        from recipes import sync_recipes
+        from documentation import make_rows
+        from recipes import attach, sync_recipes
     sync_recipes(PUBLIC, check=args.release_check)
+    starters.sync_starters(PUBLIC, STARTERS, attach, make_rows, check=args.release_check)
     index, report, issues = catalogue()
     target = PUBLIC / "index.json"
     checklist = ROOT / "COVERAGE.md"
