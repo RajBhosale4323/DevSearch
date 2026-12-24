@@ -602,7 +602,7 @@
       "apache groovy",
       "groovy scripting"
     ],
-    "docs": "https://docs.groovy-lang.org/latest/html/groovy-jdk/java/util/Collection.html",
+    "docs": "https://github.com/apache/groovy/blob/master/src/spec/doc/core-gdk.adoc",
     "about": "Use Groovy collection methods and closures in local scripts.",
     "cards": [
       {

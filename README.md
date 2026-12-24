@@ -2,9 +2,9 @@
 
 DevSearch helps you debug errors, understand unfamiliar snippets, build features and find performance problems. Browse **188 topics** or open **Dev tools** from the navigation bar. Search runs in your browser.
 
-The catalogue contains **83,365 searchable entries**: 32,166 reference and recipe cards plus 51,199 links to official documentation across 39 topics. Links open the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 188 topics still need independent review before release.
+The catalogue contains **83,381 searchable entries**: 32,182 reference and recipe cards plus 51,199 links to official documentation across 39 topics. Links open the original manual; they are not worked examples. [Coverage](data/COVERAGE.md) and [source audits](data/SOURCE_AUDIT.md) track gaps. All 188 topics still need independent review before release.
 
-The **164 starter guides** add 626 examples and 17,917 documentation links to the original 24 topics. They cover common tasks, not complete APIs. See the [selection criteria and refresh instructions](data/starters/README.md). These guides expand the catalogue, not the set of languages that Dev tools parses.
+The **164 starter guides** add 642 example cards and 17,917 documentation links to the original 24 topics. They cover common tasks, not complete APIs. See the [selection criteria and refresh instructions](data/starters/README.md). These guides expand the catalogue, not the set of languages that Dev tools parses.
 
 ## Developer tools (`/developer-tools`)
 
@@ -26,9 +26,17 @@ Model Lab generates a Python script and Jupyter notebook for classification, reg
 
 Open **Topics** and filter by Languages, Libraries, Tools, Databases, Web or Data & ML. Try `sklearn` → `split dataset`, `Docker` → `list containers`, or `Git` → `see staged changes`. Turn **Folders** off for a flat list. Searching opens matching folders. Search `bs4` to find Web Scraping, with 38 Beautiful Soup recipes for parsing, selecting elements and handling missing tags. JavaScript includes 30 browser recipes, including `localStorage`, DOM events and `fetch` error handling. Another 75 guides cover 22 topics.
 
-You can also search across topics by task: try `list running containers`, `react unique key prop` or `python list index out of range`. **Jump to a result** opens a topic at a known reference title. The grid checks selected task phrases and error wording, not all 83,365 records. It does not prefetch every topic. The selected topic searches its own full data. Try the example buttons to learn useful queries. A small typo dictionary helps with English phrases like `lenght of list`; it leaves API paths and operators alone.
+You can also search across topics by task: try `list running containers`, `react unique key prop` or `python list index out of range`. **Jump to a result** opens a topic at a known reference title. The grid checks selected task phrases and error wording, not all 83,381 records. It does not prefetch every topic. The selected topic searches its own full data. Try the example buttons to learn useful queries. A small typo dictionary helps with English phrases like `lenght of list`; it leaves API paths and operators alone.
 
 Try `how to find size for array/list/vector` in Python, then switch to JavaScript and try `log`. Use `/` or `Ctrl+K` to focus search and `Escape` to clear it. You can combine a tag with a difficulty filter, browse Python syntax, and change the page size, appearance or motion in Settings.
+
+### Explore a card
+
+Select a result’s title, its body, or **Explore**. **Basics** explains the entry. **Example** shows a practical snippet, expected result or verification step where available. **Advanced** lists details and related lessons. **Resources** keeps the original source and adds a learning guide and topic manual. A link-only result labels any other topic example as a separate lesson. Use the arrow keys to switch tabs and Escape to close without changing the query. Save, tags, Copy and source links still act independently.
+
+Try `git remote add origin` in Git or GitHub. The example uses this repository’s HTTPS address. It is a local configuration example, not a push: inspect `git remote -v` before changing any remote. In CSS, try `button hover` and Tab to the example button. Compare `:hover` with `@media (hover: hover)` and `:focus-visible`. DevSearch only renders a fixed demonstration; it does not run pasted code.
+
+Choose **Topics → Resources** to browse guides and manuals without opening each topic. The guide notes, pitfalls, practice IDs and URLs live in `data/learning.json`; run `python data/build_catalogue.py` after edits. `data/starters/git_basics.json` supplies Git commands under both Git and GitHub. Detailed annotations and live-demo associations are keyed by stable IDs in `client/src/pages/cardLessons.js` so they do not overwrite versioned reference data.
 
 ## Notebook tools
 

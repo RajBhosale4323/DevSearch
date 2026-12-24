@@ -33,6 +33,7 @@ def valid_source(url):
 
 def read_topics():
     result = {}
+    git_basics = json.loads((HERE / 'git_basics.json').read_bytes())
     for group, (folder, sections) in GROUPS.items():
         data = json.loads((HERE / f'{group}.json').read_bytes())
         for key, topic in data.items():
@@ -40,6 +41,9 @@ def read_topics():
                 raise ValueError(f'Invalid or duplicate starter topic: {key}')
             if not valid_source(topic['docs']) or not topic['aliases'] or len(topic['cards']) < 3:
                 raise ValueError(f'Incomplete starter: {key}')
+            # Git commands for GitHub workflows are not GitHub CLI (gh) subcommands.
+            if key in {'git', 'github'}:
+                topic['cards'] = git_basics + topic['cards']
             result[key] = dict(topic, folder=folder, sections=topic.get('sections', sections))
     return result
 

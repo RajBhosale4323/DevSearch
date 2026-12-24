@@ -5,7 +5,7 @@ export function useSearchShortcuts(setQuery) {
     const input = useRef(null);
     useEffect(() => {
         function handleKey(event) {
-            if (!input.current) return;
+            if (!input.current || event.defaultPrevented || document.querySelector('dialog[open]')) return;
             const focused = document.activeElement === input.current;
             if (event.key === 'Escape' && focused) {
                 input.current.value = '';

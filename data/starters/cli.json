@@ -8,7 +8,7 @@
       "source control"
     ],
     "docs": "https://git-scm.com/docs",
-    "about": "Review a local repository without rewriting history.",
+    "about": "Track local changes and connect a project to GitHub. Use a practice folder for commands that change files or settings.",
     "cards": [
       {
         "id": "status",
@@ -149,15 +149,16 @@
     ]
   },
   "github": {
-    "name": "GitHub CLI",
+    "name": "GitHub",
     "aliases": [
       "gh",
       "github",
+      "github cli",
       "pull requests",
       "github issues"
     ],
     "docs": "https://cli.github.com/manual/gh",
-    "about": "Inspect GitHub collaboration features with gh. Repository queries require access.",
+    "about": "Use Git for local repositories and remotes. Use GitHub CLI (gh) for issues and pull requests; queries require access.",
     "cards": [
       {
         "id": "pr",

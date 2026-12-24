@@ -5,6 +5,7 @@ import { useLocation, useParams, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import CodeBlock from '../components/CodeBlock';
 import ReferenceCard from '../components/ReferenceCard';
+import ReferenceReader from '../components/ReferenceReader';
 import { isSourceLink, loadTopic, suggestTags } from './catalogue';
 import { useSearchShortcuts } from './useSearchShortcuts';
 import { prepare, search } from './referenceSearch';
@@ -77,7 +78,7 @@ export default function LanguageSearch() {
     }
 
     const scope = `devsearch:notes:${encodeURIComponent(user)}:${langKey}`;
-    return <TopicSearch key={scope} scope={scope} languageMeta={topic.meta} entries={topic.entries} />;
+    return <TopicSearch key={scope} scope={scope} languageMeta={topic.meta} entries={topic.entries} guide={topic.guide} />;
 }
 
 const preparedTopics = new WeakMap();
@@ -91,7 +92,11 @@ function topicIndex(entries, langKey) {
     return preparedTopics.get(entries);
 }
 
-function TopicSearch({ scope, languageMeta, entries }) {
+function TopicSearch({ scope, languageMeta, entries, guide }) {
+    const [reader, showReader] = useState(null);
+    function overview(event, tab) {
+        showReader({ item: null, tab, opener: event.currentTarget });
+    }
     const [launchDuration] = useState(() => getLaunchDuration(readLaunchSpeed()));
     const bookmarks = useBookmarks(scope);
     const { name: langName, id: langKey } = languageMeta;
@@ -123,8 +128,13 @@ function TopicSearch({ scope, languageMeta, entries }) {
     };
 
     const { rows, tags } = topicIndex(entries, langKey);
-    const examples = useMemo(() => entries.filter(entry => entry.id.startsWith(`${langKey}:recipe:`)
-        && entry.search_phrases?.[0]).slice(0, 3).map(entry => entry.search_phrases[0]), [entries, langKey]);
+    const examples = useMemo(() => {
+        const recipeQueries = entries.filter(entry => entry.id.startsWith(`${langKey}:recipe:`)
+            && entry.search_phrases?.[0]).map(entry => entry.search_phrases[0]);
+        // Keep the code-state example discoverable even when the CSS inventory starts with at-rules.
+        if (langKey === 'css') recipeQueries.unshift(':hover');
+        return recipeQueries.slice(0, 3);
+    }, [entries, langKey]);
     const typedTag = tagText.trim().toLowerCase().replace(/^#(?=\w)/, '');
     const activeTag = tags.includes(typedTag) ? typedTag : '';
     const suggestedTags = useMemo(() => suggestTags(tags, typedTag), [tags, typedTag]);
@@ -156,9 +166,20 @@ function TopicSearch({ scope, languageMeta, entries }) {
                     {languageMeta.directory_count > 0 && <> · {languageMeta.directory_count.toLocaleString('en-US')} documentation links (separate from worked cards)</>}
                 </p>
             </div>
-            <div className="alert alert-info py-2 small mb-0" role="status">
-                <strong>{languageMeta?.version_label}</strong> · {languageMeta?.coverage_note || languageMeta?.scope_note}
-            </div>
+            {guide && <div className="topic-intro">
+                <p>{guide.intro}</p>
+                <div className="study-actions">
+                    <button type="button" className="reader-primary" aria-haspopup="dialog" onClick={event => overview(event, 'Basics')}>Basics</button>
+                    <button type="button" aria-haspopup="dialog" onClick={event => overview(event, 'Example')}>First example</button>
+                    <button type="button" aria-haspopup="dialog" onClick={event => overview(event, 'Advanced')}>Advanced</button>
+                    <button type="button" aria-haspopup="dialog" onClick={event => overview(event, 'Resources')}>Resources</button>
+                </div>
+            </div>}
+            <details className="topic-scope">
+                <summary>{languageMeta.version_label} · Coverage &amp; limits</summary>
+                <p>{languageMeta.coverage_note || languageMeta.scope_note}</p>
+            </details>
+            {reader && <ReferenceReader initial={reader} meta={languageMeta} entries={entries} guide={guide} onDismiss={showReader} />}
             {/* Search Form */}
             <div className="row justify-content-center">
                 <div className="col-lg-10">
@@ -284,7 +305,7 @@ function TopicSearch({ scope, languageMeta, entries }) {
             <div className="d-flex flex-column gap-4" id="cards-container" aria-busy={pending}>
                 <h2 className="visually-hidden">Reference results</h2>
                 {filteredEntries.slice(0, limit).map(item => (
-                    <ReferenceCard key={item.id} item={item} match={match}
+                    <ReferenceCard key={item.id} item={item} match={match} showReader={showReader} guide={guide}
                         saved={bookmarks.ids.includes(item.id)} toggleSaved={bookmarks.toggle}
                         activeTag={activeTag} setActiveTag={setActiveTag}
                         expanded={expandedTags === item.id} setExpandedTags={setExpandedTags} />

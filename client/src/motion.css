@@ -149,7 +149,7 @@
         &:not([data-response=Still]) :is(.topic-slip, .topic-tabs button, .paper-btn, .btn, .tag-pill, .task-examples button, .task-hits button):enabled:active {
             transform: scale(.98); transition-duration: 65ms;
         }
-        &[data-response=Playful] :is(.copy-code-btn.copied, .reference-heading + button[aria-pressed=true]) {
+        &[data-response=Playful] :is(.copy-code-btn.copied, .save-lesson[aria-pressed=true]) {
             animation: mark-saved 240ms var(--settle);
         }
         &[data-response=Playful] .motion-picker input:checked + span { animation: tap 170ms var(--settle); }

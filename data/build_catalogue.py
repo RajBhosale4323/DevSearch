@@ -42,8 +42,10 @@ CALLABLE = {"function", "class", "method", "classmethod", "staticmethod", "excep
 
 
 def https_source(value):
-    return (isinstance(value, str) and value.startswith("https://")
-            and bool(urlsplit(value).hostname))
+    if not isinstance(value, str) or not value.startswith("https://"):
+        return False
+    parsed = urlsplit(value)
+    return bool(parsed.hostname) and '@' not in parsed.netloc and not any(c.isspace() for c in parsed.netloc)
 
 
 def check_api(row, slug):
@@ -100,7 +102,21 @@ def check_inventory(meta, rows):
     return missing
 
 
+def check_guide(slug, guide, meta, rows):
+    if not all(isinstance(guide.get(field), str) and guide[field].strip()
+               for field in ('intro', 'pitfall', 'try', 'example')):
+        raise ValueError(f'{slug}: missing learning notes')
+    if not https_source(guide.get('learn')) or not https_source(meta.get('docs_url')) or guide['learn'] == meta['docs_url']:
+        raise ValueError(f'{slug}: expected a guide and a distinct manual')
+    example = next((row for row in rows if row['id'] == guide['example']), None)
+    if not example or not example.get('example') or example.get('record_type') == 'documentation':
+        raise ValueError(f'{slug}: missing practice example, expected a worked card')
+
+
 def catalogue():
+    guides = json.loads((ROOT / 'learning.json').read_bytes())
+    if set(guides) != set(TOPICS):
+        raise ValueError('The set of guides must match the published topics')
     languages = []
     tasks = {}
     issues = []
@@ -126,6 +142,7 @@ def catalogue():
         if meta["id"] != slug or not rows or meta.get("count", len(rows)) != len(rows):
             raise ValueError(f"Invalid metadata for {slug}")
         tags = check_records(slug, rows)
+        check_guide(slug, guides[slug], meta, rows)
         # A compact task finder: no snippets, examples or vendor inventories on the grid.
         tasks[slug] = [[row["title"], *row.get("search_phrases", [])] for row in rows
                        if row["id"].startswith(f"{slug}:recipe:")]
@@ -184,10 +201,10 @@ def catalogue():
         for slug, names in gaps:
             checks.extend(["", f"### {slug}", "", *(f"- `{name}`" for name in names)])
     version = hashlib.sha256(
-        json.dumps(languages, sort_keys=True).encode()
+        json.dumps([languages, guides, tasks], sort_keys=True).encode()
     ).hexdigest()[:20]
     return (
-        dict(version=version, languages=languages, topics=languages[1:], tasks=tasks),
+        dict(version=version, languages=languages, topics=languages[1:], tasks=tasks, guides=guides),
         "\n".join(checks) + "\n",
         issues,
     )

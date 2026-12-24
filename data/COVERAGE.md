@@ -123,8 +123,8 @@ A symbol inventory is not proof of full syntax coverage. A checked release needs
 | pydantic | Starter guide | 3 | 2 | Needs source-to-syntax review |
 | jupyter | Starter guide | 3 | 2 | Needs source-to-syntax review |
 | streamlit | Starter guide | 3 | 2 | Needs source-to-syntax review |
-| git | Starter guide | 78 | 3 | Needs source-to-syntax review |
-| github | Starter guide | 249 | 3 | Needs source-to-syntax review |
+| git | Starter guide | 86 | 3 | Needs source-to-syntax review |
+| github | Starter guide | 257 | 3 | Needs source-to-syntax review |
 | github-actions | Starter guide | 3 | 2 | Needs source-to-syntax review |
 | docker | Starter guide | 428 | 3 | Needs source-to-syntax review |
 | npm | Starter guide | 72 | 3 | Needs source-to-syntax review |

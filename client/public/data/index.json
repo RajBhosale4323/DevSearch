@@ -1,5 +1,5 @@
 {
-  "version": "e7063ffe9a0b996743cd",
+  "version": "913ad6fcf729beab2a83",
   "languages": [
     {
       "id": "python",
@@ -708,7 +708,7 @@
         "apache groovy",
         "groovy scripting"
       ],
-      "docs_url": "https://docs.groovy-lang.org/latest/html/groovy-jdk/java/util/Collection.html",
+      "docs_url": "https://github.com/apache/groovy/blob/master/src/spec/doc/core-gdk.adoc",
       "folder": "More languages",
       "sections": [
         "Languages"
@@ -720,7 +720,7 @@
       "directory_count": 0,
       "recipe_count": 3,
       "tag_count": 2,
-      "sha256": "722a13d836cdbaeda6831f3a3293a21fc5adba589c8b16eb96e07bdb3f419b94"
+      "sha256": "e15e27bf5c30988b1de2287bf69bedb9a25db70899312f58f066bab7838850e1"
     },
     {
       "id": "gdscript",
@@ -2677,21 +2677,22 @@
         "Tools"
       ],
       "version_label": "Starter guide",
-      "scope_note": "Review a local repository without rewriting history.",
+      "scope_note": "Track local changes and connect a project to GitHub. Use a practice folder for commands that change files or settings.",
       "coverage_status": "selected-recipes",
       "source_snapshot": "f57d245cd6f5107632fdcb323c11cf159cb53d7647d492bfd2d23720e9247d41",
-      "count": 78,
+      "count": 86,
       "directory_count": 70,
-      "recipe_count": 8,
+      "recipe_count": 16,
       "tag_count": 3,
-      "sha256": "dfe7d8348669633e54829485144868ecf6852c46f692771e9828a42b86f06238"
+      "sha256": "08be32bb53464aabab0a7d569d7cf4cca9f8fd9dd608ffebfd5df815374dce8c"
     },
     {
       "id": "github",
-      "name": "GitHub CLI",
+      "name": "GitHub",
       "aliases": [
         "gh",
         "github",
+        "github cli",
         "github issues",
         "pull requests"
       ],
@@ -2701,14 +2702,14 @@
         "Tools"
       ],
       "version_label": "Starter guide",
-      "scope_note": "Inspect GitHub collaboration features with gh. Repository queries require access.",
+      "scope_note": "Use Git for local repositories and remotes. Use GitHub CLI (gh) for issues and pull requests; queries require access.",
       "coverage_status": "selected-recipes",
       "source_snapshot": "9a7227bcfa6e30e7df849b96c56c9db4b56945041b472d9ea71967797ef93834",
-      "count": 249,
+      "count": 257,
       "directory_count": 245,
-      "recipe_count": 4,
+      "recipe_count": 12,
       "tag_count": 3,
-      "sha256": "fb44735698c1c95b2b491db1c8a892cf0aacd419cb542b34b5a1e73af1c84f60"
+      "sha256": "cb12d1519019432dbf88c469a6b4964302fd6454c1f7365c5b421e51223486fb"
     },
     {
       "id": "github-actions",
@@ -4859,7 +4860,7 @@
         "apache groovy",
         "groovy scripting"
       ],
-      "docs_url": "https://docs.groovy-lang.org/latest/html/groovy-jdk/java/util/Collection.html",
+      "docs_url": "https://github.com/apache/groovy/blob/master/src/spec/doc/core-gdk.adoc",
       "folder": "More languages",
       "sections": [
         "Languages"
@@ -4871,7 +4872,7 @@
       "directory_count": 0,
       "recipe_count": 3,
       "tag_count": 2,
-      "sha256": "722a13d836cdbaeda6831f3a3293a21fc5adba589c8b16eb96e07bdb3f419b94"
+      "sha256": "e15e27bf5c30988b1de2287bf69bedb9a25db70899312f58f066bab7838850e1"
     },
     {
       "id": "gdscript",
@@ -6828,21 +6829,22 @@
         "Tools"
       ],
       "version_label": "Starter guide",
-      "scope_note": "Review a local repository without rewriting history.",
+      "scope_note": "Track local changes and connect a project to GitHub. Use a practice folder for commands that change files or settings.",
       "coverage_status": "selected-recipes",
       "source_snapshot": "f57d245cd6f5107632fdcb323c11cf159cb53d7647d492bfd2d23720e9247d41",
-      "count": 78,
+      "count": 86,
       "directory_count": 70,
-      "recipe_count": 8,
+      "recipe_count": 16,
       "tag_count": 3,
-      "sha256": "dfe7d8348669633e54829485144868ecf6852c46f692771e9828a42b86f06238"
+      "sha256": "08be32bb53464aabab0a7d569d7cf4cca9f8fd9dd608ffebfd5df815374dce8c"
     },
     {
       "id": "github",
-      "name": "GitHub CLI",
+      "name": "GitHub",
       "aliases": [
         "gh",
         "github",
+        "github cli",
         "github issues",
         "pull requests"
       ],
@@ -6852,14 +6854,14 @@
         "Tools"
       ],
       "version_label": "Starter guide",
-      "scope_note": "Inspect GitHub collaboration features with gh. Repository queries require access.",
+      "scope_note": "Use Git for local repositories and remotes. Use GitHub CLI (gh) for issues and pull requests; queries require access.",
       "coverage_status": "selected-recipes",
       "source_snapshot": "9a7227bcfa6e30e7df849b96c56c9db4b56945041b472d9ea71967797ef93834",
-      "count": 249,
+      "count": 257,
       "directory_count": 245,
-      "recipe_count": 4,
+      "recipe_count": 12,
       "tag_count": 3,
-      "sha256": "fb44735698c1c95b2b491db1c8a892cf0aacd419cb542b34b5a1e73af1c84f60"
+      "sha256": "cb12d1519019432dbf88c469a6b4964302fd6454c1f7365c5b421e51223486fb"
     },
     {
       "id": "github-actions",
@@ -12091,6 +12093,78 @@
     ],
     "git": [
       [
+        "git remote add origin",
+        "connect local repo to github",
+        "add remote",
+        "git remote add",
+        "link project to github",
+        "add origin",
+        "set origin",
+        "add github remote",
+        "connect github repository",
+        "remote add origin",
+        "connect local folder to github"
+      ],
+      [
+        "git remote -v",
+        "list remotes",
+        "check github remote",
+        "show remote urls",
+        "view origin",
+        "which repo is connected",
+        "show fetch and push urls"
+      ],
+      [
+        "git remote get-url origin",
+        "get origin url",
+        "show github url",
+        "what is my repository url",
+        "check remote origin",
+        "get-url origin"
+      ],
+      [
+        "git remote set-url origin",
+        "remote origin already exists",
+        "error: remote origin already exists.",
+        "change origin url",
+        "update github remote",
+        "fix wrong origin",
+        "replace remote url",
+        "git remote set-url"
+      ],
+      [
+        "git init -b main",
+        "start a repository",
+        "create local repo",
+        "git init example",
+        "initialize fresh git folder",
+        "not a git repository"
+      ],
+      [
+        "git add README.md",
+        "stage one file",
+        "stage a readme",
+        "stage changes for commit",
+        "git add example",
+        "add file to index"
+      ],
+      [
+        "git commit --dry-run",
+        "preview commit without saving",
+        "what would git commit",
+        "dry run commit",
+        "check before committing",
+        "see next commit summary"
+      ],
+      [
+        "git clone into a new folder",
+        "download a github project",
+        "git clone example",
+        "copy a repository locally",
+        "clone devsearch",
+        "get existing project from github"
+      ],
+      [
         "git status",
         "show changed files",
         "check working tree",
@@ -12179,6 +12253,78 @@
       ]
     ],
     "github": [
+      [
+        "git remote add origin",
+        "connect local repo to github",
+        "add remote",
+        "git remote add",
+        "link project to github",
+        "add origin",
+        "set origin",
+        "add github remote",
+        "connect github repository",
+        "remote add origin",
+        "connect local folder to github"
+      ],
+      [
+        "git remote -v",
+        "list remotes",
+        "check github remote",
+        "show remote urls",
+        "view origin",
+        "which repo is connected",
+        "show fetch and push urls"
+      ],
+      [
+        "git remote get-url origin",
+        "get origin url",
+        "show github url",
+        "what is my repository url",
+        "check remote origin",
+        "get-url origin"
+      ],
+      [
+        "git remote set-url origin",
+        "remote origin already exists",
+        "error: remote origin already exists.",
+        "change origin url",
+        "update github remote",
+        "fix wrong origin",
+        "replace remote url",
+        "git remote set-url"
+      ],
+      [
+        "git init -b main",
+        "start a repository",
+        "create local repo",
+        "git init example",
+        "initialize fresh git folder",
+        "not a git repository"
+      ],
+      [
+        "git add README.md",
+        "stage one file",
+        "stage a readme",
+        "stage changes for commit",
+        "git add example",
+        "add file to index"
+      ],
+      [
+        "git commit --dry-run",
+        "preview commit without saving",
+        "what would git commit",
+        "dry run commit",
+        "check before committing",
+        "see next commit summary"
+      ],
+      [
+        "git clone into a new folder",
+        "download a github project",
+        "git clone example",
+        "copy a repository locally",
+        "clone devsearch",
+        "get existing project from github"
+      ],
       [
         "gh pr list",
         "list pull requests",
@@ -14097,5 +14243,1323 @@
         "repeat literal option for each configmap key"
       ]
     ]
+  },
+  "guides": {
+    "python": {
+      "intro": "Python is a programming language people use to automate tasks, such as turning daily rainfall readings into monthly summaries.",
+      "pitfall": "In Python, indentation groups statements together. An extra indent can put a calculation inside a loop by mistake.",
+      "try": "Replace python with DevSearch in the string. Predict the new character count before running the example.",
+      "example": "python-built-in-function-len",
+      "learn": "https://docs.python.org/3/tutorial/"
+    },
+    "numpy": {
+      "intro": "NumPy is a Python library for calculating with groups of numbers, such as adjusting the brightness of every pixel in an image.",
+      "pitfall": "Adding two NumPy arrays adds matching values together, while adding two Python lists joins them end to end.",
+      "try": "Replace 7 with −2 in the offsets. Sketch both rows of the resulting grid.",
+      "example": "numpy:recipe:fix-a-shape-mismatch",
+      "learn": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+    },
+    "pandas": {
+      "intro": "The pandas library helps Python users organize and analyze tables, such as finding which products sold best each month.",
+      "pitfall": "An empty string can look like a missing value in a table, but dropna keeps it.",
+      "try": "Replace price with note in the subset list. Which row number would you expect to keep?",
+      "example": "pandas:recipe:keep-rows-with-optional-gaps",
+      "learn": "https://pandas.pydata.org/docs/user_guide/10min.html"
+    },
+    "web-scraping": {
+      "intro": "Web scraping turns selected parts of web pages into organized data, such as a list of exhibition titles from museum pages.",
+      "pitfall": "A browser may add text after loading a page. Check that the text appears in the HTML you have.",
+      "try": "Replace Field notes with Garden diary between the title tags. What text would soup.title.string select?",
+      "example": "web-scraping:recipe:soup-constructor",
+      "learn": "https://requests.readthedocs.io/en/latest/user/quickstart/"
+    },
+    "matplotlib": {
+      "intro": "Matplotlib is a Python library for drawing charts, such as a line showing how the temperature changes throughout a day.",
+      "pitfall": "Matplotlib numbers panel rows and columns from zero, so the top left panel starts at row zero, column zero.",
+      "try": "Change the second 1 in subplots to 2. Sketch the panel layout and mark where the line goes.",
+      "example": "matplotlib:recipe:guide-axes-shape",
+      "learn": "https://matplotlib.org/stable/users/explain/quick_start.html"
+    },
+    "seaborn": {
+      "intro": "Seaborn helps Python users explore patterns in tables with charts, such as comparing delivery times across several stores.",
+      "pitfall": "A Seaborn countplot counts rows in each group, even when a row represents several units.",
+      "try": "Change the second A to B. Using the same three values, predict which bar would be taller.",
+      "example": "seaborn:recipe:guide-bar-count",
+      "learn": "https://seaborn.pydata.org/tutorial/introduction.html"
+    },
+    "c": {
+      "intro": "C is a programming language used to control hardware, such as reading a temperature sensor inside a thermostat.",
+      "pitfall": "When sizing a C character array for text, leave one extra byte for the marker that ends the string.",
+      "try": "Imagine line has room for just five bytes. How much of hello could the first fgets call read?",
+      "example": "c:recipe:guide-read-line",
+      "learn": "https://learn.microsoft.com/en-us/cpp/c-language/c-language-reference"
+    },
+    "cpp": {
+      "intro": "C++ is a programming language used to build fast applications, such as games that track hundreds of moving objects.",
+      "pitfall": "A vector can have spare space without any elements. Check size, not capacity, before reading an element by position.",
+      "try": "Keep reserve at 100 but change the loop limit to 4. What size would you expect after the loop?",
+      "example": "cpp:recipe:guide-reserve",
+      "learn": "https://isocpp.org/get-started"
+    },
+    "csharp": {
+      "intro": "C# is a programming language for building applications, such as a desktop tool that tracks stock in a shop.",
+      "pitfall": "Check whether TryParse succeeded before using the number. A zero alone cannot tell you whether the input was valid.",
+      "try": "Replace the digit 0 with the letter O in text. Which branch would you expect the program to take?",
+      "example": "csharp:recipe:guide-try-parse",
+      "learn": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"
+    },
+    "java": {
+      "intro": "Java is a programming language often used to build business software, such as a system that schedules train departures.",
+      "pitfall": "Java's int has a limited range. Even text made entirely of digits can be too large for Integer.parseInt.",
+      "try": "Keep the spaces around 42 but remove the call to strip on paper. Would the catch block run?",
+      "example": "java:recipe:guide-parse-int",
+      "learn": "https://dev.java/learn/first-steps/first-java-code/getting-started/"
+    },
+    "go": {
+      "intro": "Go is a programming language used to build services that handle many tasks at once, such as scheduling print jobs.",
+      "pitfall": "Reading a missing key in a Go integer map gives zero. Check the second lookup result to distinguish missing from stored zero.",
+      "try": "Change the last a to b in the list. Trace the count for a after each loop step.",
+      "example": "go:recipe:guide-nil-map",
+      "learn": "https://go.dev/doc/tutorial/getting-started"
+    },
+    "rust": {
+      "intro": "Rust is a programming language used to build efficient tools, such as a text editor that handles large documents.",
+      "pitfall": "Passing a String to a function that takes ownership prevents you from using the original variable afterward.",
+      "try": "Imagine a second show(&name) just before the final println. How many times would you expect Ana to appear?",
+      "example": "rust:recipe:guide-borrow",
+      "learn": "https://doc.rust-lang.org/book/"
+    },
+    "kotlin": {
+      "intro": "Kotlin is a programming language often used for Android apps, such as a recipe organizer that groups dishes by ingredient.",
+      "pitfall": "Kotlin treats an empty string as a real value. The ?: fallback applies to null, not to empty text.",
+      "try": "Change the fallback from 0 to 9. Which of the two calls to size would give a different answer?",
+      "example": "kotlin:recipe:guide-nullable",
+      "learn": "https://kotlinlang.org/docs/basic-syntax.html"
+    },
+    "swift": {
+      "intro": "Swift is a programming language for building apps on Apple devices, such as a kitchen timer for an iPhone.",
+      "pitfall": "Avoid using ! to force a value out of an optional. If the value is missing, the program stops.",
+      "try": "Remove px from the sample text. Which print line would you expect Swift to reach?",
+      "example": "swift:recipe:guide-unwrap",
+      "learn": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/guidedtour/"
+    },
+    "php": {
+      "intro": "PHP is a programming language that runs on web servers to build pages, such as a menu listing today's specials.",
+      "pitfall": "PHP treats zero as false in a condition. Use !== false when a search can return position zero.",
+      "try": "Change only the search term from red to blue. What position would you expect PHP to find?",
+      "example": "php:recipe:guide-strict-search",
+      "learn": "https://www.php.net/manual/en/tutorial.php"
+    },
+    "ruby": {
+      "intro": "Ruby is a programming language used to build web applications, such as a library catalog that tracks available books.",
+      "pitfall": "Ruby treats :sound and the string 'sound' as different keys, even though they spell the same word.",
+      "try": "Add tips: false alongside sound: false in prefs. What would you expect the second fetch to return?",
+      "example": "ruby:recipe:guide-fetch",
+      "learn": "https://www.ruby-lang.org/en/documentation/quickstart/"
+    },
+    "javascript": {
+      "intro": "JavaScript makes web pages interactive, so shoppers can change quantities and see their basket total update without reloading the page.",
+      "pitfall": "Browser storage keeps values as text. Even the stored word 'false' counts as true in a simple JavaScript condition.",
+      "try": "Suppose saving is blocked. After chooseTheme('dark'), what does theme hold on the current page?",
+      "example": "javascript:recipe:localstorage",
+      "learn": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+    },
+    "typescript": {
+      "intro": "TypeScript adds checks to JavaScript so developers can catch mistakes like passing a product name where a price belongs.",
+      "pitfall": "Declaring a value as a number doesn't convert text into a number. Conversion takes a separate step.",
+      "try": "Replace 3 with ' 3 ' in the call to label. Which branch handles it, and what happens to the spaces?",
+      "example": "typescript:recipe:guide-union",
+      "learn": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"
+    },
+    "html": {
+      "intro": "HTML describes the structure of a web page, marking which parts of a recipe are headings, ingredient lists and instructions.",
+      "pitfall": "Give each field a unique id, even when several fields share the same name.",
+      "try": "Change only the label’s for value to contact. Which input attribute does it match now, and is that the right one?",
+      "example": "html:recipe:guide-label",
+      "learn": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+    },
+    "css": {
+      "intro": "CSS controls how web pages look, letting a photo gallery fit several columns on a laptop and one on a phone.",
+      "pitfall": "A hover effect alone is not reliable on touchscreens. Keep the action visible and provide a keyboard focus style.",
+      "try": "Change the hover color in the example. Can you still tell which button has keyboard focus without a mouse?",
+      "example": "css-selector-hover-27a700ea31f6",
+      "learn": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"
+    },
+    "react": {
+      "intro": "React helps developers build screens from reusable pieces, like a shopping basket that updates when someone removes a product.",
+      "pitfall": "Using list positions as keys can make an edited value follow the position instead of the item after sorting.",
+      "try": "Swap Tea and Jam on paper. What key does Tea have before and after the swap?",
+      "example": "react:recipe:guide-list-key",
+      "learn": "https://react.dev/learn"
+    },
+    "nodejs": {
+      "intro": "Node.js runs JavaScript outside the browser, for example on a server that calculates delivery costs for an online shop.",
+      "pitfall": "Building a file path with Node doesn't check whether the file exists.",
+      "try": "Cross out the '..' part on paper. Which folder would now contain summary.txt?",
+      "example": "nodejs:recipe:guide-join",
+      "learn": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs"
+    },
+    "expressjs": {
+      "intro": "Express.js helps Node.js servers handle requests, such as showing a menu or accepting an order in a restaurant app.",
+      "pitfall": "Express processes handlers in the order you register them. Put the JSON reader before any route that needs it.",
+      "try": "Imagine text is the number 42. Which line stops the notes handler from reading its length?",
+      "example": "expressjs:recipe:guide-json-body",
+      "learn": "https://expressjs.com/en/starter/hello-world.html"
+    },
+    "sql": {
+      "intro": "SQL lets you ask questions about data stored in tables, such as which library books are overdue.",
+      "pitfall": "NULL means a value is missing. A recorded answer of false is still a value.",
+      "try": "Replace NULL with false in the second task. Which tasks, if any, still pass the IS NULL filter?",
+      "example": "sql:recipe:guide-is-null",
+      "learn": "https://www.postgresql.org/docs/current/tutorial.html"
+    },
+    "lua": {
+      "intro": "Lua lets developers add behavior to larger programs, such as deciding when a door opens in a game.",
+      "pitfall": "Lua sequences start at 1. An item stored at position 0 won't be visited by ipairs.",
+      "try": "Insert nil between 'red' and 'blue'. Which colors does the loop reach before it stops?",
+      "example": "lua:recipe:ipairs",
+      "learn": "https://www.lua.org/pil/1.html"
+    },
+    "assembly": {
+      "intro": "Assembly lets programmers give a processor individual instructions, for example when setting up a small device as it starts.",
+      "pitfall": "In NASM syntax, the receiving register comes first. Reversing the names overwrites the value you meant to copy.",
+      "try": "Suppose r9 starts at 12 and r8 starts at 4. Trace both copies on paper. What ends up in r10?",
+      "example": "assembly:recipe:mov",
+      "learn": "https://www.nasm.us/doc/nasmdoc2.html"
+    },
+    "dart": {
+      "intro": "Dart is a programming language used with Flutter to build apps, such as a planner that groups appointments by day.",
+      "pitfall": "Dart's map waits until someone reads the results to do the work. Don't rely on it for immediate changes.",
+      "try": "Replace 'b' with 'bee'. How many items would the new list contain after the uppercase conversion?",
+      "example": "dart:recipe:map",
+      "learn": "https://dart.dev/language"
+    },
+    "r": {
+      "intro": "R helps people analyze data and draw charts, such as comparing monthly rainfall across several towns.",
+      "pitfall": "R can repeat a shorter column to fill a table, so check column lengths before pairing names with measurements.",
+      "try": "Change pets$age to pets$name. Which column would you read, and which pet comes first?",
+      "example": "r:recipe:frame",
+      "learn": "https://cran.r-project.org/doc/manuals/r-release/R-intro.html"
+    },
+    "perl": {
+      "intro": "Perl helps programmers process text, such as counting how often each product appears in a long sales report.",
+      "pitfall": "Perl treats the separator in split as a pattern. A plain dot matches almost any character, not just a period.",
+      "try": "Remove the final colon from 'a:b:' but keep the limit of -1. How many fields would you count?",
+      "example": "perl:recipe:split",
+      "learn": "https://perldoc.perl.org/perlintro"
+    },
+    "scala": {
+      "intro": "Scala helps programmers process collections of data, such as grouping train journeys by station to calculate average delays.",
+      "pitfall": "Scala's List stays unchanged after map. Keep the returned list if you need the transformed values later.",
+      "try": "Replace 'red' with 'yellow' on paper. Which length changes, and does its position in the list change?",
+      "example": "scala:recipe:map",
+      "learn": "https://docs.scala-lang.org/tour/tour-of-scala.html"
+    },
+    "julia": {
+      "intro": "Julia is a language for numerical work, such as modeling how heat spreads across a metal plate.",
+      "pitfall": "Julia counts array positions from 1 by default, so the first cell of a standard matrix is at row 1, column 1.",
+      "try": "Swap 3 and 2 in zeros. Sketch the new grid. Would changing its shape also change what eltype reports?",
+      "example": "julia:recipe:zeros",
+      "learn": "https://docs.julialang.org/en/v1/manual/getting-started/"
+    },
+    "zig": {
+      "intro": "Zig lets programmers control memory use closely, which helps when building software for devices with little space for data.",
+      "pitfall": "A Zig slice refers to the original data rather than making a separate copy. Keep that data available while using it.",
+      "try": "Change items[1..3] to items[0..3]. What value would part[0] hold, and would it pass the comparison with 5?",
+      "example": "zig:recipe:slice",
+      "learn": "https://ziglang.org/learn/getting-started/"
+    },
+    "elixir": {
+      "intro": "Elixir is a programming language for building apps that handle many tasks at once, such as live chat rooms.",
+      "pitfall": "Elixir lists stay unchanged when you transform them. Save the new list if you need it later.",
+      "try": "Add the word Three after two in the list. Which letters would change when String.upcase processes it?",
+      "example": "elixir:recipe:map",
+      "learn": "https://hexdocs.pm/elixir/introduction.html"
+    },
+    "haskell": {
+      "intro": "Haskell is a programming language for combining small functions into larger calculations, such as working out a shopping basket’s total.",
+      "pitfall": "Haskell can work with endless lists, but printing an entire endless list never finishes.",
+      "try": "Replace 4 with -4 in the list. Would the middle square change?",
+      "example": "haskell:recipe:map",
+      "learn": "https://www.haskell.org/get-started/"
+    },
+    "groovy": {
+      "intro": "Groovy is a programming language for automating routine tasks, such as preparing a list of product labels for printing.",
+      "pitfall": "In Groovy, double quotes let you insert variable values into text. Single quotes keep the text literal.",
+      "try": "Replace toUpperCase() with toLowerCase(). Write down how Ada and Lin would look.",
+      "example": "groovy:recipe:collect",
+      "learn": "https://github.com/apache/groovy/blob/master/src/spec/doc/core-syntax.adoc"
+    },
+    "gdscript": {
+      "intro": "GDScript is Godot’s programming language for controlling game behavior, such as making a character jump when a player presses a button.",
+      "pitfall": "A variable declared inside _ready() is local to that function. Declare it outside if other functions need it too.",
+      "try": "Change the starting lives from 3 to 5 on paper. What value would print(lives) show?",
+      "example": "gdscript:recipe:var",
+      "learn": "https://docs.godotengine.org/en/stable/getting_started/step_by_step/scripting_first_script.html"
+    },
+    "matlab": {
+      "intro": "MATLAB helps engineers and scientists analyze numbers, such as comparing temperature readings from several sensors over a day.",
+      "pitfall": "MATLAB counts rows and columns from 1, so the top left entry is A(1, 1).",
+      "try": "Swap 3 and 1 in zeros. Sketch the new arrangement of cells.",
+      "example": "matlab:recipe:zeros",
+      "learn": "https://www.mathworks.com/help/matlab/getting-started-with-matlab.html"
+    },
+    "vbnet": {
+      "intro": "Visual Basic .NET is a programming language for building applications, such as a desktop calculator for shipping costs.",
+      "pitfall": "Visual Basic .NET ignores capitalization in variable names, so city and City refer to the same variable.",
+      "try": "Replace Pune with New Delhi inside the quotes. How many lines would WriteLine display?",
+      "example": "vbnet:recipe:dim",
+      "learn": "https://learn.microsoft.com/en-us/dotnet/visual-basic/getting-started/"
+    },
+    "vba": {
+      "intro": "VBA is a programming language built into Office apps for automating tasks such as totaling monthly sales in Excel.",
+      "pitfall": "Look for Debug.Print messages in the VBA editor’s Immediate window, not in worksheet cells.",
+      "try": "Change 7 to 8 in ShowTotal on paper. What number would Debug.Print display?",
+      "example": "vba:recipe:debug-print",
+      "learn": "https://learn.microsoft.com/en-us/office/vba/library-reference/concepts/getting-started-with-vba-in-office"
+    },
+    "nixlang": {
+      "intro": "The Nix language lets you describe software environments so teammates can use the same tools for a project.",
+      "pitfall": "End every definition in a let block with a semicolon, even the one just before in.",
+      "try": "Change width from 4 to 8 on paper. What happens to the area if height stays at 6?",
+      "example": "nixlang:recipe:let",
+      "learn": "https://nix.dev/tutorials/nix-language.html"
+    },
+    "objc": {
+      "intro": "Objective-C is a programming language used in Apple apps, for example to update a music player’s song title.",
+      "pitfall": "Keep the @ before a quoted NSString. Without it, the text is a C string instead.",
+      "try": "Remove the space after Part on paper. Where would the A appear in the label?",
+      "example": "objc:recipe:append",
+      "learn": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html"
+    },
+    "fsharp": {
+      "intro": "F# is a .NET programming language for linking calculation steps, such as converting daily sales figures into weekly totals.",
+      "pitfall": "Separate F# list items with semicolons. Commas group values into a single item called a tuple.",
+      "try": "Reverse the list to [4; 3; 2]. Which square would come first?",
+      "example": "fsharp:recipe:map",
+      "learn": "https://learn.microsoft.com/en-us/dotnet/fsharp/tour"
+    },
+    "bash": {
+      "intro": "Bash is a command interpreter that lets you combine routine tasks, such as counting lines across several reports.",
+      "pitfall": "Double quotes around a variable keep spaces in its value from splitting one argument into several.",
+      "try": "On paper, replace tea & jam with hot green tea. Count how many arguments the quoted $name supplies to printf.",
+      "example": "bash:recipe:print",
+      "learn": "https://ubuntu.com/tutorials/command-line-for-beginners"
+    },
+    "powershell": {
+      "intro": "PowerShell is a command shell and scripting language for automating tasks, such as sorting a folder’s files by size.",
+      "pitfall": "PowerShell passes whole items between commands, so you can sort files by size without reading the displayed text.",
+      "try": "On paper, change .txt to .csv in the filter. Which file would match: notes.txt or sales.csv?",
+      "example": "powershell:recipe:list",
+      "learn": "https://learn.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started"
+    },
+    "json": {
+      "intro": "JSON is a text format that apps use to share structured information, such as a notebook’s titles and settings.",
+      "pitfall": "Putting quotes around true turns it into text rather than a yes-or-no value.",
+      "try": "Change pinned to false. Which part of the object still tells you the note’s title?",
+      "example": "json:recipe:object",
+      "learn": "https://www.json.org/json-en.html"
+    },
+    "yaml": {
+      "intro": "YAML is a text format for organizing settings, such as an app’s display name and whether it shows debugging messages.",
+      "pitfall": "Use spaces rather than tabs for indentation. Align settings that belong to the same group.",
+      "try": "On paper, move debug left until it lines up with app. Which setting still belongs under app?",
+      "example": "yaml:recipe:map",
+      "learn": "https://yaml.org/spec/1.2.2/#chapter-2-language-overview"
+    },
+    "markdown": {
+      "intro": "Markdown lets you format plain text with simple symbols, such as dividing a project guide into sections readers can skim.",
+      "pitfall": "Leave a space between the hash marks and the heading text so Markdown recognizes the heading.",
+      "try": "Give Setup one hash mark instead of two. How would its level compare with Notes?",
+      "example": "markdown:recipe:heading",
+      "learn": "https://commonmark.org/help/"
+    },
+    "regex": {
+      "intro": "Regular expressions are patterns for finding or checking text, such as checking whether a quantity contains only digits.",
+      "pitfall": "Without markers for both ends, a pattern can match just part of the text instead of the whole entry.",
+      "try": "Replace '204' with '204a'. Would the digit pattern still match the entire entry?",
+      "example": "regex:recipe:test",
+      "learn": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions"
+    },
+    "reactrouter": {
+      "intro": "React Router connects browser addresses to screens in a React app, so readers can bookmark individual notes.",
+      "pitfall": "Matching a note number in the address doesn't load the note. Your component still needs to look it up.",
+      "try": "Replace :id with 7 on paper. Would the route still match a request for note 8?",
+      "example": "reactrouter:recipe:route",
+      "learn": "https://reactrouter.com/start/declarative/installation"
+    },
+    "redux": {
+      "intro": "Redux Toolkit helps different parts of an app share data, such as a basket total shown on several screens.",
+      "pitfall": "When a reducer updates a number, return the new number. Changing only the local variable leaves the stored value unchanged.",
+      "try": "Change initialState to 10 on paper. Which starting number does the example use when it passes 1 to the reducer?",
+      "example": "redux:recipe:slice",
+      "learn": "https://redux.js.org/tutorials/essentials/part-1-overview-concepts"
+    },
+    "zustand": {
+      "intro": "Zustand gives React components a shared place to track changing values, like the item count in a shopping cart.",
+      "pitfall": "Create a shared store outside your components so React doesn't make a fresh store each time it redraws a component.",
+      "try": "Imagine calling add twice before reading count. What value does the second call use for s.count?",
+      "example": "zustand:recipe:create",
+      "learn": "https://github.com/pmndrs/zustand"
+    },
+    "tanstack-query": {
+      "intro": "TanStack Query remembers data an app has loaded, so several screens can reuse the same list of notes.",
+      "pitfall": "Include the page number in the query key when loading different pages, or they may share the same saved data.",
+      "try": "Add 'coffee' beside 'tea' in the imaginary list. What would q.data.length count once loading finishes?",
+      "example": "tanstack-query:recipe:query",
+      "learn": "https://tanstack.com/query/latest/docs/framework/react/quick-start"
+    },
+    "axios": {
+      "intro": "Axios helps JavaScript apps exchange data with a server, such as loading one page of notes at a time.",
+      "pitfall": "After awaiting an Axios request, read response.data for the content. The whole response also includes details like the status code.",
+      "try": "On paper, change page from 2 to 3. Which part of the request still identifies the notes collection?",
+      "example": "axios:recipe:get",
+      "learn": "https://axios-http.com/docs/example"
+    },
+    "lodash": {
+      "intro": "Lodash provides JavaScript shortcuts for organizing data, such as grouping a list of books by genre.",
+      "pitfall": "Lodash treats two separately created objects as distinct in uniq, even when all their fields match.",
+      "try": "Move the last 2 to the front of the list. Predict the order of the numbers after uniq removes duplicates.",
+      "example": "lodash:recipe:uniq",
+      "learn": "https://lodash.com/"
+    },
+    "zod": {
+      "intro": "Zod checks whether incoming data follows your rules, such as requiring a product name before displaying a listing.",
+      "pitfall": "A space counts as a character. Trim spaces before checking minimum length if a blank name should fail. ",
+      "try": "On paper, replace 'Ada' with an empty string. Which rule would reject it: string() or min(1)?",
+      "example": "zod:recipe:parse",
+      "learn": "https://zod.dev/api"
+    },
+    "react-hook-form": {
+      "intro": "React Hook Form tracks what people type into forms and helps show errors beside fields like a missing title.",
+      "pitfall": "Replacing the onChange handler supplied by register can stop React Hook Form from tracking edits.",
+      "try": "Change only the registered name from 'title' to 'heading' on paper. What label would a screen reader still find?",
+      "example": "react-hook-form:recipe:register",
+      "learn": "https://react-hook-form.com/get-started"
+    },
+    "tailwindcss": {
+      "intro": "Tailwind CSS lets you style pages with small classes, such as adding space around a welcome message.",
+      "pitfall": "Vertical centering needs spare height. Check the container's height if the text still sits near the top.",
+      "try": "Sketch where Ready might sit without min-h-screen if the grid were only as tall as its contents.",
+      "example": "tailwindcss:recipe:center",
+      "learn": "https://tailwindcss.com/docs/styling-with-utility-classes"
+    },
+    "bootstrap": {
+      "intro": "Bootstrap provides ready-made styles and layouts that help a website adapt from a phone screen to a desktop monitor.",
+      "pitfall": "The md label sets a starting width, not a single screen size. The column rule also applies on wider screens.",
+      "try": "On paper, change both col-md-6 classes to col-md-12. Sketch how Left and Right would fit across a twelve-column row.",
+      "example": "bootstrap:recipe:grid",
+      "learn": "https://getbootstrap.com/docs/5.3/examples/"
+    },
+    "mui": {
+      "intro": "Material UI provides ready-made React components so teams can build consistent screens, such as a settings form with switches and buttons.",
+      "pitfall": "A button's variant controls its appearance, not whether it submits a form. Use type to specify that behavior.",
+      "try": "Sketch the Save button with outlined instead of contained. Which part of the button would you color for emphasis?",
+      "example": "mui:recipe:button",
+      "learn": "https://mui.com/material-ui/getting-started/installation/"
+    },
+    "d3": {
+      "intro": "D3.js helps turn numbers into visual charts, such as bars whose lengths represent monthly rainfall.",
+      "pitfall": "Keep the scale's two lists straight: the domain holds data values and the range holds drawing positions.",
+      "try": "Change the range endpoint from 200 to 300 on paper. Where would 5 land on the new scale?",
+      "example": "d3:recipe:scale",
+      "learn": "https://d3js.org/getting-started"
+    },
+    "threejs": {
+      "intro": "Three.js helps websites display interactive 3D objects, such as a chair that shoppers can rotate to see every side.",
+      "pitfall": "Adding objects to a scene only organizes them. You also need a camera and a renderer to draw the view.",
+      "try": "Imagine adding a second empty Group directly to the scene. What would scene.children.length count?",
+      "example": "threejs:recipe:scene",
+      "learn": "https://threejs.org/manual/"
+    },
+    "nextjs": {
+      "intro": "Next.js helps developers build React websites where pages like About and Contact can share a navigation bar.",
+      "pitfall": "In the App Router, a folder alone doesn't create a visible page. It needs a page file such as page.jsx.",
+      "try": "On paper, rename the About function to Team while keeping the about folder. Would the page address change?",
+      "example": "nextjs:recipe:page",
+      "learn": "https://nextjs.org/learn"
+    },
+    "jquery": {
+      "intro": "jQuery helps JavaScript locate and update parts of a web page, such as highlighting links in a navigation menu.",
+      "pitfall": "Wait until the page elements exist before selecting them. An early search can miss elements that appear later.",
+      "try": "Draw a menu with two links inside nav and one outside it. Which links would find('a') count?",
+      "example": "jquery:recipe:find",
+      "learn": "https://learn.jquery.com/about-jquery/how-jquery-works/"
+    },
+    "vue": {
+      "intro": "Vue.js keeps a web page in step with changing data, such as a greeting that updates while someone types.",
+      "pitfall": "Use .value to change a ref in JavaScript. In the template, refer to a top-level ref by name alone.",
+      "try": "Imagine leaving out the assignment to name.value. Which name would the template display?",
+      "example": "vue:recipe:ref",
+      "learn": "https://vuejs.org/tutorial/"
+    },
+    "angular": {
+      "intro": "Angular helps you build web apps from reusable pieces, like a book card that appears throughout a library catalog.",
+      "pitfall": "Import a standalone component in the parent that uses it. Writing its tag alone isn't enough.",
+      "try": "Replace Library with Reading Room on paper. Which part of the template tells Angular where to put those words?",
+      "example": "angular:recipe:component",
+      "learn": "https://angular.dev/tutorials/learn-angular"
+    },
+    "svelte": {
+      "intro": "Svelte helps you build interactive web pages, like a shopping cart that updates its total as shoppers change quantities.",
+      "pitfall": "In Svelte 5, the compiler understands $state directly. Don't import it like an ordinary function.",
+      "try": "Start taps at 5 instead of 0. What label would you expect after two clicks?",
+      "example": "svelte:recipe:state",
+      "learn": "https://svelte.dev/tutorial/svelte/welcome-to-svelte"
+    },
+    "astro": {
+      "intro": "Astro builds content-rich websites, such as a recipe collection where every page shares the same layout but lists different ingredients.",
+      "pitfall": "Code between Astro's dashed lines runs while building the page, so it can't respond to clicks in the browser.",
+      "try": "Add HTML between UI and CSS in the tags list on paper. Sketch the list items in order.",
+      "example": "astro:recipe:frontmatter",
+      "learn": "https://docs.astro.build/en/tutorial/0-introduction/"
+    },
+    "angularjs": {
+      "intro": "AngularJS connects form fields to data in older web apps, such as an order form with a live preview.",
+      "pitfall": "Look for AngularJS 1.x examples when maintaining older forms. Modern Angular uses different ways to connect fields to data.",
+      "try": "Change only ng-model from city to town on paper. Would the span still follow what you type?",
+      "example": "angularjs:recipe:model",
+      "learn": "https://code.angularjs.org/1.8.2/docs/tutorial"
+    },
+    "sveltekit": {
+      "intro": "SvelteKit organizes Svelte apps into pages and loads the data each needs, like lesson notes for a course website.",
+      "pitfall": "Keep the plus sign in +page.svelte. SvelteKit doesn't treat a file named page.svelte as the page for that folder.",
+      "try": "Replace Help with Support only inside title. Which label would change: the browser tab or the heading on the page?",
+      "example": "sveltekit:recipe:page",
+      "learn": "https://svelte.dev/docs/kit/introduction"
+    },
+    "htmx": {
+      "intro": "htmx lets you add interactions directly to HTML, like a button that expands a delivery estimate without reloading the page.",
+      "pitfall": "Inside an hx-on handler, this means the element carrying the handler, even if you click a child element.",
+      "try": "Replace Selected with Chosen on paper. Which word would the button show before the first click?",
+      "example": "htmx:recipe:on",
+      "learn": "https://htmx.org/examples/"
+    },
+    "nuxt": {
+      "intro": "Nuxt helps you build Vue websites where pages share a layout, like a library catalog with a permanent navigation bar.",
+      "pitfall": "In Nuxt 4's default layout, put page files under app/pages, not alongside app.vue.",
+      "try": "Imagine moving the header below main. Sketch where Library would sit relative to the content shown by NuxtPage.",
+      "example": "nuxt:recipe:page",
+      "learn": "https://nuxt.com/docs/4.x/getting-started/introduction"
+    },
+    "reactnative": {
+      "intro": "React Native lets you use JavaScript to build mobile screens, like a grocery checklist for Android and iOS.",
+      "pitfall": "Wrap visible words in Text. A View can group labels but can't display a bare string directly.",
+      "try": "Imagine changing padding from 24 to 8. Would Welcome sit closer to the edges of the View or farther away?",
+      "example": "reactnative:recipe:text",
+      "learn": "https://reactnative.dev/docs/tutorial"
+    },
+    "flutter": {
+      "intro": "Flutter lets you build apps in Dart by combining small visual pieces called widgets, like tiles on a weather dashboard.",
+      "pitfall": "Center takes just one child. To center several labels together, group them in a Column first.",
+      "try": "Replace Hello with Good morning on paper. Circle the widget that controls where the greeting sits.",
+      "example": "flutter:recipe:app",
+      "learn": "https://docs.flutter.dev/get-started/learn-flutter"
+    },
+    "electron": {
+      "intro": "Electron lets you build desktop apps with HTML, CSS and JavaScript, such as a notes editor with multiple windows.",
+      "pitfall": "Wait for Electron to finish starting up before creating a window in the main process.",
+      "try": "Underline the part that waits for startup and circle the part that checks whether startup is complete.",
+      "example": "electron:recipe:ready",
+      "learn": "https://www.electronjs.org/docs/latest/tutorial/tutorial-first-app"
+    },
+    "solidjs": {
+      "intro": "SolidJS builds interactive web interfaces that update individual pieces as data changes, like the remaining seats on a booking page.",
+      "pitfall": "A Solid signal gives you two functions. Call the first to read the value and the second to change it.",
+      "try": "Change v + 1 to v + 2 on paper. Starting at zero, what number would you expect after three clicks?",
+      "example": "solidjs:recipe:signal",
+      "learn": "https://www.solidjs.com/tutorial/introduction_basics"
+    },
+    "aspnetcore": {
+      "intro": "ASP.NET Core helps you build web services in C#, like a calendar service that answers requests for available meeting times.",
+      "pitfall": "Building an ASP.NET Core app prepares it for use. Starting it so it can receive requests is a separate step.",
+      "try": "Draw a line just before .Build(). Which side creates the builder, and which part turns it into the app?",
+      "example": "aspnetcore:recipe:build",
+      "learn": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api"
+    },
+    "aspnet": {
+      "intro": "ASP.NET Web Forms helps maintain older websites where a server handles form submissions, like a warehouse stock adjustment page.",
+      "pitfall": "Page_Load runs again when a form submits back to the page. Resetting fields every time can erase the user's choices.",
+      "try": "Cross out the exclamation mark before IsPostBack. When would the page set its title to Catalog instead?",
+      "example": "aspnet:recipe:postback",
+      "learn": "https://learn.microsoft.com/en-us/aspnet/web-forms/overview/getting-started/"
+    },
+    "fastapi": {
+      "intro": "FastAPI lets you build Python services that check incoming data, like a recipe calculator that accepts a serving count.",
+      "pitfall": "FastAPI uses the path in the decorator to match requests. Renaming the Python function alone doesn't change that path.",
+      "try": "On paper, rename the status function to check_ready. Underline the line that still tells FastAPI which GET requests to handle.",
+      "example": "fastapi:recipe:get",
+      "learn": "https://fastapi.tiangolo.com/tutorial/first-steps/"
+    },
+    "wordpress": {
+      "intro": "WordPress lets editors publish pages and posts using shared designs, like a school news site with a consistent banner.",
+      "pitfall": "In WordPress themes, get_bloginfo returns text for you to use, while bloginfo prints it immediately.",
+      "try": "Replace description with name on paper. Would the template be asking for the site's title or its tagline?",
+      "example": "wordpress:recipe:site",
+      "learn": "https://developer.wordpress.org/plugins/intro/"
+    },
+    "springboot": {
+      "intro": "Spring Boot helps you build Java web services, like a library system that answers requests about which books are available.",
+      "pitfall": "Keep controllers in the main application class's package or a subpackage so Spring Boot can find them by default.",
+      "try": "On paper, replace Ready with Open. Which annotation tells Spring to send that text rather than look for a page template?",
+      "example": "springboot:recipe:controller",
+      "learn": "https://spring.io/guides/gs/spring-boot"
+    },
+    "flask": {
+      "intro": "Flask helps you build web apps in Python, such as a lunch menu that shows today’s specials.",
+      "pitfall": "Flask uses the route you declare, not the Python function’s name, to decide which requests to handle.",
+      "try": "Imagine renaming the function from info to details. Which line still tells Flask where to handle requests?",
+      "example": "flask:recipe:get",
+      "learn": "https://flask.palletsprojects.com/en/stable/tutorial/"
+    },
+    "django": {
+      "intro": "Django gives Python developers tools to build database-backed websites, such as a library catalog with searchable book listings.",
+      "pitfall": "Match the name captured in a Django route to the argument name in the view function.",
+      "try": "Replace number with chapter only inside the angle brackets. Which argument in page would now need a new name?",
+      "example": "django:recipe:path",
+      "learn": "https://docs.djangoproject.com/en/6.1/intro/tutorial01/"
+    },
+    "laravel": {
+      "intro": "Laravel helps PHP developers build web applications, such as a booking calendar that shows which rooms are available.",
+      "pitfall": "Laravel can turn a PHP array with named keys into JSON, so you don’t need to encode it yourself.",
+      "try": "Change en to fr on paper. Which part of the array names the field, and which part holds the language code?",
+      "example": "laravel:recipe:get",
+      "learn": "https://laravel.com/docs/12.x/installation"
+    },
+    "blazor": {
+      "intro": "Blazor lets you build web pages from reusable C# components, such as book cards in a reading list.",
+      "pitfall": "A Blazor component can display a button without interactive rendering, but its C# click handler needs interactivity.",
+      "try": "Compare 12 and twelve as possible values for Id. Which one fits the int rule in the page template?",
+      "example": "blazor:recipe:page",
+      "learn": "https://learn.microsoft.com/en-us/aspnet/core/blazor/tutorials/build-a-blazor-app"
+    },
+    "nestjs": {
+      "intro": "NestJS helps you organize the TypeScript code behind a web app, such as a dashboard that tracks deliveries.",
+      "pitfall": "NestJS needs each controller listed in a loaded module’s controllers array. Defining the class alone isn’t enough.",
+      "try": "Change status to health inside @Get. Which part of the route still comes from @Controller?",
+      "example": "nestjs:recipe:get",
+      "learn": "https://docs.nestjs.com/first-steps"
+    },
+    "rails": {
+      "intro": "Ruby on Rails connects web pages to database records so you can build sites like a community book exchange.",
+      "pitfall": "Rails resource routes point to controller actions, but they don’t write the Ruby methods that handle requests.",
+      "try": "Cross out show in the action list. Does index describe a request for one book or the whole collection?",
+      "example": "rails:recipe:resources",
+      "learn": "https://guides.rubyonrails.org/getting_started.html"
+    },
+    "graphql": {
+      "intro": "GraphQL lets an app ask for just the data a screen needs, such as book titles for a reading list.",
+      "pitfall": "A book lookup can return null even when every book has a title. Check for a book first.",
+      "try": "Cross out id beside title. Which remaining use of id tells GraphQL which book to look for?",
+      "example": "graphql:recipe:selection",
+      "learn": "https://graphql.org/learn/"
+    },
+    "prisma": {
+      "intro": "Prisma Client lets TypeScript apps work with database records, such as looking up a book in a library catalog.",
+      "pitfall": "Prisma’s where clause picks records, while select picks fields. Filtering by a field doesn’t automatically include it in a selection.",
+      "try": "Add id: true beside title: true on paper. Which part of the query still limits the lookup to book 7?",
+      "example": "prisma:recipe:unique",
+      "learn": "https://www.prisma.io/docs/getting-started"
+    },
+    "mongoose": {
+      "intro": "Mongoose helps Node.js apps organize and check MongoDB records, such as book entries submitted through a catalog form.",
+      "pitfall": "A minimum value checks a number when supplied. It doesn’t make a Mongoose field required.",
+      "try": "Sketch two books with titles, one missing pages and one with zero pages. Which breaks the minimum rule?",
+      "example": "mongoose:recipe:model",
+      "learn": "https://mongoosejs.com/docs/index.html"
+    },
+    "sqlalchemy": {
+      "intro": "SQLAlchemy helps Python programs work with relational databases, such as counting how many seats remain for each event.",
+      "pitfall": "Keep related SQLite operations on one connection when working in memory. Another connection may see a separate database.",
+      "try": "Replace SELECT 7 with SELECT 7 + 2 on paper. What number would you expect scalar_one() to read?",
+      "example": "sqlalchemy:recipe:engine",
+      "learn": "https://docs.sqlalchemy.org/en/20/orm/quickstart.html"
+    },
+    "dotnet": {
+      "intro": "The .NET command line lets developers build and test projects, such as a C# calculator, from a terminal.",
+      "pitfall": "A runtime can run a .NET app, but building one requires the development kit, called the SDK.",
+      "try": "On paper, swap --info for --version. Which option would you choose to check just the selected SDK version?",
+      "example": "dotnet:recipe:version",
+      "learn": "https://learn.microsoft.com/en-us/dotnet/core/tutorials/with-visual-studio-code"
+    },
+    "sqlite": {
+      "intro": "SQLite lets an app store and search data locally, such as a shopping list that works offline.",
+      "pitfall": "SQLite’s typeof checks the value itself, not the type written in a table’s column definition.",
+      "try": "Remove the quotes around 42 on paper. How might SQLite classify that number differently from 42.0?",
+      "example": "sqlite:recipe:typeof",
+      "learn": "https://www.sqlite.org/quickstart.html"
+    },
+    "mysql": {
+      "intro": "MySQL stores related data in tables so an online shop can match orders with the products they contain.",
+      "pitfall": "Connecting to a MySQL server doesn’t always select a default database. Check which database is active before naming tables.",
+      "try": "Replace current_db with catalog on paper. Does AS change the selected database or just the column label?",
+      "example": "mysql:recipe:database",
+      "learn": "https://dev.mysql.com/doc/refman/8.4/en/tutorial.html"
+    },
+    "redis": {
+      "intro": "Redis keeps data in memory for quick access, such as a list of jobs waiting for a printer.",
+      "pitfall": "A Redis key named queue doesn’t have to hold a list. Check its type before choosing a list operation.",
+      "try": "On paper, replace demo:queue with demo:count. Can you tell from the new name alone what kind of value it holds?",
+      "example": "redis:recipe:type",
+      "learn": "https://redis.io/docs/latest/develop/get-started/"
+    },
+    "sqlserver": {
+      "intro": "Microsoft SQL Server stores and analyzes business records, such as sales figures used to rank a store’s bestselling products.",
+      "pitfall": "Without ORDER BY, SQL Server’s TOP limits the row count but doesn’t specify which rows to choose.",
+      "try": "Change DESC to ASC on paper. Sort 8, 3 and 5 that way, then circle the first two numbers.",
+      "example": "sqlserver:recipe:top",
+      "learn": "https://learn.microsoft.com/en-us/sql/t-sql/tutorial-writing-transact-sql-statements"
+    },
+    "mariadb": {
+      "intro": "MariaDB stores data in tables and can read details such as product sizes from JSON inside a catalog record.",
+      "pitfall": "MariaDB’s JSON_VALUE expects a single value like a number or string, not an entire object.",
+      "try": "Cover .size at the end of the path. Does the shorter path point to a number or an object?",
+      "example": "mariadb:recipe:json-value",
+      "learn": "https://mariadb.com/docs/server/mariadb-quickstart-guides"
+    },
+    "mongodb": {
+      "intro": "MongoDB stores records as documents, so a library can keep different details for printed books and audiobooks in one collection.",
+      "pitfall": "Store page counts as numbers. MongoDB treats text like '350' differently from the number 350 when comparing values.",
+      "try": "Would a book with exactly 300 pages qualify if you replaced $gt with $gte?",
+      "example": "mongodb:recipe:find",
+      "learn": "https://www.mongodb.com/docs/manual/tutorial/getting-started/"
+    },
+    "elasticsearch": {
+      "intro": "Elasticsearch helps people search large collections of text, such as a bookstore catalog, using words they remember from a title.",
+      "pitfall": "Requiring all search words doesn't keep them together. Use a phrase search when word order matters.",
+      "try": "Change 'and' to 'or' on paper. Would a title containing 'garden' but not 'urban' qualify?",
+      "example": "elasticsearch:recipe:match",
+      "learn": "https://www.elastic.co/docs/solutions/search/get-started"
+    },
+    "oracle": {
+      "intro": "Oracle Database stores related records in tables so a warehouse can track which products belong to each shipment.",
+      "pitfall": "Oracle treats empty text as a missing value, but even one space counts as text.",
+      "try": "Put one space between the first pair of quotes. Would NVL still choose 'unassigned'?",
+      "example": "oracle:recipe:nvl",
+      "learn": "https://docs.oracle.com/en/database/oracle/oracle-database/19/tdddg/"
+    },
+    "dynamodb": {
+      "intro": "Amazon DynamoDB stores records that apps can look up by key, such as a game level identified by its number.",
+      "pitfall": "If the table uses a two-part key, you need both parts to identify one record.",
+      "try": "On paper, underline the option that asks for a template and circle the word that specifies an input template.",
+      "example": "dynamodb:recipe:get-item",
+      "learn": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html"
+    },
+    "supabase": {
+      "intro": "Supabase gives apps a PostgreSQL database and tools to build features like a searchable reading list.",
+      "pitfall": "In Supabase JavaScript, a query you have built but not yet awaited isn't a set of rows.",
+      "try": "On paper, replace 'id, title' with 'title, genre'. Which part still caps the preview at five books?",
+      "example": "supabase:recipe:select",
+      "learn": "https://supabase.com/docs/guides/getting-started/quickstarts/reactjs"
+    },
+    "bigquery": {
+      "intro": "BigQuery lets teams use SQL to summarize large datasets, such as years of daily sales across hundreds of stores.",
+      "pitfall": "BigQuery doesn't guarantee row order after expanding a list. Sort by the original positions when order matters.",
+      "try": "On paper, insert 'green' before 'blue'. What position would 'blue' have if counting starts at zero?",
+      "example": "bigquery:recipe:unnest",
+      "learn": "https://cloud.google.com/bigquery/docs/quickstarts/query-public-dataset-console"
+    },
+    "duckdb": {
+      "intro": "DuckDB lets you analyze data on your computer with SQL, such as comparing monthly rainfall across weather stations.",
+      "pitfall": "DuckDB's range stops short of the end number. Use generate_series when you want to include an endpoint the steps reach.",
+      "try": "Change the stop value from 10 to 11. Which additional number would you square?",
+      "example": "duckdb:recipe:range",
+      "learn": "https://duckdb.org/docs/2.0/guides/"
+    },
+    "valkey": {
+      "intro": "Valkey keeps data in memory so an app can quickly reuse information like the latest scores in a game.",
+      "pitfall": "Valkey counts repeated key names separately with EXISTS. List each name once to count distinct keys.",
+      "try": "On paper, replace demo:blue with demo:red. Predict the count if only demo:red exists.",
+      "example": "valkey:recipe:exists",
+      "learn": "https://valkey.io/topics/quickstart/"
+    },
+    "scikit-learn": {
+      "intro": "Scikit-learn helps Python programs learn patterns from examples, such as sorting flowers into species based on petal measurements.",
+      "pitfall": "Split measurements and labels together so each example keeps its correct label when the rows are shuffled.",
+      "try": "Imagine changing test_size to 1. Could the test set still contain both labels, 0 and 1?",
+      "example": "scikit-learn:recipe:split",
+      "learn": "https://scikit-learn.org/stable/getting_started.html"
+    },
+    "pytorch": {
+      "intro": "PyTorch helps developers train models on examples, such as teaching a computer to recognize handwritten digits in images.",
+      "pitfall": "PyTorch usually infers an integer type from whole numbers. Choose a floating type for values the model will learn.",
+      "try": "Add [5, 6] as a third row on paper. Which number in the shape changes?",
+      "example": "pytorch:recipe:tensor",
+      "learn": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html"
+    },
+    "tensorflow": {
+      "intro": "TensorFlow helps developers train and use models that recognize patterns, such as spoken commands in short sound recordings.",
+      "pitfall": "A regular TensorFlow tensor needs equal row lengths. A shorter row won't automatically fill with zeros.",
+      "try": "Append 5 to the first row and 6 to the second. What shape would describe the new arrangement?",
+      "example": "tensorflow:recipe:constant",
+      "learn": "https://www.tensorflow.org/tutorials/quickstart/beginner"
+    },
+    "keras": {
+      "intro": "Keras lets you build a neural network from layers, for example to predict fruit ripeness from color and firmness measurements.",
+      "pitfall": "A Dense layer's size sets the number of outputs per example, not how many examples it processes together.",
+      "try": "Replace Dense(4) with Dense(1). What output shape would you expect for the same two examples?",
+      "example": "keras:recipe:dense",
+      "learn": "https://keras.io/getting_started/"
+    },
+    "scipy": {
+      "intro": "SciPy provides Python tools for scientific calculations, such as estimating the distance traveled from a series of speed measurements.",
+      "pitfall": "For a unique solution, each equation must add information. Repeating an equation with doubled numbers doesn't help.",
+      "try": "Replace [6, 8] with [6, 12]. Which equation changes, and what value now satisfies it?",
+      "example": "scipy:recipe:solve",
+      "learn": "https://docs.scipy.org/doc/scipy/tutorial/index.html"
+    },
+    "polars": {
+      "intro": "Polars helps you organize and analyze tables in Python, such as grouping quiz scores by class to compare averages.",
+      "pitfall": "Polars pairs column entries by position. Sorting names alone can give someone else's score to the wrong person.",
+      "try": "Add 'Sam' to the names and 7 to the scores. Predict the shape, counting rows first.",
+      "example": "polars:recipe:frame",
+      "learn": "https://docs.pola.rs/user-guide/getting-started/"
+    },
+    "plotly": {
+      "intro": "Plotly creates interactive charts where readers can zoom in and inspect individual points, such as daily temperatures over a year.",
+      "pitfall": "A scatter plot can hide repeated points because markers with identical coordinates sit directly on top of each other.",
+      "try": "Swap 4 and 9 in the y list. Sketch how the points now line up from left to right.",
+      "example": "plotly:recipe:scatter",
+      "learn": "https://plotly.com/python/getting-started/"
+    },
+    "pillow": {
+      "intro": "Pillow lets Python programs create and edit images, such as cropping product photos into square thumbnails for a catalog.",
+      "pitfall": "Pillow measures pixel positions from the top left. Larger y values move down the image, not up.",
+      "try": "Sketch the four-column, three-row image. Starting at (0, 0), label the coordinates of the bottom-right pixel.",
+      "example": "pillow:recipe:new",
+      "learn": "https://pillow.readthedocs.io/en/stable/handbook/tutorial.html"
+    },
+    "opencv": {
+      "intro": "OpenCV helps programs work with photos and video, for example by finding the edges of a scanned receipt.",
+      "pitfall": "OpenCV usually reads blue before red, so treating its colors as RGB can give the wrong brightness in grayscale.",
+      "try": "Change the image shape to (3, 6, 3) on paper. What shape should the grayscale image have?",
+      "example": "opencv:recipe:gray",
+      "learn": "https://github.com/opencv/opencv/tree/4.x/samples/python"
+    },
+    "xgboost": {
+      "intro": "XGBoost combines many small decision trees to predict values such as bicycle rentals from weather and weekday data.",
+      "pitfall": "Give each training row one target value for a rental prediction, even if the row contains several measurements.",
+      "try": "Add [3] as a third row and 6 as its label. Which count in the final check needs updating?",
+      "example": "xgboost:recipe:matrix",
+      "learn": "https://xgboost.readthedocs.io/en/stable/get_started.html"
+    },
+    "transformers": {
+      "intro": "Hugging Face Transformers helps Python programs use trained language models to sort product reviews into positive and negative groups.",
+      "pitfall": "A BERT configuration describes the model’s structure. It doesn’t contain what the model learned during training.",
+      "try": "Change the number of attention heads from 2 to 3 on paper. Can they split 16 evenly?",
+      "example": "transformers:recipe:config",
+      "learn": "https://huggingface.co/docs/transformers/en/quicktour"
+    },
+    "requests": {
+      "intro": "Requests lets Python programs exchange data with web services, such as a transit app retrieving bus arrival times.",
+      "pitfall": "The read timeout limits waiting between incoming bytes, not the total time needed to download a response.",
+      "try": "On paper, change (3, 10) to (3, 5). Which wait gets shorter: connecting or reading?",
+      "example": "requests:recipe:get",
+      "learn": "https://requests.readthedocs.io/en/latest/api/"
+    },
+    "pydantic": {
+      "intro": "Pydantic checks incoming data against Python field definitions, such as making sure a shopping cart quantity is a whole number.",
+      "pitfall": "An integer field can accept digits written as text. Use strict validation when the original type matters.",
+      "try": "Replace '20' with 'twenty' on paper. Would the age still pass the integer check?",
+      "example": "pydantic:recipe:model",
+      "learn": "https://docs.pydantic.dev/latest/"
+    },
+    "jupyter": {
+      "intro": "Jupyter notebooks put code, notes and charts together so you can explain how rainfall changes from month to month.",
+      "pitfall": "Your notebook and terminal can use different Python environments, so a package available in one may be missing in the other.",
+      "try": "On paper, replace numpy with pandas. Which part of the line tells Jupyter to show package details?",
+      "example": "jupyter:recipe:versions",
+      "learn": "https://docs.jupyter.org/en/latest/start/index.html"
+    },
+    "streamlit": {
+      "intro": "Streamlit turns Python scripts into interactive web apps, such as a study planner with a subject picker and weekly schedule.",
+      "pitfall": "Streamlit can rerun your script after a button click. Use session state for values that need to survive reruns.",
+      "try": "Replace 'Study planner' with 'Exam week'. Where would you look for the change: the page or the browser tab?",
+      "example": "streamlit:recipe:title",
+      "learn": "https://docs.streamlit.io/get-started"
+    },
+    "git": {
+      "intro": "Git tracks changes to project files so you can compare two versions of a program when something stops working.",
+      "pitfall": "A clone normally already has an origin. Inspect it with git remote -v before adding another remote.",
+      "try": "Which word would you change to name this remote upstream instead of origin? Keep the repository URL the same.",
+      "example": "git:recipe:remote-add",
+      "learn": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control"
+    },
+    "github": {
+      "intro": "GitHub hosts Git repositories online so a team can review changes to projects like DevSearch before merging them.",
+      "pitfall": "Git manages commits and remotes. GitHub hosts the repository. The separate gh command works with GitHub features such as pull requests.",
+      "try": "Which word would you change to name this remote upstream instead of origin? Keep the repository URL the same.",
+      "example": "github:recipe:remote-add",
+      "learn": "https://docs.github.com/en/get-started/start-your-journey/hello-world"
+    },
+    "github-actions": {
+      "intro": "GitHub Actions automates project tasks, such as running a team’s tests whenever someone proposes a code change.",
+      "pitfall": "For pull requests, the branches filter checks the destination branch, not the branch containing the proposed edits.",
+      "try": "On paper, replace main with develop. Would a pull request from develop into main match the new filter?",
+      "example": "github-actions:recipe:trigger",
+      "learn": "https://docs.github.com/en/actions/get-started/quickstart"
+    },
+    "docker": {
+      "intro": "Docker packages applications with the software they need so teammates can run the same development setup on different computers.",
+      "pitfall": "An image is a template. Several containers can share that template while each has its own running or stopped status.",
+      "try": "Cover --all on paper. Would you expect a stopped container to appear in the shorter command’s list?",
+      "example": "docker:recipe:ps",
+      "learn": "https://docs.docker.com/get-started/"
+    },
+    "npm": {
+      "intro": "npm manages reusable JavaScript packages so a web project can use a library for tasks like sorting product lists.",
+      "pitfall": "An npm dry run can still contact the package registry. A preview isn’t the same as working offline.",
+      "try": "On paper, circle the option that requests a preview and underline the one that skips package scripts.",
+      "example": "npm:recipe:install",
+      "learn": "https://docs.npmjs.com/about-npm"
+    },
+    "pip": {
+      "intro": "pip manages Python packages so a project can use existing tools for tasks like reading spreadsheets.",
+      "pitfall": "A standalone pip command may belong to a different Python version. Using python -m pip ties it to the chosen interpreter.",
+      "try": "Read the example on paper. Which option limits the preview to packages available in prebuilt form?",
+      "example": "pip:recipe:install",
+      "learn": "https://pip.pypa.io/en/stable/getting-started/"
+    },
+    "uv": {
+      "intro": "uv manages Python versions and packages so two projects can use different Python releases on the same computer.",
+      "pitfall": "A Python version listed by uv may be available for download rather than already present on your computer.",
+      "try": "Cross out --only-installed on paper. What extra kinds of entries might appear in the list?",
+      "example": "uv:recipe:python",
+      "learn": "https://docs.astral.sh/uv/getting-started/first-steps/"
+    },
+    "pnpm": {
+      "intro": "pnpm manages JavaScript packages and saves disk space when several web projects use the same library version.",
+      "pitfall": "If your code imports a library, declare it directly rather than relying on another package to bring it along.",
+      "try": "On paper, change --depth 0 to --depth 1. Whose dependencies would the extra level reveal?",
+      "example": "pnpm:recipe:list",
+      "learn": "https://pnpm.io/motivation"
+    },
+    "yarn": {
+      "intro": "Yarn manages JavaScript packages across related projects, such as a website and a shared library of buttons.",
+      "pitfall": "Different parts of a Yarn project can use different versions of React. Check the version beside each entry.",
+      "try": "On paper, replace react with react-dom. Which package’s place in the project are you now tracing?",
+      "example": "yarn:recipe:why",
+      "learn": "https://yarnpkg.com/getting-started/usage"
+    },
+    "bun": {
+      "intro": "Bun runs JavaScript outside a browser, so you can use it to calculate totals for a shopping list.",
+      "pitfall": "Bun can run JavaScript without a web page, so browser features like document aren't available by default.",
+      "try": "On paper, replace [1, 2] with [10, 20, 30]. Does length count the numbers or add them up?",
+      "example": "bun:recipe:run",
+      "learn": "https://bun.com/docs/quickstart"
+    },
+    "vite": {
+      "intro": "Vite lets you preview a website on your computer while you adjust details like the layout of a sign-up form.",
+      "pitfall": "Vite normally tries another port if yours is busy. Use --strictPort when the port must stay fixed.",
+      "try": "On paper, change 5174 to 5175. What should Vite do if another program already uses 5175?",
+      "example": "vite:recipe:dev",
+      "learn": "https://vite.dev/guide/why.html"
+    },
+    "vscode": {
+      "intro": "VS Code is a code editor where you can work on a website’s pages and styles side by side.",
+      "pitfall": "Opening a single file in VS Code leaves its neighboring files out of the Explorer view unless their folder is open.",
+      "try": "On paper, replace the final dot with two dots. Which folder would the new window show?",
+      "example": "vscode:recipe:open",
+      "learn": "https://code.visualstudio.com/docs/getstarted/getting-started"
+    },
+    "linux": {
+      "intro": "The Linux command line lets you type instructions to explore folders and locate files such as a project’s README.",
+      "pitfall": "Linux usually treats uppercase and lowercase letters as different, so Projects and projects can name separate folders.",
+      "try": "On paper, replace -P with -L. Which option keeps a folder shortcut’s name in the path?",
+      "example": "linux:recipe:where",
+      "learn": "https://ubuntu.com/tutorials/command-line-for-beginners"
+    },
+    "curl": {
+      "intro": "curl sends requests and receives data, letting you test a local search feature before building its web page.",
+      "pitfall": "With curl, --data-urlencode normally selects POST unless you add --get to put the data in the query.",
+      "try": "On paper, change 'q=ice tea' to 'q=hot cocoa'. Which character inside the search phrase needs encoding?",
+      "example": "curl:recipe:get",
+      "learn": "https://everything.curl.dev/"
+    },
+    "prettier": {
+      "intro": "Prettier gives code a consistent layout, so teammates can read each other’s JavaScript without debating spaces and line breaks.",
+      "pitfall": "Keep file patterns in quotes so Prettier handles matching instead of leaving it to your command shell.",
+      "try": "On paper, change the pattern’s ending from .js to .ts. Would src/menu.js still match?",
+      "example": "prettier:recipe:check",
+      "learn": "https://prettier.io/docs/install"
+    },
+    "homebrew": {
+      "intro": "Homebrew manages software on macOS and Linux, helping you keep track of tools like Python and Git.",
+      "pitfall": "Homebrew lists formulae and casks separately. A desktop app managed as a cask won't appear in a formula-only list.",
+      "try": "On paper, replace --formula with --cask. Which remaining option asks for version numbers?",
+      "example": "homebrew:recipe:list",
+      "learn": "https://docs.brew.sh/Formula-Cookbook"
+    },
+    "make": {
+      "intro": "GNU Make tracks which files depend on others so a project can rebuild just the parts affected by a change.",
+      "pitfall": "Don't assume -n prevents every action. Make can still run commands that call Make again.",
+      "try": "On paper, replace app with docs. Which part names the build goal, and which part requests a preview?",
+      "example": "make:recipe:preview",
+      "learn": "https://makefiletutorial.com/"
+    },
+    "nuget": {
+      "intro": "NuGet manages reusable code packages for .NET projects, such as a library that reads spreadsheet files.",
+      "pitfall": "Look for unpacked NuGet libraries in global-packages, not in the HTTP cache that stores responses to download requests.",
+      "try": "On paper, replace global-packages with http-cache. Which storage location does the revised example ask about?",
+      "example": "nuget:recipe:locals",
+      "learn": "https://learn.microsoft.com/en-us/nuget/what-is-nuget"
+    },
+    "apt": {
+      "intro": "APT manages software packages on Debian and Ubuntu, helping you find tools such as a text editor by name.",
+      "pitfall": "An APT search checks the local package catalog. A match doesn't mean the software is already installed.",
+      "try": "On paper, remove the dollar sign from '^nano$'. Could a longer name starting with nano now match?",
+      "example": "apt:recipe:search",
+      "learn": "https://www.debian.org/doc/manuals/debian-reference/ch02.en.html"
+    },
+    "cargo": {
+      "intro": "Cargo organizes Rust projects, letting you build a command-line calculator and test its arithmetic with the same tool.",
+      "pitfall": "A Rust workspace and each project inside it can have separate Cargo.toml files. Check which one you're reading.",
+      "try": "On paper, cross out --workspace. From inside a member project, which Cargo.toml would Cargo look for?",
+      "example": "cargo:recipe:locate",
+      "learn": "https://doc.rust-lang.org/cargo/getting-started/first-steps.html"
+    },
+    "maven": {
+      "intro": "Apache Maven builds Java projects and gathers the libraries they need, such as a library for generating PDF reports.",
+      "pitfall": "Maven can inherit settings from a parent project, so the local pom.xml may not show every active setting.",
+      "try": "On paper, cross out -Dverbose. What clue about where each setting came from would you lose?",
+      "example": "maven:recipe:pom",
+      "learn": "https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html"
+    },
+    "cmake": {
+      "intro": "CMake describes how to build software so teams can compile the same C++ game on different operating systems.",
+      "pitfall": "For CMake command help, give just the command name, without the parentheses you see in project files.",
+      "try": "On paper, replace target_link_libraries with add_executable. Which command’s manual would the revised example request?",
+      "example": "cmake:recipe:command",
+      "learn": "https://cmake.org/cmake/help/latest/guide/tutorial/index.html"
+    },
+    "gradle": {
+      "intro": "Gradle organizes build tasks so an Android team can test its code and package an app for release.",
+      "pitfall": "Gradle’s offline mode still evaluates build scripts, even when you only ask for a list of tasks.",
+      "try": "On paper, cross out --all. Would you expect the grouped overview to include every task?",
+      "example": "gradle:recipe:tasks",
+      "learn": "https://docs.gradle.org/current/userguide/getting_started_eng.html"
+    },
+    "webpack": {
+      "intro": "webpack bundles JavaScript files for a browser, letting a shop load separate code for customers and store managers.",
+      "pitfall": "webpack usually resolves relative entry paths from the folder where you start it, not necessarily the folder containing its configuration.",
+      "try": "Rename the admin entry to staff on paper, keeping './src/admin.js'. Which file would webpack still start from for staff?",
+      "example": "webpack:recipe:entry",
+      "learn": "https://webpack.js.org/guides/getting-started/"
+    },
+    "winget": {
+      "intro": "WinGet is a Windows tool for managing software, such as keeping track of which desktop apps have updates available.",
+      "pitfall": "The version reported by winget --version belongs to WinGet itself, not to any app it manages.",
+      "try": "On paper, replace --version with --info. Which option would you choose to look up the log folder?",
+      "example": "winget:recipe:info",
+      "learn": "https://learn.microsoft.com/en-us/windows/package-manager/winget/search"
+    },
+    "msbuild": {
+      "intro": "MSBuild follows a .NET project's instructions to turn source code into a working program, such as a desktop calculator.",
+      "pitfall": "A project can override default settings, so check its properties before assuming it uses the Debug configuration.",
+      "try": "On paper, cross out the comma and Platform. Would you expect plain text or JSON for Configuration alone?",
+      "example": "msbuild:recipe:property",
+      "learn": "https://learn.microsoft.com/en-us/visualstudio/msbuild/walkthrough-using-msbuild"
+    },
+    "chocolatey": {
+      "intro": "Chocolatey manages software packages on Windows, helping you keep track of tools such as archive readers and text editors.",
+      "pitfall": "Chocolatey's local package list may leave out programs you added through other Windows tools.",
+      "try": "Read the example and decide whether a package named 7zip-extra would match 7zip with --exact.",
+      "example": "chocolatey:recipe:list",
+      "learn": "https://docs.chocolatey.org/en-us/getting-started/"
+    },
+    "composer": {
+      "intro": "Composer manages the libraries a PHP project needs, such as a library that turns invoices into PDF documents.",
+      "pitfall": "A version recorded in composer.lock is not proof that the library is present in the vendor folder.",
+      "try": "On paper, cross out --direct. Would the list now include libraries needed only by other libraries?",
+      "example": "composer:recipe:show",
+      "learn": "https://getcomposer.org/doc/01-basic-usage.md"
+    },
+    "pacman": {
+      "intro": "Pacman manages software on Arch Linux, keeping track of applications and the supporting packages they need.",
+      "pitfall": "An explicitly installed package can still be needed by another program. The label describes why it was installed.",
+      "try": "Compare -Qe with -Q on paper. Which would you choose to include packages added solely to support other programs?",
+      "example": "pacman:recipe:query",
+      "learn": "https://wiki.archlinux.org/title/Pacman"
+    },
+    "poetry": {
+      "intro": "Poetry manages Python projects so teammates working on a weather chart can use the same versions of plotting libraries.",
+      "pitfall": "After changing library requirements in pyproject.toml, check whether poetry.lock still agrees with them.",
+      "try": "Imagine poetry.lock is missing. On paper, circle the option that makes its absence an error.",
+      "example": "poetry:recipe:check",
+      "learn": "https://python-poetry.org/docs/basic-usage/"
+    },
+    "conda": {
+      "intro": "Conda keeps projects in separate environments so an older notebook and a new charting project can use different Python versions.",
+      "pitfall": "Check which environment is active before assuming a package listed in another environment is available to your project.",
+      "try": "On paper, remove --json. Which format would you choose to spot the marker beside the active environment?",
+      "example": "conda:recipe:env-list",
+      "learn": "https://docs.conda.io/projects/conda/en/stable/user-guide/getting-started.html"
+    },
+    "nix": {
+      "intro": "Nix lets you describe software setups in text so teammates can use the same tools to build a project.",
+      "pitfall": "Nix separates list items with spaces, not commas as JSON does.",
+      "try": "On paper, replace 6 with 60. Would count change if the last number had two digits?",
+      "example": "nix:recipe:eval",
+      "learn": "https://nix.dev/tutorials/first-steps/"
+    },
+    "ninja": {
+      "intro": "Ninja tracks which files depend on each other so a game developer can rebuild only the parts affected by an edit.",
+      "pitfall": "Ninja looks for build.ninja in its working folder, which may differ from the folder containing your source code.",
+      "try": "On paper, replace build after -C with out. Where would Ninja look for build.ninja?",
+      "example": "ninja:recipe:targets",
+      "learn": "https://ninja-build.org/"
+    },
+    "eslint": {
+      "intro": "ESLint checks JavaScript against project rules, helping you notice mistakes such as an unused variable in a shopping cart.",
+      "pitfall": "ESLint can flag unused variables only if the project's rules include that check.",
+      "try": "On paper, replace src with src/cart.js. How does that narrow the check?",
+      "example": "eslint:recipe:lint",
+      "learn": "https://eslint.org/docs/latest/use/getting-started"
+    },
+    "postman": {
+      "intro": "Postman helps developers test how programs exchange data, such as checking whether a product label follows a shop's formatting rules.",
+      "pitfall": "Give each Postman test a distinct name so you can tell which check failed in a long list.",
+      "try": "Imagine replacing ' tea ' with ' t ea '. Would trim remove the space between the letters?",
+      "example": "postman:recipe:test",
+      "learn": "https://learning.postman.com/docs/getting-started/overview/"
+    },
+    "pytest": {
+      "intro": "Pytest helps you check Python functions with examples, such as testing whether a date reader handles leap years.",
+      "pitfall": "The -k filter matches parts of names, so a short keyword can select more tests than you intended.",
+      "try": "Read 'parse and not slow'. Which name fits the filter: test_parse_date or test_parse_slow?",
+      "example": "pytest:recipe:select",
+      "learn": "https://docs.pytest.org/en/stable/getting-started.html"
+    },
+    "playwright": {
+      "intro": "Playwright controls a browser to check what visitors see and do, such as opening a menu and choosing a dish.",
+      "pitfall": "Keep await before Playwright's page checks so the test waits for each check to finish.",
+      "try": "Imagine changing only the heading text in the HTML to Lunch. Would the locator still find the heading?",
+      "example": "playwright:recipe:content",
+      "learn": "https://playwright.dev/docs/writing-tests"
+    },
+    "junit": {
+      "intro": "JUnit helps Java developers test small pieces of a program, such as checking whether a form treats spaces as blank input.",
+      "pitfall": "For JUnit Jupiter tests, import Test from org.junit.jupiter.api rather than the older org.junit package.",
+      "try": "Replace the single space with a space, an x, and another space on paper. Would the trimmed text be empty?",
+      "example": "junit:recipe:test",
+      "learn": "https://junit.org/"
+    },
+    "jest": {
+      "intro": "Jest checks JavaScript behavior, such as whether a shopping list app splits typed text into separate items.",
+      "pitfall": "Use toEqual to compare array contents. For arrays, toBe checks whether both sides refer to the very same array.",
+      "try": "Imagine changing 'a:b' to 'a:b:c'. What third item would the expected array need?",
+      "example": "jest:recipe:equal",
+      "learn": "https://jestjs.io/docs/using-matchers"
+    },
+    "vitest": {
+      "intro": "Vitest helps you test JavaScript and TypeScript functions, such as checking how a notes app cleans up a title.",
+      "pitfall": "Import test and expect from vitest unless your project makes those helpers available automatically.",
+      "try": "Imagine changing ' hi ' to ' Hi '. Would the trimmed text still match the lowercase 'hi'?",
+      "example": "vitest:recipe:test",
+      "learn": "https://vitest.dev/guide/"
+    },
+    "sonarqube": {
+      "intro": "SonarQube helps teams review code quality, such as spotting repeated sections that could be replaced with one shared function.",
+      "pitfall": "The standalone SonarScanner help covers its own options, not the options for Maven or Gradle plugins.",
+      "try": "Compare -h in the example with --help in the title. Which spelling uses two leading dashes?",
+      "example": "sonarqube:recipe:help",
+      "learn": "https://docs.sonarsource.com/sonarqube-server/user-guide/clean-as-you-code"
+    },
+    "sentry": {
+      "intro": "Sentry collects application errors so developers can trace a failed checkout to the code that caused it.",
+      "pitfall": "The CLI version does not identify the Sentry library bundled with your app.",
+      "try": "Which flag would you choose for a list of command groups: --help or --version?",
+      "example": "sentry:recipe:version",
+      "learn": "https://docs.sentry.io/product/"
+    },
+    "selenium": {
+      "intro": "Selenium lets tests control a web browser to check tasks like opening a restaurant menu and reading its page title.",
+      "pitfall": "An unencoded # in a data URL starts a fragment, cutting the HTML short.",
+      "try": "If the title changes to Lunch but the assertion still expects Menu, will the titles match?",
+      "example": "selenium:recipe:get",
+      "learn": "https://www.selenium.dev/documentation/webdriver/getting_started/"
+    },
+    "datadog": {
+      "intro": "Datadog tracks how applications and servers perform so teams can spot slowdowns during a ticket sale.",
+      "pitfall": "Seeing version help does not prove the Agent service is running.",
+      "try": "Which part of datadog-agent version --help asks for option descriptions rather than the installed version?",
+      "example": "datadog:recipe:version",
+      "learn": "https://docs.datadoghq.com/getting_started/"
+    },
+    "xunit": {
+      "intro": "xUnit.net helps C# developers test individual behaviors, such as removing extra spaces from a customer name.",
+      "pitfall": "A [Fact] method cannot take test inputs supplied by the framework.",
+      "try": "If the input becomes ' h i ', what should Assert.Equal expect after Trim()?",
+      "example": "xunit:recipe:fact",
+      "learn": "https://xunit.net/docs/getting-started/v3/getting-started"
+    },
+    "nunit": {
+      "intro": "NUnit organizes and checks C# tests, such as verifying that a booking app converts reservation codes to uppercase.",
+      "pitfall": "Naming a method Upper does not make it discoverable without a test attribute.",
+      "try": "For the input 'a7b', what belongs inside Is.EqualTo after ToUpperInvariant()?",
+      "example": "nunit:recipe:test",
+      "learn": "https://docs.nunit.org/articles/nunit/writing-tests/attributes/test.html"
+    },
+    "cypress": {
+      "intro": "Cypress tests web applications by checking what happens as users complete tasks like adding drinks to a cart.",
+      "pitfall": "The assertion checks the resolved value, not the promise object itself.",
+      "try": "If the promise resolves to 'coffee' instead of 'tea', which two strings will the assertion compare?",
+      "example": "cypress:recipe:wrap",
+      "learn": "https://docs.cypress.io/app/end-to-end-testing/writing-your-first-end-to-end-test"
+    },
+    "testcontainers": {
+      "intro": "Testcontainers gives tests temporary services, such as a Redis cache for checking how a shopping cart stores items.",
+      "pitfall": "Constructing a GenericContainer defines the container but does not start Redis.",
+      "try": "If the image literal becomes 'redis:7.2', which part of the original tag disappears?",
+      "example": "testcontainers:recipe:define",
+      "learn": "https://java.testcontainers.org/quickstart/junit_5_quickstart/"
+    },
+    "jacoco": {
+      "intro": "JaCoCo records which parts of Java code tests exercise, helping developers spot untested paths in a refund calculator.",
+      "pitfall": "The fraction of probes hit is not the percentage of source lines covered.",
+      "try": "If the data file were named checkout.exec in the same folder, what path would follow execinfo?",
+      "example": "jacoco:recipe:exec",
+      "learn": "https://www.jacoco.org/jacoco/trunk/doc/"
+    },
+    "coderabbit": {
+      "intro": "CodeRabbit reviews proposed code changes and leaves comments for developers, for example when a team updates checkout logic.",
+      "pitfall": "Putting profile at the YAML root leaves reviews.profile unset.",
+      "try": "If assertive changes to chill, would you expect more comments or fewer?",
+      "example": "coderabbit:recipe:profile",
+      "learn": "https://docs.coderabbit.ai/"
+    },
+    "browserstack": {
+      "intro": "BrowserStack lets teams test websites across browsers and operating systems, such as checking a booking form on Windows.",
+      "pitfall": "Without quotes, YAML reads the Windows version 10 as a number rather than a string.",
+      "try": "If Firefox becomes Chrome, which operating system and version does the platform entry still specify?",
+      "example": "browserstack:recipe:platforms",
+      "learn": "https://www.browserstack.com/docs/"
+    },
+    "codecov": {
+      "intro": "Codecov summarizes test coverage so teams can see whether a change to billing software leaves more code untested.",
+      "pitfall": "The project target applies to overall coverage, not just newly changed lines.",
+      "try": "If the base coverage is 82%, how would an auto target differ from the fixed 85% target?",
+      "example": "codecov:recipe:project",
+      "learn": "https://docs.codecov.com/docs/quick-start"
+    },
+    "mocha": {
+      "intro": "Mocha groups and runs JavaScript tests, such as checks that a signup form removes spaces around usernames.",
+      "pitfall": "Loading the file directly with Node does not supply Mocha's describe and it functions.",
+      "try": "If ' hi ' becomes ' Hi ', will trim() still produce the expected lowercase 'hi'?",
+      "example": "mocha:recipe:suite",
+      "learn": "https://mochajs.org/next/getting-started/"
+    },
+    "codeql": {
+      "intro": "CodeQL analyzes source code and produces findings that developers can read in a project review report.",
+      "pitfall": "The human-readable version banner is not a reliable substitute for structured JSON fields.",
+      "try": "Which part of codeql version --format=json specifies how the version information should appear?",
+      "example": "codeql:recipe:version",
+      "learn": "https://docs.github.com/en/code-security/codeql-cli/about-the-codeql-cli"
+    },
+    "snyk": {
+      "intro": "Snyk Code produces reports about potential security issues in source code for developers reviewing a software release.",
+      "pitfall": "The local CLI version does not tell you the cloud service version.",
+      "try": "Would replacing -v with --version change which component the version number describes?",
+      "example": "snyk:recipe:version",
+      "learn": "https://docs.snyk.io/getting-started"
+    },
+    "aws": {
+      "intro": "Amazon Web Services provides computing and storage over the internet, letting a photo app store uploaded pictures.",
+      "pitfall": "A service listed in CLI help is not proof that your account can use it.",
+      "try": "Which form would identify the installed CLI generation: aws help or aws --version?",
+      "example": "aws:recipe:version",
+      "learn": "https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html"
+    },
+    "azure": {
+      "intro": "Microsoft Azure provides cloud services that businesses can use to host applications such as an employee scheduling portal.",
+      "pitfall": "Removing the inner double quotes makes the hyphenated azure-cli field invalid in this query.",
+      "try": "If tsv changes to json, does the query select a different component or just display its version differently?",
+      "example": "azure:recipe:version",
+      "learn": "https://learn.microsoft.com/en-us/cli/azure/get-started-with-azure-cli"
+    },
+    "cloudflare": {
+      "intro": "Cloudflare Workers runs code near website visitors so an online store can show prices in the local currency.",
+      "pitfall": "Reading Wrangler help doesn't tell you whether a port is free.",
+      "try": "If another app occupies the default port, which option in the dev help describes choosing a different one?",
+      "example": "cloudflare:recipe:dev",
+      "learn": "https://developers.cloudflare.com/workers/get-started/guide/"
+    },
+    "gcp": {
+      "intro": "Google Cloud rents virtual computers that a film studio can use to turn animation frames into finished images.",
+      "pitfall": "The --zones option expects zone names, not the broader region names.",
+      "try": "If a studio uses three zones, which listing option would narrow the inventory to just two?",
+      "example": "gcp:recipe:compute",
+      "learn": "https://cloud.google.com/sdk/docs/cheatsheet"
+    },
+    "terraform": {
+      "intro": "Terraform lets teams describe servers and databases in files so they can recreate a booking site's test environment.",
+      "pitfall": "A provider's version number isn't the version of Terraform itself.",
+      "try": "Which JSON field would you compare with a project's minimum Terraform version?",
+      "example": "terraform:recipe:version",
+      "learn": "https://developer.hashicorp.com/terraform/intro"
+    },
+    "podman": {
+      "intro": "Podman runs applications in isolated containers so a developer can test a bookstore website alongside a temporary database.",
+      "pitfall": "An exited container hasn't necessarily failed. Check its exit code.",
+      "try": "On paper, remove --filter status=exited but keep --all. Would running containers now qualify?",
+      "example": "podman:recipe:ps",
+      "learn": "https://github.com/containers/podman/blob/main/docs/tutorials/podman_tutorial.md"
+    },
+    "helm": {
+      "intro": "Helm bundles Kubernetes settings into reusable packages called charts so teams can set up a shared monitoring dashboard.",
+      "pitfall": "The chart's version can change even when the dashboard's appVersion stays the same.",
+      "try": "From the parent directory, what would replace the dot if the chart lives in a folder named chart?",
+      "example": "helm:recipe:chart",
+      "learn": "https://helm.sh/docs/intro/quickstart/"
+    },
+    "ansible": {
+      "intro": "Ansible automates repeated computer setup tasks, such as putting the same printer settings on every workstation in a school lab.",
+      "pitfall": "The debug snippet documents a task; it doesn't print a playbook variable's current value.",
+      "try": "Without -s, would you expect a compact task outline or a fuller description of the debug module?",
+      "example": "ansible:recipe:doc",
+      "learn": "https://docs.ansible.com/projects/ansible/latest/getting_started/index.html"
+    },
+    "firebase": {
+      "intro": "Firebase provides services such as data storage and live updates so a shopping list app can sync changes between family members.",
+      "pitfall": "The word start in the command doesn't mean emulators launch when --help is present.",
+      "try": "If you only needed the database emulator, which option in the startup help would let you select it?",
+      "example": "firebase:recipe:emulators",
+      "learn": "https://firebase.google.com/docs/web/setup"
+    },
+    "vercel": {
+      "intro": "Vercel hosts web applications and gives designers a preview link to review a new checkout page before publication.",
+      "pitfall": "The --listen option controls the local development server, not the public site's address.",
+      "try": "If another preview uses the default port, what setting would you look for under --listen in the dev help?",
+      "example": "vercel:recipe:dev",
+      "learn": "https://vercel.com/docs/getting-started-with-vercel"
+    },
+    "digitalocean": {
+      "intro": "DigitalOcean provides virtual servers called Droplets that a community group can rent to host its discussion forum.",
+      "pitfall": "Choosing columns with --format doesn't filter out any Droplets.",
+      "try": "If a report needs just two columns, where in the list help would you check their exact names?",
+      "example": "digitalocean:recipe:droplets",
+      "learn": "https://docs.digitalocean.com/reference/doctl/how-to/install/"
+    },
+    "hetzner": {
+      "intro": "Hetzner Cloud rents virtual servers that a design agency can use to host separate demo sites for clients.",
+      "pitfall": "A server named demo won't match a demo label selector unless it also carries that label.",
+      "try": "Two servers share a label but have different names. Could one --selector match both?",
+      "example": "hetzner:recipe:servers",
+      "learn": "https://docs.hetzner.com/cloud/"
+    },
+    "netlify": {
+      "intro": "Netlify hosts websites and lets developers preview how a restaurant's reservation form works with its processing function.",
+      "pitfall": "Opening the app's target port directly bypasses the Netlify proxy and its redirect rules.",
+      "try": "On paper, assign 8888 to the proxy and 3000 to the app. Which port should the browser use?",
+      "example": "netlify:recipe:dev",
+      "learn": "https://docs.netlify.com/cli/get-started/"
+    },
+    "kubernetes": {
+      "intro": "Kubernetes manages applications across multiple computers so a ticketing service can run extra copies during a busy sale.",
+      "pitfall": "The version shown with --client identifies kubectl, not the Kubernetes cluster.",
+      "try": "On paper, replace yaml with json. Would that change the output format or whose version gets reported?",
+      "example": "kubernetes:recipe:version",
+      "learn": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+    }
   }
 }

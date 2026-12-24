@@ -36,6 +36,11 @@ export const intents = {
         array_creation_expression: ['create array'],
     },
     css: {
+        ':hover': ['button:hover', 'a:hover', 'hover effect', 'button hover', 'change button color on hover',
+            'change background on hover', 'mouse over button', 'style a link on hover', 'hover pseudo class', 'on mouse over'],
+        hover: ['@media (hover: hover)', 'hover media query', 'check if device supports hover', 'hover on touch screen'],
+        ':focus-visible': ['keyboard focus ring', 'show focus when tabbing', 'keyboard focus style'],
+        ':active': ['style a pressed button', 'button while pressed'],
         'log()': ['log', ...logarithm],
         'place-items': ['center div', 'center element', 'center horizontally and vertically', 'grid centering'],
         'align-items': ['center div vertically', 'flexbox cross axis'],
