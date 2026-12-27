@@ -1,18 +1,25 @@
 const AUTH_URL = (process.env.AUTH_SUPABASE_URL || '').replace(/\/$/, '');
 const AUTH_KEY = process.env.AUTH_SUPABASE_KEY || '';
 
-function supabaseAuthHeaders() {
-    return {
+// All account requests carry a service credential. Never follow a redirect.
+function accountRequest(path, body, { minimal = false } = {}) {
+    if (!AUTH_URL || !AUTH_KEY) throw new Error('Account storage is not configured');
+    const headers = {
         'apikey': AUTH_KEY,
         'Authorization': `Bearer ${AUTH_KEY}`,
         'Content-Type': 'application/json'
     };
+    if (minimal) headers.Prefer = 'return=minimal';
+    return fetch(`${AUTH_URL}/rest/v1/${path}`, {
+        method: body === undefined ? 'GET' : 'POST',
+        headers,
+        body: JSON.stringify(body),
+        redirect: 'error',
+        signal: AbortSignal.timeout(10000)
+    });
 }
 
-const usersUrl = `${AUTH_URL}/rest/v1/users`;
-
 async function findAccount(field, value, select = 'username,email') {
-    if (!AUTH_URL || !AUTH_KEY) throw new Error('Account storage is not configured');
     const clean = value.trim();
     const filter = clean.replace(/[\\%_*]/g, '\\$&');
     const query = new URLSearchParams({
@@ -20,10 +27,7 @@ async function findAccount(field, value, select = 'username,email') {
         select,
         limit: '1'
     });
-    const response = await fetch(`${usersUrl}?${query}`, {
-        headers: supabaseAuthHeaders(),
-        signal: AbortSignal.timeout(10000)
-    });
+    const response = await accountRequest(`users?${query}`);
     if (!response.ok) throw new Error('Account lookup failed');
     const [account] = await response.json();
     // Never accept a pattern match as an account identity.
@@ -32,10 +36,8 @@ async function findAccount(field, value, select = 'username,email') {
 
 // Keep the service credential and RPC arguments on the server.
 async function passwordOperation(action, email, proof, replacement = null) {
-    if (!AUTH_URL || !AUTH_KEY) throw new Error('Account storage is not configured');
-    const response = await fetch(`${AUTH_URL}/rest/v1/rpc/devsearch_password`, {
-        method: 'POST', headers: supabaseAuthHeaders(), signal: AbortSignal.timeout(10000),
-        body: JSON.stringify({ action_name: action, account_email: email, proof_value: proof, replacement })
+    const response = await accountRequest('rpc/devsearch_password', {
+        action_name: action, account_email: email, proof_value: proof, replacement
     });
     if (!response.ok) throw new Error('Password service unavailable');
     return await response.json() === true;
@@ -53,21 +55,13 @@ const getUser = username => findAccount('username', username);
 const getEmail = email => findAccount('email', email);
 
 async function createUser(username, email, passwordHash) {
-    if (!AUTH_URL || !AUTH_KEY) return false;
     try {
-        const headers = supabaseAuthHeaders();
-        headers['Prefer'] = 'return=minimal';
-        const res = await fetch(usersUrl, {
-            method: 'POST',
-            headers,
-            body: JSON.stringify({
-                username: username.trim(),
-                email: email.trim().toLowerCase(),
-                password_hash: passwordHash,
-                email_verified: true
-            }),
-            signal: AbortSignal.timeout(10000)
-        });
+        const res = await accountRequest('users', {
+            username: username.trim(),
+            email: email.trim().toLowerCase(),
+            password_hash: passwordHash,
+            email_verified: true
+        }, { minimal: true });
         return res.status === 200 || res.status === 201;
     } catch {
         console.error('Account creation failed.');
