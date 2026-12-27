@@ -1,10 +1,10 @@
 const expiry = 'This code expires in 10 minutes.';
 const safety = 'Do not share this code with anyone, including DevSearch support.';
 
-function message({ subject, heading, intro, code, notice }) {
+function message({ subject, heading, intro, code, codeLabel, notice }) {
     const text = [
         'DevSearch', heading, intro,
-        ...(code ? [code, expiry, safety] : []),
+        ...(code ? [`${codeLabel}\n${code}`, expiry, safety] : []),
         notice
     ].join('\n\n');
 
@@ -30,7 +30,8 @@ function message({ subject, heading, intro, code, notice }) {
           <div style="font-size:20px;font-weight:bold;letter-spacing:-0.5px;color:#17213b;"><span style="color:#4940c5;">&lt;/&gt;</span> DevSearch</div>
           <h1 style="margin:28px 0 10px;font-size:24px;line-height:30px;color:#17213b;">${heading}</h1>
           <p style="margin:0;">${intro}</p>
-          ${code ? `<div class="code" style="margin:22px 0 12px;padding:16px 0;background:#f1f0ff;border:1px solid #dcd9ff;border-radius:10px;text-align:center;color:#3930ad;font:bold 36px/44px 'Courier New',monospace;letter-spacing:7px;">${code}</div>
+          ${code ? `<p style="margin:22px 0 6px;text-align:center;font-weight:bold;">${codeLabel}</p>
+          <div class="code" style="margin:0 0 12px;padding:16px 0;background:#f1f0ff;border:1px solid #dcd9ff;border-radius:10px;text-align:center;color:#3930ad;font:bold 36px/44px 'Courier New',monospace;letter-spacing:7px;"><span dir="ltr" style="display:inline-block;white-space:nowrap;-webkit-user-select:all;user-select:all;">${code}</span></div>
           <p style="margin:0;text-align:center;font-size:14px;">${expiry}</p>
           <p style="margin:22px 0 0;">${safety}</p>` : ''}
           <p style="margin:24px 0 0;padding-top:18px;border-top:1px solid #e1e6ee;color:#526078;font-size:14px;line-height:21px;">${notice}</p>
@@ -53,9 +54,10 @@ function codeEmail(purpose, otp) {
     }
     const register = purpose === 'register';
     return message({
-        subject: register ? `${String(otp)} Verify your DevSearch email` : `Reset your DevSearch password`,
+        subject: register ? 'Your DevSearch verification code' : 'Your DevSearch password reset code',
+        codeLabel: register ? 'Your DevSearch verification code is:' : 'Your DevSearch password reset code is:',
         heading: register ? 'Verify your email' : 'Reset your password',
-        intro: register ? 'Enter this code to finish creating your DevSearch account.'
+        intro: register ? 'Finish creating your account by entering this code in DevSearch.'
             : 'Enter this code in DevSearch to choose a new password.',
         code: String(otp),
         notice: register ? 'If you didn’t try to create an account, you can ignore this email.'

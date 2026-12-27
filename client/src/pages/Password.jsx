@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { accountMessage, accountRequest } from '../accountApi';
+import { pasteCode } from './otpInput';
 
 const titles = { forgot: 'Forgot password?', reset: 'Reset password', change: 'Change password' };
 const cooldown = 60_000;
@@ -101,7 +102,11 @@ export default function Password({ mode }) {
                             )}
                             {reset && (
                                 <Field name="otp" label="6-digit code" type="text" inputMode="numeric" pattern="[0-9]{6}"
-                                    ref={otpInput} autoComplete="one-time-code" maxLength={6} autoFocus={!!state?.email} />
+                                    ref={otpInput} autoComplete="one-time-code" maxLength={6} autoFocus={!!state?.email}
+                                    onPaste={event => pasteCode(event, code => {
+                                        otpInput.current.value = code;
+                                        setError('');
+                                    }, setError)} />
                             )}
                             {!forgot && (
                                 <>

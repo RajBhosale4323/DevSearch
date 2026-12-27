@@ -11,5 +11,8 @@ test('account forms give password managers separate username and email signals',
     assert.ok(username >= 0 && email >= 0 && username !== email && username + 1 === password);
     assert.match(fields[email], /type="email"/);
     assert.match(page('Login'), /autoComplete="current-password"/);
-    assert.match(page('Password'), /autoComplete="one-time-code"/);
+    for (const name of ['VerifyOtp', 'Password']) {
+        assert.match(page(name), /autoComplete="one-time-code"/);
+        assert.match(page(name), /name="otp"/);
+    }
 });
