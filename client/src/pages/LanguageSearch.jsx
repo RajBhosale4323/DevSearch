@@ -128,6 +128,10 @@ function TopicSearch({ scope, languageMeta, entries, guide }) {
     };
 
     const { rows, tags } = topicIndex(entries, langKey);
+    const filters = useMemo(() => {
+        const levels = new Set(entries.map(item => item.difficulty?.toLowerCase()));
+        return difficulties.filter(({ label }) => label === 'All' || levels.has(label.toLowerCase()));
+    }, [entries]);
     const examples = useMemo(() => {
         const recipeQueries = entries.filter(entry => entry.id.startsWith(`${langKey}:recipe:`)
             && entry.search_phrases?.[0]).map(entry => entry.search_phrases[0]);
@@ -259,7 +263,7 @@ function TopicSearch({ scope, languageMeta, entries, guide }) {
                     <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-3 pt-2 border-top border-secondary border-opacity-10">
                         <div className="d-flex flex-wrap align-items-center gap-1" id="difficulty-filters">
                             <span className="small text-secondary me-1 fw-bold">Difficulty:</span>
-                            {difficulties.map(({ label, color, text = '' }) => {
+                            {filters.map(({ label, color, text = '' }) => {
                                 const value = label.toLowerCase();
                                 const selected = difficulty === value;
                                 const style = selected ? `btn-${color} active ${text}` : `btn-outline-${color}`;

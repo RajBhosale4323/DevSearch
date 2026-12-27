@@ -126,7 +126,8 @@ export const intents = {
         'pandas.DataFrame.isna': ['detect missing values', 'find null values', 'check for nan'],
         'pandas.DataFrame.dropna': ['remove missing values', 'drop rows with missing values', 'drop columns with missing data', 'drop nulls', 'remove nan rows'],
         'pandas.DataFrame.fillna': ['fill missing values', 'fill missing data', 'replace missing data', 'replace missing values with zero', 'replace nan with zero', 'fill nulls'],
-        'pandas.DataFrame.drop_duplicates': [...duplicates.slice(0, 2), 'remove duplicate rows'],
+        'pandas.DataFrame.drop_duplicates': duplicates.slice(0, 2),
+        'Find and remove duplicate rows': ['remove duplicate rows', 'remove duplicate records', 'deduplicate rows'],
         'pandas.read_csv': ['read csv file', 'load csv', 'import csv'],
         'pandas.DataFrame.to_csv': ['export csv', 'save dataframe to csv'],
         'pandas.DataFrame.sort_values': ['sort rows by column'],
@@ -162,7 +163,7 @@ export const intents = {
             'remove duplicates without losing order', 'deduplicate list and preserve original order'],
         sum: ['total', 'add numbers'], min: ['smallest value'], max: ['largest value'],
         'print': [...output, 'printf'],
-        'Grammar: for_stmt': [...loop, 'iterate over sequence', 'loop through list', 'iterate over list', 'for in loop'],
+        '8.3. The for statement': [...loop, 'iterate over sequence', 'loop through list', 'iterate over list', 'for in loop'],
         'Grammar: while_stmt': ['while loop'], 'Grammar: if_stmt': condition,
         'Grammar: function_def': fn, 'Grammar: listcomp': ['list comprehension'],
         'Grammar: try_stmt': ['handle exceptions', 'try except', 'catch error'],
@@ -220,6 +221,42 @@ export const intents = {
         'Step 7 — Paginate politely': ['pagination', 'scrape multiple pages'],
     },
 };
+// Precise destinations for tasks with no worked recipe. A direct lesson takes
+// priority, but the reference still works with a documentation filter.
+export const referenceRoutes = {
+    docker: {
+        'docker container run': ['docker run', 'run', 'docker run -p', 'run -p', 'run a container'],
+        'docker container stop': ['docker stop', 'stop', 'stop a container'],
+        'docker container start': ['docker start', 'start'],
+        'docker container exec': ['docker exec', 'exec'],
+        'docker container rm': ['docker rm', 'rm'],
+        'docker image pull': ['docker pull', 'pull'],
+        'docker image push': ['docker push', 'push'],
+        'docker image rm': ['docker rmi', 'rmi'],
+        'docker compose up': ['compose up'],
+    },
+    git: {
+        'git merge': ['merge conflict', 'resolve a merge conflict', 'resolve merge conflicts'],
+        'git push': ['push a new branch to origin', 'publish a branch'],
+    },
+    github: { 'gh pr create': ['create a pull request', 'open a pull request'] },
+    python: {
+        venv: ['python -m venv', '-m venv', 'create a virtual environment', 'create venv'],
+        'json.load': ['read a json file', 'load a json file'],
+        'csv.writer': ['write a csv file'],
+        open: ['read a text file'],
+    },
+    react: {
+        'Fetching data with Effects': ['fetch data when component mounts'],
+        'My Effect keeps re-running in an infinite cycle': ['useeffect infinite loop'],
+        'Updating objects and arrays in state': ['update an array in state without mutating it'],
+    },
+    sql: {
+        'The GROUP BY and HAVING Clauses': ['when to use having instead of where'],
+        EXPLAIN: ['speed up a slow query using an index'],
+    },
+};
+
 // Everyday tasks and error text, scoped to checked titles (not words in sample code).
 const everyday = {
     "python": {

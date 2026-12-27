@@ -41,7 +41,7 @@ const queries = {
     javascript: ['JS remove duplicates', 'Set ( [ iterable ] )'], kotlin: ['define function', 'functionDeclaration'],
     matplotlib: ['save plot', 'Save a figure'], nodejs: ['read file', 'fs.readFile(path[, options], callback)'],
     numpy: ['combine two arrays', 'numpy.concatenate'], pandas: ['pandas missing values', 'Count missing values'],
-    php: ['iterate array', 'foreach_statement'], python: ['Python for loop', 'Grammar: for_stmt'],
+    php: ['iterate array', 'foreach_statement'], python: ['Python for loop', '8.3. The for statement'],
     react: ['manage state', 'useState(initialState)'], ruby: ['anonymous function', 'lambda'],
     rust: ['for loop', 'IteratorLoopExpression'], seaborn: ['correlation matrix', 'seaborn.heatmap'],
     sql: ['SQL combine tables', 'Joined Tables'], swift: ['for loop', 'for-in-statement'],

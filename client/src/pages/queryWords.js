@@ -19,6 +19,12 @@ export function fixSpelling(text) {
     return text.replace(/[a-z]+/g, word => corrections.get(word) ?? word);
 }
 
+// Only generalize a complete import error. Never guess what to install.
+export function errorIntent(text) {
+    return /^(?:modulenotfounderror:\s*)?no module named (?:'[^' ]+'|"[^" ]+"|[\w.]+)$/.test(text)
+        ? 'modulenotfounderror no module named' : text;
+}
+
 export const foldTopic = text => text.trim().toLowerCase().replace(/[\s._-]+/g, '');
 
 // At most one insertion, deletion, substitution or adjacent transposition. Only
