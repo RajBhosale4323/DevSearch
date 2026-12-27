@@ -69,7 +69,10 @@ export function quickAnswer(item, query) {
     if (item.id === 'javascript-specification-clause-set-iterable-5971c75a0b29' && !/dup|unique/.test(q)) recipe = null;
     if (item.technology_id === 'cpp' && !/\b(size|length|count)\b/.test(q)) recipe = null;
     if (recipe) return { label: 'Quick example', explanation: recipe[0], code: recipe[1] };
-    const code = item.syntax || item.example;
+    // Do not promote a placeholder signature over worked code. If the full
+    // lesson is too long, the result card already shows it with its setup.
+    const worked = item.record_type === 'recipe' || item.record_type === 'language_reference_section';
+    const code = worked && item.example ? item.example : item.syntax || item.example;
     if (!code || code.length > 250 || code.split('\n').length > 5 || code === item.title) return null;
     return { label: 'Best match', explanation: item.title, code };
 }

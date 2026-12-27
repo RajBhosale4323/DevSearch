@@ -1,6 +1,6 @@
 import { compileSentence, matchSentence } from './sentenceSearch.js';
-import { intents } from './referenceSearchIntents.js';
-import { fixSpelling } from './queryWords.js';
+import { intents, referenceRoutes } from './referenceSearchIntents.js';
+import { errorIntent, fixSpelling } from './queryWords.js';
 
 function words(name) {
     return name.replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')
@@ -68,6 +68,7 @@ export function enrich(item, topicId = item.technology_id) {
     for (const term of item.search_phrases ?? []) addPhrase(additions, term);
     for (const term of aliasesFor(item)) addPhrase(additions, term);
     addPhrase(additions, item.title);
+    if (item.id === 'python-grammar-for-stmt') addPhrase(additions, 'for loop');
     if (topicId === 'nodejs' && item.record_type === 'module_section') {
         addPhrase(additions, `node ${item.title}`);
         const specifier = item.description?.match(/\bnode:[a-z_]+\b/i)?.[0];
@@ -105,6 +106,8 @@ export function prepare(entries, topicId) {
         const tags = [...new Set([...enrich(item, topic), ...(item.tags ?? []).map(tag => tag.toLowerCase())])];
         const aliases = aliasesFor(item).filter(alias => typeof alias === 'string')
             .map(alias => alias.toLowerCase());
+        const references = referenceRoutes[topic];
+        const routes = references && Object.hasOwn(references, item.title) ? references[item.title] : null;
         const text = [title, ...tags, ...aliases, item.syntax, item.description, item.example,
             item.output, item.search_text, item.practice_prompt, item.dialect,
             item.record_type, item.source_version].join(' ').toLowerCase();
@@ -112,7 +115,7 @@ export function prepare(entries, topicId) {
         // Fields are ordered by relevance. Newlines prevent matches spanning two tags.
         const fields = ['', item.description?.toLowerCase(), item.syntax?.toLowerCase(),
             tags.join('\n'), title, intent.join('\n')];
-        return { item: { ...item, tags }, title, tags, text, aliases, topic, intent, fields };
+        return { item: { ...item, tags }, title, tags, text, aliases, topic, intent, fields, routes };
     });
 }
 
@@ -132,6 +135,7 @@ function phrase(query, topic) {
         if (q.startsWith(`${name} `)) q = q.slice(name.length + 1);
         if (q.endsWith(` in ${name}`)) q = q.slice(0, -name.length - 4);
     }
+    if (topic === 'python') q = errorIntent(q);
     q = q.replace(/([\w.!])\(\)$/, '$1');
     q = q.replace(/ (?:a|an|the) (?=[a-z])/g, ' ')
         .replace(/^how many (rows|columns) (?:are in|does) (?:my |the )?(?:dataframe|data frame|df)(?: have)?$/, 'count $1 dataframe')
@@ -155,6 +159,7 @@ function rank(row, query, q, tokens) {
     // a command like 'docker images' into an ambiguous directory lookup.
     if (intent.includes(q) || intent.includes(query) || (row.item.record_type === 'recipe'
         && (row.item.search_phrases?.includes(query) || row.item.search_phrases?.includes(q)))) return 100;
+    if (row.routes?.includes(query) || row.routes?.includes(q)) return 96;
     if (aliases.includes(q) || tags.includes(q)) return exactScore;
     if (title.startsWith(q)) return 80;
     if (title.includes(q)) return 70;
@@ -172,19 +177,27 @@ function compileQuery(raw, topic) {
     const plan = compileSentence(q);
     // Compile the alternatives once, instead of checking nested groups for every card.
     const alternatives = plan ? [...plan.positions.keys()] : [];
-    return { raw, q, tokens: q.split(' '), plan, alternatives };
+    const action = /^(insert|update|delete|change|enable|disable|sign|push|undo|create|write|sort|stop|remove|install|uninstall) /.exec(q)?.[1];
+    const dockerAction = topic === 'docker' && /^(?:run(?: -p)?|start|stop|exec|rm|rmi|pull|push)$/.test(q);
+    return { raw, q, tokens: q.split(' '), plan, alternatives, action, dockerAction };
 }
 
-function matchRow(row, { raw, q, tokens, plan, alternatives }) {
+function matchRow(row, { raw, q, tokens, plan, alternatives, action, dockerAction }) {
     const { item, text } = row;
-    const full = tokens.every(token => text.includes(token)) || (q !== raw && item.record_type === 'recipe'
-        && item.search_phrases?.includes(raw));
+    if (row.topic === 'docker' && /\bprune\b/.test(row.title) && !/\bprune\b/.test(q)) return null;
+    const full = row.title === raw || row.routes?.includes(raw) || row.routes?.includes(q)
+        || tokens.every(token => text.includes(token))
+        || (q !== raw && item.record_type === 'recipe' && item.search_phrases?.includes(raw));
     if (!full && !alternatives.some(word => text.includes(word))) return null;
     // Exclude unrelated substrings such as logical, catalog and dialog.
     if (q === 'log' && !/\blog(?:\b|[0-9]|arithm|ging|ger)/.test(text)) return null;
 
     const score = full ? rank(row, raw, q, tokens) : 0;
     const sentence = plan && score < exactScore ? matchSentence(row, plan) : null;
+    // A matching noun alone cannot turn an update into a read or a run into cleanup.
+    if (dockerAction && score < exactScore) return null;
+    if (!full && action && !sentence?.terms.includes(action)) return null;
+    if (!full && sentence?.hits === 1 && sentence.total > 1 && item.record_type === 'recipe') return null;
     return score || sentence ? { item, score, sentence } : null;
 }
 
