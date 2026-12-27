@@ -120,19 +120,18 @@ async function sendCode(req, res, account) {
 router.post('/auth/register', authLimiter, async (req, res) => {
     const { username, email, password } = req.body || {};
     const cleanUsername = typeof username === 'string' ? username.trim() : '';
-    const cleanEmail = typeof email === 'string' ? email.trim().toLowerCase() : '';
-    if (cleanUsername.length > 128 || cleanEmail.length > 254 || /[,;<>]/.test(cleanEmail)) {
+    const cleanEmail = normalizeEmail(email);
+    if (cleanUsername.length > 128) {
         return res.status(400).json({ error: 'Invalid username or email.' });
     }
 
     if (!cleanUsername) {
         return res.status(400).json({ error: 'Username is required.' });
     }
-    if (!cleanEmail) {
+    if (typeof email !== 'string' || !email.trim()) {
         return res.status(400).json({ error: 'Email is required.' });
     }
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(cleanEmail)) {
+    if (!cleanEmail) {
         return res.status(400).json({ error: 'Please enter a valid email address.' });
     }
     if (typeof password !== 'string' || !password) {
@@ -200,7 +199,8 @@ async function deliver(email, message) {
 }
 
 function normalizeEmail(value) {
-    if (typeof value !== 'string') return '';
+    // Reject control characters before trimming, for both signup and recovery.
+    if (typeof value !== 'string' || /\p{Cc}/u.test(value)) return '';
     const email = value.trim().toLowerCase();
     return email.length <= 254 && /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/.test(email) ? email : '';
 }

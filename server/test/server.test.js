@@ -142,6 +142,18 @@ test('invalid input and unavailable storage do not start sessions', async () => 
     assert.equal(await verifyPassword(password, password), false);
 });
 
+test('invalid email addresses never reach account storage or start a session', async () => {
+    const start = calls.length;
+    for (const email of ['a,b@example.invalid', 'a@b.invalid\r\n', 'a\u0000b@example.invalid', 'a@example.invalid;']) {
+        for (const route of ['/api/auth/register', '/api/auth/forgot-password']) {
+            const result = await request(route, { username: 'Guest', email, password });
+            assert.equal(result.status, 400);
+            assert.equal(result.cookie, '');
+        }
+    }
+    assert.equal(calls.length, start);
+});
+
 test('registration keeps verification data opaque and only creates an account after verification', async () => {
     const body = { username: 'New', email: 'new@example.invalid', password };
     const start = calls.length;
