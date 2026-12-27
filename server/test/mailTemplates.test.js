@@ -15,6 +15,10 @@ for (const [purpose, heading] of [['register', 'Verify your email'], ['reset', '
             assert.match(body, /do not share/i);
             assert.match(body, /ignore this email/i);
         }
+        assert.match(text, /Your DevSearch (?:verification|password reset) code is:\n012345\n/);
+        assert.match(html, /Your DevSearch (?:verification|password reset) code is:/);
+        assert.match(html, /<span[^>]*dir="ltr"[^>]*>012345<\/span>/);
+        assert.doesNotMatch(html, /<script|onclick|<button/i);
         assert.doesNotMatch(text, /<[^>]+>/);
         assert.doesNotMatch(html, /https?:|<img|url\(/i);
         assert.match(html, /name="viewport"/);

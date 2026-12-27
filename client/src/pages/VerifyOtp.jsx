@@ -3,16 +3,17 @@ import { useState, useRef, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/useAuth';
 import LoadingOverlay from '../components/LoadingOverlay';
+import { pasteCode, readCode } from './otpInput';
 
 export default function VerifyOtp() {
-    const [otp, setOtp] = useState(['', '', '', '', '', '']);
+    const [otp, setOtp] = useState('');
     const [error, setError] = useState('');
     const [infoMsg, setInfoMsg] = useState('');
     const [loading, setLoading] = useState(false);
     const [resending, setResending] = useState(false);
     const [countdown, setCountdown] = useState(30);
 
-    const inputRefs = useRef([]);
+    const codeInput = useRef(null);
     const { login } = useAuth();
     const navigate = useNavigate();
 
@@ -25,45 +26,6 @@ export default function VerifyOtp() {
         return () => clearTimeout(timer);
     }, [countdown]);
 
-    const handleChange = (index, value) => {
-        if (value && !/^\d+$/.test(value)) return;
-
-        const newOtp = [...otp];
-        newOtp[index] = value ? value.slice(-1) : '';
-        setOtp(newOtp);
-
-        // Auto-advance
-        if (value && index < 5) {
-            inputRefs.current[index + 1]?.focus();
-        }
-
-        // Auto submit if all 6 filled
-        const full = newOtp.join('');
-        if (full.length === 6) {
-            submitOtp(full);
-        }
-    };
-
-    const handleKeyDown = (index, e) => {
-        if (e.key === 'Backspace' && !otp[index] && index > 0) {
-            inputRefs.current[index - 1]?.focus();
-        }
-    };
-
-    const handlePaste = (e) => {
-        e.preventDefault();
-        const pastedData = e.clipboardData.getData('text').trim().slice(0, 6);
-        if (/^\d+$/.test(pastedData)) {
-            const newOtp = pastedData.split('').concat(Array(6).fill('')).slice(0, 6);
-            setOtp(newOtp);
-            if (pastedData.length === 6) {
-                submitOtp(pastedData);
-            } else {
-                inputRefs.current[pastedData.length]?.focus();
-            }
-        }
-    };
-
     const submitOtp = async (codeToSubmit) => {
         if (loading || resending) return;
         setError('');
@@ -74,8 +36,9 @@ export default function VerifyOtp() {
             login(data.user, false);
             navigate('/languages');
         } catch (error) {
-            setOtp(['', '', '', '', '', '']);
+            setOtp('');
             setError(accountMessage(error));
+            codeInput.current?.focus();
         } finally {
             setLoading(false);
         }
@@ -92,8 +55,8 @@ export default function VerifyOtp() {
             const data = await accountRequest('auth/resend_otp', { body: {} });
             setInfoMsg(data.message || 'A new code has been sent to your email.');
             setCountdown(30);
-            setOtp(['', '', '', '', '', '']);
-            inputRefs.current[0]?.focus();
+            setOtp('');
+            codeInput.current?.focus();
         } catch (error) {
             setError(accountMessage(error));
         } finally {
@@ -101,16 +64,19 @@ export default function VerifyOtp() {
         }
     };
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
-        const fullOtp = otp.join('');
-        if (fullOtp.length < 6) {
-            setOtp(['', '', '', '', '', '']);
-            setError('Please enter all 6 digits.');
-            return;
-        }
-        submitOtp(fullOtp);
-    };
+    function updateCode(value) {
+        const code = readCode(value);
+        if (code === null) return setError('Enter only the 6 digits from your email.');
+        setError('');
+        setOtp(code);
+        if (code.length === 6) submitOtp(code);
+    }
+
+    function handleSubmit(event) {
+        event.preventDefault();
+        if (otp.length !== 6) return setError('Please enter all 6 digits.');
+        submitOtp(otp);
+    }
 
     return (
         <>
@@ -147,31 +113,16 @@ export default function VerifyOtp() {
                         )}
 
                         <form onSubmit={handleSubmit}>
-                            <div className="d-flex justify-content-center gap-2 mb-4" onPaste={handlePaste}>
-                                {otp.map((digit, index) => (
-                                    <input
-                                        key={index}
-                                        ref={(el) => (inputRefs.current[index] = el)}
-                                        type="text"
-                                        aria-label={`Verification digit ${index + 1}`}
-                                        inputMode="numeric"
-                                        pattern="[0-9]*"
-                                        maxLength={1}
-                                        value={digit}
-                                        onChange={(e) => handleChange(index, e.target.value)}
-                                        onKeyDown={(e) => handleKeyDown(index, e)}
-                                        className="form-control text-center fs-3 fw-bold otp-input"
-                                        style={{
-                                            width: '50px',
-                                            height: '55px',
-                                            border: '2px solid #1d4ed8',
-                                            fontSize: '1.5rem !important'
-                                        }}
-                                        autoFocus={index === 0}
-                                        required
-                                    />
-                                ))}
-                            </div>
+                            <label htmlFor="registration-otp" className="form-label">Verification code</label>
+                            <input id="registration-otp" name="otp" ref={codeInput} type="text"
+                                autoComplete="one-time-code" inputMode="numeric" pattern="[0-9]{6}"
+                                maxLength={6} value={otp} readOnly={loading || resending}
+                                onChange={event => updateCode(event.target.value)}
+                                onPaste={event => pasteCode(event, updateCode, setError)}
+                                className="form-control text-center fs-3 fw-bold mb-2"
+                                style={{ letterSpacing: '0.28em', fontVariantNumeric: 'tabular-nums' }}
+                                aria-describedby="otp-hint" autoFocus required />
+                            <p className="form-text mb-4" id="otp-hint">Paste all 6 digits at once. The code verifies automatically.</p>
 
                             <button
                                 type="submit"
