@@ -1,0 +1,1030 @@
+{
+  "aspnetcore": {
+    "name": "ASP.NET Core",
+    "aliases": [
+      "asp.net core",
+      "minimal apis",
+      "aspnet core"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/overview",
+    "about": "Define HTTP endpoints with ASP.NET Core Minimal APIs on .NET 8 or later.",
+    "cards": [
+      {
+        "id": "build",
+        "title": "WebApplication.CreateBuilder",
+        "queries": [
+          "create a minimal web app",
+          "initialize asp.net core host",
+          "build web app without listening",
+          "turn host builder into web application"
+        ],
+        "syntax": "var builder = WebApplication.CreateBuilder(args);",
+        "example": "var app = WebApplication.CreateBuilder(args).Build();",
+        "detail": "Use in Program.cs of a Web SDK project with implicit usings. Build creates the app without starting a listener."
+      },
+      {
+        "id": "get",
+        "title": "app.MapGet",
+        "queries": [
+          "add a get endpoint",
+          "return plain text from a route",
+          "minimal api string response without quotes",
+          "map get handler before app runs"
+        ],
+        "syntax": "app.MapGet(\"/\", () => \"Home\");",
+        "example": "app.MapGet(\"/status\", () => \"Ready\");",
+        "detail": "Register the handler on a built WebApplication before app.Run(). A string return value produces plain text, not a JSON string."
+      },
+      {
+        "id": "route",
+        "title": "MapGet :int",
+        "queries": [
+          "read an integer from the url",
+          "route constraint returns 404",
+          "match only integer path segments",
+          "why letters in route skip handler"
+        ],
+        "syntax": "app.MapGet(\"/items/{id:int}\", (int id) => id);",
+        "example": "app.MapGet(\"/pages/{page:int}\", (int page) => new { page });",
+        "detail": "On a WebApplication, match the handler parameter name to the route token. Non-integer segments skip this route rather than triggering a validation error."
+      },
+      {
+        "id": "query",
+        "title": "MapGet query binding",
+        "queries": [
+          "read optional query parameter",
+          "set a default page number",
+          "page fallback when query key omitted",
+          "bind page without a path token"
+        ],
+        "syntax": "app.MapGet(\"/list\", (int? page) => page ?? 1);",
+        "example": "app.MapGet(\"/hello\", (string? name) => $\"Hi {name ?? \"guest\"}\");",
+        "detail": "In a nullable-enabled WebApplication, these simple parameters come from the query string because the path has no tokens. Omit the key to use the fallback."
+      }
+    ]
+  },
+  "aspnet": {
+    "name": "ASP.NET Web Forms",
+    "aliases": [
+      "classic asp.net",
+      "asp.net framework",
+      "webforms",
+      "aspx",
+      "ASP.NET"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/aspnet/web-forms/",
+    "about": "Handle page requests and server controls in classic ASP.NET Web Forms on .NET Framework, not ASP.NET Core.",
+    "cards": [
+      {
+        "id": "postback",
+        "title": "Page.IsPostBack",
+        "queries": [
+          "run code only on first page load",
+          "avoid resetting form on postback",
+          "initialize web form just once",
+          "skip page setup after form submission"
+        ],
+        "syntax": "if (!IsPostBack) { Title = \"Welcome\"; }",
+        "example": "protected void Page_Load(object sender, EventArgs e) { if (!IsPostBack) { Title = \"Catalog\"; } }",
+        "detail": "Use in a C# Page class with System imported and the Load event wired. The guard skips initialization when the form posts back to the page."
+      },
+      {
+        "id": "query",
+        "title": "Request.QueryString",
+        "queries": [
+          "read url parameter in aspx",
+          "missing query string key",
+          "get query value in page handler",
+          "why aspx url value is null"
+        ],
+        "syntax": "string term = Request.QueryString[\"q\"];",
+        "example": "string view = Request.QueryString[\"view\"] ?? \"grid\";",
+        "detail": "Inside a Page handler, a missing key returns null. Treat the value as user input and encode it before inserting it into HTML."
+      },
+      {
+        "id": "literal",
+        "title": "asp:Literal Mode=\"Encode\"",
+        "queries": [
+          "display text in web forms",
+          "escape html in literal control",
+          "render encoded text without wrapper",
+          "avoid double encoding literal text"
+        ],
+        "syntax": "<asp:Literal ID=\"Note\" runat=\"server\" Mode=\"Encode\" />",
+        "example": "<asp:Literal ID=\"Caption\" runat=\"server\" Mode=\"Encode\" Text=\"Tea &amp; coffee\" />",
+        "detail": "Place the control in an .aspx page to render its Text as encoded content without a wrapper element. Assign raw text in code-behind to avoid double encoding."
+      }
+    ]
+  },
+  "fastapi": {
+    "name": "FastAPI",
+    "aliases": [
+      "fast api",
+      "python fastapi"
+    ],
+    "docs": "https://fastapi.tiangolo.com/tutorial/",
+    "about": "Declare Python 3.10+ HTTP routes and validate inputs with FastAPI and Pydantic v2.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "@app.get",
+        "queries": [
+          "create first fastapi endpoint",
+          "return json from get",
+          "register get handler with fastapi decorator",
+          "send python dict as fastapi response",
+          "first api route",
+          "fastapi hello world"
+        ],
+        "syntax": "@app.get('/')\ndef home():\n    return {'page': 'home'}",
+        "example": "from fastapi import FastAPI\napp = FastAPI()\n\n@app.get('/status')\ndef status():\n    return {'ready': True}",
+        "detail": "The decorator registers a GET handler on the FastAPI instance. Returning a dictionary produces JSON; defining the app does not start a server."
+      },
+      {
+        "id": "path",
+        "title": "Path",
+        "queries": [
+          "read id from route",
+          "validate positive path parameter",
+          "zero path id gives 422",
+          "require route id greater than zero",
+          "get url parameter",
+          "restrict id to positive numbers"
+        ],
+        "syntax": "item_id: Annotated[int, Path(gt=0)]",
+        "example": "from typing import Annotated\nfrom fastapi import FastAPI, Path\napp = FastAPI()\n\n@app.get('/books/{book_id}')\ndef book(book_id: Annotated[int, Path(ge=1)]):\n    return {'id': book_id}",
+        "detail": "Match the parameter name to the placeholder. With default error handling, zero or a non-integer produces a 422 response before the handler runs."
+      },
+      {
+        "id": "query",
+        "title": "Query",
+        "queries": [
+          "add optional query string",
+          "limit page size fastapi",
+          "accept sizes from 1 through 50",
+          "default query size to 20"
+        ],
+        "syntax": "limit: int = Query(default=10, ge=1)",
+        "example": "from fastapi import FastAPI, Query\napp = FastAPI()\n\n@app.get('/items')\ndef items(size: int = Query(20, ge=1, le=50)):\n    return {'size': size}",
+        "detail": "Omit size to use 20. A supplied value must parse as an integer from 1 through 50."
+      },
+      {
+        "id": "body",
+        "title": "BaseModel request body",
+        "queries": [
+          "parse json post body",
+          "pydantic missing required field",
+          "require text in note payload",
+          "send note fields without nesting"
+        ],
+        "syntax": "class Item(BaseModel):\n    name: str",
+        "example": "from fastapi import FastAPI\nfrom pydantic import BaseModel\napp = FastAPI()\n\nclass Note(BaseModel):\n    text: str\n\n@app.post('/preview')\ndef preview(note: Note):\n    return note.model_dump()",
+        "detail": "The Note annotation makes FastAPI validate a JSON object with a required text field. Send the object directly, not nested under note."
+      },
+      {
+        "id": "error",
+        "title": "HTTPException",
+        "queries": [
+          "return 404 from fastapi",
+          "stop request with custom error",
+          "raise 404 instead of returning it",
+          "put error message under detail"
+        ],
+        "syntax": "raise HTTPException(status_code=404, detail='Not found')",
+        "example": "from fastapi import FastAPI, HTTPException\napp = FastAPI()\n\n@app.get('/colors/{name}')\ndef color(name: str):\n    if name not in {'red', 'blue'}:\n        raise HTTPException(404, detail='Unknown color')\n    return {'name': name}",
+        "detail": "Raise the exception rather than returning it. FastAPI's default handler puts the message under the detail key."
+      }
+    ]
+  },
+  "wordpress": {
+    "name": "WordPress",
+    "aliases": [
+      "wp",
+      "wordpress php",
+      "wp theme"
+    ],
+    "docs": "https://developer.wordpress.org/reference/",
+    "about": "Read site and post data and render escaped output in WordPress PHP theme templates.",
+    "cards": [
+      {
+        "id": "site",
+        "title": "get_bloginfo()",
+        "queries": [
+          "show website name",
+          "get wordpress tagline",
+          "read site description without printing",
+          "store blog name in theme variable"
+        ],
+        "syntax": "get_bloginfo( 'name' );",
+        "example": "<?php echo esc_html( get_bloginfo( 'description' ) ); ?>",
+        "detail": "In a loaded theme template, description returns the site tagline. Unlike bloginfo(), this function returns a value instead of printing it."
+      },
+      {
+        "id": "title",
+        "title": "get_the_title()",
+        "queries": [
+          "print current post title",
+          "get page name in loop",
+          "escape post heading for html",
+          "fetch loop title without post id"
+        ],
+        "syntax": "get_the_title( $post_id );",
+        "example": "<h2><?php echo esc_html( get_the_title() ); ?></h2>",
+        "detail": "Inside the Loop, omitting the ID selects the current post. Escape the returned title for display as HTML text."
+      },
+      {
+        "id": "permalink",
+        "title": "get_permalink()",
+        "queries": [
+          "link to current post",
+          "get article url by id",
+          "get post address inside loop",
+          "check for false on missing permalink"
+        ],
+        "syntax": "get_permalink( $post_id );",
+        "example": "<a href=\"<?php echo esc_url( get_permalink() ); ?>\">Read post</a>",
+        "detail": "Use inside the Loop for the current post URL. When passing an explicit post ID, check for false if the post might not exist."
+      },
+      {
+        "id": "single",
+        "title": "is_singular()",
+        "queries": [
+          "check if viewing one post",
+          "conditional template for pages",
+          "detect single entry in main query",
+          "check for either post or page"
+        ],
+        "syntax": "is_singular( 'post' );",
+        "example": "<?php if ( is_singular( 'page' ) ) : ?><p>Page details</p><?php endif; ?>",
+        "detail": "This tests the main query, not the current item in a secondary loop. Use it in a template after WordPress has resolved the request."
+      }
+    ]
+  },
+  "springboot": {
+    "name": "Spring Boot",
+    "aliases": [
+      "spring boot",
+      "spring mvc",
+      "java spring"
+    ],
+    "docs": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-controller.html",
+    "about": "Build annotated Spring MVC controllers in Spring Boot 3 servlet applications with Java 17+ and the web starter.",
+    "cards": [
+      {
+        "id": "controller",
+        "title": "@RestController",
+        "queries": [
+          "create spring boot rest endpoint",
+          "return text instead of view name",
+          "write controller result directly to response",
+          "spring treats string as template name"
+        ],
+        "syntax": "@RestController\nclass HomeController {}",
+        "example": "import org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@RestController\nclass StatusController {\n    @GetMapping(\"/status\")\n    String status() { return \"Ready\"; }\n}",
+        "detail": "Place this class in a package scanned by the Boot application. Its return value goes into the response body instead of selecting a template."
+      },
+      {
+        "id": "path",
+        "title": "@PathVariable",
+        "queries": [
+          "get numeric id from spring route",
+          "bind path variable by name",
+          "map url id to bookid",
+          "different route and java argument names"
+        ],
+        "syntax": "@PathVariable(\"id\") long id",
+        "example": "@GetMapping(\"/books/{id}\")\nlong book(@PathVariable(\"id\") long bookId) { return bookId; }",
+        "detail": "Add this method to a RestController with GetMapping and PathVariable imported from org.springframework.web.bind.annotation. The explicit name binds id to bookId even without Java parameter metadata."
+      },
+      {
+        "id": "param",
+        "title": "@RequestParam",
+        "queries": [
+          "read spring query string",
+          "default value for missing page",
+          "empty page parameter defaults to 1",
+          "spring page number conversion fails"
+        ],
+        "syntax": "@RequestParam(\"q\") String query",
+        "example": "@GetMapping(\"/list\")\nint list(@RequestParam(name = \"page\", defaultValue = \"1\") int page) { return page; }",
+        "detail": "In a RestController, import GetMapping and RequestParam from org.springframework.web.bind.annotation. A missing or empty page uses 1, but nonnumeric text fails conversion."
+      },
+      {
+        "id": "body",
+        "title": "@RequestBody",
+        "queries": [
+          "map json to java record",
+          "post json spring mvc",
+          "receive text field in java record",
+          "deserialize request object with jackson"
+        ],
+        "syntax": "@RequestBody Note note",
+        "example": "record Note(String text) {}\n\n@PostMapping(\"/preview\")\nNote preview(@RequestBody Note note) { return note; }",
+        "detail": "Put both declarations inside a RestController and import PostMapping and RequestBody from org.springframework.web.bind.annotation. With Jackson enabled, send a JSON object containing text and use Content-Type: application/json."
+      }
+    ]
+  },
+  "flask": {
+    "name": "Flask",
+    "aliases": [
+      "python flask",
+      "flask web",
+      "python web framework"
+    ],
+    "docs": "https://flask.palletsprojects.com/en/stable/quickstart/",
+    "about": "Define routes, inspect requests and build responses with Flask 3 in Python.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "@app.get",
+        "queries": [
+          "make a flask route",
+          "return json dictionary",
+          "register get view without starting flask",
+          "flask turns dict into json automatically"
+        ],
+        "syntax": "@app.get('/')\ndef home():\n    return 'Home'",
+        "example": "from flask import Flask\napp = Flask(__name__)\n\n@app.get('/info')\ndef info():\n    return {'language': 'Python'}",
+        "detail": "The decorator registers a GET view without starting a server. Flask converts a returned dictionary to a JSON response."
+      },
+      {
+        "id": "converter",
+        "title": "<int:id>",
+        "queries": [
+          "read number from flask url",
+          "integer route gives 404",
+          "negative id misses flask route",
+          "pass unsigned integer to view"
+        ],
+        "syntax": "@app.get('/items/<int:id>')\ndef item(id):\n    return {'id': id}",
+        "example": "from flask import Flask\napp = Flask(__name__)\n\n@app.get('/pages/<int:page>')\ndef show(page):\n    return {'next': page + 1}",
+        "detail": "The converter passes an integer to the matching view argument. Negative numbers do not match the default unsigned converter."
+      },
+      {
+        "id": "args",
+        "title": "request.args.get",
+        "queries": [
+          "read query parameter flask",
+          "fallback for invalid integer",
+          "invalid query limit defaults to 10",
+          "test limit parameter in request context"
+        ],
+        "syntax": "request.args.get('q', '')",
+        "example": "from flask import Flask, request\napp = Flask(__name__)\nwith app.test_request_context('/?limit=5'):\n    limit = request.args.get('limit', 10, type=int)",
+        "detail": "The temporary request context lets you inspect URL parameters locally. Missing or nonnumeric limit values fall back to 10."
+      },
+      {
+        "id": "url",
+        "title": "url_for",
+        "queries": [
+          "generate a flask link",
+          "endpoint name builderror",
+          "build link from view function name",
+          "missing route variable when building url"
+        ],
+        "syntax": "url_for('home')",
+        "example": "from flask import Flask, url_for\napp = Flask(__name__)\n\n@app.get('/tags/<name>')\ndef tag(name):\n    return {'tag': name}\n\nwith app.test_request_context():\n    link = url_for('tag', name='web apps')",
+        "detail": "Use the view's endpoint name, normally its function name, not the path. Supply every required route variable or URL building fails."
+      },
+      {
+        "id": "abort",
+        "title": "abort",
+        "queries": [
+          "send a 404 in flask",
+          "stop a view early",
+          "why flask 404 returns html",
+          "raise not found inside view"
+        ],
+        "syntax": "abort(404)",
+        "example": "from flask import Flask, abort\napp = Flask(__name__)\n\n@app.get('/sizes/<size>')\ndef sizes(size):\n    if size not in {'S', 'M', 'L'}:\n        abort(400, description='Unknown size')\n    return {'size': size}",
+        "detail": "abort raises an HTTP exception and stops the view. The default error response is HTML even if the successful response is JSON."
+      }
+    ]
+  },
+  "django": {
+    "name": "Django",
+    "aliases": [
+      "python django",
+      "django orm",
+      "python web framework"
+    ],
+    "docs": "https://docs.djangoproject.com/en/6.1/",
+    "about": "Connect URLs, views and database queries in Django 6.1. ORM examples assume a configured app with a migrated Book model and a title text field.",
+    "cards": [
+      {
+        "id": "path",
+        "title": "path()",
+        "queries": [
+          "add django url pattern",
+          "capture integer in urls.py",
+          "pass url number to django view",
+          "urlconf pattern without leading slash"
+        ],
+        "syntax": "path('books/<int:pk>/', views.book, name='book')",
+        "example": "from django.http import JsonResponse\nfrom django.urls import path\n\ndef page(request, number):\n    return JsonResponse({'page': number})\n\nurlpatterns = [path('pages/<int:number>/', page, name='page')]",
+        "detail": "Put this in a URLconf. The converter passes number as an integer; do not start the pattern with a slash."
+      },
+      {
+        "id": "json",
+        "title": "JsonResponse",
+        "queries": [
+          "return json from django view",
+          "list response safe false",
+          "django typeerror returning top level list",
+          "send dictionary as django json response"
+        ],
+        "syntax": "JsonResponse({'ready': True})",
+        "example": "from django.http import JsonResponse\n\ndef colors(request):\n    return JsonResponse(['blue', 'green'], safe=False)",
+        "detail": "A Django view can return a dictionary as JSON by default. Set safe=False for a top-level list or Django raises TypeError."
+      },
+      {
+        "id": "filter",
+        "title": "QuerySet.filter()",
+        "queries": [
+          "search book titles",
+          "case insensitive contains django",
+          "match part of title ignoring case",
+          "limit title matches to ten books"
+        ],
+        "syntax": "Book.objects.filter(title='Dune')",
+        "example": "from .models import Book\nbooks = Book.objects.filter(title__icontains='river').order_by('title')[:10]",
+        "detail": "In an app module, this builds a lazy query for up to ten matching books. The database handles case matching, so Unicode behavior can vary by backend."
+      },
+      {
+        "id": "lookup",
+        "title": "get_object_or_404()",
+        "queries": [
+          "find record by primary key",
+          "handle model doesnotexist in view",
+          "raise 404 for missing book",
+          "fetch book using pk from url"
+        ],
+        "syntax": "get_object_or_404(Book, pk=pk)",
+        "example": "from django.http import JsonResponse\nfrom django.shortcuts import get_object_or_404\nfrom .models import Book\n\ndef book(request, pk):\n    item = get_object_or_404(Book, pk=pk)\n    return JsonResponse({'title': item.title})",
+        "detail": "Wire the view to a URL that supplies pk. A missing book raises Http404; a nonunique lookup can still raise MultipleObjectsReturned."
+      },
+      {
+        "id": "reverse",
+        "title": "reverse()",
+        "queries": [
+          "build url from django route name",
+          "fix noreversematch arguments",
+          "generate page link with number argument",
+          "resolve namespaced page url by name"
+        ],
+        "syntax": "reverse('book', kwargs={'pk': 1})",
+        "example": "from django.urls import reverse\nlink = reverse('page', kwargs={'number': 3})",
+        "detail": "This assumes a registered route named page with a number capture. Include the namespace in the name if the URLconf uses one."
+      }
+    ]
+  },
+  "laravel": {
+    "name": "Laravel",
+    "aliases": [
+      "php laravel",
+      "eloquent",
+      "blade"
+    ],
+    "docs": "https://laravel.com/docs/12.x",
+    "about": "Define routes, read requests and render PHP data in Laravel 12 applications.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "Route::get",
+        "queries": [
+          "add laravel get route",
+          "return json array from closure",
+          "php associative array becomes json object",
+          "respond from route without controller"
+        ],
+        "syntax": "Route::get('/', fn () => 'Home');",
+        "example": "use Illuminate\\Support\\Facades\\Route;\n\nRoute::get('/info', fn () => ['lang' => 'en']);",
+        "detail": "Add this PHP fragment to routes/web.php, reusing any existing Route import. Laravel converts the associative array to a JSON object."
+      },
+      {
+        "id": "number",
+        "title": "whereNumber",
+        "queries": [
+          "restrict route to digits",
+          "laravel id parameter 404",
+          "numeric route id still a string",
+          "reject letters before route closure runs"
+        ],
+        "syntax": "Route::get('/items/{id}', fn ($id) => $id)->whereNumber('id');",
+        "example": "use Illuminate\\Support\\Facades\\Route;\n\nRoute::get('/pages/{page}', fn ($page) => ['page' => (int) $page])->whereNumber('page');",
+        "detail": "In a routes file, the constraint rejects nondigit segments before the closure runs. It does not cast the captured string to an integer."
+      },
+      {
+        "id": "query",
+        "title": "Request::query",
+        "queries": [
+          "read laravel query string",
+          "set missing search default",
+          "get search term from url only",
+          "inject request into search route"
+        ],
+        "syntax": "$request->query('q', '');",
+        "example": "use Illuminate\\Http\\Request;\nuse Illuminate\\Support\\Facades\\Route;\n\nRoute::get('/browse', fn (Request $request) => ['sort' => $request->query('sort', 'title')]);",
+        "detail": "In routes/web.php, Laravel injects the current request. query reads only the URL query string and uses the default when the key is absent."
+      },
+      {
+        "id": "blade",
+        "title": "Blade {{ }}",
+        "queries": [
+          "print variable in blade",
+          "escape html in laravel view",
+          "blade fallback for null title",
+          "empty title skips blade default"
+        ],
+        "syntax": "{{ $title }}",
+        "example": "<h1>{{ $title ?? 'Untitled' }}</h1>",
+        "detail": "In a .blade.php view, double braces escape the value for HTML output. The fallback applies if the title is missing or null, not if it is an empty string."
+      }
+    ]
+  },
+  "blazor": {
+    "name": "Blazor",
+    "aliases": [
+      "razor components",
+      "asp.net core blazor"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/aspnet/core/blazor/components/",
+    "about": "Compose .razor components in ASP.NET Core Blazor on .NET 8+. Browser events and live bindings require interactive rendering.",
+    "cards": [
+      {
+        "id": "page",
+        "title": "@page",
+        "queries": [
+          "make a routable blazor page",
+          "read route parameter in razor",
+          "pass integer id to razor component",
+          "reject nonnumeric ids before component renders"
+        ],
+        "syntax": "@page \"/about\"",
+        "example": "@page \"/books/{Id:int}\"\n<p>Book @Id</p>\n@code {\n    [Parameter] public int Id { get; set; }\n}",
+        "detail": "Place this in a component discovered by the app router with Microsoft.AspNetCore.Components imported. The int constraint rejects nonnumeric IDs before rendering."
+      },
+      {
+        "id": "bind",
+        "title": "@bind",
+        "queries": [
+          "bind text input to field",
+          "update while typing blazor",
+          "textbox only updates after losing focus",
+          "sync field on every input event"
+        ],
+        "syntax": "<input @bind=\"name\" />",
+        "example": "<input @bind=\"name\" @bind:event=\"oninput\" />\n<p>Hello @name</p>\n@code {\n    private string name = \"\";\n}",
+        "detail": "In an interactive component, oninput updates the field as you type. The default text input binding waits for the change event."
+      },
+      {
+        "id": "click",
+        "title": "@onclick",
+        "queries": [
+          "handle button click blazor",
+          "increment counter in component",
+          "button method runs during render",
+          "count button presses in razor"
+        ],
+        "syntax": "<button @onclick=\"Increment\">Add</button>",
+        "example": "<button type=\"button\" @onclick=\"Increment\">Count: @count</button>\n@code {\n    private int count;\n    private void Increment() => count++;\n}",
+        "detail": "Use an interactive component with Microsoft.AspNetCore.Components.Web imported. Pass the method name without parentheses so it runs on click, not during rendering."
+      }
+    ]
+  },
+  "nestjs": {
+    "name": "NestJS",
+    "aliases": [
+      "nest js",
+      "nest.js",
+      "typescript nest"
+    ],
+    "docs": "https://docs.nestjs.com/controllers",
+    "about": "Declare TypeScript HTTP controllers in NestJS. Register each sample controller in the controllers array of a loaded module.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "@Controller and @Get",
+        "queries": [
+          "create nestjs endpoint",
+          "combine controller prefix and route",
+          "map status handler under info controller",
+          "send status object as nest json"
+        ],
+        "syntax": "@Controller('books')\nexport class BooksController {}",
+        "example": "import { Controller, Get } from '@nestjs/common';\n\n@Controller('info')\nexport class InfoController {\n  @Get('status')\n  status() { return { ready: true }; }\n}",
+        "detail": "Nest combines the controller prefix and method path into /info/status before any global prefix. The returned object is serialized as JSON."
+      },
+      {
+        "id": "param",
+        "title": "@Param with ParseIntPipe",
+        "queries": [
+          "read numeric route id nestjs",
+          "convert path string to number",
+          "typescript number still receives string id",
+          "reject invalid integer before controller method"
+        ],
+        "syntax": "@Param('id', ParseIntPipe) id: number",
+        "example": "import { Controller, Get, Param, ParseIntPipe } from '@nestjs/common';\n\n@Controller('books')\nexport class BooksController {\n  @Get(':id')\n  one(@Param('id', ParseIntPipe) id: number) { return { id }; }\n}",
+        "detail": "The pipe converts the segment before the method runs and rejects invalid integers. A TypeScript number annotation alone does not perform runtime conversion."
+      },
+      {
+        "id": "query",
+        "title": "@Query",
+        "queries": [
+          "read query string nestjs",
+          "optional search term controller",
+          "get term from query not path",
+          "fallback when term parameter is omitted"
+        ],
+        "syntax": "@Query('q') q?: string",
+        "example": "import { Controller, Get, Query } from '@nestjs/common';\n\n@Controller('search')\nexport class SearchController {\n  @Get()\n  search(@Query('term') term = '') { return { term }; }\n}",
+        "detail": "The decorator selects term from the request query, not the path. The default handles an omitted key but does not validate repeated values."
+      }
+    ]
+  },
+  "rails": {
+    "name": "Ruby on Rails",
+    "aliases": [
+      "rails",
+      "ror",
+      "active record"
+    ],
+    "docs": "https://guides.rubyonrails.org/",
+    "about": "Route requests and read records in Rails 8. Query examples assume a configured Rails console and a migrated Book model with id, title and published columns.",
+    "cards": [
+      {
+        "id": "resources",
+        "title": "resources",
+        "queries": [
+          "define read only rails routes",
+          "generate index and show paths",
+          "books routes for index and show only",
+          "map book list and detail requests"
+        ],
+        "syntax": "resources :books, only: [:index]",
+        "example": "resources :books, only: %i[index show]",
+        "detail": "Place this inside Rails.application.routes.draw in config/routes.rb. It maps collection and individual GET requests to BooksController; the actions must exist separately."
+      },
+      {
+        "id": "where",
+        "title": "where",
+        "queries": [
+          "filter published books rails",
+          "active record order and limit",
+          "first five published books by title",
+          "load limited book relation into array"
+        ],
+        "syntax": "Book.where(published: true)",
+        "example": "Book.where(published: true).order(:title).limit(5).to_a",
+        "detail": "The relation selects published rows in title order. Calling to_a loads up to five records, not the entire table."
+      },
+      {
+        "id": "find",
+        "title": "find_by",
+        "queries": [
+          "find one row by id rails",
+          "return nil instead of recordnotfound",
+          "skip title when book is missing",
+          "look up book without raising exception"
+        ],
+        "syntax": "Book.find_by(id: 1)",
+        "example": "Book.find_by(id: 7)&.title",
+        "detail": "find_by returns nil when there is no match. Safe navigation skips the title call in that case."
+      },
+      {
+        "id": "pluck",
+        "title": "pluck",
+        "queries": [
+          "get only book titles",
+          "rails select column as array",
+          "fetch column pairs without model instances",
+          "order records before extracting column values"
+        ],
+        "syntax": "Book.pluck(:title)",
+        "example": "Book.order(:id).limit(10).pluck(:id, :title)",
+        "detail": "This reads pairs of values without building Book instances. Apply ordering and limits before pluck because it returns an array."
+      }
+    ]
+  },
+  "graphql": {
+    "name": "GraphQL",
+    "aliases": [
+      "gql",
+      "graphql queries"
+    ],
+    "docs": "https://graphql.org/learn/queries/",
+    "about": "Write read-only GraphQL documents for a sample schema with Query.book(id: ID!): Book, Query.books: [Book!]! and Book fields id: ID! and title: String!.",
+    "cards": [
+      {
+        "id": "selection",
+        "title": "query",
+        "queries": [
+          "fetch selected graphql fields",
+          "object must have selection of subfields",
+          "request title inside book field",
+          "check for null before reading title"
+        ],
+        "syntax": "query Titles { books { title } }",
+        "example": "query OneBook { book(id: \"1\") { id title } }",
+        "detail": "The selection lists the fields requested from Book. Because book is nullable, check for a null value before reading its title."
+      },
+      {
+        "id": "variables",
+        "title": "query variables",
+        "queries": [
+          "pass dynamic id to graphql",
+          "required variable not provided",
+          "default book id when variable omitted",
+          "variables object key without dollar sign"
+        ],
+        "syntax": "query ById($id: ID!) { book(id: $id) { title } }",
+        "example": "query Preview($id: ID! = \"2\") { book(id: $id) { id title } }",
+        "detail": "The default supplies an ID when the variable is omitted. To override it, pass a separate variables object such as {\"id\":\"5\"}, without a dollar sign on the key."
+      },
+      {
+        "id": "alias",
+        "title": "Field aliases",
+        "queries": [
+          "rename graphql result key",
+          "same field different arguments conflict",
+          "query two book ids at once",
+          "give each book a separate key"
+        ],
+        "syntax": "query Shelf { shelf: books { title } }",
+        "example": "query Pair { first: book(id: \"1\") { title } second: book(id: \"2\") { title } }",
+        "detail": "Aliases give the two book selections different response keys. Without them, the differing arguments would conflict under the same key."
+      },
+      {
+        "id": "include",
+        "title": "@include",
+        "queries": [
+          "conditionally fetch graphql field",
+          "toggle title with boolean variable",
+          "omit title when full is false",
+          "missing title instead of null"
+        ],
+        "syntax": "query List($show: Boolean!) { books { id title @include(if: $show) } }",
+        "example": "query Compact($full: Boolean! = false) { book(id: \"3\") { id title @include(if: $full) } }",
+        "detail": "With full set to false, title is omitted rather than returned as null. The directive requires a Boolean, not a quoted string."
+      }
+    ]
+  },
+  "prisma": {
+    "name": "Prisma Client",
+    "aliases": [
+      "prisma orm",
+      "prisma js"
+    ],
+    "docs": "https://www.prisma.io/docs/orm/prisma-client/queries",
+    "about": "Read a local relational database with a generated Prisma Client instance named prisma. Assume an async TypeScript context and a Book model with id Int @id, title String and published Boolean.",
+    "cards": [
+      {
+        "id": "unique",
+        "title": "findUnique",
+        "queries": [
+          "get prisma record by id",
+          "handle missing unique row",
+          "select title only by primary key",
+          "check for null before accessing book title"
+        ],
+        "syntax": "await prisma.book.findUnique({ where: { id: 1 } });",
+        "example": "const book = await prisma.book.findUnique({ where: { id: 7 }, select: { title: true } });",
+        "detail": "The primary key identifies at most one book. Check for null before reading book.title; the selection excludes id."
+      },
+      {
+        "id": "many",
+        "title": "findMany",
+        "queries": [
+          "filter published records prisma",
+          "sort books alphabetically",
+          "break title ties with book id",
+          "first five published books alphabetically"
+        ],
+        "syntax": "await prisma.book.findMany({ where: { published: true } });",
+        "example": "const books = await prisma.book.findMany({ where: { published: true }, orderBy: [{ title: 'asc' }, { id: 'asc' }], take: 5 });",
+        "detail": "This returns up to five published books. Ordering by id after title gives books with identical titles a consistent order."
+      },
+      {
+        "id": "page",
+        "title": "skip and take",
+        "queries": [
+          "fetch second page prisma",
+          "offset pagination example",
+          "skip ten rows take ten ids",
+          "prisma skip counts rows not pages"
+        ],
+        "syntax": "await prisma.book.findMany({ orderBy: { id: 'asc' }, skip: 5, take: 5 });",
+        "example": "const page = await prisma.book.findMany({ orderBy: { id: 'asc' }, skip: 10, take: 10, select: { id: true } });",
+        "detail": "Skip the first ten rows to read the second ten-row page of IDs. Use a stable order and remember that skip counts rows, not pages."
+      },
+      {
+        "id": "count",
+        "title": "count",
+        "queries": [
+          "count matching rows prisma",
+          "how many unpublished books",
+          "total unpublished books without fetching records",
+          "prisma count when nothing matches"
+        ],
+        "syntax": "await prisma.book.count();",
+        "example": "const drafts = await prisma.book.count({ where: { published: false } });",
+        "detail": "This asks the database for a count without loading the books. With no select option the result is a number, including zero when nothing matches."
+      }
+    ]
+  },
+  "mongoose": {
+    "name": "Mongoose",
+    "aliases": [
+      "mongoose js",
+      "mongodb odm"
+    ],
+    "docs": "https://mongoosejs.com/docs/guide.html",
+    "about": "Define and inspect Mongoose documents in Node.js ES modules without a database connection. Later examples use the Book model from the model card.",
+    "cards": [
+      {
+        "id": "model",
+        "title": "mongoose.model",
+        "queries": [
+          "define mongoose schema",
+          "create book model node",
+          "require title but allow missing pages",
+          "register book schema once per connection"
+        ],
+        "syntax": "mongoose.model('Book', schema);",
+        "example": "import mongoose from 'mongoose';\nconst schema = new mongoose.Schema({ title: { type: String, required: true }, pages: { type: Number, min: 1 } });\nconst Book = mongoose.model('Book', schema);",
+        "detail": "The schema requires a title and allows an optional positive page count. Compile the model once per connection to avoid registering a different schema under the same name."
+      },
+      {
+        "id": "document",
+        "title": "new Model()",
+        "queries": [
+          "create unsaved mongoose document",
+          "cast numeric string to number",
+          "instantiate book in memory without saving",
+          "page count string becomes number automatically"
+        ],
+        "syntax": "const book = new Book({ title: 'Rivers' });",
+        "example": "const draft = new Book({ title: 'Maps', pages: '24' });\nconst pageCount = draft.pages;",
+        "detail": "The Book schema casts a valid numeric string to a number during construction. This creates an in-memory document without saving it."
+      },
+      {
+        "id": "validation",
+        "title": "validateSync()",
+        "queries": [
+          "check mongoose document locally",
+          "read required field error",
+          "inspect title and page validation errors",
+          "check book without running async validators"
+        ],
+        "syntax": "const error = book.validateSync();",
+        "example": "const invalid = new Book({ pages: 0 });\nconst problem = invalid.validateSync();\nconst message = problem?.errors.title?.message;",
+        "detail": "The sample Book violates both the required title and minimum pages rules. Synchronous validation skips async validators and returns undefined on success."
+      },
+      {
+        "id": "object",
+        "title": "toObject()",
+        "queries": [
+          "convert mongoose document to plain object",
+          "remove id from local copy",
+          "copy book fields without changing document",
+          "get plain object not json string"
+        ],
+        "syntax": "const data = book.toObject();",
+        "example": "const item = new Book({ title: 'Trails' });\nconst { _id, ...fields } = item.toObject();",
+        "detail": "toObject creates a plain object rather than a JSON string. Destructuring leaves _id out of fields without changing the document."
+      }
+    ]
+  },
+  "sqlalchemy": {
+    "name": "SQLAlchemy",
+    "aliases": [
+      "sql alchemy",
+      "sqlalchemy core",
+      "python sql"
+    ],
+    "docs": "https://docs.sqlalchemy.org/en/20/tutorial/",
+    "about": "Build SQLAlchemy 2.0 Core expressions in Python and run small SQLite queries in memory without a database file.",
+    "cards": [
+      {
+        "id": "engine",
+        "title": "create_engine",
+        "queries": [
+          "create in memory sqlite engine",
+          "sqlalchemy connection context",
+          "when does sqlite engine actually connect",
+          "reuse connection for in memory database"
+        ],
+        "syntax": "engine = create_engine('sqlite+pysqlite:///:memory:')",
+        "example": "from sqlalchemy import create_engine, text\nengine = create_engine('sqlite+pysqlite:///:memory:')\nwith engine.connect() as conn:\n    value = conn.execute(text('SELECT 7')).scalar_one()",
+        "detail": "Creating the engine defers opening SQLite until a connection is needed. Keep related in-memory operations on the same connection because another database connection can have separate state."
+      },
+      {
+        "id": "bind",
+        "title": "text()",
+        "queries": [
+          "bind named sql parameters python",
+          "not an executable object raw sql",
+          "parameter dictionary keys without colon",
+          "wrap sql string for connection execute"
+        ],
+        "syntax": "text('SELECT :value')",
+        "example": "from sqlalchemy import create_engine, text\nwith create_engine('sqlite://').connect() as conn:\n    size = conn.execute(text('SELECT length(:word)'), {'word': 'river'}).scalar_one()",
+        "detail": "Wrap textual SQL in text() for Connection.execute(). The SQL placeholder includes a colon, but the parameter dictionary key does not."
+      },
+      {
+        "id": "select",
+        "title": "select().where()",
+        "queries": [
+          "build select statement sqlalchemy",
+          "filter table without executing query",
+          "preview generated sql with placeholders",
+          "describe columns without creating physical table"
+        ],
+        "syntax": "select(books.c.title).where(books.c.id == 1)",
+        "example": "from sqlalchemy import column, select, table\nbooks = table('books', column('id'), column('title'))\nstmt = select(books.c.title).where(books.c.id > 5).order_by(books.c.id)\nsql = str(stmt)",
+        "detail": "The lightweight table describes column names for building SQL, not a physical table. Converting the statement to a string shows placeholders and does not execute it."
+      },
+      {
+        "id": "scalars",
+        "title": "Result.scalars()",
+        "queries": [
+          "get flat list instead of rows",
+          "extract first column sqlalchemy",
+          "collect single column values without tuples",
+          "get scalar values before consuming result"
+        ],
+        "syntax": "values = result.scalars().all()",
+        "example": "from sqlalchemy import create_engine, literal, select, union_all\nstmt = union_all(select(literal('tea')), select(literal('milk')))\nwith create_engine('sqlite://').connect() as conn:\n    names = conn.execute(stmt).scalars().all()",
+        "detail": "scalars selects the first column of each row by default. Use it before consuming the result; all() exhausts the remaining rows."
+      }
+    ]
+  },
+  "dotnet": {
+    "name": ".NET CLI",
+    "aliases": [
+      "dotnet cli",
+      ".net sdk",
+      "dotnet command"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet",
+    "about": "Inspect local .NET SDKs, runtimes and command options with the cross-platform dotnet CLI.",
+    "cards": [
+      {
+        "id": "version",
+        "title": "dotnet --version",
+        "queries": [
+          "check active dotnet sdk version",
+          "why does sdk version change by folder",
+          "which sdk does this directory select",
+          "check sdk chosen by global json"
+        ],
+        "syntax": "dotnet --version",
+        "example": "dotnet --info",
+        "detail": "With an SDK installed, --version reports the SDK selected in the current directory. Use --info for more context and check whether a global.json influences selection."
+      },
+      {
+        "id": "sdks",
+        "title": "dotnet --list-sdks",
+        "queries": [
+          "list installed sdk versions",
+          "where are dotnet sdks installed",
+          "show all sdk base paths",
+          "filter local sdks by architecture"
+        ],
+        "syntax": "dotnet --list-sdks",
+        "example": "dotnet --list-sdks --arch x64",
+        "detail": "The list includes SDK versions and base paths. The --arch filter requires .NET 10 or later; older hosts list SDKs for the running architecture."
+      },
+      {
+        "id": "runtimes",
+        "title": "dotnet --list-runtimes",
+        "queries": [
+          "check installed .net runtimes",
+          "is asp.net core shared framework present",
+          "list shared frameworks not sdks",
+          "look for local web runtime versions"
+        ],
+        "syntax": "dotnet --list-runtimes",
+        "example": "dotnet --list-runtimes --arch arm64",
+        "detail": "Look for Microsoft.AspNetCore.App when checking web runtime availability. The architecture option requires .NET 10 or later; runtime entries are not SDKs."
+      },
+      {
+        "id": "help",
+        "title": "dotnet --help",
+        "queries": [
+          "show dotnet cli commands",
+          "see build flags without compiling",
+          "look up local dotnet subcommands",
+          "read build options in terminal"
+        ],
+        "syntax": "dotnet --help",
+        "example": "dotnet build --help",
+        "detail": "With the SDK available, placing --help after a command prints its local options. This does not compile a project or restore packages."
+      }
+    ],
+    "sections": [
+      "Tools"
+    ]
+  }
+}

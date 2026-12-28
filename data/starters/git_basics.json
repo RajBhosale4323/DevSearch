@@ -1,0 +1,130 @@
+[
+  {
+    "id": "remote-add",
+    "title": "git remote add origin",
+    "queries": [
+      "connect local repo to github",
+      "add remote",
+      "git remote add",
+      "link project to github",
+      "add origin",
+      "set origin",
+      "add github remote",
+      "connect github repository",
+      "remote add origin",
+      "connect local folder to github"
+    ],
+    "syntax": "git remote add <name> <url>",
+    "example": "git remote add origin https://github.com/RajBhosale4323/DevSearch",
+    "detail": "Connect an existing local Git repository to DevSearch on GitHub. Check git remote -v first. Only add origin if that name is free. This saves a URL locally; it does not upload code.",
+    "source": "https://docs.github.com/en/get-started/git-basics/managing-remote-repositories"
+  },
+  {
+    "id": "remote-list",
+    "title": "git remote -v",
+    "queries": [
+      "list remotes",
+      "check github remote",
+      "show remote urls",
+      "view origin",
+      "which repo is connected",
+      "show fetch and push urls"
+    ],
+    "syntax": "git remote --verbose",
+    "example": "git remote -v",
+    "detail": "Check which GitHub repository this project points to. Compare the fetch and push URLs before sharing work. No lines means no remotes are configured.",
+    "source": "https://git-scm.com/docs/git-remote"
+  },
+  {
+    "id": "remote-get",
+    "title": "git remote get-url origin",
+    "queries": [
+      "get origin url",
+      "show github url",
+      "what is my repository url",
+      "check remote origin",
+      "get-url origin"
+    ],
+    "syntax": "git remote get-url <name>",
+    "example": "git remote get-url origin",
+    "detail": "Read the fetch URL of the remote named origin in this repository. If Git cannot find it, check the names with git remote -v.",
+    "source": "https://git-scm.com/docs/git-remote"
+  },
+  {
+    "id": "remote-change",
+    "title": "git remote set-url origin",
+    "queries": [
+      "remote origin already exists",
+      "error: remote origin already exists.",
+      "change origin url",
+      "update github remote",
+      "fix wrong origin",
+      "replace remote url",
+      "git remote set-url"
+    ],
+    "syntax": "git remote set-url <name> <new-url>",
+    "example": "git remote set-url origin https://github.com/RajBhosale4323/DevSearch",
+    "detail": "If origin already exists, inspect its current URL first. Leave it alone if it is correct. Only use set-url if you intend to change this project’s destination to DevSearch.",
+    "source": "https://docs.github.com/en/get-started/git-basics/managing-remote-repositories"
+  },
+  {
+    "id": "init-main",
+    "title": "git init -b main",
+    "queries": [
+      "start a repository",
+      "create local repo",
+      "git init example",
+      "initialize fresh git folder",
+      "not a git repository"
+    ],
+    "syntax": "git init -b <initial-branch>",
+    "example": "git init -b main",
+    "detail": "From a new practice folder, create a local Git repository whose first branch will be main. This does not make a GitHub repository. Do not reinitialize a cloned project.",
+    "source": "https://git-scm.com/docs/git-init"
+  },
+  {
+    "id": "add-readme",
+    "title": "git add README.md",
+    "queries": [
+      "stage one file",
+      "stage a readme",
+      "stage changes for commit",
+      "git add example",
+      "add file to index"
+    ],
+    "syntax": "git add -- <path>",
+    "example": "git add -- README.md",
+    "detail": "After editing README.md in a practice repository, stage its current contents for the next commit. Check git diff --staged. Edits made later are not included automatically.",
+    "source": "https://git-scm.com/docs/git-add"
+  },
+  {
+    "id": "commit-preview",
+    "title": "git commit --dry-run",
+    "queries": [
+      "preview commit without saving",
+      "what would git commit",
+      "dry run commit",
+      "check before committing",
+      "see next commit summary"
+    ],
+    "syntax": "git commit --dry-run [--short]",
+    "example": "git commit --dry-run --short",
+    "detail": "See the short status summary before recording a commit. This is a preview. It does not create a commit or send anything to GitHub.",
+    "source": "https://git-scm.com/docs/git-commit"
+  },
+  {
+    "id": "clone-example",
+    "title": "git clone into a new folder",
+    "queries": [
+      "download a github project",
+      "git clone example",
+      "copy a repository locally",
+      "clone devsearch",
+      "get existing project from github"
+    ],
+    "syntax": "git clone <url> <folder>",
+    "example": "git clone https://github.com/RajBhosale4323/DevSearch devsearch-practice",
+    "detail": "Use this when the project is already on GitHub and you want a local copy. It downloads files into a new folder and normally sets up origin for you.",
+    "source": "https://git-scm.com/docs/git-clone"
+  }
+]

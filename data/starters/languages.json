@@ -1,0 +1,1043 @@
+{
+  "lua": {
+    "name": "Lua",
+    "aliases": [
+      "lua scripting",
+      "lua 5.4"
+    ],
+    "docs": "https://www.lua.org/manual/5.4/manual.html",
+    "about": "Work with sequences, strings and tables in Lua 5.4.",
+    "cards": [
+      {
+        "id": "ipairs",
+        "title": "ipairs",
+        "queries": [
+          "loop over a list",
+          "lua array index",
+          "array loop stops at first gap",
+          "iterate array starting at 1"
+        ],
+        "syntax": "for i, v in ipairs({4, 8}) do print(i, v) end",
+        "example": "local colors = {'red', 'blue'}\nfor i, color in ipairs(colors) do print(i, color) end",
+        "detail": "Iteration starts at index 1 and stops at the first missing entry. Use a dense sequence to visit every item."
+      },
+      {
+        "id": "concat",
+        "title": "table.concat",
+        "queries": [
+          "join strings with commas",
+          "list to string",
+          "put commas between table entries",
+          "combine numbers into one string"
+        ],
+        "syntax": "table.concat({'a', 'b'}, ',')",
+        "example": "print(table.concat({'home', 'docs'}, '/'))",
+        "detail": "The separator goes between entries. Each entry in the selected range must be a string or number."
+      },
+      {
+        "id": "match",
+        "title": "string.match",
+        "queries": [
+          "extract digits from text",
+          "lua pattern capture",
+          "capture only the number in text",
+          "string pattern returns nil"
+        ],
+        "syntax": "string.match('item42', '%d+')",
+        "example": "local n = string.match('page=17', 'page=(%d+)')\nprint(tonumber(n))",
+        "detail": "Parentheses capture the digits rather than the full match. Check for nil if the input might not match."
+      },
+      {
+        "id": "pairs",
+        "title": "pairs",
+        "queries": [
+          "print dictionary keys and values",
+          "iterate unordered table",
+          "loop through named table fields",
+          "why table keys change order"
+        ],
+        "syntax": "for k, v in pairs({a=1}) do print(k, v) end",
+        "example": "local stock = {apples=2, pears=3}\nfor fruit, count in pairs(stock) do print(fruit, count) end",
+        "detail": "Use pairs for a table with named keys. The order of keys is not guaranteed."
+      }
+    ]
+  },
+  "assembly": {
+    "name": "Assembly",
+    "aliases": [
+      "asm",
+      "x86-64 nasm",
+      "amd64 assembly"
+    ],
+    "docs": "https://www.nasm.us/doc/nasmdoc3.html",
+    "about": "Practice register-only instructions in x86-64 NASM syntax, with the destination first.",
+    "cards": [
+      {
+        "id": "mov",
+        "title": "MOV",
+        "queries": [
+          "copy one register to another",
+          "nasm operand size mismatch",
+          "does mov clear the source register",
+          "copy between registers of matching width"
+        ],
+        "syntax": "mov rax, rbx",
+        "example": "mov r8, r9\nmov r10, r8",
+        "detail": "In 64-bit mode MOV copies the source without clearing it. Use matching widths for both registers."
+      },
+      {
+        "id": "add",
+        "title": "ADD",
+        "queries": [
+          "add two registers",
+          "x64 integer addition",
+          "which register holds the sum",
+          "sum registers without losing either input"
+        ],
+        "syntax": "add rax, rcx",
+        "example": "mov rdx, r8\nadd rdx, r9",
+        "detail": "The sum replaces the destination. Copy the first input to a spare register to preserve both inputs."
+      },
+      {
+        "id": "sub",
+        "title": "SUB",
+        "queries": [
+          "subtract register values",
+          "nasm subtraction order",
+          "subtract r11 from rcx",
+          "which register stores the difference"
+        ],
+        "syntax": "sub rax, rbx",
+        "example": "mov rcx, r10\nsub rcx, r11",
+        "detail": "SUB subtracts the right operand from the left. The example leaves the difference in RCX, not R11."
+      },
+      {
+        "id": "xor",
+        "title": "XOR",
+        "queries": [
+          "clear a register",
+          "zero eax vs rax",
+          "xor a register with itself",
+          "does zeroing r8d clear all r8"
+        ],
+        "syntax": "xor rax, rax",
+        "example": "xor r8d, r8d",
+        "detail": "A register XORed with itself becomes zero. In 64-bit mode writing R8D also clears the upper half of R8."
+      }
+    ]
+  },
+  "dart": {
+    "name": "Dart",
+    "aliases": [
+      "dartlang",
+      "dart 3"
+    ],
+    "docs": "https://api.dart.dev/dart-core/",
+    "about": "Transform collections and parse text with Dart 3 core types.",
+    "cards": [
+      {
+        "id": "map",
+        "title": "Iterable.map",
+        "queries": [
+          "double each list item",
+          "mapped iterable to list",
+          "multiply list values by two",
+          "when does lazy map run"
+        ],
+        "syntax": "[1, 2].map((n) => n * 2).toList()",
+        "example": "void main() {\n  print(['a', 'b'].map((s) => s.toUpperCase()).toList());\n}",
+        "detail": "map describes a lazy transformation. Call toList to compute and store the results now."
+      },
+      {
+        "id": "where",
+        "title": "Iterable.where",
+        "queries": [
+          "filter a list",
+          "keep even numbers",
+          "exclude odd numbers from results",
+          "filter without changing original list"
+        ],
+        "syntax": "[2, 3, 4].where((n) => n.isEven)",
+        "example": "void main() {\n  final sizes = [3, 7, 10];\n  print(sizes.where((n) => n > 5).toList());\n}",
+        "detail": "Only elements whose test returns true are kept. The original list is unchanged."
+      },
+      {
+        "id": "parse",
+        "title": "int.tryParse",
+        "queries": [
+          "convert string to integer",
+          "avoid FormatException",
+          "return null for invalid integer text",
+          "fallback when integer parsing fails"
+        ],
+        "syntax": "int.tryParse('42')",
+        "example": "void main() {\n  final count = int.tryParse('unknown') ?? 0;\n  print(count);\n}",
+        "detail": "Invalid integer text produces null. Use a fallback only if it makes sense to treat invalid input as that value."
+      },
+      {
+        "id": "join",
+        "title": "Iterable.join",
+        "queries": [
+          "combine words into text",
+          "list separator",
+          "put text between list elements",
+          "combine numbers without zero padding"
+        ],
+        "syntax": "['a', 'b'].join(', ')",
+        "example": "void main() {\n  print([2026, 12, 23].join('-'));\n}",
+        "detail": "join converts each element to a string and inserts the separator between elements. It does not pad numbers."
+      }
+    ]
+  },
+  "r": {
+    "name": "R",
+    "aliases": [
+      "base r",
+      "r language",
+      "rstats"
+    ],
+    "docs": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/00Index.html",
+    "about": "Build, subset and summarize vectors and data frames using base R.",
+    "cards": [
+      {
+        "id": "frame",
+        "title": "data.frame",
+        "queries": [
+          "create a table from vectors",
+          "differing number of rows",
+          "use vectors as named columns",
+          "why shorter column values repeat"
+        ],
+        "syntax": "data.frame(id = 1:2, score = c(7, 9))",
+        "example": "pets <- data.frame(name = c('Pip', 'Dot'), age = c(2, 5))\nprint(pets$age)",
+        "detail": "Named arguments become columns, and $ selects one column. Use equal lengths to avoid accidental recycling or a row count error.",
+        "source": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/data.frame.html"
+      },
+      {
+        "id": "subset",
+        "title": "subset",
+        "queries": [
+          "filter rows by condition",
+          "select data frame columns",
+          "use column names in row tests",
+          "why subset drops na rows"
+        ],
+        "syntax": "subset(data.frame(x = 1:4), x > 2)",
+        "example": "d <- data.frame(item = c('pen', 'pad'), qty = c(0, 4))\nsubset(d, qty > 0, select = item)",
+        "detail": "The condition can use column names directly. Rows where it evaluates to NA are dropped.",
+        "source": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/subset.html"
+      },
+      {
+        "id": "mean",
+        "title": "mean",
+        "queries": [
+          "calculate average",
+          "mean returns NA",
+          "ignore missing numbers when averaging",
+          "average of all missing values"
+        ],
+        "syntax": "mean(c(2, 4, 6))",
+        "example": "scores <- c(8, NA, 10)\nmean(scores, na.rm = TRUE)",
+        "detail": "na.rm discards missing values before averaging. If no numbers remain, the result is NaN.",
+        "source": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/mean.html"
+      },
+      {
+        "id": "table",
+        "title": "table",
+        "queries": [
+          "count occurrences in vector",
+          "frequency table including missing values",
+          "tally observations by category",
+          "why category counts exclude na"
+        ],
+        "syntax": "table(c('a', 'b', 'a'))",
+        "example": "votes <- c('yes', NA, 'no', 'yes')\ntable(votes, useNA = 'ifany')",
+        "detail": "table counts observations by category. The default omits NA, so request a missing-value count explicitly.",
+        "source": "https://stat.ethz.ch/R-manual/R-devel/library/base/html/table.html"
+      }
+    ]
+  },
+  "perl": {
+    "name": "Perl",
+    "aliases": [
+      "perl 5",
+      "perl scripting"
+    ],
+    "docs": "https://perldoc.perl.org/perlfunc",
+    "about": "Split text, transform lists and inspect hashes with Perl 5 built-ins.",
+    "cards": [
+      {
+        "id": "split",
+        "title": "split",
+        "queries": [
+          "split string into array",
+          "missing trailing empty field",
+          "keep blank fields after last delimiter",
+          "negative limit when splitting text"
+        ],
+        "syntax": "my @parts = split /,/, 'a,b';",
+        "example": "my @fields = split /:/, 'a:b:', -1;\nprint scalar(@fields), \"\n\";",
+        "detail": "The delimiter is a pattern. A negative limit keeps trailing empty fields that would otherwise disappear."
+      },
+      {
+        "id": "map",
+        "title": "map",
+        "queries": [
+          "transform every array element",
+          "perl default variable",
+          "build new list from block results",
+          "current item inside map block"
+        ],
+        "syntax": "my @twice = map { $_ * 2 } (1, 2);",
+        "example": "my @names = map { uc($_) } qw(ada sam);\nprint join(', ', @names);",
+        "detail": "Inside the block $_ refers to the current item. The block's returned values form a new list."
+      },
+      {
+        "id": "grep",
+        "title": "grep",
+        "queries": [
+          "filter array by condition",
+          "select matching words",
+          "count array items passing a test",
+          "grep scalar versus list context"
+        ],
+        "syntax": "my @large = grep { $_ > 3 } (2, 5, 8);",
+        "example": "my @words = grep { /^b/ } qw(ant bee bat);\nprint join(' ', @words);",
+        "detail": "In list context grep keeps items that pass the test. In scalar context it returns the number of matches."
+      },
+      {
+        "id": "keys",
+        "title": "keys",
+        "queries": [
+          "list hash keys",
+          "print hash in sorted order",
+          "alphabetize hash keys before printing",
+          "why hash key order varies"
+        ],
+        "syntax": "my %h = (x => 1); my @keys = keys %h;",
+        "example": "my %cost = (pear => 3, apple => 2);\nfor my $k (sort keys %cost) { print \"$k: $cost{$k}\\n\"; }",
+        "detail": "keys returns hash keys in no guaranteed order. Sort them before printing for consistent ordering."
+      }
+    ]
+  },
+  "scala": {
+    "name": "Scala",
+    "aliases": [
+      "scala 3",
+      "scala collections"
+    ],
+    "docs": "https://docs.scala-lang.org/overviews/collections-2.13/introduction.html",
+    "about": "Use the standard immutable collections shared by Scala 2.13 and Scala 3 in the REPL.",
+    "cards": [
+      {
+        "id": "map",
+        "title": "List.map",
+        "queries": [
+          "transform list values",
+          "scala underscore shorthand",
+          "apply function once per list item",
+          "underscore as map function argument"
+        ],
+        "syntax": "List(1, 2).map(_ + 1)",
+        "example": "println(List(\"red\", \"blue\").map(word => word.length))",
+        "detail": "map returns a new list with one result per input. A single underscore can stand for the function argument."
+      },
+      {
+        "id": "filter",
+        "title": "List.filter",
+        "queries": [
+          "keep positive numbers",
+          "filter list with predicate",
+          "exclude zero and negative list values",
+          "list filter with no matches"
+        ],
+        "syntax": "List(-2, 0, 3).filter(_ > 0)",
+        "example": "println(List(1, 2, 3, 4).filter(n => n % 2 == 0))",
+        "detail": "The test must return a Boolean. If nothing passes, the result is an empty list."
+      },
+      {
+        "id": "fold",
+        "title": "List.foldLeft",
+        "queries": [
+          "accumulate a total",
+          "reduce empty list safely",
+          "sum list from a starting value",
+          "why start list multiplication at 1"
+        ],
+        "syntax": "List(1, 2, 3).foldLeft(0)(_ + _)",
+        "example": "println(List(2, 3, 4).foldLeft(1)((product, n) => product * n))",
+        "detail": "The first argument supplies the starting value, which is also returned for an empty list. Start multiplication at 1 rather than 0."
+      },
+      {
+        "id": "lookup",
+        "title": "Map.getOrElse",
+        "queries": [
+          "read dictionary with default",
+          "missing map key",
+          "fallback without adding a map entry",
+          "return default for absent key"
+        ],
+        "syntax": "Map(\"a\" -> 1).getOrElse(\"b\", 0)",
+        "example": "val prices = Map(\"tea\" -> 3)\nprintln(prices.getOrElse(\"coffee\", -1))",
+        "detail": "A missing key returns the fallback without inserting it. Choose a fallback distinct from valid values if absence matters."
+      }
+    ]
+  },
+  "julia": {
+    "name": "Julia",
+    "aliases": [
+      "julialang",
+      "julia language"
+    ],
+    "docs": "https://docs.julialang.org/en/v1/base/arrays/",
+    "about": "Create, reshape and search arrays in Julia 1.x.",
+    "cards": [
+      {
+        "id": "zeros",
+        "title": "zeros",
+        "queries": [
+          "create zero matrix",
+          "initialize integer array",
+          "fill matrix with integer zeros",
+          "why are zeros float64"
+        ],
+        "syntax": "zeros(2, 3)",
+        "example": "a = zeros(Int, 3, 2)\nprintln(eltype(a))",
+        "detail": "Dimensions specify rows then columns for a matrix. Omit the element type and zeros uses Float64."
+      },
+      {
+        "id": "reshape",
+        "title": "reshape",
+        "queries": [
+          "vector to matrix",
+          "reshape dimension mismatch",
+          "arrange vector elements down columns first",
+          "matrix dimensions must fit vector length"
+        ],
+        "syntax": "reshape(1:6, 2, 3)",
+        "example": "a = reshape([1, 2, 3, 4], 2, 2)\nprintln(a[:, 1])",
+        "detail": "Julia fills columns first. The new dimensions must account for every element exactly once."
+      },
+      {
+        "id": "findall",
+        "title": "findall",
+        "queries": [
+          "find matching indices",
+          "positions of positive values",
+          "which vector entries exceed zero",
+          "return indices instead of matching numbers"
+        ],
+        "syntax": "findall(x -> x > 0, [-1, 3, 0])",
+        "example": "v = [5, 8, 7, 2]\nprintln(findall(iseven, v))",
+        "detail": "The result contains indices, not the matching values. Ordinary Julia vectors start at index 1."
+      }
+    ]
+  },
+  "zig": {
+    "name": "Zig",
+    "aliases": [
+      "ziglang",
+      "zig language"
+    ],
+    "docs": "https://ziglang.org/documentation/0.14.1/",
+    "about": "Practice slices, optional values and integer casts in Zig 0.14.1 test blocks.",
+    "cards": [
+      {
+        "id": "slice",
+        "title": "array[start..end]",
+        "queries": [
+          "take part of an array",
+          "zig slice end index",
+          "does array slice include last bound",
+          "slice gives fixed array pointer"
+        ],
+        "syntax": "const part = items[0..2];",
+        "example": "test \"middle\" {\n    const items = [_]u8{ 3, 5, 7 };\n    const part = items[1..3];\n    if (part[0] != 5) return error.WrongItem;\n}",
+        "detail": "The start is included and the end is excluded. With both bounds known at compile time the result can be a pointer to a fixed-size array."
+      },
+      {
+        "id": "orelse",
+        "title": "orelse",
+        "queries": [
+          "unwrap optional with default",
+          "zig null fallback",
+          "use another value for null u8",
+          "when does optional fallback run"
+        ],
+        "syntax": "const count = maybe_count orelse 0;",
+        "example": "test \"fallback\" {\n    const maybe_count: ?u8 = null;\n    const count = maybe_count orelse 4;\n    if (count != 4) return error.WrongCount;\n}",
+        "detail": "Use orelse on an optional such as ?u8. The right side is evaluated only when the value is null."
+      },
+      {
+        "id": "cast",
+        "title": "@intCast",
+        "queries": [
+          "convert u16 to u8",
+          "intCast must have a known result type",
+          "specify destination type for integer cast",
+          "check u16 fits before narrowing"
+        ],
+        "syntax": "const small: u8 = @intCast(wide);",
+        "example": "test \"narrow\" {\n    const wide: u16 = 200;\n    const small: u8 = @intCast(wide);\n    if (small != 200) return error.WrongValue;\n}",
+        "detail": "The destination annotation tells @intCast which integer type to produce. Check the range first because casting does not clamp oversized values."
+      }
+    ]
+  },
+  "elixir": {
+    "name": "Elixir",
+    "aliases": [
+      "elixir lang",
+      "iex"
+    ],
+    "docs": "https://hexdocs.pm/elixir/Enum.html",
+    "about": "Process lists eagerly with Elixir's Enum module in IEx or scripts.",
+    "cards": [
+      {
+        "id": "map",
+        "title": "Enum.map",
+        "queries": [
+          "change each list item",
+          "elixir capture syntax",
+          "pass one argument function to map",
+          "apply captured function to each item"
+        ],
+        "syntax": "Enum.map([1, 2], &(&1 * 2))",
+        "example": "IO.inspect(Enum.map([\"one\", \"two\"], &String.upcase/1))",
+        "detail": "map calls the function once per item and returns a list. The /1 capture selects a function taking one argument."
+      },
+      {
+        "id": "filter",
+        "title": "Enum.filter",
+        "queries": [
+          "filter a list",
+          "keep even integers",
+          "pipe numbers through an even test",
+          "which filter results count as false"
+        ],
+        "syntax": "Enum.filter([1, 2, 3], fn n -> n > 1 end)",
+        "example": "[2, 3, 4] |> Enum.filter(&(rem(&1, 2) == 0)) |> IO.inspect()",
+        "detail": "The pipe passes the list as the first argument. Only false and nil count as false in the filter test."
+      },
+      {
+        "id": "reduce",
+        "title": "Enum.reduce",
+        "queries": [
+          "sum values with accumulator",
+          "reduce argument order",
+          "item or accumulator first in reduce",
+          "starting sum for empty list"
+        ],
+        "syntax": "Enum.reduce([1, 2], 0, fn n, acc -> n + acc end)",
+        "example": "IO.inspect(Enum.reduce([2, 3, 5], 1, fn n, acc -> n * acc end))",
+        "detail": "The callback receives the item first and the accumulated value second. An empty list returns the supplied initial value."
+      }
+    ]
+  },
+  "haskell": {
+    "name": "Haskell",
+    "aliases": [
+      "ghci",
+      "haskell prelude"
+    ],
+    "docs": "https://hackage.haskell.org/package/base/docs/Prelude.html",
+    "about": "Explore lazy lists with Haskell Prelude functions in GHCi.",
+    "cards": [
+      {
+        "id": "map",
+        "title": "map",
+        "queries": [
+          "apply function to list",
+          "haskell lambda example",
+          "square every number in a list",
+          "does function come before list in map"
+        ],
+        "syntax": "map (+1) [1, 2, 3]",
+        "example": "print (map (\\x -> x * x) [2, 4, 6])",
+        "detail": "map takes the function before the list. The lambda computes one square for each input."
+      },
+      {
+        "id": "filter",
+        "title": "filter",
+        "queries": [
+          "select odd numbers",
+          "list predicate",
+          "keep values greater than 3",
+          "remove even numbers from list"
+        ],
+        "syntax": "filter odd [1..6]",
+        "example": "print (filter (> 3) [1, 5, 2, 8])",
+        "detail": "filter keeps elements that satisfy the predicate. The section (> 3) checks whether each value exceeds 3."
+      },
+      {
+        "id": "take",
+        "title": "take",
+        "queries": [
+          "get first few items",
+          "limit infinite list",
+          "print only part of infinite sequence",
+          "take more elements than list contains"
+        ],
+        "syntax": "take 3 [1..]",
+        "example": "print (take 5 (cycle ['a', 'b']))",
+        "detail": "take asks for at most the specified number of elements. Limit an infinite list before printing it."
+      },
+      {
+        "id": "foldr",
+        "title": "foldr",
+        "queries": [
+          "combine list into one value",
+          "right fold initial value",
+          "reduce list from the right",
+          "foldr base case for empty list"
+        ],
+        "syntax": "foldr (+) 0 [1, 2, 3]",
+        "example": "print (foldr (++) \"\" [\"sun\", \"rise\"])",
+        "detail": "foldr combines each element with the result for the remaining list. For an empty list it returns the supplied base value."
+      }
+    ]
+  },
+  "groovy": {
+    "name": "Groovy",
+    "aliases": [
+      "apache groovy",
+      "groovy scripting"
+    ],
+    "docs": "https://github.com/apache/groovy/blob/master/src/spec/doc/core-gdk.adoc",
+    "about": "Use Groovy collection methods and closures in local scripts.",
+    "cards": [
+      {
+        "id": "collect",
+        "title": "collect",
+        "queries": [
+          "transform a list",
+          "groovy implicit it",
+          "get closure results for every item",
+          "use it inside collect closure"
+        ],
+        "syntax": "[1, 2].collect { it * 2 }",
+        "example": "def names = ['Ada', 'Lin']\nprintln names.collect { name -> name.toUpperCase() }",
+        "detail": "collect returns the result of applying the closure to every element. A one-argument closure can use it instead of naming the parameter."
+      },
+      {
+        "id": "find-all",
+        "title": "findAll",
+        "queries": [
+          "filter list by condition",
+          "find all matching words",
+          "return every match not just first",
+          "find versus findall on lists"
+        ],
+        "syntax": "[2, 5, 8].findAll { it > 4 }",
+        "example": "def words = ['fig', 'plum', 'pear']\nprintln words.findAll { it.startsWith('p') }",
+        "detail": "findAll retains every matching element. Use find instead when only the first match is needed."
+      },
+      {
+        "id": "group-by",
+        "title": "groupBy",
+        "queries": [
+          "group words by length",
+          "create map of lists",
+          "put equal length words together",
+          "group numbers by remainder"
+        ],
+        "syntax": "['a', 'bb'].groupBy { it.size() }",
+        "example": "def nums = [1, 2, 3, 4]\nprintln nums.groupBy { it % 2 }",
+        "detail": "The closure result becomes a map key. Items with the same remainder share a list rather than overwriting one another."
+      }
+    ]
+  },
+  "gdscript": {
+    "name": "GDScript",
+    "aliases": [
+      "godot script",
+      "godot 4 gdscript"
+    ],
+    "docs": "https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_basics.html",
+    "about": "Use typed variables, loops and functions in Godot 4 GDScript scripts attached to a Node.",
+    "cards": [
+      {
+        "id": "var",
+        "title": "var",
+        "queries": [
+          "declare typed variable",
+          "gdscript type inference",
+          "infer integer from initial value 3",
+          "print variable when node becomes ready"
+        ],
+        "syntax": "var score: int = 0",
+        "example": "extends Node\n\nfunc _ready() -> void:\n    var lives := 3\n    print(lives)",
+        "detail": "Attach the script to a Node to print when it becomes ready. The := form infers an integer type from 3."
+      },
+      {
+        "id": "range",
+        "title": "range",
+        "queries": [
+          "repeat a loop five times",
+          "godot for loop step",
+          "count from 0 to 4",
+          "skip numbers using third range argument"
+        ],
+        "syntax": "for i in range(5):\n    print(i)",
+        "example": "extends Node\n\nfunc _ready() -> void:\n    for i in range(2, 9, 2):\n        print(i)",
+        "detail": "Inside a function, range supplies integers up to but excluding the stop value. The third argument sets the step."
+      },
+      {
+        "id": "func",
+        "title": "func",
+        "queries": [
+          "define a function",
+          "typed return value godot",
+          "what does arrow after parameters mean",
+          "return text joined with a number"
+        ],
+        "syntax": "func twice(n: int) -> int:\n    return n * 2",
+        "example": "extends Node\n\nfunc label_for(level: int) -> String:\n    return \"Level \" + str(level)\n\nfunc _ready() -> void:\n    print(label_for(2))",
+        "detail": "The type after the arrow describes the return value. Convert the number with str before joining it to a String."
+      }
+    ]
+  },
+  "matlab": {
+    "name": "MATLAB",
+    "aliases": [
+      "mathworks matlab",
+      "matlab language"
+    ],
+    "docs": "https://www.mathworks.com/help/matlab/matrices-and-arrays.html",
+    "about": "Create, index and calculate with MATLAB matrices in the Command Window.",
+    "cards": [
+      {
+        "id": "zeros",
+        "title": "zeros",
+        "queries": [
+          "make an empty initialized matrix",
+          "preallocate numeric array",
+          "make a column vector of zeros",
+          "why one size gives square matrix"
+        ],
+        "syntax": "A = zeros(2, 3);",
+        "example": "A = zeros(3, 1, 'single');\ndisp(size(A))",
+        "detail": "The first two dimensions specify rows and columns. A single size argument creates a square matrix, not a column vector."
+      },
+      {
+        "id": "index",
+        "title": "A(:,j)",
+        "queries": [
+          "extract a matrix column",
+          "colon indexing",
+          "get all rows of last column",
+          "use end for final column"
+        ],
+        "syntax": "A = [1 2; 3 4]; A(:, 2)",
+        "example": "M = [5 6 7; 8 9 10];\ndisp(M(:, end))",
+        "detail": "The colon selects every row and end selects the last column here. MATLAB indices start at 1."
+      },
+      {
+        "id": "times",
+        "title": "times (.*)",
+        "queries": [
+          "multiply arrays element by element",
+          "dot star vs matrix multiply",
+          "multiply corresponding entries in two arrays",
+          "row times column expands into matrix"
+        ],
+        "syntax": "[1 2] .* [3 4]",
+        "example": "x = [2 3 4];\ndisp(x .* x)",
+        "detail": "The dot makes multiplication element-wise. Check the shapes because a row and a column can expand to a matrix."
+      },
+      {
+        "id": "reshape",
+        "title": "reshape",
+        "queries": [
+          "turn vector into matrix",
+          "infer number of columns",
+          "leave one matrix dimension unspecified",
+          "rearrange elements in column order"
+        ],
+        "syntax": "reshape(1:6, 2, 3)",
+        "example": "B = reshape(1:12, 3, []);\ndisp(B(:, 1))",
+        "detail": "reshape preserves column-wise order. Use [] for one inferred dimension and ensure the element count divides evenly."
+      }
+    ]
+  },
+  "vbnet": {
+    "name": "Visual Basic .NET",
+    "aliases": [
+      "vb.net",
+      "vbnet",
+      "visual basic"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/dotnet/visual-basic/language-reference/",
+    "about": "Write Visual Basic statements and functions for .NET console applications, distinct from Office VBA.",
+    "cards": [
+      {
+        "id": "dim",
+        "title": "Dim",
+        "queries": [
+          "declare a variable",
+          "visual basic integer type",
+          "create local integer inside main",
+          "specify variable type with as"
+        ],
+        "syntax": "Dim count As Integer = 3",
+        "example": "Module Program\n    Sub Main()\n        Dim city As String = \"Pune\"\n        System.Console.WriteLine(city)\n    End Sub\nEnd Module",
+        "detail": "Dim declares a variable and As specifies its type. Inside Main the variable is local to that procedure."
+      },
+      {
+        "id": "for-each",
+        "title": "For Each...Next",
+        "queries": [
+          "loop over array items",
+          "vb net foreach syntax",
+          "visit array values without an index",
+          "does foreach give index or element"
+        ],
+        "syntax": "For Each n As Integer In {1, 2}\n    System.Console.WriteLine(n)\nNext",
+        "example": "Module Program\n    Sub Main()\n        Dim names As String() = {\"Ana\", \"Bo\"}\n        For Each name As String In names\n            System.Console.WriteLine(name)\n        Next\n    End Sub\nEnd Module",
+        "detail": "Place the loop inside a procedure. The loop variable holds each element, not its array index."
+      },
+      {
+        "id": "try-parse",
+        "title": "Integer.TryParse",
+        "queries": [
+          "convert text to number",
+          "avoid invalid integer exception",
+          "why tryparse returns a boolean",
+          "tell valid zero from failed parsing"
+        ],
+        "syntax": "Dim n As Integer\nDim ok As Boolean = Integer.TryParse(\"42\", n)",
+        "example": "Module Program\n    Sub Main()\n        Dim age As Integer\n        If Integer.TryParse(\"18\", age) Then\n            System.Console.WriteLine(age)\n        End If\n    End Sub\nEnd Module",
+        "detail": "TryParse returns a Boolean and writes the parsed number into the second argument. Check the Boolean because zero can also be a valid input."
+      }
+    ]
+  },
+  "vba": {
+    "name": "Visual Basic for Applications",
+    "aliases": [
+      "vba",
+      "office vba",
+      "excel macros"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/office/vba/language/reference/user-interface-help/visual-basic-language-reference",
+    "about": "Inspect in-memory values in an Office VBA standard module using the Immediate window.",
+    "cards": [
+      {
+        "id": "debug-print",
+        "title": "Debug.Print",
+        "queries": [
+          "print variable in macro",
+          "immediate window output",
+          "where does macro debug output appear",
+          "show value without writing worksheet cells"
+        ],
+        "syntax": "Debug.Print \"Hello\"",
+        "example": "Sub ShowTotal()\n    Dim total As Long\n    total = 6 * 7\n    Debug.Print total\nEnd Sub",
+        "detail": "Debug.Print sends the value to the VBA editor's Immediate window. Open that window to see the output rather than looking in a worksheet."
+      },
+      {
+        "id": "split",
+        "title": "Split",
+        "queries": [
+          "separate text into array",
+          "vba first split item",
+          "read field at index 0",
+          "splitting empty string gives empty array"
+        ],
+        "syntax": "Split(\"a,b\", \",\")",
+        "example": "Sub ShowPart()\n    Dim parts() As String\n    parts = Split(\"red|blue\", \"|\")\n    Debug.Print parts(0)\nEnd Sub",
+        "detail": "Split returns a zero-based array. An empty input string produces an empty array, so check the input before reading index 0."
+      },
+      {
+        "id": "instr",
+        "title": "InStr",
+        "queries": [
+          "find substring position",
+          "case insensitive text search",
+          "why substring search returns zero",
+          "ignore capitalization with vbtextcompare"
+        ],
+        "syntax": "InStr(1, \"notebook\", \"book\", vbBinaryCompare)",
+        "example": "Sub FindWord()\n    Dim pos As Long\n    pos = InStr(1, \"Green Tea\", \"tea\", vbTextCompare)\n    Debug.Print pos\nEnd Sub",
+        "detail": "InStr returns a one-based position or zero if no match exists. vbTextCompare requests a textual comparison that ignores case."
+      }
+    ]
+  },
+  "nixlang": {
+    "name": "Nix language",
+    "aliases": [
+      "nix expressions",
+      "nixlang",
+      "nix language syntax"
+    ],
+    "docs": "https://nix.dev/manual/nix/stable/language/",
+    "about": "Evaluate self-contained Nix language expressions without CLI commands, packages or builds.",
+    "cards": [
+      {
+        "id": "let",
+        "title": "let in",
+        "queries": [
+          "define a local variable",
+          "nix let binding semicolon",
+          "use local names after in",
+          "semicolon before in after last binding"
+        ],
+        "syntax": "let x = 3; in x + 1",
+        "example": "let width = 4; height = 6; in width * height",
+        "detail": "The expression after in uses the local bindings. End each binding with a semicolon, including the last one."
+      },
+      {
+        "id": "attr",
+        "title": "set.attr or default",
+        "queries": [
+          "read attribute with fallback",
+          "attribute missing nix",
+          "why attribute default still returns null",
+          "absent attribute versus null value"
+        ],
+        "syntax": "{ x = 1; }.y or 0",
+        "example": "let settings = { theme = \"dark\"; }; in settings.fontSize or 14",
+        "detail": "The fallback is used when the attribute is absent. An existing attribute whose value is null still returns null."
+      },
+      {
+        "id": "map",
+        "title": "builtins.map",
+        "queries": [
+          "transform nix list",
+          "anonymous function syntax",
+          "apply function to whitespace separated list",
+          "function or list first in map"
+        ],
+        "syntax": "builtins.map (x: x + 1) [ 1 2 ]",
+        "example": "builtins.map (item: item.name) [ { name = \"one\"; } { name = \"two\"; } ]",
+        "detail": "The first argument is a function and the second is a list. Separate Nix list elements with whitespace rather than commas."
+      },
+      {
+        "id": "merge",
+        "title": "//",
+        "queries": [
+          "merge attribute sets",
+          "override nix defaults",
+          "right set overrides duplicate keys",
+          "why nested attributes disappear after merge"
+        ],
+        "syntax": "{ a = 1; } // { b = 2; }",
+        "example": "let defaults = { size = 10; color = \"red\"; }; in defaults // { size = 12; }",
+        "detail": "The right-hand set wins for duplicate keys. The merge is shallow, so a nested set is replaced as a whole."
+      }
+    ]
+  },
+  "objc": {
+    "name": "Objective-C",
+    "aliases": [
+      "objc",
+      "obj-c",
+      "objective c"
+    ],
+    "docs": "https://developer.apple.com/documentation/foundation?language=objc",
+    "about": "Use Objective-C message syntax and collection literals in Apple Foundation programs.",
+    "cards": [
+      {
+        "id": "append",
+        "title": "stringByAppendingString:",
+        "queries": [
+          "join two NSString values",
+          "objective c concatenate strings",
+          "append text without changing original nsstring",
+          "why appending returns a new string"
+        ],
+        "syntax": "[@\"Hi \" stringByAppendingString:@\"Ada\"]",
+        "example": "#import <Foundation/Foundation.h>\nint main(void) {\n    @autoreleasepool {\n        NSString *label = [@\"Part \" stringByAppendingString:@\"A\"];\n        NSLog(@\"%@\", label);\n    }\n}",
+        "detail": "The message returns a new string rather than changing the receiver. Use the @ prefix for NSString literals."
+      },
+      {
+        "id": "first",
+        "title": "NSArray.firstObject",
+        "queries": [
+          "get first array element",
+          "avoid empty array index exception",
+          "read first object or nil",
+          "index zero on empty nsarray"
+        ],
+        "syntax": "NSArray *items = @[@1, @2]; id first = items.firstObject;",
+        "example": "#import <Foundation/Foundation.h>\nint main(void) {\n    @autoreleasepool {\n        NSArray *names = @[@\"Kai\", @\"Jo\"];\n        NSLog(@\"%@\", names.firstObject);\n    }\n}",
+        "detail": "firstObject returns nil for an empty array. Directly indexing element zero of an empty NSArray raises an exception."
+      },
+      {
+        "id": "lookup",
+        "title": "objectForKey:",
+        "queries": [
+          "read NSDictionary value",
+          "missing dictionary key nil",
+          "retrieve nsnumber by dictionary key",
+          "what happens when nsdictionary lacks key"
+        ],
+        "syntax": "NSDictionary *d = @{@\"x\": @1}; id value = [d objectForKey:@\"x\"];",
+        "example": "#import <Foundation/Foundation.h>\nint main(void) {\n    @autoreleasepool {\n        NSDictionary *counts = @{@\"tea\": @3};\n        NSNumber *count = [counts objectForKey:@\"tea\"];\n        NSLog(@\"%@\", count);\n    }\n}",
+        "detail": "A missing key returns nil. The literal @3 boxes an integer as an NSNumber so the dictionary can store it."
+      }
+    ]
+  },
+  "fsharp": {
+    "name": "F#",
+    "aliases": [
+      "fsharp",
+      "f sharp",
+      "f# .net"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/dotnet/fsharp/language-reference/lists",
+    "about": "Process immutable F# lists in .NET scripts with functions and pipelines.",
+    "cards": [
+      {
+        "id": "map",
+        "title": "List.map",
+        "queries": [
+          "transform each list element",
+          "fsharp pipe operator",
+          "pipe list into mapping function",
+          "why commas create tuples in lists"
+        ],
+        "syntax": "List.map (fun x -> x + 1) [1; 2]",
+        "example": "let squares = [2; 3; 4] |> List.map (fun n -> n * n)\nprintfn \"%A\" squares",
+        "detail": "The pipe passes the list as the final argument. Separate list elements with semicolons; commas create tuples."
+      },
+      {
+        "id": "filter",
+        "title": "List.filter",
+        "queries": [
+          "keep matching list items",
+          "f sharp even numbers",
+          "remove odd integers with list filter",
+          "single equals in filter predicate"
+        ],
+        "syntax": "List.filter (fun n -> n > 0) [-1; 0; 2]",
+        "example": "let evens = [1..8] |> List.filter (fun n -> n % 2 = 0)\nprintfn \"%A\" evens",
+        "detail": "The predicate must return a Boolean. Use a single equals sign to test equality in F#."
+      },
+      {
+        "id": "fold",
+        "title": "List.fold",
+        "queries": [
+          "accumulate a list total",
+          "fsharp fold argument order",
+          "state before element in fold callback",
+          "fold empty list returns starting state"
+        ],
+        "syntax": "List.fold (fun acc n -> acc + n) 0 [1; 2]",
+        "example": "let product = [2; 3; 4] |> List.fold (fun acc n -> acc * n) 1\nprintfn \"%d\" product",
+        "detail": "The function receives the current state before the next element. An empty list returns the starting state unchanged."
+      },
+      {
+        "id": "try-head",
+        "title": "List.tryHead",
+        "queries": [
+          "safely get first item",
+          "empty list option match",
+          "match some or none for list head",
+          "return none when list has no items"
+        ],
+        "syntax": "List.tryHead [10; 20]",
+        "example": "let names : string list = []\nmatch List.tryHead names with\n| Some name -> printfn \"%s\" name\n| None -> printfn \"No names\"",
+        "detail": "The result is Some value or None. Match both cases instead of assuming there is a first item."
+      }
+    ]
+  }
+}

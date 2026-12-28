@@ -1,0 +1,65 @@
+.data-charts {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.data-charts .dc-controls,
+.data-charts .dc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    gap: 1rem;
+}
+
+.data-charts .dc-grid {
+    margin-top: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    align-items: start;
+}
+
+.data-charts .dc-controls label,
+.data-charts .dc-figure {
+    min-width: 0;
+}
+
+.data-charts .dc-figure {
+    padding: clamp(.55rem, 2vw, 1rem);
+    border: 1px solid #c5ccda;
+    border-radius: .75rem;
+    background: var(--paper, white);
+}
+
+.data-charts svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: .8rem;
+    border-radius: .45rem;
+}
+
+.data-charts .dc-download {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.data-charts summary {
+    cursor: pointer;
+    color: var(--ink-blue, #38499d);
+    font-weight: bold;
+    padding-block: .35rem;
+}
+
+.data-charts pre {
+    padding: .8rem;
+    background: #192539;
+    color: #f3f7ff;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.data-charts :is(summary, select, button):focus-visible {
+    outline: 3px solid #08786d;
+    outline-offset: 2px;
+}

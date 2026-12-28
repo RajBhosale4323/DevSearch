@@ -53,7 +53,7 @@ function codeEmail(purpose, otp) {
     }
     const register = purpose === 'register';
     return message({
-        subject: register ? 'Verify your DevSearch email' : 'Reset your DevSearch password',
+        subject: register ? `${String(otp)} Verify your DevSearch email` : `Reset your DevSearch password`,
         heading: register ? 'Verify your email' : 'Reset your password',
         intro: register ? 'Enter this code to finish creating your DevSearch account.'
             : 'Enter this code in DevSearch to choose a new password.',

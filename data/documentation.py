@@ -97,18 +97,22 @@ def directory_rows():
     for key, source in data.items():
         if source['url'] != SOURCES[key]:
             raise ValueError(key)
-        rows = []
-        for title, href in source['entries']:
-            identity = sha256((title + '|' + href).encode()).hexdigest()[:16]
-            url = urljoin(source['url'], href)
-            if urlsplit(url).netloc != urlsplit(source['url']).netloc:
-                raise ValueError(url)
-            short = re.split(r'::|[.#]', title)[-1]
-            rows.append(dict(id=f'{key}:docs:{identity}', technology_id=key, title=title,
-                             tags=['documentation', key], aliases=[short] if short and short != title else [],
-                             record_type='documentation', doc_link=url,
-                             description=f'{LABELS[key]} · Open the reference for details and examples.'))
-        yield key, rows
+        yield key, make_rows(key, source, LABELS[key])
+
+
+def make_rows(key, source, label):
+    rows = []
+    for title, href in source['entries']:
+        identity = sha256((title + '|' + href).encode()).hexdigest()[:16]
+        url = urljoin(source['url'], href)
+        if urlsplit(url).netloc != urlsplit(source['url']).netloc:
+            raise ValueError(url)
+        short = re.split(r'::|[.#]', title)[-1]
+        rows.append(dict(id=f'{key}:docs:{identity}', technology_id=key, title=title,
+                         tags=['documentation', key], aliases=[short] if short and short != title else [],
+                         record_type='documentation', doc_link=url,
+                         description=f'{label} · Open the reference for details and examples.'))
+    return rows
 
 
 if __name__ == '__main__':

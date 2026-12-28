@@ -39,7 +39,7 @@ export default function Password({ mode }) {
     }, [resendAt]);
 
     async function sendCode() {
-        if (busy || Date.now() < resendAt || !emailInput.current.reportValidity()) return;
+        if (busy || Date.now() < resendAt || !emailInput.current?.reportValidity()) return;
         const email = emailInput.current.value.trim();
         setError('');
         setBusy(true);
@@ -84,14 +84,16 @@ export default function Password({ mode }) {
                     {forgot && <p>Enter your account email to request a reset code.</p>}
                     {reset && (
                         <p role="status" className="small text-break">
-                            {state?.email && `If an account exists for ${state.email}, we sent a reset code. `}
+                            {state?.email && <>If a verified account exists for <strong>{state.email}</strong>, check your inbox. <Link to="/forgot-password">Change email</Link><br /></>}
                             Enter the 6-digit code from your email. It expires in 10 minutes.
                         </p>
                     )}
                     {error && <div role="alert" className="alert alert-danger py-2 small">{error}</div>}
-                    <form onSubmit={submit}>
+                    <form id={`${mode}-password`} name={`${mode}-password`} onSubmit={submit}>
                         <fieldset disabled={busy}>
-                            {mode === 'change' ? (
+                            {reset && state?.email ? (
+                                <input type="hidden" name="email" ref={emailInput} value={state.email} />
+                            ) : mode === 'change' ? (
                                 <Field name="currentPassword" label="Current password" autoComplete="current-password" maxLength={128} />
                             ) : (
                                 <Field name="email" label="Email" type="email" autoComplete="email" maxLength={254}

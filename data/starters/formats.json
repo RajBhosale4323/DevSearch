@@ -1,0 +1,216 @@
+{
+  "json": {
+    "name": "JSON",
+    "aliases": [
+      "json data",
+      "json file",
+      "serialization"
+    ],
+    "docs": "https://www.rfc-editor.org/rfc/rfc8259",
+    "about": "JSON documents for exchanging structured data.",
+    "cards": [
+      {
+        "id": "object",
+        "title": "Object",
+        "queries": [
+          "create object",
+          "key value pairs",
+          "do keys need double quotes",
+          "should boolean values have quotes"
+        ],
+        "syntax": "{\"key\": \"value\"}",
+        "example": "{\"title\": \"Notes\", \"pinned\": true}",
+        "detail": "Use double quotes around member names and strings. Boolean values are lowercase and unquoted."
+      },
+      {
+        "id": "array",
+        "title": "Array",
+        "queries": [
+          "list of objects",
+          "json list",
+          "comma after last array item",
+          "are comments allowed inside arrays"
+        ],
+        "syntax": "[1, 2, 3]",
+        "example": "[{\"id\": 1}, {\"id\": 2}]",
+        "detail": "Separate entries with commas. Trailing commas and comments are not part of JSON."
+      },
+      {
+        "id": "null",
+        "title": "null",
+        "queries": [
+          "missing value",
+          "empty fields",
+          "null versus missing property",
+          "is an empty array null"
+        ],
+        "syntax": "{\"value\": null}",
+        "example": "{\"title\": null, \"tags\": []}",
+        "detail": "An explicit null differs from an absent property. An empty array still represents a present collection."
+      }
+    ]
+  },
+  "yaml": {
+    "name": "YAML",
+    "aliases": [
+      "yml",
+      "yaml configuration",
+      "config files"
+    ],
+    "docs": "https://yaml.org/spec/1.2.2/",
+    "about": "YAML 1.2 mappings, lists and multiline text.",
+    "cards": [
+      {
+        "id": "map",
+        "title": "Mapping",
+        "queries": [
+          "key value pairs",
+          "indentation error",
+          "indent nested keys with spaces",
+          "can i use tabs before keys"
+        ],
+        "syntax": "name: value",
+        "example": "app:\n  name: Notes\n  debug: false",
+        "detail": "Indent nested keys using spaces, not tabs. Keep siblings aligned."
+      },
+      {
+        "id": "sequence",
+        "title": "Sequence",
+        "queries": [
+          "list items",
+          "array of strings",
+          "put several items under one key",
+          "line up dashes in a list"
+        ],
+        "syntax": "- item",
+        "example": "topics:\n  - Python\n  - React",
+        "detail": "Each dash starts an item at the same indentation level. The parent key holds the list."
+      },
+      {
+        "id": "block",
+        "title": "Literal block",
+        "queries": [
+          "multiline string",
+          "preserve newlines",
+          "keep line breaks with vertical bar",
+          "remove final newline from text block"
+        ],
+        "syntax": "message: |-",
+        "example": "message: |-\n  Hello\n  from DevSearch",
+        "detail": "The vertical bar keeps line breaks; the minus sign strips the trailing newline."
+      }
+    ],
+    "sections": [
+      "Languages",
+      "Tools"
+    ]
+  },
+  "markdown": {
+    "name": "Markdown",
+    "aliases": [
+      "md",
+      "commonmark",
+      "readme",
+      "github flavored markdown"
+    ],
+    "docs": "https://spec.commonmark.org/0.31.2/",
+    "about": "CommonMark text for README files and notes.",
+    "cards": [
+      {
+        "id": "heading",
+        "title": "Heading",
+        "queries": [
+          "add title",
+          "section heading",
+          "space after heading hashes",
+          "choose heading levels for subsections"
+        ],
+        "syntax": "## Title",
+        "example": "# Notes\n\n## Setup",
+        "detail": "Use a space after the hash marks. Keep heading levels in order to make a navigable outline."
+      },
+      {
+        "id": "link",
+        "title": "Link",
+        "queries": [
+          "insert link",
+          "link to file",
+          "relative path from readme to file",
+          "does capitalization matter in file links"
+        ],
+        "syntax": "[label](path)",
+        "example": "[Setup guide](docs/setup.md)",
+        "detail": "A relative path is resolved from the document location by most repository viewers. Check the file name and capitalization."
+      },
+      {
+        "id": "code",
+        "title": "Fenced code block",
+        "queries": [
+          "add code snippet",
+          "syntax highlighting",
+          "wrap multiple lines in backticks",
+          "specify language after opening backticks"
+        ],
+        "syntax": "```js",
+        "example": "```js\nconsole.log('Ready');\n```",
+        "detail": "Fence multiple lines with backticks. Supported viewers use the language hint for syntax highlighting."
+      }
+    ]
+  },
+  "regex": {
+    "name": "Regular expressions",
+    "aliases": [
+      "regex",
+      "regexp",
+      "regular expression",
+      "pattern matching"
+    ],
+    "docs": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions",
+    "about": "JavaScript regular expressions for everyday text matching.",
+    "cards": [
+      {
+        "id": "test",
+        "title": "RegExp.test",
+        "queries": [
+          "check if matches",
+          "digits only",
+          "check entire string contains only digits",
+          "reject empty strings and mixed alphanumerics"
+        ],
+        "syntax": "/^\\d+$/.test(text)",
+        "example": "console.log(/^\\d+$/.test('204'));",
+        "detail": "Anchor both ends so extra letters do not pass. This pattern matches ASCII digits and requires at least one."
+      },
+      {
+        "id": "match",
+        "title": "String.match",
+        "queries": [
+          "find all numbers",
+          "extract numbers",
+          "pull every digit group from text",
+          "return empty array when no numbers"
+        ],
+        "syntax": "text.match(/\\d+/g)",
+        "example": "console.log('p2 of 15'.match(/\\d+/g) ?? []);",
+        "detail": "Use g to search for every group of digits. Fall back to an empty array when no match is found."
+      },
+      {
+        "id": "replace",
+        "title": "String.replace",
+        "queries": [
+          "collapse whitespace",
+          "replace spaces",
+          "turn multiple spaces into one",
+          "swap line breaks for spaces"
+        ],
+        "syntax": "text.replace(/\\s+/g, ' ')",
+        "example": "console.log('tea   and  jam'.replace(/\\s+/g, ' '));",
+        "detail": "One or more whitespace characters become a single space. This also replaces line breaks."
+      }
+    ],
+    "sections": [
+      "Tools",
+      "Web"
+    ]
+  }
+}

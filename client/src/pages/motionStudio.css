@@ -1,0 +1,67 @@
+/* A single live miniature, not twelve continuously running thumbnails. */
+.motion-panel {
+    grid-column: 1 / -1; min-width: 0; color: #22374e; background: #fff;
+    padding: clamp(14px, 2.3vw, 26px); border: 1px solid #b4c2cf; border-radius: 13px;
+    box-shadow: 0 4px 0 #2034520c; margin-bottom: 10px;
+}
+.studio-top, .stage-controls { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+.studio-top h2 { font: 700 1.65rem/1.3 var(--hand); color: var(--ink-blue); margin: 0; }
+.motion-panel label { font: 600 .86rem/1.4 var(--normal); margin: 0; }
+.studio-body { display: grid; grid-template-columns: minmax(0,1.22fr) minmax(0,1fr); gap: 20px; margin-block: 18px; }
+.motion-picker { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 8px; }
+.motion-picker label { display: grid; position: relative; min-width: 0; justify-content: stretch; }
+.motion-picker input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.motion-picker label > span {
+    display: flex; gap: .45rem; align-items: center; padding: .65rem .7rem; height: 100%; min-height: 48px;
+    color: #31476a; background: #f7f9fc; border: 1px solid #c8d3e0; border-radius: .58rem; cursor: pointer;
+}
+.motion-picker svg { flex-shrink: 0; color: var(--ink-blue); }
+.motion-picker label:hover > span { border-color: var(--ink-blue); }
+.motion-picker input:checked + span { background: var(--ink-blue); color: white; border-color: transparent; }
+.motion-picker input:checked + span svg { color: #ffe184; }
+.motion-picker input:focus-visible + span, .motion-panel :is(select, button):focus-visible { outline: 3px solid var(--ink-blue); outline-offset: 2px; }
+.motion-picker input:disabled + span, .motion-panel :disabled { opacity: .64; cursor: default; }
+.motion-stage {
+    display: flex; flex-direction: column; min-width: 0; isolation: isolate; border-radius: 12px;
+    background: radial-gradient(#b2c6d64d 1px, transparent 1.3px) 0 0 / 14px 14px, #1b3047;
+    color: #fff; overflow: hidden;
+}
+.stage-art { display: grid; place-items: center; flex: 1; min-height: 180px; }
+.mini-stack { width: min(67%, 196px); position: relative; isolation: isolate; }
+.mini-stack::before, .mini-stack::after { content: ''; position: absolute; inset: 0; border-radius: 7px; z-index: -1; }
+.mini-stack::before { background: #95dfcf; transform: rotate(-8deg) translate(-7px, 2px); }
+.mini-stack::after { background: #ffbd8e; transform: rotate(7deg) translate(6px, 2px); }
+.mini-paper {
+    position: relative; padding: 17px 12px 12px; background: var(--sheet-lines), var(--paper); border-radius: 7px;
+    /* Keep the miniature's containing block stable when an entrance ends. */
+    transform: scale(1); box-shadow: 0 6px 16px #0002; color: var(--ink-blue); --lift: 21px; --angle: 10deg;
+}
+.mini-tab { width: 35%; height: 14px; background: #ffd567e6; position: absolute; top: -6px; left: 32%; transform: rotate(-4deg); }
+.mini-star { position: absolute; top: 9px; right: 12px; color: #c15b2d; }
+.mini-title { position: relative; font: 700 1.22rem var(--hand); }
+.mini-code { display: block; margin: 8px 0; font: 600 .67rem monospace; }
+.mini-paper i { display: block; height: 4px; width: 80%; background: #9aaecd; margin: 6px 0; border-radius: 1em; }
+.mini-paper i:last-child { width: 50%; }
+.stage-controls { padding: .7rem .9rem; background: #102236e6; font: 500 .82rem var(--normal); }
+.stage-controls [role=status] { flex: 1 1 6rem; }
+.stage-controls button { padding: .4rem .75rem; border: 0; font-size: .9rem; color: #162b40; background: #ffdf85; }
+.studio-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .8rem; }
+.studio-options label { display: grid; align-content: end; justify-content: stretch; gap: 5px; min-width: 0; }
+.studio-options select { min-width: 0; width: 100%; min-height: 40px; }
+.motion-panel p { margin: 14px 0 0; color: #475b71; font: .86rem/1.5 var(--normal); }
+@media (max-width: 960px) {
+    .studio-body { grid-template-columns: 1fr; gap: 14px; }
+    .motion-stage { grid-row: 1; }
+    .motion-picker { grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); }
+    .motion-picker label > span { padding: .55rem .45rem; justify-content: center; }
+}
+@media (max-width: 540px) {
+    .studio-top label { width: 100%; }
+    .studio-body { gap: 10px; }
+    .motion-picker { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
+    .motion-picker label > span { flex-direction: column; padding: .45rem .15rem; gap: .23rem; text-align: center; font-size: .78rem; }
+    .studio-options { grid-template-columns: 1fr 1fr; }
+    .studio-options select { font-size: .93rem; }
+    .motion-panel { margin-bottom: 1.4rem; }
+    .mini-star { display: none; }
+}

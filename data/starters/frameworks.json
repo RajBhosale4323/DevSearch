@@ -1,0 +1,921 @@
+{
+  "nextjs": {
+    "name": "Next.js",
+    "aliases": [
+      "next js",
+      "next app router",
+      "react framework"
+    ],
+    "docs": "https://nextjs.org/docs/app",
+    "about": "Build routes, layouts and interactive components with the Next.js App Router.",
+    "cards": [
+      {
+        "id": "page",
+        "title": "page.jsx",
+        "queries": [
+          "create a home page",
+          "app router index route",
+          "add an about page",
+          "about folder not showing a page",
+          "nextjs first page",
+          "create app router page"
+        ],
+        "syntax": "export default function Page() { return <h1>Home</h1> }",
+        "example": "export default function About() { return <main>About us</main> }",
+        "detail": "Place the example in app/about/page.jsx to serve /about. A folder alone does not expose a page."
+      },
+      {
+        "id": "layout",
+        "title": "layout.jsx",
+        "queries": [
+          "share a header across pages",
+          "root layout missing html body",
+          "wrap all pages in one layout",
+          "does nested layout need body tags",
+          "shared navigation bar",
+          "wrap every page in layout"
+        ],
+        "syntax": "export default function Layout({ children }) { return <section>{children}</section> }",
+        "example": "export default function RootLayout({ children }) { return <html lang=\"en\"><body><header>Notes</header>{children}</body></html> }",
+        "detail": "Use the example in app/layout.jsx. The root layout needs html and body; nested layouts wrap children without repeating those tags."
+      },
+      {
+        "id": "link",
+        "title": "next/link",
+        "queries": [
+          "link to another page",
+          "client side navigation",
+          "anchor tag inside link error",
+          "where does link text go"
+        ],
+        "syntax": "<Link href=\"/about\">About</Link>",
+        "example": "import Link from 'next/link'\nexport default function Menu() { return <Link href=\"/\">Home</Link> }",
+        "detail": "Link renders an anchor for navigation between routes. Put the label directly inside Link rather than nesting an a element."
+      },
+      {
+        "id": "params",
+        "title": "page params",
+        "queries": [
+          "read a dynamic route slug",
+          "params should be awaited",
+          "get item id in server component",
+          "read id from params promise"
+        ],
+        "syntax": "const { slug } = await params",
+        "example": "export default async function Page({ params }) { const { id } = await params; return <p>Item {id}</p> }",
+        "detail": "In app/items/[id]/page.jsx the bracket name determines the property. Await the params promise in this Server Component before reading id."
+      },
+      {
+        "id": "pathname",
+        "title": "usePathname()",
+        "queries": [
+          "get current route path",
+          "next navigation client hook",
+          "url path without query string",
+          "read pathname in client component"
+        ],
+        "syntax": "const path = usePathname()",
+        "example": "'use client'\nimport { usePathname } from 'next/navigation'\nexport default function Location() { return <code>{usePathname()}</code> }",
+        "detail": "The hook reads the pathname without the query string. Keep the client directive above imports in this component file."
+      },
+      {
+        "id": "route",
+        "title": "route.js GET()",
+        "queries": [
+          "return json from a route",
+          "app router api handler",
+          "serve items as json",
+          "page and route at same path"
+        ],
+        "syntax": "export function GET() { return new Response('Ready') }",
+        "example": "export function GET() { return Response.json({ items: [] }) }",
+        "detail": "Save the example in app/api/items/route.js for a JSON endpoint at /api/items. A route handler and page cannot own the same path."
+      }
+    ]
+  },
+  "jquery": {
+    "name": "jQuery",
+    "aliases": [
+      "jquery js",
+      "jquery dom"
+    ],
+    "docs": "https://api.jquery.com/",
+    "about": "Select and update browser elements using jQuery with the $ alias available.",
+    "cards": [
+      {
+        "id": "find",
+        "title": ".find()",
+        "queries": [
+          "select children inside a div",
+          "jquery descendant selector",
+          "match nested elements inside selection",
+          "search descendants without matching parent"
+        ],
+        "syntax": "$('#panel').find('button')",
+        "example": "const count = $('nav').find('a').length;",
+        "detail": "Searches descendants of every matched element, excluding the starting elements. Check length after the markup has loaded."
+      },
+      {
+        "id": "text",
+        "title": ".text()",
+        "queries": [
+          "change paragraph text",
+          "insert plain text not html",
+          "display html tags as text",
+          "read combined text of matched elements"
+        ],
+        "syntax": "$('#message').text('Ready');",
+        "example": "$('output').text('2 < 3');",
+        "detail": "Sets text on every match without parsing HTML tags. Calling text() without an argument reads the combined text instead."
+      },
+      {
+        "id": "on",
+        "title": ".on()",
+        "queries": [
+          "handle a button click",
+          "event delegation for new elements",
+          "clicks not working on added rows",
+          "listen for item clicks on parent list"
+        ],
+        "syntax": "$('button').on('click', function () { $(this).text('Done'); });",
+        "example": "$('#list').on('click', 'li', function () { $(this).toggleClass('selected'); });",
+        "detail": "The example listens on an existing list and handles clicks on matching items added later. Use a regular function so this refers to the matched item."
+      },
+      {
+        "id": "val",
+        "title": ".val()",
+        "queries": [
+          "read input value",
+          "get selected option jquery",
+          "get first matching form field value",
+          "multiple select returns an array"
+        ],
+        "syntax": "const value = $('#name').val();",
+        "example": "const size = $('select#size').val() ?? 'medium';",
+        "detail": "Reads the first matched form control. A multiple selection can return an array rather than a single string."
+      }
+    ]
+  },
+  "vue": {
+    "name": "Vue.js",
+    "aliases": [
+      "vue",
+      "vue 3",
+      "vuejs"
+    ],
+    "docs": "https://vuejs.org/guide/",
+    "about": "Use Vue 3 Composition API and template directives in single-file components.",
+    "cards": [
+      {
+        "id": "ref",
+        "title": "ref()",
+        "queries": [
+          "create reactive state",
+          "vue ref value undefined",
+          "access ref value in script",
+          "why templates unwrap refs automatically",
+          "vue reactive variable",
+          "change a ref value"
+        ],
+        "syntax": "const count = ref(0)",
+        "example": "<script setup>\nimport { ref } from 'vue'\nconst name = ref('Ada')\nname.value = 'Lin'\n</script>\n<template>{{ name }}</template>",
+        "detail": "A ref tracks changes to its value. Use .value in JavaScript; a top-level ref is unwrapped in the template."
+      },
+      {
+        "id": "computed",
+        "title": "computed()",
+        "queries": [
+          "calculate a derived value",
+          "cached reactive getter",
+          "recalculate total when prices change",
+          "cache total until prices change",
+          "computed property example"
+        ],
+        "syntax": "const double = computed(() => count.value * 2)",
+        "example": "import { computed, ref } from 'vue'\nconst prices = ref([4, 7])\nconst total = computed(() => prices.value.reduce((sum, n) => sum + n, 0))",
+        "detail": "Put these declarations in script setup and render {{ total }}. The getter caches its result until a tracked dependency changes; avoid modifying prices inside it."
+      },
+      {
+        "id": "model",
+        "title": "v-model",
+        "queries": [
+          "bind a text input",
+          "two way form binding",
+          "preview text while typing",
+          "trim spaces around form input"
+        ],
+        "syntax": "<input v-model=\"name\">",
+        "example": "<script setup>\nimport { ref } from 'vue'\nconst query = ref('')\n</script>\n<template><input v-model.trim=\"query\"><p>{{ query }}</p></template>",
+        "detail": "Typing updates the ref and the preview. The trim modifier removes surrounding whitespace from the bound value."
+      },
+      {
+        "id": "for",
+        "title": "v-for",
+        "queries": [
+          "loop through an array",
+          "list rendering unique key",
+          "repeat an element for each entry",
+          "keep row state when reordering list"
+        ],
+        "syntax": "<li v-for=\"item in items\" :key=\"item.id\">{{ item.name }}</li>",
+        "example": "<template><ul><li v-for=\"color in ['red', 'blue']\" :key=\"color\">{{ color }}</li></ul></template>",
+        "detail": "Vue renders one element per entry. Use stable unique keys so reordered rows retain the right state."
+      },
+      {
+        "id": "if",
+        "title": "v-if / v-else",
+        "queries": [
+          "show a message conditionally",
+          "vue else has no adjacent if",
+          "switch between two template branches",
+          "where to put the else element"
+        ],
+        "syntax": "<p v-if=\"ready\">Ready</p>",
+        "example": "<script setup>\nconst items = []\n</script>\n<template><p v-if=\"items.length\">Items available</p><p v-else>Empty</p></template>",
+        "detail": "Only the selected branch is mounted. Place v-else immediately after its matching conditional element."
+      },
+      {
+        "id": "on",
+        "title": "v-on:click",
+        "queries": [
+          "run a function on click",
+          "vue at click shorthand",
+          "count clicks without submitting form",
+          "increase displayed number with button"
+        ],
+        "syntax": "<button v-on:click=\"increment\">Add</button>",
+        "example": "<script setup>\nimport { ref } from 'vue'\nconst n = ref(0)\n</script>\n<template><button type=\"button\" @click=\"n++\">{{ n }}</button></template>",
+        "detail": "@click is shorthand for v-on:click. Each click increments the displayed count without submitting a surrounding form."
+      }
+    ]
+  },
+  "angular": {
+    "name": "Angular",
+    "aliases": [
+      "modern angular",
+      "angular typescript"
+    ],
+    "docs": "https://angular.dev/guide/templates",
+    "about": "Build modern standalone Angular components with TypeScript, signals and built-in template control flow.",
+    "cards": [
+      {
+        "id": "component",
+        "title": "@Component",
+        "queries": [
+          "create a standalone component",
+          "angular inline template",
+          "import title component into parent",
+          "connect class to template with decorator"
+        ],
+        "syntax": "@Component({ selector: 'app-note', template: '<p>Note</p>' }) export class Note {}",
+        "example": "import { Component } from '@angular/core';\n@Component({ selector: 'app-title', standalone: true, template: '<h1>{{ title }}</h1>' })\nexport class Title { title = 'Library'; }",
+        "detail": "The decorator connects a class to its template. Import Title in the parent component's imports before using <app-title />.",
+        "source": "https://angular.dev/guide/components"
+      },
+      {
+        "id": "signal",
+        "title": "signal()",
+        "queries": [
+          "update a counter",
+          "angular writable signal",
+          "increment signal from previous value",
+          "template shows function instead of count"
+        ],
+        "syntax": "const count = signal(0);",
+        "example": "import { signal } from '@angular/core';\nconst score = signal(1);\nscore.update(n => n + 2);\nconst current = score();",
+        "detail": "update receives the previous value and stores the returned value. Call the signal to read it rather than displaying the function itself.",
+        "source": "https://angular.dev/guide/signals"
+      },
+      {
+        "id": "if",
+        "title": "@if",
+        "queries": [
+          "show content conditionally",
+          "modern ngIf alternative",
+          "check items length in template",
+          "conditional block without ngif import"
+        ],
+        "syntax": "@if (ready) { <p>Ready</p> }",
+        "example": "@if (items.length > 0) { <p>{{ items.length }} items</p> } @else { <p>Empty</p> }",
+        "detail": "Use this in a component template with an items array on the class. Built-in control flow needs no NgIf import."
+      },
+      {
+        "id": "for",
+        "title": "@for",
+        "queries": [
+          "render a list of users",
+          "angular track expression required",
+          "repeat template block for each user",
+          "track repeated values by unique id"
+        ],
+        "syntax": "@for (user of users; track user.id) { <p>{{ user.name }}</p> }",
+        "example": "<ul>@for (day of ['Mon', 'Tue']; track day) { <li>{{ day }}</li> }</ul>",
+        "detail": "The template repeats the block for each entry. Track by a unique identifier when values may repeat."
+      },
+      {
+        "id": "event",
+        "title": "(click)",
+        "queries": [
+          "handle button click",
+          "angular event binding",
+          "set open flag on click",
+          "parentheses or brackets for click listener"
+        ],
+        "syntax": "<button (click)=\"save()\">Save</button>",
+        "example": "<button type=\"button\" (click)=\"open = !open\">Toggle</button> @if (open) { <p>Details</p> }",
+        "detail": "Declare open = false on the component class. Parentheses bind a listener, while square brackets bind a property."
+      }
+    ]
+  },
+  "svelte": {
+    "name": "Svelte",
+    "aliases": [
+      "svelte 5",
+      "sveltejs"
+    ],
+    "docs": "https://svelte.dev/docs/svelte/overview",
+    "about": "Write Svelte 5 components using runes and declarative markup in .svelte files.",
+    "cards": [
+      {
+        "id": "state",
+        "title": "$state",
+        "queries": [
+          "make a reactive counter",
+          "svelte onclick handler",
+          "display tap count on button",
+          "does state rune need an import"
+        ],
+        "syntax": "let count = $state(0);",
+        "example": "<script>let taps = $state(0);</script>\n<button onclick={() => taps++}>{taps} taps</button>",
+        "detail": "The button updates when taps changes. $state is a compiler rune, not a function to import."
+      },
+      {
+        "id": "derived",
+        "title": "$derived",
+        "queries": [
+          "compute a reactive total",
+          "svelte derived rune",
+          "update cost when quantity changes",
+          "calculate cost from reactive quantity"
+        ],
+        "syntax": "let double = $derived(count * 2);",
+        "example": "<script>\nlet quantity = $state(2);\nlet cost = $derived(quantity * 5);\n</script>\n<button onclick={() => quantity++}>Total: {cost}</button>",
+        "detail": "The cost follows quantity as it changes. Keep side effects out of the derived expression."
+      },
+      {
+        "id": "props",
+        "title": "$props()",
+        "queries": [
+          "pass data to child component",
+          "default prop value",
+          "pass name into greeting component",
+          "why null skips prop fallback"
+        ],
+        "syntax": "let { title } = $props();",
+        "example": "<script>let { name = 'Guest' } = $props();</script>\n<p>Hello {name}</p>",
+        "detail": "Save as Greeting.svelte and pass name from its parent. The fallback applies when name is missing or undefined, not null."
+      },
+      {
+        "id": "each",
+        "title": "{#each}",
+        "queries": [
+          "loop over items",
+          "svelte keyed each block",
+          "show alternative markup for empty list",
+          "identify each row with unique key"
+        ],
+        "syntax": "{#each items as item (item.id)}<p>{item.name}</p>{/each}",
+        "example": "<ul>{#each ['Tea', 'Water'] as drink (drink)}<li>{drink}</li>{:else}<li>No drinks</li>{/each}</ul>",
+        "detail": "The markup repeats for each item and the else branch handles an empty collection. Each key must identify just one row."
+      }
+    ]
+  },
+  "astro": {
+    "name": "Astro",
+    "aliases": [
+      "astrojs",
+      "astro components"
+    ],
+    "docs": "https://docs.astro.build/en/basics/astro-components/",
+    "about": "Render .astro components with frontmatter, props, slots and template expressions.",
+    "cards": [
+      {
+        "id": "frontmatter",
+        "title": "Astro frontmatter",
+        "queries": [
+          "display a javascript variable",
+          "astro component script fences",
+          "where to put component script fences",
+          "run javascript during rendering not in browser"
+        ],
+        "syntax": "---\nconst title = 'Notes';\n---\n<h1>{title}</h1>",
+        "example": "---\nconst tags = ['UI', 'CSS'];\n---\n<ul>{tags.map(tag => <li>{tag}</li>)}</ul>",
+        "detail": "Code between the fences runs during rendering, not in the browser. Put the opening fence at the start of the .astro file."
+      },
+      {
+        "id": "props",
+        "title": "Astro.props",
+        "queries": [
+          "read component properties",
+          "astro default heading",
+          "pass badge label from parent",
+          "fallback text for missing badge label"
+        ],
+        "syntax": "const { title } = Astro.props;",
+        "example": "---\nconst { label = 'Info' } = Astro.props;\n---\n<strong>{label}</strong>",
+        "detail": "The component reads attributes supplied by its parent. Save it as Badge.astro and omit label to check the fallback."
+      },
+      {
+        "id": "slot",
+        "title": "<slot />",
+        "queries": [
+          "insert child content",
+          "astro named slots",
+          "replace overview with custom title",
+          "where do unnamed children appear"
+        ],
+        "syntax": "<article><slot /></article>",
+        "example": "<section><header><slot name=\"title\">Overview</slot></header><slot /></section>",
+        "detail": "A parent can supply a direct child with slot=\"title\" to replace Overview. Unnamed children go into the default slot."
+      }
+    ]
+  },
+  "angularjs": {
+    "name": "AngularJS",
+    "aliases": [
+      "angular 1",
+      "angularjs 1.x"
+    ],
+    "docs": "https://code.angularjs.org/1.8.2/docs/api/ng/directive",
+    "about": "Maintain legacy AngularJS 1.8 templates in an existing ng-app. This end-of-life framework is distinct from modern Angular.",
+    "cards": [
+      {
+        "id": "model",
+        "title": "ng-model",
+        "queries": [
+          "bind input to scope",
+          "angularjs two way binding",
+          "mirror typed text in adjacent span",
+          "share scope value between input and span"
+        ],
+        "syntax": "<input ng-model=\"user.name\">",
+        "example": "<input ng-model=\"city\"><span ng-bind=\"city\"></span>",
+        "detail": "Type into the input to update the adjacent span through the shared scope. Both elements must be inside the bootstrapped AngularJS app."
+      },
+      {
+        "id": "repeat",
+        "title": "ng-repeat",
+        "queries": [
+          "repeat a list item",
+          "ngRepeat dupes error",
+          "allow duplicate values in fixed list",
+          "track repeated items by index"
+        ],
+        "syntax": "<li ng-repeat=\"item in items track by item.id\">{{item.name}}</li>",
+        "example": "<ul><li ng-repeat=\"letter in ['A','A','B'] track by $index\">{{letter}}</li></ul>",
+        "detail": "Tracking by index allows duplicate values in this fixed list. Prefer unique item IDs when rows can move."
+      },
+      {
+        "id": "click",
+        "title": "ng-click",
+        "queries": [
+          "toggle details on click",
+          "angularjs ng show",
+          "flip scope flag with button",
+          "hide paragraph without removing dom node"
+        ],
+        "syntax": "<button ng-click=\"toggle()\">Toggle</button>",
+        "example": "<button type=\"button\" ng-click=\"visible = !visible\">Details</button><p ng-show=\"visible\">More information</p>",
+        "detail": "The click flips a scope flag. ng-show hides the paragraph with CSS rather than removing its DOM node."
+      }
+    ]
+  },
+  "sveltekit": {
+    "name": "SvelteKit",
+    "aliases": [
+      "svelte kit",
+      "sveltekit routing"
+    ],
+    "docs": "https://svelte.dev/docs/kit/routing",
+    "about": "Define file-based SvelteKit routes and load page data using Svelte 5 component syntax.",
+    "cards": [
+      {
+        "id": "page",
+        "title": "+page.svelte",
+        "queries": [
+          "create a route page",
+          "sveltekit routes folder",
+          "add a help page",
+          "page filename needs plus sign"
+        ],
+        "syntax": "<h1>Home</h1>",
+        "example": "<svelte:head><title>Help</title></svelte:head>\n<main><h1>Help</h1></main>",
+        "detail": "Place the example in src/routes/help/+page.svelte for /help. The plus sign is part of the required filename."
+      },
+      {
+        "id": "load",
+        "title": "+page.js load()",
+        "queries": [
+          "load data for a page",
+          "sveltekit dynamic params",
+          "get post slug from url",
+          "read loaded label in page component"
+        ],
+        "syntax": "export function load() { return { title: 'Home' } }",
+        "example": "export function load({ params }) { return { label: params.slug.toUpperCase() } }",
+        "detail": "In src/routes/posts/[slug]/+page.js the slug comes from the URL. Read data.label in the sibling page after declaring let { data } = $props() in its script.",
+        "source": "https://svelte.dev/docs/kit/load"
+      },
+      {
+        "id": "layout",
+        "title": "+layout.svelte",
+        "queries": [
+          "share navigation between pages",
+          "render children snippet",
+          "navigation visible but page content missing",
+          "wrap nested pages in common layout"
+        ],
+        "syntax": "<script>let { children } = $props();</script>\n{@render children()}",
+        "example": "<script>let { children } = $props();</script>\n<nav><a href=\"/\">Home</a></nav>\n<main>{@render children()}</main>",
+        "detail": "Save in src/routes/+layout.svelte to wrap descendant pages. Omitting the render tag leaves the navigation visible but hides page content."
+      },
+      {
+        "id": "endpoint",
+        "title": "+server.js GET()",
+        "queries": [
+          "make a json endpoint",
+          "sveltekit request handler",
+          "serve colors as json",
+          "return response instead of page data"
+        ],
+        "syntax": "export function GET() { return new Response('OK') }",
+        "example": "import { json } from '@sveltejs/kit';\nexport function GET() { return json({ colors: ['blue'] }) }",
+        "detail": "Use src/routes/colors/+server.js to serve JSON at /colors. A handler returns a Response, unlike a page load function that returns data."
+      }
+    ]
+  },
+  "htmx": {
+    "name": "htmx",
+    "aliases": [
+      "html extensions",
+      "htmx 2"
+    ],
+    "docs": "https://htmx.org/docs/",
+    "about": "Configure htmx 2 behavior in browser markup using local DOM events and HTML fragments.",
+    "cards": [
+      {
+        "id": "on",
+        "title": "hx-on:click",
+        "queries": [
+          "change button label locally",
+          "htmx inline event",
+          "button changes its own text",
+          "access clicked element with this"
+        ],
+        "syntax": "<button hx-on:click=\"this.hidden = true\">Dismiss</button>",
+        "example": "<button type=\"button\" hx-on:click=\"this.textContent = 'Selected'\">Select</button>",
+        "detail": "With htmx loaded, this refers to the element carrying the handler. Inline handlers require expression evaluation to be enabled."
+      },
+      {
+        "id": "trigger",
+        "title": "htmx.trigger()",
+        "queries": [
+          "fire a custom event",
+          "htmx dispatch event by id",
+          "send mark event to paragraph",
+          "button dispatches event to another element"
+        ],
+        "syntax": "htmx.trigger('#panel', 'refresh')",
+        "example": "<p id=\"note\" hx-on:mark=\"this.textContent = 'Marked'\">Note</p>\n<button type=\"button\" hx-on:click=\"htmx.trigger('#note', 'mark')\">Mark</button>",
+        "detail": "The click dispatches a local mark event to the paragraph. The target selector must match an existing element when the event fires."
+      },
+      {
+        "id": "swap",
+        "title": "htmx.swap()",
+        "queries": [
+          "replace local html",
+          "htmx append beforeend",
+          "add html inside end of list",
+          "append list item without replacing others"
+        ],
+        "syntax": "htmx.swap('#panel', '<p>Ready</p>', { swapStyle: 'innerHTML' })",
+        "example": "htmx.swap('#items', '<li>Tea</li>', { swapStyle: 'beforeend' })",
+        "detail": "Run after htmx and a list with id items have loaded. beforeend appends inside the list; use only trusted HTML fragments."
+      }
+    ]
+  },
+  "nuxt": {
+    "name": "Nuxt",
+    "aliases": [
+      "nuxtjs",
+      "nuxt 4",
+      "nuxt.js"
+    ],
+    "docs": "https://nuxt.com/docs/4.x/api",
+    "about": "Use Nuxt 4 file-based pages and auto-imported Vue components and composables under app/.",
+    "cards": [
+      {
+        "id": "page",
+        "title": "<NuxtPage>",
+        "queries": [
+          "display the current page",
+          "nuxt pages not rendering",
+          "where to render pages in app component",
+          "index page missing at root url"
+        ],
+        "syntax": "<NuxtPage />",
+        "example": "<template><header>Library</header><main><NuxtPage /></main></template>",
+        "detail": "Use in app/app.vue with page files under app/pages/. Check that app/pages/index.vue exists for the root URL."
+      },
+      {
+        "id": "link",
+        "title": "<NuxtLink>",
+        "queries": [
+          "navigate between pages",
+          "nuxt internal link",
+          "link to help page",
+          "disable prefetch for one link"
+        ],
+        "syntax": "<NuxtLink to=\"/\">Home</NuxtLink>",
+        "example": "<template><NuxtLink to=\"/help\" no-prefetch>Help</NuxtLink></template>",
+        "detail": "The link targets app/pages/help.vue. The no-prefetch prop disables automatic prefetching for this link."
+      },
+      {
+        "id": "route",
+        "title": "useRoute()",
+        "queries": [
+          "read a page slug",
+          "nuxt dynamic route parameter",
+          "get item id from url",
+          "read route params without importing router"
+        ],
+        "syntax": "const route = useRoute()",
+        "example": "<script setup>\nconst route = useRoute()\n</script>\n<template><h1>{{ route.params.id }}</h1></template>",
+        "detail": "In app/pages/items/[id].vue the filename supplies the parameter name. Use Nuxt's auto-import rather than importing useRoute from vue-router."
+      },
+      {
+        "id": "state",
+        "title": "useState()",
+        "queries": [
+          "share a counter between components",
+          "nuxt ssr reactive state",
+          "reuse same ref by key",
+          "pass counter state from server to browser"
+        ],
+        "syntax": "const count = useState('count', () => 0)",
+        "example": "<script setup>\nconst likes = useState('likes', () => 0)\n</script>\n<template><button @click=\"likes++\">{{ likes }}</button></template>",
+        "detail": "Components using the same key share a ref in the Nuxt app. Use serializable values so the server can pass state to the browser."
+      }
+    ]
+  },
+  "reactnative": {
+    "name": "React Native",
+    "aliases": [
+      "react native",
+      "rn"
+    ],
+    "docs": "https://reactnative.dev/docs/components-and-apis",
+    "about": "Build native mobile screens with React components and JavaScript JSX.",
+    "cards": [
+      {
+        "id": "text",
+        "title": "View / Text",
+        "queries": [
+          "show a label on screen",
+          "text strings must be rendered within a text component",
+          "raw string directly inside view",
+          "wrap label in text component"
+        ],
+        "syntax": "<View><Text>Hello</Text></View>",
+        "example": "import { View, Text } from 'react-native';\nexport default function App() { return <View style={{ padding: 24 }}><Text>Welcome</Text></View>; }",
+        "detail": "View groups elements and Text renders the label. Wrap raw strings in Text rather than placing them directly under View."
+      },
+      {
+        "id": "pressable",
+        "title": "Pressable",
+        "queries": [
+          "handle a tap",
+          "react native onPress counter",
+          "increase count with each tap",
+          "press callback runs during render"
+        ],
+        "syntax": "<Pressable onPress={handlePress}><Text>Tap</Text></Pressable>",
+        "example": "import { useState } from 'react';\nimport { Pressable, Text } from 'react-native';\nexport default function Counter() { const [n, setN] = useState(0); return <Pressable onPress={() => setN(v => v + 1)}><Text>Taps: {n}</Text></Pressable>; }",
+        "detail": "Each press updates the displayed count. Pass a callback to onPress instead of calling the setter during render."
+      },
+      {
+        "id": "input",
+        "title": "TextInput",
+        "queries": [
+          "read typed text",
+          "controlled input onChangeText",
+          "text field reverts while typing",
+          "update state with new input string"
+        ],
+        "syntax": "<TextInput value={name} onChangeText={setName} />",
+        "example": "import { useState } from 'react';\nimport { TextInput } from 'react-native';\nexport default function Search() { const [q, setQ] = useState(''); return <TextInput placeholder=\"Search\" value={q} onChangeText={setQ} />; }",
+        "detail": "onChangeText passes the new string directly. A controlled field needs its state updated or the displayed value will revert."
+      },
+      {
+        "id": "list",
+        "title": "FlatList",
+        "queries": [
+          "render a scrolling list",
+          "flatlist missing keys",
+          "use unique strings as row keys",
+          "render rows as they scroll into view"
+        ],
+        "syntax": "<FlatList data={rows} renderItem={({ item }) => <Text>{item.name}</Text>} />",
+        "example": "import { FlatList, Text } from 'react-native';\nexport default function Drinks() { return <FlatList data={['Tea', 'Water']} keyExtractor={item => item} renderItem={({ item }) => <Text>{item}</Text>} />; }",
+        "detail": "FlatList renders a window of rows as you scroll. The example uses unique strings as keys; use stable IDs if labels repeat."
+      }
+    ],
+    "sections": [
+      "Libraries"
+    ]
+  },
+  "flutter": {
+    "name": "Flutter",
+    "aliases": [
+      "flutter dart",
+      "flutter widgets"
+    ],
+    "docs": "https://api.flutter.dev/flutter/material/",
+    "about": "Compose Flutter interfaces in Dart using widgets from the Material library.",
+    "cards": [
+      {
+        "id": "app",
+        "title": "MaterialApp",
+        "queries": [
+          "start a flutter screen",
+          "flutter home scaffold",
+          "center a label on first screen",
+          "minimal material app in main dart"
+        ],
+        "syntax": "const MaterialApp(home: Scaffold(body: Text('Home')))",
+        "example": "import 'package:flutter/material.dart';\nvoid main() => runApp(const MaterialApp(home: Scaffold(body: Center(child: Text('Hello')))));",
+        "detail": "Use this as lib/main.dart in a Flutter project. MaterialApp supplies the surrounding app context while Center positions the label."
+      },
+      {
+        "id": "column",
+        "title": "Column",
+        "queries": [
+          "stack widgets vertically",
+          "flutter center column children",
+          "place labels one below another",
+          "center group vertically in scaffold body"
+        ],
+        "syntax": "const Column(children: [Text('A'), Text('B')])",
+        "example": "import 'package:flutter/material.dart';\nconst labels = Column(mainAxisAlignment: MainAxisAlignment.center, children: [Text('Title'), SizedBox(height: 8), Text('Subtitle')]);",
+        "detail": "Use labels as a Scaffold body to center the group vertically in the available height. Column does not scroll if its children overflow."
+      },
+      {
+        "id": "list",
+        "title": "ListView.builder",
+        "queries": [
+          "build a scrollable list",
+          "flutter itemBuilder index",
+          "match row count to array length",
+          "list builder index out of range"
+        ],
+        "syntax": "ListView.builder(itemCount: 3, itemBuilder: (context, i) => Text('$i'))",
+        "example": "import 'package:flutter/material.dart';\nconst names = ['Ada', 'Lin'];\nfinal list = ListView.builder(itemCount: names.length, itemBuilder: (context, i) => ListTile(title: Text(names[i])));",
+        "detail": "Use list in a bounded area such as a Scaffold body. Matching itemCount to the array length prevents out-of-range reads."
+      },
+      {
+        "id": "button",
+        "title": "ElevatedButton",
+        "queries": [
+          "handle a button tap",
+          "flutter button disabled onPressed",
+          "print to debug console on tap",
+          "null callback makes button inactive"
+        ],
+        "syntax": "ElevatedButton(onPressed: onTap, child: const Text('Tap'))",
+        "example": "import 'package:flutter/material.dart';\nfinal button = ElevatedButton(onPressed: () => debugPrint('Tapped'), child: const Text('Check'));",
+        "detail": "Place button in a Material screen and tap it to check the debug console. A null onPressed disables the button when there is no long-press handler."
+      }
+    ],
+    "sections": [
+      "Libraries"
+    ]
+  },
+  "electron": {
+    "name": "Electron",
+    "aliases": [
+      "electronjs",
+      "electron desktop"
+    ],
+    "docs": "https://www.electronjs.org/docs/latest/api/app",
+    "about": "Inspect a running Electron desktop app from its main process using CommonJS.",
+    "cards": [
+      {
+        "id": "ready",
+        "title": "app.whenReady()",
+        "queries": [
+          "wait for electron startup",
+          "check if app is ready",
+          "run callback after app initialization",
+          "wait for readiness without top level await"
+        ],
+        "syntax": "await app.whenReady()",
+        "example": "const { app } = require('electron');\napp.whenReady().then(() => console.log(app.isReady()));",
+        "detail": "The promise resolves once Electron finishes initializing. Use the callback form in a CommonJS main file where top-level await is unavailable."
+      },
+      {
+        "id": "version",
+        "title": "app.getVersion()",
+        "queries": [
+          "show desktop app version",
+          "electron app name",
+          "read app name and version together",
+          "application version versus electron runtime version"
+        ],
+        "syntax": "const version = app.getVersion();",
+        "example": "const { app } = require('electron');\nconsole.log(app.getName(), app.getVersion());",
+        "detail": "Reads the application name and version. Check process.versions.electron instead when you need the Electron runtime version."
+      },
+      {
+        "id": "windows",
+        "title": "BrowserWindow.getAllWindows()",
+        "queries": [
+          "count open windows",
+          "inspect visible electron windows",
+          "exclude hidden windows from count",
+          "list all windows including hidden ones"
+        ],
+        "syntax": "const windows = BrowserWindow.getAllWindows();",
+        "example": "const { BrowserWindow } = require('electron');\nconst visibleCount = BrowserWindow.getAllWindows().filter(win => win.isVisible()).length;\nconsole.log(visibleCount);",
+        "detail": "Run after app readiness in the main process. The full list includes hidden windows, so filter it to count visible ones.",
+        "source": "https://www.electronjs.org/docs/latest/api/browser-window"
+      }
+    ],
+    "sections": [
+      "Libraries",
+      "Web"
+    ]
+  },
+  "solidjs": {
+    "name": "SolidJS",
+    "aliases": [
+      "solid js",
+      "solid-js"
+    ],
+    "docs": "https://docs.solidjs.com/",
+    "about": "Build reactive SolidJS components using signal accessors, derived values and JSX control flow.",
+    "cards": [
+      {
+        "id": "signal",
+        "title": "createSignal()",
+        "queries": [
+          "make a click counter",
+          "solid signal getter setter",
+          "read counter signal in jsx",
+          "increment signal with button click"
+        ],
+        "syntax": "const [count, setCount] = createSignal(0);",
+        "example": "import { createSignal } from 'solid-js';\nexport default function Counter() { const [n, setN] = createSignal(0); return <button onClick={() => setN(v => v + 1)}>{n()}</button>; }",
+        "detail": "The setter changes the signal on each click. Call n() in JSX to read and track its current value."
+      },
+      {
+        "id": "memo",
+        "title": "createMemo()",
+        "queries": [
+          "derive a reactive value",
+          "solid cached calculation",
+          "cache total based on quantity",
+          "read calculated total by calling memo"
+        ],
+        "syntax": "const double = createMemo(() => count() * 2);",
+        "example": "import { createMemo, createSignal } from 'solid-js';\nexport default function Price() { const [qty, setQty] = createSignal(1); const total = createMemo(() => qty() * 4); return <button onClick={() => setQty(q => q + 1)}>Total: {total()}</button>; }",
+        "detail": "The memo tracks qty and caches the calculated total. Keep its function pure and read the result through total()."
+      },
+      {
+        "id": "show",
+        "title": "<Show>",
+        "queries": [
+          "render content conditionally",
+          "solid fallback element",
+          "display guest when name is empty",
+          "use alternate element for falsy condition"
+        ],
+        "syntax": "<Show when={ready()} fallback={<p>Waiting</p>}><p>Ready</p></Show>",
+        "example": "import { Show } from 'solid-js';\nexport default function Greeting(props) { return <Show when={props.name} fallback={<span>Guest</span>}><span>Hello {props.name}</span></Show>; }",
+        "detail": "Show displays the fallback when the condition is falsy. Passing an empty name also selects Guest."
+      },
+      {
+        "id": "for",
+        "title": "<For>",
+        "queries": [
+          "render an array in jsx",
+          "solid list index accessor",
+          "get zero based position of item",
+          "why is list index a function"
+        ],
+        "syntax": "<For each={items()}>{item => <li>{item}</li>}</For>",
+        "example": "import { For } from 'solid-js';\nexport default function Menu() { return <ul><For each={['Tea', 'Milk']}>{(item, i) => <li>{i() + 1}. {item}</li>}</For></ul>; }",
+        "detail": "For passes each item directly and the index as a reactive accessor. Call i() to get the current zero-based position."
+      }
+    ]
+  }
+}

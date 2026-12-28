@@ -51,10 +51,31 @@ const queries = {
 for (const file of readdirSync(data).filter(name => name.endsWith('.json'))) {
     const topic = file.slice(0, -5);
     test(`${topic}: real records match curated titles and rank by intent`, () => {
-        const { results } = JSON.parse(readFileSync(new URL(file, data), 'utf8'));
+        const { language, results } = JSON.parse(readFileSync(new URL(file, data), 'utf8'));
+        if (language.coverage_status === 'selected-recipes') {
+            const index = prepare(results, topic);
+            const cards = results.filter(row => row.record_type === 'recipe');
+            assert.ok(cards.length >= 3);
+            for (const card of cards) {
+                assert.ok(card.example && card.syntax && card.search_phrases.length >= 4);
+                const bare = card.title.replace(/\(\)$/, '');
+                for (const query of new Set([card.title, bare, ...card.search_phrases])) {
+                    assert.equal(search(index, query)[0]?.id, card.id, `${topic}: ${query}`);
+                }
+            }
+            assert.deepEqual(search(index, 'zznotarealcommand234'), []);
+            assert.equal(search(index, '', 'all', 'recipe').length, language.recipe_count);
+            assert.equal(search(index, '', 'all', 'documentation').length, language.directory_count);
+            return;
+        }
         const titles = new Set(results.map(item => item.title));
-        for (const name of Object.keys(intents[topic])) assert.ok(titles.has(name), name);
-        const index = prepare(results);
+        const index = prepare(results, topic);
+        for (const [name, phrases] of Object.entries(intents[topic])) {
+            assert.ok(titles.has(name), name);
+            for (const phrase of new Set(phrases)) {
+                assert.equal(search(index, phrase)[0]?.title, name, `${topic}: ${phrase}`);
+            }
+        }
         const [query, expected] = queries[topic];
         assert.equal(search(index, query)[0]?.title, expected);
         if (topic === 'pandas') {
@@ -67,6 +88,15 @@ for (const file of readdirSync(data).filter(name => name.endsWith('.json'))) {
         }
     });
 }
+test('first results answer beginner questions across starter guides', () => {
+    for (const [topic, query, title] of [
+        ['git', 'show changes', 'git diff'], ['git', 'how do I see staged changes?', 'git diff --staged'],
+        ['docker', 'how to list containers', 'docker ps'], ['vue', 'ref', 'ref()'],
+        ['reactrouter', 'read id from url', 'useParams'], ['scikit-learn', 'split data', 'train_test_split'],
+        ['pytorch', 'how do I create a tensor?', 'torch.tensor'], ['r', 'average', 'mean'],
+    ]) assert.equal(search(loadTopic(topic), query)[0]?.title, title, query);
+});
+
 const consoleTargets = {
     python: 'print', javascript: 'console.log()', nodejs: 'console.log([data][, ...args])',
     c: 'postfix-expression', cpp: 'shift-expression', csharp: 'invocation_expression',

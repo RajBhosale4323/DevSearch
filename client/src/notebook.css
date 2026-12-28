@@ -64,7 +64,7 @@ label,.badge,.form-control { font-family: var(--copy); }
 .settings-desk legend { float:none; width:auto; font: bold 1.35rem var(--hand); color:var(--ink-blue); }
 .settings-desk label { margin-bottom:.7rem; }
 .settings-desk select { max-width:100%; border:1px solid #a6b0c6; background:white; border-radius:6px; padding:6px; color:#283b55; }
-.sample-sheet { grid-column:2; grid-row:2; position:sticky; top:16px; background:#fff2ae; transform:rotate(1deg); box-shadow:1px 6px 12px #1a1a1a15; }
+.sample-sheet { grid-column:2; grid-row:3; position:sticky; top:16px; background:#fff2ae; transform:rotate(1deg); box-shadow:1px 6px 12px #1a1a1a15; }
 .sample-sheet h2 { margin-top:16px; }
 .card.syntax-card { border:1px solid #b1bdca; border-top:4px solid var(--ink-blue); overflow-wrap:anywhere; padding:var(--pad) !important; }
 .syntax-card::after,.syntax-card::before {display:none}
@@ -82,4 +82,18 @@ footer { background:transparent; color:#425067; border:none; font-family:var(--c
     .desk { padding:24px 14px 24px 20px; }
     .desk::before { width:11px; background:none; }
     .topic-tabs button { padding:6px 9px; font-size:.9rem; }
+}
+.task-hits { margin: 0 0 1.4rem; padding: .9rem; border: 1px solid #aab7cc; border-radius: .7rem; background: #ffffffeb; }
+.task-hits h2 { font: 700 1.2rem var(--hand); color: var(--ink-blue); }
+.task-hits button { display: grid; width: 100%; text-align: left; grid-template-columns: minmax(6rem, 23%) 1fr auto; gap: .7rem; align-items: center; padding: .65rem; background: transparent; border: 0; border-top: 1px dashed #c4ccda; color: #24344b; }
+.task-hits button span { color: var(--ink-blue); font-size: .9rem; }
+.task-hits button strong { font-size: .93rem; }
+.task-hits button:is(:hover,:focus-visible), .task-examples button:hover { background: #edf2fc; }
+.task-examples { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; font-size: .86rem; color: #415670; margin-top: .7rem; }
+.task-examples button { border: 1px solid #aab7cc; border-radius: 1rem; padding: .34rem .7rem; background: white; color: var(--ink-blue); max-width: 100%; }
+.task-hits button:focus-visible, .task-examples button:focus-visible { outline: 3px solid var(--ink-blue); outline-offset: 2px; }
+@media (max-width: 575px) {
+    .task-hits button { grid-template-columns: 1fr auto; gap: .2rem; }
+    .task-hits button strong { grid-row: 2; }
+    .task-hits button span:last-child { grid-column: 2; grid-row: 1 / 3; }
 }

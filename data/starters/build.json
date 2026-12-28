@@ -1,0 +1,1084 @@
+{
+  "homebrew": {
+    "name": "Homebrew",
+    "aliases": [
+      "brew",
+      "brew cli"
+    ],
+    "docs": "https://docs.brew.sh/Manpage",
+    "about": "Inspect local Homebrew installations and formulae on macOS or Linux.",
+    "cards": [
+      {
+        "id": "list",
+        "title": "brew list",
+        "queries": [
+          "list installed packages",
+          "brew formula versions",
+          "show installed formulae without casks",
+          "spot multiple versions of one formula"
+        ],
+        "syntax": "brew list --formula",
+        "example": "brew list --formula --versions",
+        "detail": "Lists installed formulae, excluding casks. Add --versions to spot multiple installed versions."
+      },
+      {
+        "id": "prefix",
+        "title": "brew --prefix",
+        "queries": [
+          "find brew directory",
+          "homebrew installation path",
+          "where did brew install this formula",
+          "show the homebrew root folder"
+        ],
+        "syntax": "brew --prefix",
+        "example": "brew --prefix --installed sqlite",
+        "detail": "Prints the Homebrew prefix or a formula location. With --installed a missing formula returns a nonzero status."
+      },
+      {
+        "id": "leaves",
+        "title": "brew leaves",
+        "queries": [
+          "find top level formulae",
+          "brew dependency leaves",
+          "which formulae have no dependents",
+          "show explicitly requested brew leaves"
+        ],
+        "syntax": "brew leaves",
+        "example": "brew leaves --installed-on-request",
+        "detail": "Shows formulae that no other installed formula or cask depends on. The example limits this to explicitly requested formulae."
+      },
+      {
+        "id": "deps",
+        "title": "brew deps",
+        "queries": [
+          "show package dependencies",
+          "brew dependency tree",
+          "what does this formula need",
+          "see nested dependencies of installed formulae"
+        ],
+        "syntax": "brew deps --installed",
+        "example": "brew deps --installed --tree",
+        "detail": "Inspects dependencies of installed formulae. Tree indentation separates nested dependencies from direct ones."
+      }
+    ]
+  },
+  "make": {
+    "name": "GNU Make",
+    "aliases": [
+      "makefile",
+      "gmake"
+    ],
+    "docs": "https://manpages.debian.org/stable/make/make.1.en.html",
+    "about": "Inspect GNU Make rules and target freshness in trusted projects.",
+    "cards": [
+      {
+        "id": "preview",
+        "title": "make -n",
+        "queries": [
+          "preview build commands",
+          "make dry run",
+          "what would make run",
+          "print recipes for a specific target"
+        ],
+        "syntax": "make -n",
+        "example": "make -n app",
+        "detail": "Prints recipes needed for the default goal or a named target. Recursive make lines, recipes marked with + and makefile expansion can still execute code."
+      },
+      {
+        "id": "question",
+        "title": "make -q",
+        "queries": [
+          "check if rebuild needed",
+          "make exit code 1",
+          "is my make target current",
+          "make return codes for outdated targets"
+        ],
+        "syntax": "make -q app",
+        "example": "make -q main.o",
+        "detail": "Status 0 means current, 1 means work is needed and 2 means an error. A phony target normally needs work."
+      },
+      {
+        "id": "file",
+        "title": "make -f",
+        "queries": [
+          "choose another makefile",
+          "make custom rules file",
+          "preview rules from a different makefile",
+          "makefile path relative to working directory"
+        ],
+        "syntax": "make -n -f build.mk",
+        "example": "make -n -f rules.mk test",
+        "detail": "Selects a specific makefile for the preview. Relative paths still start in the working directory, not the file's directory."
+      },
+      {
+        "id": "phony",
+        "title": ".PHONY",
+        "queries": [
+          "declare a make task",
+          "make target unexpectedly up to date",
+          "make skips task matching a filename",
+          "always run hello target in make"
+        ],
+        "syntax": ".PHONY: greet",
+        "example": ".PHONY: hello\nhello:\n\t@echo hello",
+        "detail": "This makefile fragment makes hello run even if a file named hello exists. Start the recipe with a literal tab."
+      }
+    ]
+  },
+  "nuget": {
+    "name": "NuGet",
+    "aliases": [
+      "nuget.exe",
+      "nuget cli"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/nuget/reference/nuget-exe-cli-reference",
+    "about": "Inspect caches, sources and command usage with the standalone nuget.exe CLI.",
+    "cards": [
+      {
+        "id": "locals",
+        "title": "nuget locals",
+        "queries": [
+          "find package cache",
+          "nuget global packages folder",
+          "where does nuget cache downloads",
+          "show nuget cache paths without clearing"
+        ],
+        "syntax": "nuget locals all -list",
+        "example": "nuget locals global-packages -list",
+        "detail": "Prints cache locations without clearing them. The global packages folder is separate from the HTTP cache."
+      },
+      {
+        "id": "sources",
+        "title": "nuget sources List",
+        "queries": [
+          "list configured feeds",
+          "nuget disabled source",
+          "which package sources does my solution use",
+          "show nuget feeds without contacting them"
+        ],
+        "syntax": "nuget sources List",
+        "example": "nuget sources List -Format Short",
+        "detail": "Reads configured sources without querying feeds. Run from the solution directory so its NuGet.Config applies."
+      },
+      {
+        "id": "help",
+        "title": "nuget help",
+        "queries": [
+          "show nuget commands",
+          "restore option help",
+          "look up nuget restore flags locally",
+          "available commands in installed nuget client"
+        ],
+        "syntax": "nuget help",
+        "example": "nuget help restore",
+        "detail": "Shows usage for the installed client. The example explains restore without fetching packages."
+      }
+    ]
+  },
+  "apt": {
+    "name": "APT",
+    "aliases": [
+      "debian apt",
+      "ubuntu package manager"
+    ],
+    "docs": "https://manpages.debian.org/stable/apt/apt.8.en.html",
+    "about": "Query Debian and Ubuntu packages using the interactive apt CLI and existing local indexes.",
+    "cards": [
+      {
+        "id": "search",
+        "title": "apt search",
+        "queries": [
+          "find package by keyword",
+          "apt names only",
+          "match exact package name nano",
+          "search words in apt descriptions"
+        ],
+        "syntax": "apt search editor",
+        "example": "apt search --names-only '^nano$'",
+        "detail": "Searches package names and descriptions. The quoted pattern matches only the name nano."
+      },
+      {
+        "id": "show",
+        "title": "apt show",
+        "queries": [
+          "read package description",
+          "apt package dependencies",
+          "see all indexed versions of nano",
+          "what does this apt package require"
+        ],
+        "syntax": "apt show bash",
+        "example": "apt show -a coreutils",
+        "detail": "Displays package records including dependencies. The -a flag includes all indexed versions."
+      },
+      {
+        "id": "installed",
+        "title": "apt list --installed",
+        "queries": [
+          "list installed software",
+          "check if bash is installed",
+          "which apt packages are already installed",
+          "filter installed packages with wildcards"
+        ],
+        "syntax": "apt list --installed",
+        "example": "apt list --installed 'bash*'",
+        "detail": "Filters the listing to installed packages. Quote wildcards to prevent shell filename expansion."
+      },
+      {
+        "id": "upgradable",
+        "title": "apt list --upgradable",
+        "queries": [
+          "check pending upgrades",
+          "apt newer package versions",
+          "which packages have updates available",
+          "see apt upgrades without installing them"
+        ],
+        "syntax": "apt list --upgradable",
+        "example": "apt list --upgradable 'libc*'",
+        "detail": "Lists upgrade candidates without changing packages. Results reflect the last index refresh."
+      }
+    ]
+  },
+  "cargo": {
+    "name": "Cargo",
+    "aliases": [
+      "rust cargo",
+      "rust package manager"
+    ],
+    "docs": "https://doc.rust-lang.org/cargo/commands/index.html",
+    "about": "Inspect Rust workspaces, manifests and dependency graphs with Cargo.",
+    "cards": [
+      {
+        "id": "locate",
+        "title": "cargo locate-project",
+        "queries": [
+          "find Cargo.toml",
+          "rust workspace root",
+          "print workspace manifest path without json",
+          "find parent manifest from member crate"
+        ],
+        "syntax": "cargo locate-project",
+        "example": "cargo locate-project --workspace --message-format plain",
+        "detail": "Run inside a project to locate its manifest. The example prints the workspace manifest path instead of the nearest member's JSON record."
+      },
+      {
+        "id": "metadata",
+        "title": "cargo metadata",
+        "queries": [
+          "inspect rust package targets",
+          "cargo workspace json",
+          "show workspace packages without external dependencies",
+          "why is cargo metadata resolve null"
+        ],
+        "syntax": "cargo metadata --format-version 1 --no-deps --frozen",
+        "example": "cargo metadata --format-version 1 --no-deps --frozen --manifest-path ./Cargo.toml",
+        "detail": "Prints workspace metadata as JSON. With --no-deps the resolve field is null because the external dependency graph is omitted."
+      },
+      {
+        "id": "tree",
+        "title": "cargo tree",
+        "queries": [
+          "show rust dependency tree",
+          "duplicate crate versions",
+          "which crates appear more than once",
+          "see nested dependencies of a crate"
+        ],
+        "syntax": "cargo tree --frozen",
+        "example": "cargo tree --frozen --duplicates",
+        "detail": "Displays dependencies or just crates present in multiple versions. Frozen mode fails if network access or lockfile changes are needed."
+      },
+      {
+        "id": "commands",
+        "title": "cargo --list",
+        "queries": [
+          "list cargo commands",
+          "find installed cargo subcommands",
+          "check spelling of unknown cargo command",
+          "which external commands can cargo see"
+        ],
+        "syntax": "cargo --list",
+        "example": "cargo --list --verbose",
+        "detail": "Lists available subcommands including external commands on PATH. Check spelling here if Cargo reports an unknown command."
+      }
+    ]
+  },
+  "maven": {
+    "name": "Apache Maven",
+    "aliases": [
+      "mvn",
+      "maven pom"
+    ],
+    "docs": "https://maven.apache.org/plugins/maven-help-plugin/",
+    "about": "Inspect Maven 3 projects with Help Plugin 3.2 or later. Offline goals require trusted projects and cached plugins and parent POMs.",
+    "cards": [
+      {
+        "id": "pom",
+        "title": "help:effective-pom",
+        "queries": [
+          "view inherited pom settings",
+          "plugin version origin",
+          "see merged parent and project pom",
+          "trace where pom values came from"
+        ],
+        "syntax": "mvn -o help:effective-pom",
+        "example": "mvn -o help:effective-pom -Dverbose",
+        "detail": "Displays the project model after inheritance and profile activation. Verbose mode annotates elements with their origins."
+      },
+      {
+        "id": "profiles",
+        "title": "help:active-profiles",
+        "queries": [
+          "list enabled maven profiles",
+          "profile definition source",
+          "which profiles apply to this build",
+          "show active profiles without child modules"
+        ],
+        "syntax": "mvn -o help:active-profiles",
+        "example": "mvn -o -N help:active-profiles",
+        "detail": "Lists active profiles and where they were defined. Use -N at a multi-module root to skip child modules."
+      },
+      {
+        "id": "evaluate",
+        "title": "help:evaluate",
+        "queries": [
+          "print project version",
+          "read maven artifact id",
+          "get maven property in quiet mode",
+          "look up artifact name from pom"
+        ],
+        "syntax": "mvn -o help:evaluate -Dexpression=project.version",
+        "example": "mvn -o -q help:evaluate -Dexpression=project.artifactId -DforceStdout",
+        "detail": "Evaluates an expression without enclosing braces or a dollar sign. The forceStdout option keeps the result visible in quiet mode."
+      },
+      {
+        "id": "describe",
+        "title": "help:describe",
+        "queries": [
+          "inspect plugin goals",
+          "maven goal parameters",
+          "what options does this plugin accept",
+          "read goal documentation without running it"
+        ],
+        "syntax": "mvn -o help:describe -Dplugin=help",
+        "example": "mvn -o help:describe -Dplugin=help -Dgoal=evaluate -Ddetail",
+        "detail": "Describes a plugin without running the inspected goal. Give -Dgoal the goal name alone, not the plugin prefix."
+      }
+    ]
+  },
+  "cmake": {
+    "name": "CMake",
+    "aliases": [
+      "cmake cli",
+      "cmakelists"
+    ],
+    "docs": "https://cmake.org/cmake/help/latest/manual/cmake.1.html",
+    "about": "Inspect CMake language commands, presets and existing build caches.",
+    "cards": [
+      {
+        "id": "command",
+        "title": "cmake --help-command",
+        "queries": [
+          "look up cmake syntax",
+          "target link libraries help",
+          "read local cmake command manual",
+          "look up arguments for linking libraries"
+        ],
+        "syntax": "cmake --help-command add_executable",
+        "example": "cmake --help-command target_link_libraries",
+        "detail": "Prints the installed version's command manual. Pass the name without parentheses."
+      },
+      {
+        "id": "variable",
+        "title": "cmake --help-variable",
+        "queries": [
+          "explain cmake variable",
+          "cmake build type meaning",
+          "find built in cmake variable documentation",
+          "what does build type control"
+        ],
+        "syntax": "cmake --help-variable CMAKE_BUILD_TYPE",
+        "example": "cmake --help-variable CMAKE_SOURCE_DIR",
+        "detail": "Reads documentation for a built-in variable, not its project value. Names are case-sensitive."
+      },
+      {
+        "id": "cache",
+        "title": "cmake -N -L",
+        "queries": [
+          "view cmake cache",
+          "list advanced build options",
+          "show cached settings without reconfiguring",
+          "read help text for cached options"
+        ],
+        "syntax": "cmake -N -L build",
+        "example": "cmake -N -LAH build",
+        "detail": "Reads an existing build cache without configuring or generating. A adds advanced entries and H includes help text."
+      },
+      {
+        "id": "presets",
+        "title": "cmake --list-presets",
+        "queries": [
+          "list configure presets",
+          "find build preset names",
+          "which presets can configure this project",
+          "show only presets for building"
+        ],
+        "syntax": "cmake --list-presets",
+        "example": "cmake --list-presets=build",
+        "detail": "Run from a source directory with preset files. CMake 3.20 or newer can list build presets separately from configure presets."
+      }
+    ]
+  },
+  "gradle": {
+    "name": "Gradle",
+    "aliases": [
+      "gradle cli",
+      "gradle build"
+    ],
+    "docs": "https://docs.gradle.org/current/userguide/command_line_interface.html",
+    "about": "Use an installed Gradle CLI for offline reports in trusted builds. Gradle still evaluates build scripts and may write local caches.",
+    "cards": [
+      {
+        "id": "tasks",
+        "title": "gradle tasks",
+        "queries": [
+          "list build tasks",
+          "gradle hidden tasks",
+          "what tasks can this project run",
+          "show tasks missing from gradle overview"
+        ],
+        "syntax": "gradle --offline tasks",
+        "example": "gradle --offline tasks --all",
+        "detail": "Lists available tasks. Add --all to include tasks omitted from the grouped overview."
+      },
+      {
+        "id": "projects",
+        "title": "gradle projects",
+        "queries": [
+          "list gradle modules",
+          "find subproject path",
+          "see nested gradle project structure",
+          "look up module paths with colons"
+        ],
+        "syntax": "gradle --offline projects",
+        "example": "gradle --offline --console=plain projects",
+        "detail": "Shows the hierarchy defined by the build settings. Use the displayed colon-separated paths to address subprojects."
+      },
+      {
+        "id": "dependencies",
+        "title": "gradle dependencies",
+        "queries": [
+          "view dependency graph",
+          "java runtime classpath",
+          "which libraries are needed at runtime",
+          "show dependencies for one gradle project"
+        ],
+        "syntax": "gradle --offline dependencies",
+        "example": "gradle --offline dependencies --configuration runtimeClasspath",
+        "detail": "Reports dependencies for the selected project. The example needs a runtimeClasspath configuration and uncached dependencies may appear as FAILED."
+      },
+      {
+        "id": "insight",
+        "title": "gradle dependencyInsight",
+        "queries": [
+          "why was this version selected",
+          "trace transitive dependency",
+          "which library pulled in this dependency",
+          "explain gradle library version choice"
+        ],
+        "syntax": "gradle --offline dependencyInsight --dependency guava --configuration runtimeClasspath",
+        "example": "gradle --offline dependencyInsight --dependency slf4j-api --configuration compileClasspath",
+        "detail": "Shows paths to a dependency and version selection reasons. Choose a configuration that contains the library."
+      }
+    ]
+  },
+  "webpack": {
+    "name": "webpack",
+    "aliases": [
+      "webpack cli",
+      "webpack config"
+    ],
+    "docs": "https://webpack.js.org/configuration/",
+    "about": "Explore webpack 5 options through standalone CommonJS webpack.config.js fragments.",
+    "cards": [
+      {
+        "id": "entry",
+        "title": "entry",
+        "queries": [
+          "set javascript entry file",
+          "multiple entry points",
+          "where does webpack start bundling",
+          "specify separate starting modules"
+        ],
+        "syntax": "module.exports = { entry: './src/main.js' };",
+        "example": "module.exports = { entry: { app: './src/app.js', admin: './src/admin.js' } };",
+        "detail": "Sets starting modules for the dependency graph. Relative paths resolve against webpack's context, normally the working directory."
+      },
+      {
+        "id": "output",
+        "title": "output.filename",
+        "queries": [
+          "rename bundle file",
+          "webpack content hash filename",
+          "give each entry a different filename",
+          "include content hash in bundle name"
+        ],
+        "syntax": "module.exports = { output: { filename: '[name].js' } };",
+        "example": "module.exports = { output: { filename: 'js/[name].[contenthash:8].js' } };",
+        "detail": "Controls entry bundle filenames. Keep [name] for multiple entries so they do not compete for a fixed filename."
+      },
+      {
+        "id": "resolve",
+        "title": "resolve.extensions",
+        "queries": [
+          "import without extension",
+          "webpack module not found jsx",
+          "which file extension does webpack try first",
+          "let webpack find jsx imports automatically"
+        ],
+        "syntax": "module.exports = { resolve: { extensions: ['.js', '.json'] } };",
+        "example": "module.exports = { resolve: { extensions: ['.js', '.jsx', '.json', '.wasm'] } };",
+        "detail": "Checks extensions in order for extensionless imports. This list replaces the defaults and does not transform JSX."
+      },
+      {
+        "id": "mode",
+        "title": "mode",
+        "queries": [
+          "set webpack development mode",
+          "mode option has not been set",
+          "why does webpack default to production",
+          "skip mode specific webpack defaults"
+        ],
+        "syntax": "module.exports = { mode: 'development' };",
+        "example": "module.exports = { mode: 'none' };",
+        "detail": "Selects build defaults. The string 'none' opts out of mode-specific defaults while omitting mode falls back to production."
+      }
+    ]
+  },
+  "winget": {
+    "name": "WinGet",
+    "aliases": [
+      "windows package manager",
+      "winget.exe"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/windows/package-manager/winget/",
+    "about": "Inspect the Windows Package Manager client without querying package catalogs.",
+    "cards": [
+      {
+        "id": "info",
+        "title": "winget --info",
+        "queries": [
+          "check winget version",
+          "find winget log directory",
+          "where does winget save logs",
+          "show only the winget client version"
+        ],
+        "syntax": "winget --info",
+        "example": "winget --version",
+        "detail": "Shows client details including log paths. Use --version for the client version alone, not an app version."
+      },
+      {
+        "id": "help",
+        "title": "winget --help",
+        "queries": [
+          "list winget commands",
+          "winget search filters help",
+          "look up supported winget search options",
+          "browse local winget command help"
+        ],
+        "syntax": "winget --help",
+        "example": "winget search --help",
+        "detail": "Displays supported commands or options for one subcommand. The example explains search filters without searching a source."
+      },
+      {
+        "id": "features",
+        "title": "winget features",
+        "queries": [
+          "check experimental features",
+          "winget feature status",
+          "which winget experiments are enabled",
+          "winget shows no experimental features"
+        ],
+        "syntax": "winget features",
+        "example": "winget features --help",
+        "detail": "Shows experimental features exposed by the installed client and their status. A stable release may have none to list."
+      }
+    ]
+  },
+  "msbuild": {
+    "name": "MSBuild",
+    "aliases": [
+      "msbuild.exe",
+      "microsoft build engine"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild-command-line-reference",
+    "about": "Inspect trusted .NET projects using MSBuild 17.8 or later in a Developer Command Prompt with the required SDKs installed.",
+    "cards": [
+      {
+        "id": "property",
+        "title": "-getProperty",
+        "queries": [
+          "print evaluated project property",
+          "check target framework",
+          "read framework value without building",
+          "get several msbuild properties as json"
+        ],
+        "syntax": "msbuild App.csproj -getProperty:TargetFramework",
+        "example": "msbuild App.csproj -getProperty:Configuration,Platform",
+        "detail": "Reads properties without requesting a build target. Multiple names produce JSON instead of a single plain value."
+      },
+      {
+        "id": "item",
+        "title": "-getItem",
+        "queries": [
+          "list compile files",
+          "inspect package references",
+          "which source files does msbuild include",
+          "show package reference metadata as json"
+        ],
+        "syntax": "msbuild App.csproj -getItem:Compile",
+        "example": "msbuild App.csproj -getItem:PackageReference",
+        "detail": "Lists evaluated items and metadata in JSON. Items added only during target execution will not appear."
+      },
+      {
+        "id": "targets",
+        "title": "-targets",
+        "queries": [
+          "list msbuild targets",
+          "target does not exist in project",
+          "what targets can this project run",
+          "print available project targets to console"
+        ],
+        "syntax": "msbuild App.csproj -targets",
+        "example": "msbuild Library.csproj -ts",
+        "detail": "Prints available targets without executing them. Use a project file rather than a solution and omit the output filename for console output."
+      }
+    ]
+  },
+  "chocolatey": {
+    "name": "Chocolatey",
+    "aliases": [
+      "choco",
+      "chocolatey cli"
+    ],
+    "docs": "https://docs.chocolatey.org/en-us/choco/commands/",
+    "about": "Inspect local Windows packages and settings with Chocolatey CLI 2.x.",
+    "cards": [
+      {
+        "id": "list",
+        "title": "choco list",
+        "queries": [
+          "list installed chocolatey packages",
+          "choco local only flag removed",
+          "match exact installed choco package name",
+          "show local packages in chocolatey 2"
+        ],
+        "syntax": "choco list",
+        "example": "choco list 7zip --exact",
+        "detail": "In CLI 2.x list already searches local Chocolatey packages. Use --exact to avoid similarly named packages."
+      },
+      {
+        "id": "pin",
+        "title": "choco pin list",
+        "queries": [
+          "list pinned packages",
+          "chocolatey skipping upgrades",
+          "which chocolatey packages are held back",
+          "check if choco package is pinned"
+        ],
+        "syntax": "choco pin list",
+        "example": "choco pin list --limit-output",
+        "detail": "Reports existing package pins without changing them. Check for a pin when an expected upgrade is skipped."
+      },
+      {
+        "id": "feature",
+        "title": "choco feature list",
+        "queries": [
+          "view chocolatey features",
+          "check enabled choco settings",
+          "which choco feature flags are disabled",
+          "show chocolatey flag states with less output"
+        ],
+        "syntax": "choco feature list",
+        "example": "choco feature list --limit-output",
+        "detail": "Lists feature flags and their states. The shorter output suppresses normal CLI chatter, not disabled flags."
+      }
+    ]
+  },
+  "composer": {
+    "name": "Composer",
+    "aliases": [
+      "php composer",
+      "composer.phar"
+    ],
+    "docs": "https://getcomposer.org/doc/03-cli.md",
+    "about": "Inspect PHP dependencies and manifests locally with Composer 2 and project plugins and scripts disabled.",
+    "cards": [
+      {
+        "id": "show",
+        "title": "composer show",
+        "queries": [
+          "list installed php packages",
+          "composer direct dependencies",
+          "read locked packages without vendor folder",
+          "show only top level php dependencies"
+        ],
+        "syntax": "composer --no-plugins --no-scripts show",
+        "example": "composer --no-plugins --no-scripts show --locked --direct",
+        "detail": "Normally lists installed packages. The example reads direct dependencies from composer.lock even if vendor is missing."
+      },
+      {
+        "id": "why",
+        "title": "composer why",
+        "queries": [
+          "who requires this package",
+          "composer reverse dependency tree",
+          "what pulled in this php library",
+          "trace installed composer package back to root"
+        ],
+        "syntax": "composer --no-plugins --no-scripts why psr/log",
+        "example": "composer --no-plugins --no-scripts why psr/container --tree",
+        "detail": "Shows which installed packages require a dependency. Choose an installed package to trace the chain back to the root."
+      },
+      {
+        "id": "validate",
+        "title": "composer validate",
+        "queries": [
+          "check composer json",
+          "lock file is not up to date",
+          "does composer lockfile match project requirements",
+          "fail composer validation on warnings"
+        ],
+        "syntax": "composer --no-plugins --no-scripts validate",
+        "example": "composer --no-plugins --no-scripts validate --strict",
+        "detail": "Checks composer.json and consistency with composer.lock when present. Strict mode makes warnings cause a nonzero exit status too."
+      },
+      {
+        "id": "platform",
+        "title": "composer check-platform-reqs",
+        "queries": [
+          "check required php extensions",
+          "composer php version mismatch",
+          "does local php meet production requirements",
+          "check real php environment against lockfile"
+        ],
+        "syntax": "composer --no-plugins --no-scripts check-platform-reqs",
+        "example": "composer --no-plugins --no-scripts check-platform-reqs --lock --no-dev",
+        "detail": "Checks the actual PHP CLI environment rather than config.platform overrides. The example checks production requirements from the lockfile."
+      }
+    ]
+  },
+  "pacman": {
+    "name": "pacman",
+    "aliases": [
+      "arch pacman",
+      "arch linux package manager"
+    ],
+    "docs": "https://man.archlinux.org/man/pacman.8.en",
+    "about": "Query the local Arch Linux package database with pacman.",
+    "cards": [
+      {
+        "id": "query",
+        "title": "pacman -Q",
+        "queries": [
+          "list installed arch packages",
+          "pacman explicitly installed",
+          "show arch package names and versions",
+          "which packages did i install explicitly"
+        ],
+        "syntax": "pacman -Q",
+        "example": "pacman -Qe",
+        "detail": "Lists installed package names and versions. The e filter selects packages marked explicit rather than installed as dependencies."
+      },
+      {
+        "id": "info",
+        "title": "pacman -Qi",
+        "queries": [
+          "show installed package details",
+          "pacman required by",
+          "what depends on this arch package",
+          "what does this installed arch package need"
+        ],
+        "syntax": "pacman -Qi bash",
+        "example": "pacman -Qi coreutils",
+        "detail": "Shows local metadata for an installed package. Check Required By for dependents and Depends On for its own requirements."
+      },
+      {
+        "id": "owner",
+        "title": "pacman -Qo",
+        "queries": [
+          "which package owns a file",
+          "find binary package owner",
+          "which arch package installed this path",
+          "where did this executable come from"
+        ],
+        "syntax": "pacman -Qo /usr/bin/bash",
+        "example": "pacman -Qo /usr/bin/ls",
+        "detail": "Looks up the package that owns a local path. Manually created files may have no recorded owner."
+      },
+      {
+        "id": "files",
+        "title": "pacman -Ql",
+        "queries": [
+          "list package files",
+          "where are installed files",
+          "what paths belong to this arch package",
+          "show package paths without repeated names"
+        ],
+        "syntax": "pacman -Ql bash",
+        "example": "pacman -Qlq coreutils",
+        "detail": "Prints paths recorded for an installed package. The q option hides repeated package names and does not check file existence."
+      }
+    ]
+  },
+  "poetry": {
+    "name": "Poetry",
+    "aliases": [
+      "python poetry",
+      "poetry cli"
+    ],
+    "docs": "https://python-poetry.org/docs/cli/",
+    "about": "Inspect Python project metadata, environments and locked dependencies with Poetry 2.x.",
+    "cards": [
+      {
+        "id": "check",
+        "title": "poetry check",
+        "queries": [
+          "validate pyproject toml",
+          "check poetry lock consistency",
+          "check python project metadata for errors",
+          "fail if poetry lockfile is missing"
+        ],
+        "syntax": "poetry check",
+        "example": "poetry check --lock",
+        "detail": "Checks project metadata and consistency with the lockfile. Add --lock to also fail when poetry.lock is missing."
+      },
+      {
+        "id": "show",
+        "title": "poetry show",
+        "queries": [
+          "list locked python packages",
+          "poetry dependency tree",
+          "see nested packages in main group",
+          "show poetry dependencies without development groups"
+        ],
+        "syntax": "poetry show",
+        "example": "poetry show --tree --only main",
+        "detail": "Run in a locked project to inspect dependencies. The example shows the main group's tree rather than development groups."
+      },
+      {
+        "id": "env-list",
+        "title": "poetry env list",
+        "queries": [
+          "find project virtual environments",
+          "poetry venv full path",
+          "where are my poetry environments stored",
+          "poetry shows no environments for project"
+        ],
+        "syntax": "poetry env list",
+        "example": "poetry env list --full-path",
+        "detail": "Lists environments associated with the current project. An empty list does not mean Python is missing from the machine."
+      },
+      {
+        "id": "version",
+        "title": "poetry version",
+        "queries": [
+          "read python project version",
+          "print package version only",
+          "see current version without bumping it",
+          "show poetry project version without name"
+        ],
+        "syntax": "poetry version",
+        "example": "poetry version --short",
+        "detail": "With no version argument this prints the project version without bumping it. Use --short to omit the package name."
+      }
+    ]
+  },
+  "conda": {
+    "name": "conda",
+    "aliases": [
+      "conda cli",
+      "conda environments"
+    ],
+    "docs": "https://docs.conda.io/projects/conda/en/stable/commands/index.html",
+    "about": "Inspect local conda environments, installed packages and revision history.",
+    "cards": [
+      {
+        "id": "env-list",
+        "title": "conda env list",
+        "queries": [
+          "list conda environments",
+          "find active environment path",
+          "which conda environment is active",
+          "what does star beside conda environment mean"
+        ],
+        "syntax": "conda env list",
+        "example": "conda env list --json",
+        "detail": "Shows known environment locations. In the normal text listing an asterisk marks the active environment."
+      },
+      {
+        "id": "list",
+        "title": "conda list",
+        "queries": [
+          "show installed conda packages",
+          "check python version in base",
+          "inspect conda packages without activating environment",
+          "match only python package in base"
+        ],
+        "syntax": "conda list",
+        "example": "conda list -n base '^python$'",
+        "detail": "Lists packages in the selected environment without activating it. The anchored pattern excludes names like python-dateutil."
+      },
+      {
+        "id": "revisions",
+        "title": "conda list --revisions",
+        "queries": [
+          "view environment history",
+          "conda revision numbers",
+          "what changed in my conda environment",
+          "pip changes missing from conda history"
+        ],
+        "syntax": "conda list --revisions",
+        "example": "conda list -n base --revisions",
+        "detail": "Shows recorded conda transactions for an environment. Changes made separately by pip may not appear here."
+      },
+      {
+        "id": "info",
+        "title": "conda info --base",
+        "queries": [
+          "find conda installation root",
+          "conda base prefix",
+          "where is the conda base folder",
+          "show base path from another environment"
+        ],
+        "syntax": "conda info --base",
+        "example": "conda info --envs",
+        "detail": "Prints the base path even when another environment is active. Compare it with the paths reported by --envs."
+      }
+    ]
+  },
+  "nix": {
+    "name": "Nix",
+    "aliases": [
+      "nix cli",
+      "nix-command"
+    ],
+    "docs": "https://nix.dev/manual/nix/stable/command-ref/new-cli/nix",
+    "about": "Use the modern Nix CLI with nix-command enabled. These local examples need no flakes or registry lookups.",
+    "cards": [
+      {
+        "id": "eval",
+        "title": "nix eval",
+        "queries": [
+          "evaluate nix expression",
+          "nix print json",
+          "turn nix attribute set into json",
+          "evaluate inline expression instead of flake"
+        ],
+        "syntax": "nix eval --expr '2 + 3'",
+        "example": "nix eval --json --expr '{ count = builtins.length [ 4 5 6 ]; }'",
+        "detail": "Evaluates a quoted expression rather than a flake reference. Keep the semicolon after the attribute value in the JSON example."
+      },
+      {
+        "id": "raw",
+        "title": "nix eval --raw",
+        "queries": [
+          "print nix string without quotes",
+          "cannot coerce integer to a string",
+          "output nix text without final newline",
+          "print numeric result as raw string"
+        ],
+        "syntax": "nix eval --raw --expr 'builtins.toString 3'",
+        "example": "nix eval --raw --expr 'builtins.toString (6 * 7)'",
+        "detail": "Writes a string without Nix quoting or a trailing newline. Convert numeric results to strings before using --raw."
+      },
+      {
+        "id": "hash-file",
+        "title": "nix hash file",
+        "queries": [
+          "compute local file checksum",
+          "nix sri file hash",
+          "hash file bytes instead of archive",
+          "get sri checksum for existing file"
+        ],
+        "syntax": "nix hash file ./README.md",
+        "example": "nix hash file --type sha256 ./default.nix",
+        "detail": "Hashes the bytes of an existing file. This differs from hashing a Nix archive representation with nix hash path."
+      },
+      {
+        "id": "help",
+        "title": "nix help",
+        "queries": [
+          "list nix cli commands",
+          "nix store command manual",
+          "browse installed nix command documentation",
+          "which store subcommands does nix support"
+        ],
+        "syntax": "nix help",
+        "example": "nix help store",
+        "detail": "Opens local command documentation for the installed Nix version. Use the store manual to check which subcommands your release supports."
+      }
+    ]
+  },
+  "ninja": {
+    "name": "Ninja",
+    "aliases": [
+      "ninja build",
+      "build.ninja"
+    ],
+    "docs": "https://ninja-build.org/manual.html",
+    "about": "Inspect build.ninja manifests and dependency graphs with Ninja's built-in tools.",
+    "cards": [
+      {
+        "id": "targets",
+        "title": "ninja -t targets",
+        "queries": [
+          "list ninja targets",
+          "ninja unknown target",
+          "find intermediate targets in ninja manifest",
+          "what target names does ninja recognize"
+        ],
+        "syntax": "ninja -t targets",
+        "example": "ninja -C build -t targets all",
+        "detail": "Lists targets from the manifest, normally starting with root targets. The example reads build/build.ninja and includes intermediate targets."
+      },
+      {
+        "id": "query",
+        "title": "ninja -t query",
+        "queries": [
+          "show inputs of build target",
+          "what depends on object file",
+          "inspect one ninja target graph node",
+          "which outputs use this build input"
+        ],
+        "syntax": "ninja -t query app",
+        "example": "ninja -C build -t query main.o",
+        "detail": "Displays a graph node's inputs and outputs. Use the exact target path recorded relative to the build directory."
+      },
+      {
+        "id": "commands",
+        "title": "ninja -t commands",
+        "queries": [
+          "print compiler commands",
+          "show ninja link command",
+          "show only final command for target",
+          "see full compilation steps without running them"
+        ],
+        "syntax": "ninja -t commands app",
+        "example": "ninja -t commands -s app",
+        "detail": "Prints commands for building a target without running them. The -s option limits output to the target's own final command."
+      },
+      {
+        "id": "preview",
+        "title": "ninja -n",
+        "queries": [
+          "preview incremental build",
+          "ninja dry run verbose",
+          "what would ninja rebuild now",
+          "show command lines for pending ninja work"
+        ],
+        "syntax": "ninja -n",
+        "example": "ninja -C build -n -v app",
+        "detail": "Previews work Ninja considers necessary without executing build commands. Verbose mode prints command lines instead of short descriptions."
+      }
+    ]
+  }
+}

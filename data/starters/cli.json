@@ -1,0 +1,1034 @@
+{
+  "git": {
+    "name": "Git",
+    "aliases": [
+      "version control",
+      "branches",
+      "git cli",
+      "source control"
+    ],
+    "docs": "https://git-scm.com/docs",
+    "about": "Track local changes and connect a project to GitHub. Use a practice folder for commands that change files or settings.",
+    "cards": [
+      {
+        "id": "status",
+        "title": "git status",
+        "queries": [
+          "show changed files",
+          "check working tree",
+          "untracked files",
+          "which files are staged or unstaged",
+          "what do both status columns mean",
+          "what files have i modified",
+          "see untracked files",
+          "git st",
+          "check which files changed"
+        ],
+        "syntax": "git status --short",
+        "example": "git status --short --branch",
+        "detail": "Run inside a repository. The first status column describes the index; the second describes your working files."
+      },
+      {
+        "id": "diff",
+        "title": "git diff",
+        "queries": [
+          "compare changes",
+          "show changes",
+          "unstaged changes",
+          "what did I change",
+          "see edits since staging a file",
+          "why are new files missing from diff",
+          "what have i not staged",
+          "what is not staged",
+          "preview unstaged edits",
+          "difference before git add"
+        ],
+        "syntax": "git diff -- path",
+        "example": "git diff -- README.md",
+        "detail": "Compare one working file with the index. A newly created, untracked file will not appear here."
+      },
+      {
+        "id": "staged",
+        "title": "git diff --staged",
+        "queries": [
+          "see staged changes",
+          "what will be committed",
+          "cached diff",
+          "review lines already added for commit",
+          "preview next commit file stats",
+          "what have i staged",
+          "review staged edits",
+          "compare index to head",
+          "what did i stage"
+        ],
+        "syntax": "git diff --staged",
+        "example": "git diff --staged --stat",
+        "detail": "Review the next snapshot before committing. Drop --stat to read the patch."
+      },
+      {
+        "id": "branch",
+        "title": "git branch",
+        "queries": [
+          "list branches",
+          "current branch",
+          "show branch",
+          "see local and remote tracking branches",
+          "show known branches without fetching",
+          "which branch am i on",
+          "see all branches",
+          "list remote branches"
+        ],
+        "syntax": "git branch --show-current",
+        "example": "git branch --all",
+        "detail": "List local branches and any remote-tracking branches already known locally. This does not fetch updates."
+      },
+      {
+        "id": "log",
+        "title": "git log",
+        "queries": [
+          "show commit history",
+          "recent commits",
+          "history of file",
+          "last five commits touching readme",
+          "who changed the readme recently",
+          "see commit history",
+          "view previous commits",
+          "last five commits"
+        ],
+        "syntax": "git log --oneline",
+        "example": "git log -5 --oneline -- README.md",
+        "detail": "See the five most recent commits that touched the README on this line of history."
+      },
+      {
+        "id": "switch",
+        "title": "git switch",
+        "queries": [
+          "create branch",
+          "new branch",
+          "change branch",
+          "branch off current commit locally",
+          "create and enter branch without publishing",
+          "switch to a new branch",
+          "checkout new branch",
+          "make local branch"
+        ],
+        "syntax": "git switch branch-name",
+        "example": "git switch -c feature/cards",
+        "detail": "In a practice repository, check status first. This creates a local branch from HEAD and switches to it; it does not publish anything."
+      },
+      {
+        "id": "show",
+        "title": "git show",
+        "queries": [
+          "last commit",
+          "inspect commit",
+          "commit summary",
+          "which files changed in latest commit",
+          "look up changes by commit id"
+        ],
+        "syntax": "git show HEAD",
+        "example": "git show --stat HEAD",
+        "detail": "Review the latest commit and its change summary. Replace HEAD with an existing commit ID to inspect another snapshot."
+      },
+      {
+        "id": "ignore",
+        "title": "git check-ignore",
+        "queries": [
+          "why is file ignored",
+          "debug gitignore",
+          "which rule excludes this path",
+          "find matching line in gitignore",
+          "file not showing up in git",
+          "why is git ignoring my file"
+        ],
+        "syntax": "git check-ignore -v path",
+        "example": "git check-ignore -v dist/index.html",
+        "detail": "Ask which ignore rule matched a path. A tracked file is not normally checked, even if it matches an ignore rule.",
+        "difficulty": "intermediate"
+      }
+    ]
+  },
+  "github": {
+    "name": "GitHub",
+    "aliases": [
+      "gh",
+      "github",
+      "github cli",
+      "pull requests",
+      "github issues"
+    ],
+    "docs": "https://cli.github.com/manual/gh",
+    "about": "Use Git for local repositories and remotes. Use GitHub CLI (gh) for issues and pull requests; queries require access.",
+    "cards": [
+      {
+        "id": "pr",
+        "title": "gh pr list",
+        "queries": [
+          "list pull requests",
+          "open prs",
+          "show up to five open prs",
+          "which pull requests are still open"
+        ],
+        "syntax": "gh pr list",
+        "example": "gh pr list --state open --limit 5",
+        "detail": "From a checked-out repository, list up to five open pull requests without changing them."
+      },
+      {
+        "id": "issue",
+        "title": "gh issue list",
+        "queries": [
+          "find good first issues",
+          "beginner issues",
+          "filter issues by newcomer label",
+          "find tasks marked good first issue"
+        ],
+        "syntax": "gh issue list",
+        "example": "gh issue list --label \"good first issue\" --limit 10",
+        "detail": "Find labeled issues in the current repository. Check its contribution guide before starting work."
+      },
+      {
+        "id": "checks",
+        "title": "gh pr checks",
+        "queries": [
+          "failed checks",
+          "check ci status",
+          "see test results for pr 42",
+          "look up checks by pull request number"
+        ],
+        "syntax": "gh pr checks",
+        "example": "gh pr checks 42",
+        "detail": "Inspect checks on pull request 42. Use an existing PR number from your project."
+      },
+      {
+        "id": "repo",
+        "title": "gh repo view",
+        "queries": [
+          "default branch",
+          "view repository",
+          "get repository details as json",
+          "read default branch name in json"
+        ],
+        "syntax": "gh repo view",
+        "example": "gh repo view --json name,defaultBranchRef",
+        "detail": "Read repository metadata as JSON rather than parsing terminal layout."
+      }
+    ]
+  },
+  "github-actions": {
+    "name": "GitHub Actions",
+    "aliases": [
+      "gha",
+      "workflows",
+      "ci cd",
+      "continuous integration"
+    ],
+    "docs": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+    "about": "Read and design workflow YAML. Examples are fragments, not deployed workflows.",
+    "cards": [
+      {
+        "id": "trigger",
+        "title": "on: pull_request",
+        "queries": [
+          "test on pr",
+          "workflow trigger",
+          "run workflow for prs targeting main",
+          "filter pull requests by destination branch"
+        ],
+        "syntax": "on: pull_request",
+        "example": "on:\n  pull_request:\n    branches: [main]",
+        "detail": "This top-level filter selects PRs targeting main, not branches named main on the contributor side."
+      },
+      {
+        "id": "permissions",
+        "title": "permissions",
+        "queries": [
+          "read only token",
+          "restrict workflow permissions",
+          "allow workflows to read contents only",
+          "what happens to omitted workflow permissions"
+        ],
+        "syntax": "permissions: read-all",
+        "example": "permissions:\n  contents: read",
+        "detail": "Grant read access to repository contents. An explicit permissions block disables omitted scopes unless overridden at the job level."
+      },
+      {
+        "id": "job",
+        "title": "jobs",
+        "queries": [
+          "add workflow job",
+          "runner steps",
+          "print node version on runner",
+          "check node version without checkout"
+        ],
+        "syntax": "jobs:",
+        "example": "jobs:\n  check:\n    runs-on: ubuntu-latest\n    steps:\n      - run: node --version",
+        "detail": "Add this under a workflow trigger. The runner prints its available Node version without accessing repository code."
+      }
+    ]
+  },
+  "docker": {
+    "name": "Docker",
+    "aliases": [
+      "docker compose",
+      "containers",
+      "dockerfile",
+      "docker / docker compose",
+      "compose"
+    ],
+    "docs": "https://docs.docker.com/reference/cli/docker/",
+    "about": "Check containers, local images and Compose projects. Runtime commands expect a running Docker engine.",
+    "cards": [
+      {
+        "id": "ps",
+        "title": "docker ps",
+        "queries": [
+          "list containers",
+          "show running containers",
+          "stopped containers",
+          "which containers have exited",
+          "show running and stopped containers together",
+          "which containers are running",
+          "list running containers",
+          "docker ps -a",
+          "what containers are currently running",
+          "find stopped containers"
+        ],
+        "syntax": "docker ps",
+        "example": "docker ps --all",
+        "detail": "Include stopped containers. Check STATUS before looking into an unexpected exit."
+      },
+      {
+        "id": "images",
+        "title": "docker image ls",
+        "queries": [
+          "list images",
+          "docker images",
+          "find dangling local images",
+          "see untagged images without removing them",
+          "docker images list",
+          "list local docker images",
+          "show all images"
+        ],
+        "syntax": "docker image ls",
+        "example": "docker image ls --filter dangling=true",
+        "detail": "See which local images have no tag and are not referenced by another image. Listing does not remove anything."
+      },
+      {
+        "id": "logs",
+        "title": "docker logs",
+        "queries": [
+          "view container logs",
+          "debug container",
+          "last 30 lines from web container",
+          "see recent output from web container",
+          "check why container stopped",
+          "last lines of container logs"
+        ],
+        "syntax": "docker logs CONTAINER",
+        "example": "docker logs --tail 30 web",
+        "detail": "Read the last 30 log lines of a container named web. Logs may include sensitive information; review them locally."
+      },
+      {
+        "id": "compose",
+        "title": "docker compose ps",
+        "queries": [
+          "list services",
+          "compose status",
+          "which compose services are stopped",
+          "show container states for this compose project",
+          "docker compose status",
+          "which services are up"
+        ],
+        "syntax": "docker compose ps",
+        "example": "docker compose ps --all",
+        "detail": "Run in a directory containing a Compose file. Inspect the status of services in this project, including stopped containers."
+      },
+      {
+        "id": "config",
+        "title": "docker compose config",
+        "queries": [
+          "validate compose file",
+          "check yaml",
+          "check compose settings without starting containers",
+          "validate resolved compose configuration quietly",
+          "check compose syntax",
+          "validate docker compose yaml"
+        ],
+        "syntax": "docker compose config --quiet",
+        "example": "docker compose -f compose.yaml config --quiet",
+        "detail": "Validate the resolved Compose configuration without printing it or starting containers."
+      },
+      {
+        "id": "build",
+        "title": "docker build",
+        "queries": [
+          "build image",
+          "dockerfile syntax",
+          "copy local file into image",
+          "dockerfile for data only image"
+        ],
+        "syntax": "docker build --help",
+        "example": "FROM scratch\nCOPY hello.txt /hello.txt",
+        "detail": "A minimal Dockerfile showing how COPY adds a local file. This example has no program to run and produces a data-only image if built."
+      }
+    ]
+  },
+  "npm": {
+    "name": "npm",
+    "aliases": [
+      "node package manager",
+      "package.json",
+      "npx",
+      "npm packages"
+    ],
+    "docs": "https://docs.npmjs.com/cli/v11/commands/",
+    "about": "Work with an existing JavaScript project, its scripts and dependencies.",
+    "cards": [
+      {
+        "id": "install",
+        "title": "npm install",
+        "queries": [
+          "add dependency",
+          "install package",
+          "npm i",
+          "preview npm changes without installing",
+          "dry run for adding npm package"
+        ],
+        "syntax": "npm install package-name",
+        "example": "npm install --dry-run --ignore-scripts lodash",
+        "detail": "Preview dependency changes rather than installing. The preview can contact the registry. Review packages before installing them."
+      },
+      {
+        "id": "list",
+        "title": "npm ls",
+        "queries": [
+          "list packages",
+          "installed dependencies",
+          "is react a direct npm dependency",
+          "check top level react installation",
+          "what version of react is installed",
+          "list installed npm packages"
+        ],
+        "syntax": "npm ls --depth=0",
+        "example": "npm ls react --depth=0",
+        "detail": "Look for React among direct dependencies. Missing or invalid dependencies can cause a nonzero exit code."
+      },
+      {
+        "id": "run",
+        "title": "npm run",
+        "queries": [
+          "list scripts",
+          "missing script",
+          "run dev server",
+          "does this project define dev script",
+          "see available npm scripts without running",
+          "npm error missing script dev",
+          "npm err missing script start",
+          "show package json scripts"
+        ],
+        "syntax": "npm run script-name",
+        "example": "npm run",
+        "detail": "Without a script name, list the scripts in package.json. Check for a dev script before trying npm run dev."
+      },
+      {
+        "id": "why",
+        "title": "npm explain",
+        "queries": [
+          "why is package installed",
+          "dependency tree",
+          "which npm package needs react",
+          "trace multiple react versions in npm"
+        ],
+        "syntax": "npm explain package-name",
+        "example": "npm explain react",
+        "detail": "Trace which dependency needs React in an existing project. Compare the paths if multiple versions appear."
+      },
+      {
+        "id": "ci",
+        "title": "npm ci",
+        "queries": [
+          "clean install",
+          "lockfile mismatch",
+          "look up npm ci flags",
+          "npm clean install command help",
+          "package lock out of sync",
+          "npm ci failed"
+        ],
+        "syntax": "npm ci --dry-run --ignore-scripts",
+        "example": "npm ci --help",
+        "detail": "A normal ci replaces node_modules, requires a lockfile and rejects inconsistent manifests. Read the options first; the help command does not install anything."
+      }
+    ]
+  },
+  "pip": {
+    "name": "pip",
+    "aliases": [
+      "python packages",
+      "pypi",
+      "python package manager"
+    ],
+    "docs": "https://pip.pypa.io/en/stable/cli/",
+    "about": "Use the pip belonging to your chosen Python interpreter.",
+    "cards": [
+      {
+        "id": "install",
+        "title": "pip install",
+        "queries": [
+          "install python package",
+          "add package",
+          "module not found",
+          "preview python wheels without installing",
+          "pip dry run with binary packages only",
+          "pip package not found",
+          "module not found after pip install"
+        ],
+        "syntax": "python -m pip install PACKAGE",
+        "example": "python -m pip install --dry-run --only-binary=:all: requests",
+        "detail": "Preview a wheel-only install. The resolver can contact the package index. Use a project virtual environment for real installations."
+      },
+      {
+        "id": "show",
+        "title": "pip show",
+        "queries": [
+          "package version",
+          "where is package installed",
+          "which folder contains this python package",
+          "check library version for current interpreter",
+          "check python package version",
+          "where did pip install my library"
+        ],
+        "syntax": "python -m pip show NAME",
+        "example": "python -m pip show pip",
+        "detail": "Read the version and location from this interpreter. Compare the location with the environment your editor uses."
+      },
+      {
+        "id": "list",
+        "title": "pip list",
+        "queries": [
+          "list installed packages",
+          "installed libraries",
+          "get python package versions as json",
+          "pip environment inventory in json"
+        ],
+        "syntax": "python -m pip list",
+        "example": "python -m pip list --format=json",
+        "detail": "Return structured package metadata for the current Python environment."
+      },
+      {
+        "id": "check",
+        "title": "pip check",
+        "queries": [
+          "conflicting dependencies",
+          "dependency conflicts",
+          "find missing python package requirements",
+          "check installed python libraries for incompatibilities"
+        ],
+        "syntax": "python -m pip check",
+        "example": "python -m pip check --help",
+        "detail": "Check installed requirements for missing or incompatible dependencies. The help variant prints usage only."
+      }
+    ]
+  },
+  "uv": {
+    "name": "uv",
+    "aliases": [
+      "astral",
+      "python environments",
+      "uvx"
+    ],
+    "docs": "https://docs.astral.sh/uv/reference/cli/",
+    "about": "Inspect Python environments and project dependencies with Astral uv.",
+    "cards": [
+      {
+        "id": "python",
+        "title": "uv python list",
+        "queries": [
+          "installed interpreters",
+          "list python versions",
+          "which python interpreters are already local",
+          "distinguish installed python versions from available downloads"
+        ],
+        "syntax": "uv python list",
+        "example": "uv python list --only-installed",
+        "detail": "Separate locally installed interpreters from versions available for download."
+      },
+      {
+        "id": "list",
+        "title": "uv pip list",
+        "queries": [
+          "list packages",
+          "installed dependencies",
+          "inspect active venv packages with uv",
+          "uv virtual environment package inventory as json"
+        ],
+        "syntax": "uv pip list",
+        "example": "uv pip list --format json",
+        "detail": "Inspect the active virtual environment as structured data without changing it."
+      },
+      {
+        "id": "tree",
+        "title": "uv tree",
+        "queries": [
+          "dependency tree",
+          "why is package installed",
+          "see dependencies without updating uv lockfile",
+          "limit uv dependency tree depth"
+        ],
+        "syntax": "uv tree --locked",
+        "example": "uv tree --frozen --depth 1",
+        "detail": "Read the project lockfile without updating it. Limit the depth to see direct dependencies clearly."
+      }
+    ]
+  },
+  "pnpm": {
+    "name": "pnpm",
+    "aliases": [
+      "node packages",
+      "pnpm-workspace"
+    ],
+    "docs": "https://pnpm.io/cli/list",
+    "about": "Inspect dependencies and scripts in pnpm projects.",
+    "cards": [
+      {
+        "id": "list",
+        "title": "pnpm list",
+        "queries": [
+          "list packages",
+          "direct dependencies",
+          "show only top level pnpm packages",
+          "see pnpm dependencies without nested packages"
+        ],
+        "syntax": "pnpm list",
+        "example": "pnpm list --depth 0",
+        "detail": "Show direct dependencies in an existing project without installing anything."
+      },
+      {
+        "id": "why",
+        "title": "pnpm why",
+        "queries": [
+          "trace dependency",
+          "why is package installed",
+          "which workspace packages depend on react",
+          "what pulls react into pnpm project"
+        ],
+        "syntax": "pnpm why NAME",
+        "example": "pnpm why react",
+        "detail": "Trace which packages use React in the current workspace project.",
+        "source": "https://pnpm.io/cli/why"
+      },
+      {
+        "id": "run",
+        "title": "pnpm run",
+        "queries": [
+          "list scripts",
+          "show commands",
+          "what scripts can pnpm run",
+          "browse pnpm scripts without executing them"
+        ],
+        "syntax": "pnpm run SCRIPT",
+        "example": "pnpm run",
+        "detail": "Omit the script name to inspect the project's scripts before executing one.",
+        "source": "https://pnpm.io/cli/run"
+      }
+    ]
+  },
+  "yarn": {
+    "name": "Yarn",
+    "aliases": [
+      "yarnpkg",
+      "node dependencies"
+    ],
+    "docs": "https://yarnpkg.com/cli",
+    "about": "Explore a modern Yarn workspace.",
+    "cards": [
+      {
+        "id": "why",
+        "title": "yarn why",
+        "queries": [
+          "trace dependency",
+          "find package version",
+          "which yarn dependency pulls in react",
+          "see resolved react versions by dependency"
+        ],
+        "syntax": "yarn why NAME",
+        "example": "yarn why react",
+        "detail": "Find which part of a modern Yarn project depends on React. Check the resolved version next to each entry."
+      },
+      {
+        "id": "workspaces",
+        "title": "yarn workspaces list",
+        "queries": [
+          "list workspaces",
+          "monorepo packages",
+          "show yarn workspace names as json",
+          "one json line per workspace"
+        ],
+        "syntax": "yarn workspaces list",
+        "example": "yarn workspaces list --json",
+        "detail": "List each workspace as a separate JSON line. Run this in a configured project."
+      },
+      {
+        "id": "info",
+        "title": "yarn info",
+        "queries": [
+          "package details",
+          "inspect dependencies",
+          "read local package metadata in yarn",
+          "inspect yarn package without registry lookup"
+        ],
+        "syntax": "yarn info",
+        "example": "yarn info react --json",
+        "detail": "Inspect local dependency metadata for the selected package. This uses modern Yarn, not the Classic registry command."
+      }
+    ]
+  },
+  "bun": {
+    "name": "Bun",
+    "aliases": [
+      "bunjs",
+      "bun.sh",
+      "js runtime"
+    ],
+    "docs": "https://bun.com/docs",
+    "about": "Run small JavaScript examples and inspect Bun projects.",
+    "cards": [
+      {
+        "id": "run",
+        "title": "bun run",
+        "queries": [
+          "run javascript",
+          "run typescript",
+          "evaluate javascript without a file",
+          "try a javascript expression in bun"
+        ],
+        "syntax": "bun run file.ts",
+        "example": "bun -e 'console.log([1, 2].length)'",
+        "detail": "Evaluate a small JavaScript expression without creating a file. Only run trusted source or scripts."
+      },
+      {
+        "id": "list",
+        "title": "bun pm ls",
+        "queries": [
+          "installed packages",
+          "dependency list",
+          "show nested packages in bun project",
+          "include indirect dependencies in bun output"
+        ],
+        "syntax": "bun pm ls",
+        "example": "bun pm ls --all",
+        "detail": "Inspect installed dependencies, including transitive ones, in a Bun project."
+      },
+      {
+        "id": "file",
+        "title": "Bun.file",
+        "queries": [
+          "read file",
+          "read text file",
+          "check file exists before reading text",
+          "create lazy file reference in bun"
+        ],
+        "syntax": "await Bun.file(path).text()",
+        "example": "const file = Bun.file('README.md');\nif (await file.exists()) console.log(await file.text());",
+        "detail": "Create a lazy reference in a Bun module. Check for the file before reading the text."
+      }
+    ],
+    "sections": [
+      "Tools",
+      "Web"
+    ]
+  },
+  "vite": {
+    "name": "Vite",
+    "aliases": [
+      "vitejs",
+      "frontend build",
+      "dev server"
+    ],
+    "docs": "https://vite.dev/guide/",
+    "about": "Use the Vite CLI and configure client modules.",
+    "cards": [
+      {
+        "id": "dev",
+        "title": "vite",
+        "queries": [
+          "start dev server",
+          "change port",
+          "npm run dev",
+          "pass port option through npm script",
+          "vite strict port command line flag"
+        ],
+        "syntax": "vite --port 5173",
+        "example": "npm run dev -- --host 127.0.0.1 --port 5174 --strictPort",
+        "detail": "In a trusted project with a dev script that runs Vite, forward options after --. Strict mode stops if the port is taken."
+      },
+      {
+        "id": "build",
+        "title": "vite build",
+        "queries": [
+          "production build",
+          "build dist",
+          "look up vite build flags",
+          "vite build output directory option help"
+        ],
+        "syntax": "vite build",
+        "example": "vite build --help",
+        "detail": "Inspect build options first. The default output is dist; check its contents before a build replaces generated files."
+      },
+      {
+        "id": "env",
+        "title": "import.meta.env",
+        "queries": [
+          "environment variables",
+          "read env variable",
+          "process is not defined",
+          "access public vite variables in browser",
+          "read client settings without process env"
+        ],
+        "syntax": "import.meta.env.VITE_API_URL",
+        "example": "const label = import.meta.env.VITE_LABEL ?? 'Local';\nconsole.log(label);",
+        "detail": "In a Vite client module, read public variables via import.meta.env. Never store secrets in VITE_ variables; the client bundle exposes them.",
+        "source": "https://vite.dev/guide/env-and-mode"
+      },
+      {
+        "id": "config",
+        "title": "defineConfig",
+        "queries": [
+          "configure vite",
+          "vite config",
+          "disable automatic port switching in config",
+          "vite setting to stop on busy port"
+        ],
+        "syntax": "defineConfig({ server: { port: 5174 } })",
+        "example": "import { defineConfig } from 'vite';\nexport default defineConfig({ server: { strictPort: true } });",
+        "detail": "In vite.config.js, prevent a busy port from silently switching the development URL.",
+        "source": "https://vite.dev/config/server-options"
+      }
+    ],
+    "sections": [
+      "Tools",
+      "Web"
+    ]
+  },
+  "vscode": {
+    "name": "VS Code",
+    "aliases": [
+      "visual studio code",
+      "vscode",
+      "code editor"
+    ],
+    "docs": "https://code.visualstudio.com/docs/configure/command-line",
+    "about": "Open files and inspect extensions with the code command on PATH.",
+    "cards": [
+      {
+        "id": "open",
+        "title": "code .",
+        "queries": [
+          "open folder",
+          "open project",
+          "open current directory in new window",
+          "launch separate editor window from terminal"
+        ],
+        "syntax": "code path",
+        "example": "code --new-window .",
+        "detail": "Open the current folder in a new window. Use a trusted workspace for unfamiliar extensions or tasks."
+      },
+      {
+        "id": "line",
+        "title": "code --goto",
+        "queries": [
+          "go to line",
+          "open file at line",
+          "jump to readme line 12",
+          "specify editor line number from terminal"
+        ],
+        "syntax": "code -g file:line:column",
+        "example": "code -g README.md:12:1",
+        "detail": "Go directly to line 12 in an existing README. The numbers are one-based."
+      },
+      {
+        "id": "extensions",
+        "title": "code --list-extensions",
+        "queries": [
+          "list extensions",
+          "installed plugins",
+          "show extension ids with versions",
+          "compare plugin versions between editors"
+        ],
+        "syntax": "code --list-extensions",
+        "example": "code --list-extensions --show-versions",
+        "detail": "Compare extension IDs and versions when two editors behave differently."
+      }
+    ]
+  },
+  "linux": {
+    "name": "Linux CLI",
+    "aliases": [
+      "gnu coreutils",
+      "linux commands",
+      "terminal",
+      "unix commands"
+    ],
+    "docs": "https://manpages.debian.org/stable/coreutils/ls.1.en.html",
+    "about": "Read-only GNU command-line basics for navigating files.",
+    "cards": [
+      {
+        "id": "where",
+        "title": "pwd",
+        "queries": [
+          "current directory",
+          "where am i",
+          "print real path of working folder",
+          "resolve symlinks in current directory path"
+        ],
+        "syntax": "pwd",
+        "example": "pwd -P",
+        "detail": "Show the physical working directory after resolving symbolic links.",
+        "source": "https://manpages.debian.org/stable/coreutils/pwd.1.en.html"
+      },
+      {
+        "id": "list",
+        "title": "ls",
+        "queries": [
+          "list files",
+          "hidden files",
+          "show dotfiles without parent directory",
+          "include hidden files but skip dot entries"
+        ],
+        "syntax": "ls -l",
+        "example": "ls -A",
+        "detail": "Show dotfiles without the special current and parent directory entries.",
+        "source": "https://manpages.debian.org/stable/coreutils/ls.1.en.html"
+      },
+      {
+        "id": "lines",
+        "title": "wc",
+        "queries": [
+          "count lines",
+          "file size in bytes",
+          "count newline characters in text file",
+          "why is line count one short"
+        ],
+        "syntax": "wc -l FILE",
+        "example": "wc -l README.md",
+        "detail": "Count newline characters in an existing text file. A final line without a newline can make this differ from the editor's count.",
+        "source": "https://manpages.debian.org/stable/coreutils/wc.1.en.html"
+      },
+      {
+        "id": "space",
+        "title": "df",
+        "queries": [
+          "disk usage",
+          "free disk space",
+          "check space on current filesystem",
+          "show disk capacity in readable units"
+        ],
+        "syntax": "df -h",
+        "example": "df -h .",
+        "detail": "See the filesystem containing your current directory with human-readable units.",
+        "source": "https://manpages.debian.org/stable/coreutils/df.1.en.html"
+      }
+    ]
+  },
+  "curl": {
+    "name": "curl",
+    "aliases": [
+      "http client",
+      "curl cli",
+      "api request"
+    ],
+    "docs": "https://curl.se/docs/manpage.html",
+    "about": "Read-only HTTP examples against a local test server. Change the port to your own.",
+    "cards": [
+      {
+        "id": "get",
+        "title": "curl --get",
+        "queries": [
+          "send get request",
+          "url encode query",
+          "send query parameters without switching to post",
+          "encode spaces in get request parameters"
+        ],
+        "syntax": "curl --get URL",
+        "example": "curl --max-time 5 --get --data-urlencode 'q=ice tea' http://127.0.0.1:8000/",
+        "detail": "Attach encoded query text to a GET request. Without --get the data flag normally selects a POST request."
+      },
+      {
+        "id": "headers",
+        "title": "curl --head",
+        "queries": [
+          "show headers",
+          "check status code",
+          "request response headers without body",
+          "get works but head fails"
+        ],
+        "syntax": "curl -I URL",
+        "example": "curl -I --max-time 5 http://127.0.0.1:8000/",
+        "detail": "Send a HEAD request. Some routes support GET but reject HEAD, so check the method before diagnosing a failure."
+      },
+      {
+        "id": "fail",
+        "title": "curl --fail-with-body",
+        "queries": [
+          "http error exit code",
+          "handle 404",
+          "keep response body on http failure",
+          "return nonzero and show error body"
+        ],
+        "syntax": "curl --fail-with-body URL",
+        "example": "curl --fail-with-body --max-time 5 http://127.0.0.1:8000/missing",
+        "detail": "Ask curl to return a failing exit code for HTTP errors while retaining the response body. Use a test endpoint you control."
+      }
+    ]
+  },
+  "prettier": {
+    "name": "Prettier",
+    "aliases": [
+      "format code",
+      "code formatter",
+      "prettierrc"
+    ],
+    "docs": "https://prettier.io/docs/cli",
+    "about": "Check style without rewriting project files. Use an installed CLI in a trusted project.",
+    "cards": [
+      {
+        "id": "check",
+        "title": "prettier --check",
+        "queries": [
+          "check formatting",
+          "format check",
+          "verify formatting across a quoted glob",
+          "flag formatting problems with exit code"
+        ],
+        "syntax": "prettier --check FILE",
+        "example": "prettier --check \"src/**/*.js\"",
+        "detail": "Quote the pattern so the formatter handles matching files. A nonzero result can flag formatting differences."
+      },
+      {
+        "id": "list",
+        "title": "prettier --list-different",
+        "queries": [
+          "list unformatted files",
+          "formatting differences",
+          "print only filenames needing formatting",
+          "show files prettier would rewrite"
+        ],
+        "syntax": "prettier -l FILE",
+        "example": "prettier --list-different \"src/**/*.jsx\"",
+        "detail": "Print the names of files whose format differs without overwriting them."
+      },
+      {
+        "id": "config",
+        "title": "prettier --find-config-path",
+        "queries": [
+          "find config",
+          "which prettier config",
+          "locate formatter settings for one file",
+          "where does prettier load settings from"
+        ],
+        "syntax": "prettier --find-config-path FILE",
+        "example": "prettier --find-config-path src/App.jsx",
+        "detail": "Look up the configuration applied to an existing file. Check its location when editor and terminal output differ."
+      }
+    ]
+  }
+}

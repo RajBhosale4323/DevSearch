@@ -1,0 +1,908 @@
+{
+  "sqlite": {
+    "name": "SQLite",
+    "aliases": [
+      "sqlite3",
+      "sqlite sql"
+    ],
+    "docs": "https://www.sqlite.org/lang.html",
+    "about": "Inspect SQLite 3 values, dates and schema metadata using SQL.",
+    "cards": [
+      {
+        "id": "typeof",
+        "title": "typeof()",
+        "queries": [
+          "check value type",
+          "sqlite storage class",
+          "is a quoted number text",
+          "actual value type versus column type"
+        ],
+        "syntax": "SELECT typeof(42);",
+        "example": "SELECT typeof('42'), typeof(42.0);",
+        "detail": "Shows the storage class of the value, not a column declaration. Quotes make the first literal text."
+      },
+      {
+        "id": "date",
+        "title": "date()",
+        "queries": [
+          "add days to date",
+          "first day of next month",
+          "why does adding a month skip february",
+          "move date to next month start"
+        ],
+        "syntax": "SELECT date('2025-01-01', '+7 days');",
+        "example": "SELECT date('2024-01-31', 'start of month', '+1 month');",
+        "detail": "Modifiers run left to right. Starting at day one avoids overflow into March when February is shorter."
+      },
+      {
+        "id": "limit",
+        "title": "LIMIT OFFSET",
+        "queries": [
+          "skip query rows",
+          "sqlite pagination",
+          "start results after skipped rows",
+          "keep query pages in consistent order"
+        ],
+        "syntax": "SELECT 1 LIMIT 1 OFFSET 0;",
+        "example": "WITH t(n) AS (VALUES (3),(1),(2)) SELECT n FROM t ORDER BY n LIMIT 2 OFFSET 1;",
+        "detail": "OFFSET skips rows before LIMIT counts them. Use a stable sort order for predictable pages."
+      },
+      {
+        "id": "schema",
+        "title": "sqlite_schema",
+        "queries": [
+          "list database tables",
+          "show view definitions",
+          "see sql used to create views",
+          "find table names in main database"
+        ],
+        "syntax": "SELECT name FROM main.sqlite_schema WHERE type='table';",
+        "example": "SELECT name, sql FROM main.sqlite_schema WHERE type='view' ORDER BY name;",
+        "detail": "Reads definitions in the main database. Temporary objects live in temp.sqlite_schema instead."
+      },
+      {
+        "id": "concat",
+        "title": "||",
+        "queries": [
+          "join strings",
+          "sqlite concatenate null",
+          "plus adds instead of joining text",
+          "prevent null from blanking combined text"
+        ],
+        "syntax": "SELECT 'dev' || 'search';",
+        "example": "SELECT 'Hello, ' || coalesce(NULL, 'friend') || '!';",
+        "detail": "Double pipes join text while + performs arithmetic. Replace NULL parts or the whole string becomes NULL."
+      }
+    ]
+  },
+  "mysql": {
+    "name": "MySQL",
+    "aliases": [
+      "mysql 8",
+      "mysql sql"
+    ],
+    "docs": "https://dev.mysql.com/doc/refman/8.4/en/functions.html",
+    "about": "Use MySQL 8.4 functions for session context, strings, dates and JSON.",
+    "cards": [
+      {
+        "id": "database",
+        "title": "DATABASE()",
+        "queries": [
+          "show current database",
+          "no database selected",
+          "which database am i using",
+          "why is default database null"
+        ],
+        "syntax": "SELECT DATABASE();",
+        "example": "SELECT DATABASE() AS current_db, VERSION() AS server_version;",
+        "detail": "Shows the default database for this session. NULL means no default is selected, so qualify table names with a database name."
+      },
+      {
+        "id": "concat-ws",
+        "title": "CONCAT_WS()",
+        "queries": [
+          "combine names with spaces",
+          "join text skipping nulls",
+          "put a separator between name parts",
+          "empty strings leave extra separators"
+        ],
+        "syntax": "SELECT CONCAT_WS('-', 'a', 'b');",
+        "example": "SELECT CONCAT_WS(' ', 'Sam', NULL, 'Lee') AS full_name;",
+        "detail": "The first argument separates the remaining values. NULL parts are skipped but empty strings still count."
+      },
+      {
+        "id": "date-add",
+        "title": "DATE_ADD()",
+        "queries": [
+          "add one week",
+          "mysql interval syntax",
+          "get date seven days later",
+          "should interval units be quoted"
+        ],
+        "syntax": "SELECT DATE_ADD('2025-01-01', INTERVAL 7 DAY);",
+        "example": "SELECT DATE_ADD(DATE '2024-01-31', INTERVAL 1 MONTH);",
+        "detail": "Use an unquoted interval unit. If the target month lacks the original day, MySQL uses its last day."
+      },
+      {
+        "id": "json-value",
+        "title": "JSON_VALUE()",
+        "queries": [
+          "read json array element",
+          "extract json as number",
+          "get number instead of json text",
+          "does json array indexing start at zero"
+        ],
+        "syntax": "SELECT JSON_VALUE('[1,2]', '$[0]');",
+        "example": "SELECT JSON_VALUE('[4,9]', '$[1]' RETURNING UNSIGNED) AS score;",
+        "detail": "Extracts one scalar using a zero-based array index. RETURNING requests a numeric result instead of text."
+      },
+      {
+        "id": "null-safe",
+        "title": "<=>",
+        "queries": [
+          "compare nullable columns",
+          "mysql null safe equality",
+          "treat two nulls as equal",
+          "equality check that never returns null"
+        ],
+        "syntax": "SELECT NULL <=> NULL;",
+        "example": "SELECT 5 <=> NULL AS same_value, 5 = NULL AS ordinary_test;",
+        "detail": "Unlike =, this comparison gives a definite answer even with NULL operands. Two NULL values compare equal."
+      }
+    ]
+  },
+  "redis": {
+    "name": "Redis",
+    "aliases": [
+      "redis-cli",
+      "redis commands"
+    ],
+    "docs": "https://redis.io/docs/latest/commands/",
+    "about": "Inspect keys in an interactive redis-cli session connected to an existing local Redis database.",
+    "cards": [
+      {
+        "id": "type",
+        "title": "TYPE",
+        "queries": [
+          "check key data type",
+          "wrongtype operation against a key",
+          "is my key a list or hash",
+          "why does key type say none"
+        ],
+        "syntax": "TYPE demo:item",
+        "example": "TYPE demo:queue",
+        "detail": "Reports the kind of value stored at a key. A missing key reports none."
+      },
+      {
+        "id": "get",
+        "title": "GET",
+        "queries": [
+          "read a string key",
+          "redis get nil",
+          "fetch string value by key",
+          "missing string key returns nil"
+        ],
+        "syntax": "GET demo:message",
+        "example": "GET demo:color",
+        "detail": "Reads one string. A missing key gives a null reply, but a list or hash needs a different command."
+      },
+      {
+        "id": "ttl",
+        "title": "TTL",
+        "queries": [
+          "check expiration time",
+          "ttl minus one or minus two",
+          "seconds left on a key",
+          "tell expired key from one without expiry"
+        ],
+        "syntax": "TTL demo:item",
+        "example": "TTL demo:banner",
+        "detail": "Returns remaining lifetime in seconds. A value of -1 means no expiry and -2 means the key is absent."
+      },
+      {
+        "id": "hget",
+        "title": "HGET",
+        "queries": [
+          "read one hash field",
+          "redis dictionary lookup",
+          "look up value inside a hash",
+          "missing hash field returns nil"
+        ],
+        "syntax": "HGET demo:book title",
+        "example": "HGET demo:product:1 color",
+        "detail": "Fetches one field from a hash. A missing hash and a missing field both give a null reply."
+      },
+      {
+        "id": "lrange",
+        "title": "LRANGE",
+        "queries": [
+          "preview list items",
+          "last three redis elements",
+          "peek at list without removing items",
+          "read three items from list tail"
+        ],
+        "syntax": "LRANGE demo:queue 0 4",
+        "example": "LRANGE demo:events -3 -1",
+        "detail": "Reads a slice without removing items. Both endpoints are inclusive and -1 refers to the last element."
+      },
+      {
+        "id": "scan",
+        "title": "SCAN",
+        "queries": [
+          "find keys by prefix",
+          "iterate redis keyspace",
+          "continue key search after empty page",
+          "when to stop following key cursor"
+        ],
+        "syntax": "SCAN 0 MATCH demo:*",
+        "example": "SCAN 0 MATCH demo:book:* COUNT 20",
+        "detail": "Pass each returned cursor to the next call until it returns 0. COUNT is a hint, so an empty page need not be the last."
+      }
+    ]
+  },
+  "sqlserver": {
+    "name": "Microsoft SQL Server",
+    "aliases": [
+      "mssql",
+      "t-sql",
+      "transact-sql"
+    ],
+    "docs": "https://learn.microsoft.com/en-us/sql/t-sql/language-reference",
+    "about": "Use Transact-SQL on Microsoft SQL Server 2012 or later for ordered results, dates and conversions.",
+    "cards": [
+      {
+        "id": "top",
+        "title": "SELECT TOP",
+        "queries": [
+          "limit sql server rows",
+          "incorrect syntax near limit",
+          "take first few rows after sorting",
+          "where does top go in select"
+        ],
+        "syntax": "SELECT TOP (1) 42 AS n;",
+        "example": "SELECT TOP (2) n FROM (VALUES (8),(3),(5)) AS t(n) ORDER BY n DESC;",
+        "detail": "Place TOP after SELECT rather than appending LIMIT. ORDER BY determines which rows make the cut."
+      },
+      {
+        "id": "convert",
+        "title": "TRY_CONVERT()",
+        "queries": [
+          "parse integer safely",
+          "conversion failed for varchar",
+          "return null for invalid dates",
+          "avoid errors converting text to integers"
+        ],
+        "syntax": "SELECT TRY_CONVERT(int, '42');",
+        "example": "SELECT TRY_CONVERT(date, '2025-02-30', 23) AS parsed_date;",
+        "detail": "Invalid input for a permitted conversion returns NULL. Style 23 specifies yyyy-mm-dd but cannot make an impossible date valid."
+      },
+      {
+        "id": "dateadd",
+        "title": "DATEADD()",
+        "queries": [
+          "add days in t-sql",
+          "subtract one month",
+          "move date back one month",
+          "which dateadd argument takes negative numbers"
+        ],
+        "syntax": "SELECT DATEADD(day, 7, '20250101');",
+        "example": "SELECT DATEADD(month, -1, DATEFROMPARTS(2024,3,31));",
+        "detail": "The date part comes first and a negative count moves backward. Month arithmetic clips the day to the last valid day if needed."
+      },
+      {
+        "id": "offset",
+        "title": "OFFSET FETCH",
+        "queries": [
+          "paginate sql server results",
+          "skip first row",
+          "start results at second row",
+          "why does fetch need order by"
+        ],
+        "syntax": "SELECT 1 AS n ORDER BY n OFFSET 0 ROWS FETCH NEXT 1 ROW ONLY;",
+        "example": "SELECT n FROM (VALUES (2),(4),(6)) AS t(n) ORDER BY n OFFSET 1 ROW FETCH NEXT 2 ROWS ONLY;",
+        "detail": "OFFSET and FETCH belong to ORDER BY in T-SQL. Include a unique tie-breaker when sort values repeat."
+      }
+    ]
+  },
+  "mariadb": {
+    "name": "MariaDB",
+    "aliases": [
+      "maria db",
+      "mariadb sql"
+    ],
+    "docs": "https://mariadb.com/docs/server/reference/sql-functions",
+    "about": "Explore MariaDB Server 10.6+ functions for JSON text, missing values and grouped strings.",
+    "cards": [
+      {
+        "id": "json-value",
+        "title": "JSON_VALUE()",
+        "queries": [
+          "get scalar from json",
+          "mariadb json path",
+          "why json object path returns null",
+          "read one field from json text"
+        ],
+        "syntax": "SELECT JSON_VALUE('[1,2]', '$[0]');",
+        "example": "SELECT JSON_VALUE('{\"item\":{\"size\":4}}', '$.item.size') AS size;",
+        "detail": "Reads a scalar from JSON text. A path to an entire object instead of a scalar returns NULL."
+      },
+      {
+        "id": "nvl",
+        "title": "NVL()",
+        "queries": [
+          "replace null with default",
+          "oracle ifnull equivalent",
+          "use fallback for a placeholder value",
+          "combine nullif with a default value"
+        ],
+        "syntax": "SELECT NVL(NULL, 0);",
+        "example": "SELECT NVL(NULLIF('draft','draft'), 'untitled') AS label;",
+        "detail": "MariaDB accepts NVL as an alias for IFNULL. NULLIF turns the matching placeholder into NULL before the fallback is chosen."
+      },
+      {
+        "id": "group-concat",
+        "title": "GROUP_CONCAT() LIMIT",
+        "queries": [
+          "combine rows into text",
+          "top two values per group",
+          "join only two values per group",
+          "limit list length not result rows"
+        ],
+        "syntax": "SELECT GROUP_CONCAT(1 LIMIT 1);",
+        "example": "SELECT GROUP_CONCAT(n ORDER BY n DESC SEPARATOR ':' LIMIT 2) FROM (SELECT 4 AS n UNION ALL SELECT 9 UNION ALL SELECT 2) AS scores;",
+        "detail": "MariaDB allows LIMIT inside GROUP_CONCAT to cap values joined per group. An outer LIMIT would cap result rows instead."
+      },
+      {
+        "id": "format",
+        "title": "DATE_FORMAT()",
+        "queries": [
+          "format month and year",
+          "mariadb date to string",
+          "month showing instead of minutes",
+          "minute format code for datetime text"
+        ],
+        "syntax": "SELECT DATE_FORMAT('2025-03-04', '%Y-%m');",
+        "example": "SELECT DATE_FORMAT('2025-03-04 15:08:00', '%d/%m/%Y %H:%i');",
+        "detail": "Formats a datetime as text. Use %i for minutes because %m means month."
+      }
+    ]
+  },
+  "mongodb": {
+    "name": "MongoDB",
+    "aliases": [
+      "mongosh",
+      "mongo shell",
+      "mongodb query language"
+    ],
+    "docs": "https://www.mongodb.com/docs/manual/reference/method/js-collection/",
+    "about": "Read documents in mongosh using a local books collection with title, genre and numeric pages fields.",
+    "cards": [
+      {
+        "id": "find",
+        "title": "db.collection.find()",
+        "queries": [
+          "filter documents by field",
+          "mongo greater than query",
+          "show book titles without document ids",
+          "choose which fields matching books return"
+        ],
+        "syntax": "db.books.find({ genre: 'history' }).limit(5)",
+        "example": "db.books.find({ pages: { $gt: 300 } }, { title: 1, _id: 0 }).limit(3)",
+        "detail": "The first object filters documents and the second selects fields. Explicitly exclude _id to get only the title."
+      },
+      {
+        "id": "find-one",
+        "title": "db.collection.findOne()",
+        "queries": [
+          "fetch a single document",
+          "mongo lookup by title",
+          "get one book without a cursor",
+          "no matching book returns null"
+        ],
+        "syntax": "db.books.findOne({ title: 'Atlas' })",
+        "example": "db.books.findOne({ genre: 'poetry' }, { title: 1, pages: 1 })",
+        "detail": "Returns a document or null, not a cursor. A nonunique filter does not guarantee which matching book you get."
+      },
+      {
+        "id": "sort",
+        "title": "cursor.sort()",
+        "queries": [
+          "sort by page count",
+          "mongo descending order",
+          "show books with most pages first",
+          "break page count ties by id"
+        ],
+        "syntax": "db.books.find().sort({ pages: 1 }).limit(5)",
+        "example": "db.books.find().sort({ pages: -1, _id: 1 }).limit(3)",
+        "detail": "Use -1 for descending and 1 for ascending. Sorting by _id second makes ties predictable."
+      },
+      {
+        "id": "count",
+        "title": "db.collection.countDocuments()",
+        "queries": [
+          "count matching records",
+          "mongo filtered count",
+          "count books with 100 to 199 pages",
+          "total matching books without fetching documents"
+        ],
+        "syntax": "db.books.countDocuments({ genre: 'fiction' })",
+        "example": "db.books.countDocuments({ pages: { $gte: 100, $lt: 200 } })",
+        "detail": "Counts documents without returning their contents. The example includes 100 pages but excludes 200."
+      },
+      {
+        "id": "aggregate",
+        "title": "db.collection.aggregate()",
+        "queries": [
+          "group books by genre",
+          "mongodb aggregation average",
+          "average page count for each genre",
+          "do text values affect average pages"
+        ],
+        "syntax": "db.books.aggregate([{ $group: { _id: '$genre', total: { $sum: 1 } } }])",
+        "example": "db.books.aggregate([{ $group: { _id: '$genre', avgPages: { $avg: '$pages' } } }, { $sort: { avgPages: -1 } }, { $limit: 5 }])",
+        "detail": "Each stage receives the previous stage's output. The dollar sign in '$pages' references a field and $avg ignores nonnumeric values."
+      }
+    ]
+  },
+  "elasticsearch": {
+    "name": "Elasticsearch",
+    "aliases": [
+      "elastic search",
+      "elastic query dsl"
+    ],
+    "docs": "https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl.html",
+    "about": "Search a local books index in Kibana Dev Tools Console. Assume title is text, genre is keyword and pages is numeric.",
+    "cards": [
+      {
+        "id": "match",
+        "title": "match",
+        "queries": [
+          "search title text",
+          "match all query words",
+          "require every word in title",
+          "find title words in any order"
+        ],
+        "syntax": "GET books/_search\n{\"query\":{\"match\":{\"title\":\"garden\"}}}",
+        "example": "GET books/_search\n{\"size\":3,\"query\":{\"match\":{\"title\":{\"query\":\"urban garden\",\"operator\":\"and\"}}}}",
+        "detail": "Analyzes the search text using the field's search analyzer. The and operator requires all resulting terms but not a particular word order."
+      },
+      {
+        "id": "term",
+        "title": "term",
+        "queries": [
+          "exact keyword search",
+          "term query no hits",
+          "filter by exact genre value",
+          "does capitalization matter for keyword matches"
+        ],
+        "syntax": "GET books/_search\n{\"query\":{\"term\":{\"genre\":\"history\"}}}",
+        "example": "GET books/_search\n{\"_source\":[\"title\"],\"query\":{\"term\":{\"genre\":\"poetry\"}}}",
+        "detail": "Matches an indexed term rather than analyzing a phrase. Check the keyword mapping and capitalization if a genre is missing."
+      },
+      {
+        "id": "range",
+        "title": "range",
+        "queries": [
+          "filter numeric interval",
+          "greater than or equal elasticsearch",
+          "at least 200 but under 300",
+          "include lower bound exclude upper bound"
+        ],
+        "syntax": "GET books/_search\n{\"query\":{\"range\":{\"pages\":{\"gte\":100}}}}",
+        "example": "GET books/_search\n{\"size\":5,\"query\":{\"range\":{\"pages\":{\"gte\":200,\"lt\":300}}}}",
+        "detail": "Restricts matches to a range. The lower bound includes 200 while the upper bound excludes 300."
+      },
+      {
+        "id": "exists",
+        "title": "exists",
+        "queries": [
+          "find documents with a field",
+          "missing indexed value",
+          "find documents without an indexed field",
+          "does null count as an indexed value"
+        ],
+        "syntax": "GET books/_search\n{\"query\":{\"exists\":{\"field\":\"pages\"}}}",
+        "example": "GET books/_search\n{\"query\":{\"bool\":{\"must_not\":[{\"exists\":{\"field\":\"genre\"}}]}}}",
+        "detail": "Checks for an indexed value, not simply a JSON property. Negating the check also finds ordinary null values that were not indexed."
+      }
+    ]
+  },
+  "oracle": {
+    "name": "Oracle Database",
+    "aliases": [
+      "oracle sql",
+      "oracledb"
+    ],
+    "docs": "https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/",
+    "about": "Try Oracle Database 19c SQL using DUAL, Oracle's built-in single-row table.",
+    "cards": [
+      {
+        "id": "nvl",
+        "title": "NVL()",
+        "queries": [
+          "replace null in oracle",
+          "empty string is null",
+          "show fallback for empty text",
+          "why a space skips the fallback"
+        ],
+        "syntax": "SELECT NVL(NULL, 0) FROM dual;",
+        "example": "SELECT NVL('', 'unassigned') AS label FROM dual;",
+        "detail": "Supplies a fallback for NULL. Oracle treats a zero-length character string as NULL, unlike a string containing a space."
+      },
+      {
+        "id": "to-char",
+        "title": "TO_CHAR()",
+        "queries": [
+          "format oracle date",
+          "convert date to yyyy-mm-dd",
+          "display date with year first",
+          "mi or mm for minutes"
+        ],
+        "syntax": "SELECT TO_CHAR(DATE '2025-05-03', 'YYYY-MM-DD') FROM dual;",
+        "example": "SELECT TO_CHAR(TIMESTAMP '2025-05-03 13:07:00', 'HH24:MI') FROM dual;",
+        "detail": "Converts a datetime to text using a format model. MI means minutes while MM means month."
+      },
+      {
+        "id": "trunc",
+        "title": "TRUNC(date)",
+        "queries": [
+          "first day of month",
+          "remove time from oracle date",
+          "reset date to midnight",
+          "round date down to month start"
+        ],
+        "syntax": "SELECT TRUNC(SYSDATE) FROM dual;",
+        "example": "SELECT TRUNC(DATE '2025-07-19', 'MM') AS month_start FROM dual;",
+        "detail": "Truncates to a date boundary. Without a format it returns midnight on the same day, not a formatted string."
+      },
+      {
+        "id": "fetch",
+        "title": "FETCH FIRST",
+        "queries": [
+          "oracle limit rows",
+          "top n ordered results",
+          "take first rows after sorting",
+          "where does fetch go in oracle 12c"
+        ],
+        "syntax": "SELECT 1 FROM dual FETCH FIRST 1 ROW ONLY;",
+        "example": "SELECT n FROM (SELECT 4 AS n FROM dual UNION ALL SELECT 9 FROM dual) ORDER BY n DESC FETCH FIRST 1 ROW ONLY;",
+        "detail": "Use this clause after ORDER BY on Oracle 12c and later. Without ordering, the first row is not necessarily the largest."
+      }
+    ]
+  },
+  "dynamodb": {
+    "name": "Amazon DynamoDB",
+    "aliases": [
+      "aws dynamodb",
+      "dynamo db"
+    ],
+    "docs": "https://docs.aws.amazon.com/cli/latest/reference/dynamodb/",
+    "about": "Inspect AWS CLI v2 DynamoDB read operations using local help and input templates without service requests.",
+    "cards": [
+      {
+        "id": "get-item",
+        "title": "aws dynamodb get-item",
+        "queries": [
+          "look up item by primary key",
+          "get item key json format",
+          "single item request template with composite key",
+          "check get item key fields locally"
+        ],
+        "syntax": "aws dynamodb get-item help",
+        "example": "aws dynamodb get-item --generate-cli-skeleton input",
+        "detail": "Prints a request template rather than reading an item. A composite Key needs both partition and sort key attributes."
+      },
+      {
+        "id": "query",
+        "title": "aws dynamodb query",
+        "queries": [
+          "find items by partition key",
+          "key condition expression help",
+          "query template for partition key equality",
+          "query sort key condition options"
+        ],
+        "syntax": "aws dynamodb query help",
+        "example": "aws dynamodb query --generate-cli-skeleton input",
+        "detail": "Inspect KeyConditionExpression in the template. A query requires equality on the partition key and can narrow results with a sort key condition."
+      },
+      {
+        "id": "describe-table",
+        "title": "aws dynamodb describe-table",
+        "queries": [
+          "inspect table schema options",
+          "describe table input template",
+          "table metadata request fields help",
+          "check table name option for describe table"
+        ],
+        "syntax": "aws dynamodb describe-table help",
+        "example": "aws dynamodb describe-table --generate-cli-skeleton input",
+        "detail": "Shows the input shape for a metadata lookup. TableName is a request field; the key schema belongs to the response."
+      },
+      {
+        "id": "list-tables",
+        "title": "aws dynamodb list-tables",
+        "queries": [
+          "list table names help",
+          "dynamodb pagination options",
+          "table listing page size help",
+          "list tables maximum items option"
+        ],
+        "syntax": "aws dynamodb list-tables help",
+        "example": "aws dynamodb list-tables --generate-cli-skeleton input",
+        "detail": "Generates a template without listing live tables. Check the help for the difference between page size and the maximum total items returned by the CLI."
+      }
+    ]
+  },
+  "supabase": {
+    "name": "Supabase",
+    "aliases": [
+      "supabase-js",
+      "supabase javascript"
+    ],
+    "docs": "https://supabase.com/docs/reference/javascript/select",
+    "about": "Build supabase-js v2 reads with an existing local client named supabase and a books table with id, title, genre and pages. These unawaited builders do not send requests.",
+    "cards": [
+      {
+        "id": "select",
+        "title": ".select()",
+        "queries": [
+          "choose columns in supabase",
+          "fetch only book titles",
+          "separate selected column names with commas",
+          "limit rows in book title query"
+        ],
+        "syntax": "const query = supabase.from('books').select('title');",
+        "example": "const preview = supabase.from('books').select('id, title').limit(5);",
+        "detail": "The comma-separated string selects columns and limit caps rows. The builder is not a result object; awaiting it would execute the read."
+      },
+      {
+        "id": "eq",
+        "title": ".eq()",
+        "queries": [
+          "filter rows by exact value",
+          "supabase where equals",
+          "match a specific book title",
+          "check for null title instead of equality"
+        ],
+        "syntax": "const query = supabase.from('books').select('id').eq('genre', 'poetry');",
+        "example": "const atlas = supabase.from('books').select('id, title').eq('title', 'Atlas').limit(1);",
+        "detail": "Place the equality filter after select. Use .is('title', null) rather than .eq for a SQL NULL check.",
+        "source": "https://supabase.com/docs/reference/javascript/eq"
+      },
+      {
+        "id": "order",
+        "title": ".order()",
+        "queries": [
+          "sort rows descending",
+          "longest books first",
+          "put missing page counts last",
+          "order books from most pages to fewest"
+        ],
+        "syntax": "const query = supabase.from('books').select('title').order('title');",
+        "example": "const longest = supabase.from('books').select('title, pages').order('pages', { ascending: false, nullsFirst: false }).limit(3);",
+        "detail": "Ordering defaults to ascending. Setting nullsFirst to false keeps missing page counts behind actual values.",
+        "source": "https://supabase.com/docs/reference/javascript/order"
+      },
+      {
+        "id": "range",
+        "title": ".range()",
+        "queries": [
+          "paginate supabase rows",
+          "offset and limit equivalent",
+          "does row range include last index",
+          "start row numbering at zero for pagination"
+        ],
+        "syntax": "const query = supabase.from('books').select('id').order('id').range(0, 9);",
+        "example": "const pageTwo = supabase.from('books').select('id, title').order('id').range(10, 19);",
+        "detail": "Both endpoints are inclusive and counting starts at zero. Order by a unique id to keep page boundaries predictable.",
+        "source": "https://supabase.com/docs/reference/javascript/range"
+      }
+    ],
+    "sections": [
+      "Databases",
+      "Web",
+      "Tools"
+    ]
+  },
+  "bigquery": {
+    "name": "BigQuery",
+    "aliases": [
+      "google bigquery",
+      "googlesql",
+      "big query"
+    ],
+    "docs": "https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax",
+    "about": "Read literal arrays and inline rows with GoogleSQL for BigQuery, not legacy SQL. No project tables are referenced.",
+    "cards": [
+      {
+        "id": "unnest",
+        "title": "UNNEST()",
+        "queries": [
+          "flatten array into rows",
+          "bigquery array position",
+          "keep array order when expanding elements",
+          "one row per array item"
+        ],
+        "syntax": "SELECT n FROM UNNEST([1,2,3]) AS n;",
+        "example": "SELECT word, pos FROM UNNEST(['red','blue']) AS word WITH OFFSET AS pos ORDER BY pos;",
+        "detail": "UNNEST emits one row per element. WITH OFFSET records the original zero-based position so you can restore array order."
+      },
+      {
+        "id": "safe-cast",
+        "title": "SAFE_CAST()",
+        "queries": [
+          "convert string to int64",
+          "bad int64 value",
+          "return null for invalid integer text",
+          "avoid query failure on nonnumeric strings"
+        ],
+        "syntax": "SELECT SAFE_CAST('12' AS INT64);",
+        "example": "SELECT s, SAFE_CAST(s AS INT64) AS n FROM UNNEST(['8','unknown']) AS s;",
+        "detail": "Returns NULL for a runtime conversion error. Impossible type conversions can still fail during analysis.",
+        "source": "https://cloud.google.com/bigquery/docs/reference/standard-sql/conversion_functions"
+      },
+      {
+        "id": "qualify",
+        "title": "QUALIFY",
+        "queries": [
+          "filter row number",
+          "highest score per group",
+          "keep first ranked row per group",
+          "apply filter after window function"
+        ],
+        "syntax": "SELECT n FROM UNNEST([3,1]) AS n QUALIFY ROW_NUMBER() OVER (ORDER BY n) = 1;",
+        "example": "WITH scores AS (SELECT 'A' AS team, 3 AS pts UNION ALL SELECT 'A', 7 UNION ALL SELECT 'B', 2) SELECT team, pts FROM scores QUALIFY ROW_NUMBER() OVER (PARTITION BY team ORDER BY pts DESC) = 1;",
+        "detail": "QUALIFY filters rows after window functions run. Add another ordering column if ties must resolve to a particular row."
+      },
+      {
+        "id": "except",
+        "title": "SELECT * EXCEPT",
+        "queries": [
+          "exclude one column",
+          "select all except fields",
+          "leave one field out of results",
+          "skip named columns not rows"
+        ],
+        "syntax": "SELECT * EXCEPT (b) FROM (SELECT 1 AS a, 2 AS b);",
+        "example": "SELECT * EXCEPT (note, rank_no) FROM (SELECT 'tea' AS item, 'hot' AS note, 1 AS rank_no);",
+        "detail": "Removes named columns from the output. This form of EXCEPT works on columns, not differences between sets of rows."
+      }
+    ],
+    "sections": [
+      "Databases",
+      "Data & ML"
+    ]
+  },
+  "duckdb": {
+    "name": "DuckDB",
+    "aliases": [
+      "duck db",
+      "duckdb sql"
+    ],
+    "docs": "https://duckdb.org/docs/2.0/sql/query_syntax/select.html",
+    "about": "Explore DuckDB SQL for local analytics using generated rows and flexible column selection.",
+    "cards": [
+      {
+        "id": "range",
+        "title": "range()",
+        "queries": [
+          "generate a sequence of rows",
+          "duckdb range end exclusive",
+          "make a table of consecutive numbers",
+          "why is last sequence number missing"
+        ],
+        "syntax": "SELECT * FROM range(5);",
+        "example": "SELECT n, n * n AS squared FROM range(2,10,2) AS t(n);",
+        "detail": "As a table function, range produces one row per step and excludes the stop value. Use generate_series to include the stop if reached.",
+        "source": "https://duckdb.org/docs/2.0/sql/functions/list.html"
+      },
+      {
+        "id": "exclude",
+        "title": "SELECT * EXCLUDE",
+        "queries": [
+          "omit a column from select",
+          "duckdb select except equivalent",
+          "show everything but one column",
+          "hide fields without changing source table"
+        ],
+        "syntax": "SELECT * EXCLUDE (b) FROM (VALUES (1,2)) AS t(a,b);",
+        "example": "SELECT * EXCLUDE (note,seq) FROM (VALUES ('tea','hot',1)) AS t(item,note,seq);",
+        "detail": "DuckDB uses EXCLUDE to leave named columns out of a star projection. The source keeps all its columns."
+      },
+      {
+        "id": "replace",
+        "title": "SELECT * REPLACE",
+        "queries": [
+          "calculate a column without renaming",
+          "change one output field",
+          "recalculate one column and keep the rest",
+          "reuse existing column name for expression"
+        ],
+        "syntax": "SELECT * REPLACE (n+1 AS n) FROM (VALUES (2)) AS t(n);",
+        "example": "SELECT * REPLACE (upper(item) AS item) FROM (VALUES ('tea',3)) AS t(item,qty);",
+        "detail": "Replaces a column expression in the output while retaining other columns. The alias must name an existing column."
+      },
+      {
+        "id": "group-all",
+        "title": "GROUP BY ALL",
+        "queries": [
+          "group by every nonaggregate column",
+          "duckdb sum by category",
+          "avoid repeating column names when grouping",
+          "group automatically by selected plain columns"
+        ],
+        "syntax": "SELECT label, count(*) FROM (VALUES ('a'),('a')) AS t(label) GROUP BY ALL;",
+        "example": "SELECT item, sum(qty) AS total FROM (VALUES ('tea',2),('tea',3),('lime',1)) AS t(item,qty) GROUP BY ALL;",
+        "detail": "Groups by selected columns that are not aggregated. Adding another plain column to SELECT can split an existing group.",
+        "source": "https://duckdb.org/docs/2.0/sql/query_syntax/groupby.html"
+      }
+    ],
+    "sections": [
+      "Databases",
+      "Data & ML"
+    ]
+  },
+  "valkey": {
+    "name": "Valkey",
+    "aliases": [
+      "valkey-cli",
+      "valkey commands"
+    ],
+    "docs": "https://valkey.io/commands/",
+    "about": "Inspect existing keys in an interactive valkey-cli session connected to a local Valkey database.",
+    "cards": [
+      {
+        "id": "exists",
+        "title": "EXISTS",
+        "queries": [
+          "check if key exists",
+          "count present keys",
+          "check several key names at once",
+          "why repeated keys count twice"
+        ],
+        "syntax": "EXISTS demo:book",
+        "example": "EXISTS demo:red demo:green demo:blue",
+        "detail": "Counts how many supplied keys exist. Repeating a present key counts it again, so pass distinct names for a unique count."
+      },
+      {
+        "id": "pttl",
+        "title": "PTTL",
+        "queries": [
+          "milliseconds until key expires",
+          "valkey pttl negative result",
+          "key lifetime in milliseconds not seconds",
+          "pttl minus one versus minus two"
+        ],
+        "syntax": "PTTL demo:timer",
+        "example": "PTTL demo:cache:page1",
+        "detail": "Reads remaining lifetime in milliseconds rather than seconds. A result of -1 means no expiration and -2 indicates a missing key."
+      },
+      {
+        "id": "llen",
+        "title": "LLEN",
+        "queries": [
+          "count queue items",
+          "valkey list length",
+          "check queue size without removing items",
+          "missing list returns zero length"
+        ],
+        "syntax": "LLEN demo:jobs",
+        "example": "LLEN demo:events",
+        "detail": "Counts list elements without removing any. A missing key counts as zero, while another value type produces an error."
+      },
+      {
+        "id": "zrange",
+        "title": "ZRANGE",
+        "queries": [
+          "read sorted set scores",
+          "top three leaderboard entries",
+          "show three highest scores with names",
+          "list sorted set members highest score first"
+        ],
+        "syntax": "ZRANGE demo:ranking 0 4",
+        "example": "ZRANGE demo:scores 0 2 REV WITHSCORES",
+        "detail": "REV starts from the highest score and WITHSCORES includes each member's score. Rank indexes start at zero and the end rank is inclusive."
+      }
+    ]
+  }
+}

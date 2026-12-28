@@ -1,5 +1,6 @@
 import { compileSentence, matchSentence } from './sentenceSearch.js';
 import { intents } from './referenceSearchIntents.js';
+import { fixSpelling } from './queryWords.js';
 
 function words(name) {
     return name.replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')
@@ -32,6 +33,9 @@ const actions = new Map([
     ['load', ['read', 'import']], ['read', ['load']], ['save', ['export']],
     ['export', ['save']], ['find', ['locate']], ['show', ['display']],
     ['display', ['show']], ['iterate', ['loop through']], ['change', ['modify']],
+    ['list', ['show', 'view']], ['check', ['inspect', 'verify']], ['view', ['show', 'see']],
+    ['build', ['make']], ['parse', ['decode']], ['validate', ['check']], ['count', ['number of']],
+    ['filter', ['select matching']], ['split', ['divide']], ['update', ['change']],
 ]);
 const prefixes = [
     ['matplotlib.pyplot.', 'plt.'], ['pandas.DataFrame.', 'df.'],
@@ -114,12 +118,15 @@ export function prepare(entries, topicId) {
 
 // Preserve literal operators and programming keywords (notably "for", "in", "if").
 function phrase(query, topic) {
-    let q = query.replace(/^how (?:to|do i|can i) /, '').replace(/([a-z0-9])\?$/, '$1');
+    let q = fixSpelling(query).replace(/^(?:please )?(?:how (?:to|do i|can i|would i|should i)|can you|show me how to) /, '')
+        .replace(/([a-z0-9])\?$/, '$1');
     q = q.replace(/^(?:get rid of|take out) /, 'remove ')
         .replace(/^count (?:the )?(?:items|elements|values) (?:in|of) (?:my |a |the )?/, 'count ')
         .replace(/^add (?:a |an )?new item /, 'add item ')
         .replace(/^replace all missing values /, 'replace missing values ');
-    const names = [topic, { javascript: 'js', typescript: 'ts', nodejs: 'node', cpp: 'c++', csharp: 'c#' }[topic]];
+    const names = [topic, { javascript: 'js', typescript: 'ts', nodejs: 'node', cpp: 'c++', csharp: 'c#',
+        python: 'py', numpy: 'np', pandas: 'pd', kubernetes: 'k8s', 'scikit-learn': 'sklearn',
+        pytorch: 'torch', tensorflow: 'tf', reactrouter: 'react router' }[topic]];
     for (const name of names) {
         if (!name) continue;
         if (q.startsWith(`${name} `)) q = q.slice(name.length + 1);
@@ -143,7 +150,11 @@ function rank(row, query, q, tokens) {
     if (row.item.record_type === 'documentation' && (title === query || title === q)) return 95;
     if (title === query) return 120;
     if (title === q) return 110;
-    if (intent.includes(q)) return 100;
+    if (row.item.source_kind === 'editorial-recipe' && title === `${q}()`) return 105;
+    // Keep the original words too: removing a topic prefix or article can turn
+    // a command like 'docker images' into an ambiguous directory lookup.
+    if (intent.includes(q) || intent.includes(query) || (row.item.record_type === 'recipe'
+        && (row.item.search_phrases?.includes(query) || row.item.search_phrases?.includes(q)))) return 100;
     if (aliases.includes(q) || tags.includes(q)) return exactScore;
     if (title.startsWith(q)) return 80;
     if (title.includes(q)) return 70;
@@ -166,7 +177,8 @@ function compileQuery(raw, topic) {
 
 function matchRow(row, { raw, q, tokens, plan, alternatives }) {
     const { item, text } = row;
-    const full = tokens.every(token => text.includes(token));
+    const full = tokens.every(token => text.includes(token)) || (q !== raw && item.record_type === 'recipe'
+        && item.search_phrases?.includes(raw));
     if (!full && !alternatives.some(word => text.includes(word))) return null;
     // Exclude unrelated substrings such as logical, catalog and dialog.
     if (q === 'log' && !/\blog(?:\b|[0-9]|arithm|ging|ger)/.test(text)) return null;
