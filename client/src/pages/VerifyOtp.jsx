@@ -162,10 +162,9 @@ export default function VerifyOtp() {
                                         onKeyDown={(e) => handleKeyDown(index, e)}
                                         className="form-control text-center fs-3 fw-bold otp-input"
                                         style={{
-                                            width: '50px',
-                                            height: '55px',
+                                            width: '55px',
+                                            height: '60px',
                                             border: '2px solid #1d4ed8',
-                                            fontSize: '1.5rem !important'
                                         }}
                                         autoFocus={index === 0}
                                         required
