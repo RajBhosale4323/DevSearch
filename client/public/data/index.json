@@ -1,5 +1,5 @@
 {
-  "version": "913ad6fcf729beab2a83",
+  "version": "a6ace6730ace7ba08765",
   "languages": [
     {
       "id": "python",
@@ -333,23 +333,24 @@
     {
       "id": "javascript",
       "name": "JavaScript",
-      "docs_url": "https://tc39.es/ecma262/2025/",
-      "docs_home": "https://tc39.es/ecma262/2025/",
-      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Selected browser APIs and practical recipes; not exhaustive.",
+      "docs_url": "https://tc39.es/ecma262/2026/",
+      "docs_home": "https://tc39.es/ecma262/2026/",
+      "scope_note": "Ecma International ECMA-262 17th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Selected browser APIs and practical recipes; not exhaustive.",
       "coverage_status": "versioned-official-reference-index",
-      "version": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
-      "source_snapshot": "javascript-sha256:69994cbfe598683d65e1",
+      "version": "ECMAScript 2026 + WHATWG snapshot 2026-12-29",
+      "source_snapshot": "javascript-sha256:d8aa9517de46310adeaa",
       "aliases": [
         "ecmascript",
         "es2025",
+        "es2026",
         "js"
       ],
-      "count": 2788,
-      "recipe_count": 30,
+      "count": 2833,
       "directory_count": 0,
-      "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
-      "tag_count": 2456,
-      "sha256": "3eff46dceca6e82207d3c5e9a0698744d3ef0caa98ac3c04454ee31f19538aad"
+      "recipe_count": 30,
+      "version_label": "ECMAScript 2026 + WHATWG snapshot 2026-12-29",
+      "tag_count": 3023,
+      "sha256": "c3ddcdb16f824b2e2b6ff6d05f44797bac6d542002afbb0d4131d005e86577d4"
     },
     {
       "id": "typescript",
@@ -4485,23 +4486,24 @@
     {
       "id": "javascript",
       "name": "JavaScript",
-      "docs_url": "https://tc39.es/ecma262/2025/",
-      "docs_home": "https://tc39.es/ecma262/2025/",
-      "scope_note": "Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Selected browser APIs and practical recipes; not exhaustive.",
+      "docs_url": "https://tc39.es/ecma262/2026/",
+      "docs_home": "https://tc39.es/ecma262/2026/",
+      "scope_note": "Ecma International ECMA-262 17th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators. Selected browser APIs and practical recipes; not exhaustive.",
       "coverage_status": "versioned-official-reference-index",
-      "version": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
-      "source_snapshot": "javascript-sha256:69994cbfe598683d65e1",
+      "version": "ECMAScript 2026 + WHATWG snapshot 2026-12-29",
+      "source_snapshot": "javascript-sha256:d8aa9517de46310adeaa",
       "aliases": [
         "ecmascript",
         "es2025",
+        "es2026",
         "js"
       ],
-      "count": 2788,
-      "recipe_count": 30,
+      "count": 2833,
       "directory_count": 0,
-      "version_label": "ECMAScript 2025 + WHATWG snapshot 2026-12-18",
-      "tag_count": 2456,
-      "sha256": "3eff46dceca6e82207d3c5e9a0698744d3ef0caa98ac3c04454ee31f19538aad"
+      "recipe_count": 30,
+      "version_label": "ECMAScript 2026 + WHATWG snapshot 2026-12-29",
+      "tag_count": 3023,
+      "sha256": "c3ddcdb16f824b2e2b6ff6d05f44797bac6d542002afbb0d4131d005e86577d4"
     },
     {
       "id": "typescript",
@@ -8984,6 +8986,5818 @@
       ]
     ],
     "javascript": [
+      [
+        "ArgumentList",
+        "spread arguments",
+        "argument evaluation order",
+        "unpack an iterable into a function call",
+        "spread vs rest parameters",
+        "trace function arguments left to right",
+        "python star args in javascript",
+        "argument list"
+      ],
+      [
+        "Arguments",
+        "call arity",
+        "trailing comma in function call",
+        "omitted argument vs undefined",
+        "count supplied arguments",
+        "skip a positional argument",
+        "arguments.length",
+        "call arguments"
+      ],
+      [
+        "ArrayLiteral",
+        "array literal",
+        "array syntax",
+        "create an empty array",
+        "trailing comma in array",
+        "array trailing comma",
+        "single number array",
+        "array constructor vs literal"
+      ],
+      [
+        "ArrowFormalParameters",
+        "arrow formal parameters",
+        "destructure arrow rest arguments",
+        "trailing comma in arrow parameters",
+        "invalid arrow function parameters",
+        "rest parameter must be last formal parameter"
+      ],
+      [
+        "ArrowFunction",
+        "arrow function",
+        "arrow callback",
+        "pass an arrow to map",
+        "python lambda in javascript",
+        "arrow function definition"
+      ],
+      [
+        "ArrowParameters",
+        "arrow parameters",
+        "arrow function parameters",
+        "arrow without parentheses",
+        "arrow with no arguments",
+        "multiple arrow parameters",
+        "js arrow function arguments"
+      ],
+      [
+        "AsyncArrowBindingIdentifier",
+        "async arrow identifier",
+        "single async arrow parameter",
+        "async arrow without parentheses",
+        "async x => x",
+        "can i name an async parameter await",
+        "async arrow parameter redeclaration"
+      ],
+      [
+        "AsyncArrowFunction",
+        "async arrow",
+        "async arrow function",
+        "async lambda",
+        "async arrow lexical this",
+        "why does map return promises",
+        "await an array of async callbacks",
+        "c# async lambda in javascript"
+      ],
+      [
+        "AsyncArrowHead",
+        "async arrow head",
+        "async arrow parameters",
+        "destructure async arrow options",
+        "await in async arrow default parameter",
+        "async rest parameters",
+        "null options rejected before function body"
+      ],
+      [
+        "AsyncConciseBody",
+        "async arrow body",
+        "async concise body",
+        "async arrow returns undefined",
+        "return an object from an async arrow",
+        "async arrow implicit return",
+        "async arrow block vs expression"
+      ],
+      [
+        "AsyncFunctionBody",
+        "async function body",
+        "return vs return await",
+        "why does try catch miss a rejected promise",
+        "await in default parameter",
+        "can an async function body contain a regular generator yield statement"
+      ],
+      [
+        "AsyncFunctionDeclaration",
+        "async function",
+        "async function declaration",
+        "async function vs async generator",
+        "return one promise from an async function"
+      ],
+      [
+        "AsyncFunctionExpression",
+        "async function expression",
+        "named async function expression",
+        "recursive async callback",
+        "async dfs",
+        "traverse a graph asynchronously",
+        "does async function expression create a named identifier accessible inside its body"
+      ],
+      [
+        "AsyncGeneratorBody",
+        "async generator body",
+        "async generator yield",
+        "await and yield together",
+        "await in generator default parameter",
+        "can await appear directly inside a sync generator body without wrapping"
+      ],
+      [
+        "AsyncGeneratorDeclaration",
+        "async function*",
+        "async function *",
+        "async generator declaration",
+        "declare an async generator",
+        "async generator pagination",
+        "load pages lazily",
+        "newline after async function star"
+      ],
+      [
+        "AsyncGeneratorExpression",
+        "async generator expression",
+        "anonymous async generator",
+        "async generator arrow alternative",
+        "batch an async iterable",
+        "chunk an async stream"
+      ],
+      [
+        "AsyncGeneratorMethod",
+        "async generator method",
+        "async star method",
+        "for await over object method",
+        "stop async iterator early",
+        "close async generator on break"
+      ],
+      [
+        "AsyncMethod",
+        "async method",
+        "async class method",
+        "async object method",
+        "catch a rejected method call",
+        "why does my method return a promise"
+      ],
+      [
+        "AwaitExpression",
+        "await expression",
+        "await precedence",
+        "await property access",
+        "read a property after await",
+        "await returns undefined",
+        "parentheses around await",
+        "await operand"
+      ],
+      [
+        "BigIntLiteralSuffix",
+        "bigint suffix",
+        "what does n after a number mean",
+        "cannot mix bigint and other types",
+        "hex bigint literal",
+        "java long suffix vs bigint"
+      ],
+      [
+        "BinaryDigit",
+        "binary digit",
+        "validate a binary string",
+        "binary divisible by three",
+        "binary remainder without overflow"
+      ],
+      [
+        "BinaryDigits",
+        "group bits",
+        "binary separators",
+        "unpack a byte",
+        "read header bit fields"
+      ],
+      [
+        "BinaryIntegerLiteral",
+        "binary literal",
+        "0b prefix",
+        "check all required flags",
+        "any vs all bits set",
+        "binary bitmask"
+      ],
+      [
+        "BooleanLiteral",
+        "boolean literal",
+        "true false syntax",
+        "boolean vs string",
+        "python True and False in javascript",
+        "True is not defined",
+        "False is not defined"
+      ],
+      [
+        "CallExpression",
+        "detached method",
+        "lost receiver",
+        "callback loses this",
+        "bind a method before passing it as a callback",
+        "why is this undefined in a callback",
+        "python bound method in javascript",
+        "call expression"
+      ],
+      [
+        "CallMemberExpression",
+        "member call",
+        "call member expression",
+        "call a method by name",
+        "dispatch table handler",
+        "why did arguments run before typeerror",
+        "check method before consuming input",
+        "python getattr method call in javascript"
+      ],
+      [
+        "CharacterEscapeSequence",
+        "character escape sequence",
+        "escape a backslash",
+        "write a literal backslash",
+        "backslash in windows path",
+        "windows path in a string",
+        "why does my path contain a newline"
+      ],
+      [
+        "ClassBody",
+        "class body",
+        "empty class",
+        "does ClassBody allow empty braces",
+        "statements inside a class",
+        "empty class braces"
+      ],
+      [
+        "ClassDeclaration",
+        "class declaration",
+        "class hoisting",
+        "class temporal dead zone",
+        "export default anonymous class",
+        "cannot access class before initialization"
+      ],
+      [
+        "ClassElement",
+        "class member",
+        "class element",
+        "field vs method",
+        "can a ClassElement be a method and a field simultaneously",
+        "arrow field vs prototype method"
+      ],
+      [
+        "ClassElementList",
+        "class element list",
+        "field initialization order",
+        "class member order",
+        "later field is undefined",
+        "commas between class members"
+      ],
+      [
+        "ClassElementName",
+        "class element name",
+        "private method",
+        "computed class method name",
+        "hash method vs string key",
+        "private method brand check",
+        "java private method equivalent",
+        "is ClassElementName required to be a string literal"
+      ],
+      [
+        "ClassExpression",
+        "class expression",
+        "class factory",
+        "return a class from a function",
+        "named class expression scope",
+        "anonymous class expression"
+      ],
+      [
+        "ClassHeritage",
+        "class heritage",
+        "class mixin",
+        "dynamic base class",
+        "class extends value is not a constructor or null",
+        "extends null"
+      ],
+      [
+        "ClassStaticBlock",
+        "static block",
+        "class static block",
+        "static initialization",
+        "may ClassStaticBlock appear outside a class",
+        "java static initializer",
+        "static initialization order"
+      ],
+      [
+        "ClassStaticBlockBody",
+        "static block scope",
+        "class static block body",
+        "var inside static block",
+        "share data between static blocks"
+      ],
+      [
+        "ClassStaticBlockStatementList",
+        "static block statements",
+        "await in static block",
+        "return from static block",
+        "empty static block",
+        "loop inside static block"
+      ],
+      [
+        "ClassTail",
+        "class tail",
+        "empty subclass",
+        "optional class heritage",
+        "class without extends"
+      ],
+      [
+        "CodePoint",
+        "braced unicode escape",
+        "unicode code point escape",
+        "emoji length in utf16",
+        "write a supplementary character"
+      ],
+      [
+        "ComputedPropertyName",
+        "dynamic key",
+        "computed property name",
+        "dynamic object key",
+        "use a variable as an object key",
+        "update a nested object without mutation",
+        "react update state by field name",
+        "create object with dynamic key"
+      ],
+      [
+        "ConciseBody",
+        "concise body",
+        "return an object from an arrow function",
+        "arrow returns undefined",
+        "arrow braces vs parentheses",
+        "map returns undefined instead of objects"
+      ],
+      [
+        "CoverCallExpressionAndAsyncArrowHead",
+        "async cover grammar",
+        "async call or arrow",
+        "async as a function name",
+        "async(x) vs async (x) => x",
+        "newline after async before parentheses",
+        "argument assignment vs parameter default"
+      ],
+      [
+        "CoverInitializedName",
+        "cover initialized name",
+        "invalid shorthand property initializer",
+        "equals instead of colon in object",
+        "object literal vs destructuring default",
+        "syntaxerror invalid shorthand property initializer"
+      ],
+      [
+        "CoverParenthesizedExpressionAndArrowParameterList",
+        "cover parentheses",
+        "group or arrow parameters",
+        "empty parentheses",
+        "why is a trailing comma invalid in parentheses",
+        "assignment vs arrow default",
+        "javascript arrow parameter list"
+      ],
+      [
+        "DecimalBigIntegerLiteral",
+        "bigint literal",
+        "keep large integer ids exact",
+        "why did my integer change",
+        "bigint after rounding",
+        "python arbitrary precision integers"
+      ],
+      [
+        "DecimalDigit",
+        "ascii digit",
+        "validate four digit pin",
+        "fullwidth digits in numbers",
+        "python isdigit vs ascii"
+      ],
+      [
+        "DecimalDigits",
+        "fraction digits",
+        "underscore after decimal point",
+        "group fractional digits",
+        "count decimal places with separators"
+      ],
+      [
+        "DecimalIntegerLiteral",
+        "decimal integer",
+        "base ten integer literal",
+        "pad page numbers",
+        "calculate page offset"
+      ],
+      [
+        "DecimalLiteral",
+        "decimal point",
+        "leading dot number",
+        "trailing decimal point",
+        "why is 0.1 plus 0.2 not 0.3",
+        "add prices in cents"
+      ],
+      [
+        "DoubleStringCharacter",
+        "double string character",
+        "escape double quotes",
+        "escape quotes in a string",
+        "put double quotes inside double quotes",
+        "unicode line separator in a string"
+      ],
+      [
+        "DoubleStringCharacters",
+        "double string characters",
+        "double quoted text",
+        "double quoted string",
+        "inspect a tab in a string",
+        "split a tab separated row"
+      ],
+      [
+        "ElementList",
+        "element list",
+        "array evaluation order",
+        "trace array elements left to right",
+        "when does array spread run",
+        "mix values and spreads in an array"
+      ],
+      [
+        "Elision",
+        "array holes",
+        "sparse array",
+        "empty array slots",
+        "hole vs undefined",
+        "array elision",
+        "two commas in an array",
+        "detect missing array elements",
+        "array length vs number of elements"
+      ],
+      [
+        "EscapeCharacter",
+        "escape character",
+        "classify an escape prefix",
+        "incomplete hex escape in a string",
+        "print an unfinished escape"
+      ],
+      [
+        "EscapeSequence",
+        "escape sequence",
+        "string escape",
+        "insert a null byte in a string",
+        "nul followed by a digit in quotes",
+        "debug invisible string characters"
+      ],
+      [
+        "ExponentIndicator",
+        "exponent marker",
+        "what does e mean in a number",
+        "uppercase E vs lowercase e",
+        "hex e vs exponent"
+      ],
+      [
+        "ExponentPart",
+        "scientific notation",
+        "exponential notation",
+        "number literal overflow",
+        "why does a tiny number become zero",
+        "python scientific notation in javascript"
+      ],
+      [
+        "Expression",
+        "sequence expression",
+        "two updates in a for loop",
+        "move two pointers in one loop",
+        "palindrome two pointers",
+        "javascript expression syntax"
+      ],
+      [
+        "ExpressionBody",
+        "implicit return",
+        "arrow expression body",
+        "arrow function body",
+        "log and return in one arrow",
+        "comma inside arrow body"
+      ],
+      [
+        "ExpressionStatement",
+        "iife",
+        "immediately invoked function expression",
+        "why put a semicolon before an iife",
+        "function statements require a function name",
+        "FunctionExpression valid as standalone expression?"
+      ],
+      [
+        "FieldDefinition",
+        "class fields",
+        "class field",
+        "field definition",
+        "public field",
+        "instance field",
+        "static vs instance fields",
+        "can FieldDefinition have no initializer",
+        "python class variable vs instance variable"
+      ],
+      [
+        "ForInOfStatement",
+        "for of",
+        "for in",
+        "for await",
+        "for await of",
+        "for of loop",
+        "for in loop",
+        "for await of loop",
+        "for in vs for of",
+        "for await vs for of",
+        "for of vs for await of",
+        "loop over keys vs values",
+        "async for loop syntax"
+      ],
+      [
+        "FormalParameter",
+        "formal parameter",
+        "function parameter",
+        "default parameter",
+        "destructure optional options object",
+        "null bypasses default parameter",
+        "default value for missing property in parameter"
+      ],
+      [
+        "FormalParameterList",
+        "formal parameter list",
+        "default parameter uses previous argument",
+        "parameter initialization order",
+        "access later parameter before initialization",
+        "function parameters syntax"
+      ],
+      [
+        "FormalParameters",
+        "formal parameters",
+        "function params",
+        "FormalParameter single item in FormalParameters?",
+        "skip first callback parameter",
+        "unused callback argument",
+        "trailing comma in function parameters",
+        "js function arguments list"
+      ],
+      [
+        "FourToSeven",
+        "four to seven",
+        "two digit octal escape",
+        "why does octal 400 leave a zero",
+        "octal escape starting with four"
+      ],
+      [
+        "FunctionBody",
+        "function body",
+        "function braces",
+        "redeclare parameter with let",
+        "parameter shadowing in a nested block",
+        "FunctionBody always a block statement list?"
+      ],
+      [
+        "FunctionDeclaration",
+        "function declaration",
+        "function hoisting",
+        "call a function before its declaration",
+        "anonymous default function export",
+        "ClassDeclaration hoisted like FunctionDeclaration?"
+      ],
+      [
+        "FunctionExpression",
+        "function expression",
+        "named function expression",
+        "anonymous function",
+        "function declaration vs expression",
+        "recursive gcd",
+        "euclidean algorithm",
+        "function assigned to a variable"
+      ],
+      [
+        "FunctionRestParameter",
+        "rest parameters",
+        "rest parameter",
+        "collect extra arguments",
+        "variadic function",
+        "python *args in javascript",
+        "rest arguments"
+      ],
+      [
+        "FunctionStatementList",
+        "function statements",
+        "function statement list",
+        "empty function body",
+        "why return inside foreach does not stop the loop",
+        "trace callback return"
+      ],
+      [
+        "GeneratorBody",
+        "generator body",
+        "generator function body",
+        "yield in foreach callback",
+        "yield in generator default parameter",
+        "yield outside generator",
+        "can yield expression appear outside generator function"
+      ],
+      [
+        "GeneratorDeclaration",
+        "function*",
+        "function *",
+        "generator declaration",
+        "define generator",
+        "star after function",
+        "lazy range generator",
+        "python range in javascript"
+      ],
+      [
+        "GeneratorExpression",
+        "generator expression",
+        "anonymous generator function",
+        "named generator expression",
+        "assign generator to variable",
+        "recursive yield star",
+        "recursive preorder generator"
+      ],
+      [
+        "GeneratorMethod",
+        "generator method",
+        "star before method name",
+        "lazy preorder traversal",
+        "iterative tree dfs generator",
+        "python yield in a method",
+        "traverse binary tree without recursion"
+      ],
+      [
+        "Hex4Digits",
+        "hex4 digits",
+        "four digit unicode escape",
+        "five digit unicode escape",
+        "extra digit after unicode escape",
+        "pad unicode escape"
+      ],
+      [
+        "HexDigit",
+        "hex digit",
+        "split nibbles",
+        "hex letters case sensitive",
+        "four bits per hex digit"
+      ],
+      [
+        "HexDigits",
+        "hex groups",
+        "group hex bytes",
+        "pad hexadecimal with zeros",
+        "hex digit separators"
+      ],
+      [
+        "HexEscapeSequence",
+        "hex escape sequence",
+        "hex escape in a string",
+        "invalid hexadecimal escape sequence",
+        "two digit hex escape",
+        "hex escapes vs utf8 bytes"
+      ],
+      [
+        "HexIntegerLiteral",
+        "hex literal",
+        "0x prefix",
+        "extract rgb channels",
+        "hexadecimal integer",
+        "unpack a color"
+      ],
+      [
+        "HoistableDeclaration",
+        "hoistable declaration",
+        "which functions are hoisted",
+        "generator hoisting",
+        "async function hoisting",
+        "hoisting"
+      ],
+      [
+        "ImportCall",
+        "dynamic import",
+        "import()",
+        "import call",
+        "dynamic import syntax",
+        "lazy load a module",
+        "await import",
+        "read default export from dynamic import",
+        "dynamic import options",
+        "import attribute value must be a string",
+        "python importlib.import_module equivalent"
+      ],
+      [
+        "ImportMeta",
+        "import.meta",
+        "import meta",
+        "import meta property",
+        "import.meta.url",
+        "current module metadata",
+        "check if the module has a url",
+        "cannot use import.meta outside a module",
+        "python __file__ vs import.meta.url"
+      ],
+      [
+        "Initializer",
+        "variable initializer",
+        "variable initializer syntax",
+        "lazy destructuring default",
+        "when does a destructuring default run",
+        "default for undefined but not null"
+      ],
+      [
+        "LegacyOctalEscapeSequence",
+        "legacy octal escape sequence",
+        "octal escape",
+        "octal escape sequences are not allowed in strict mode",
+        "convert octal escapes to hex",
+        "migrate octal strings to modules"
+      ],
+      [
+        "LegacyOctalIntegerLiteral",
+        "legacy octal",
+        "octal literals are not allowed in strict mode",
+        "why is 010 eight",
+        "migrate old octal constants"
+      ],
+      [
+        "LegacyOctalLikeDecimalIntegerLiteral",
+        "octal looking prefix",
+        "trace 0079",
+        "octal prefix followed by nine",
+        "legacy decimal prefix"
+      ],
+      [
+        "LineContinuation",
+        "line continuation",
+        "backslash line break",
+        "split a string across source lines",
+        "join lines without a newline",
+        "unterminated string literal"
+      ],
+      [
+        "Literal",
+        "literal types",
+        "evaluate a literal",
+        "four literal grammar alternatives",
+        "is undefined a literal",
+        "numeric vs string literal"
+      ],
+      [
+        "LiteralPropertyName",
+        "literal property name",
+        "numeric object keys",
+        "quoted object keys",
+        "hyphen in object key",
+        "reserved word as property name",
+        "preserve leading zeros in object keys"
+      ],
+      [
+        "MemberExpression",
+        "computed key",
+        "dynamic property access",
+        "literal vs computed property key",
+        "look up a frequency by key",
+        "count string frequencies with an object",
+        "python dict lookup in javascript",
+        "member expression"
+      ],
+      [
+        "MetaProperty",
+        "meta property",
+        "js meta property",
+        "meta properties syntax",
+        "new.target vs import.meta",
+        "why can't I use brackets after import",
+        "recognize a meta property in code"
+      ],
+      [
+        "MethodDefinition",
+        "method definition",
+        "object method",
+        "class method",
+        "getter",
+        "getter syntax",
+        "getter must not have any formal parameters",
+        "read a property without parentheses",
+        "stack peek vs pop"
+      ],
+      [
+        "NativeFunction",
+        "native function syntax",
+        "[native code]",
+        "bound function shows native code",
+        "can I run native code from toString"
+      ],
+      [
+        "NativeFunctionAccessor",
+        "native accessor syntax",
+        "native getter vs setter",
+        "inspect Map size getter without invoking it"
+      ],
+      [
+        "NewExpression",
+        "new precedence",
+        "new without parentheses",
+        "call a method after construction",
+        "constructor parentheses optional",
+        "new expression"
+      ],
+      [
+        "NewTarget",
+        "new.target",
+        "new target",
+        "js new.target property",
+        "detect a call without new",
+        "was this function called with new",
+        "which subclass called the base constructor",
+        "new.target in an arrow function",
+        "why is new.target undefined",
+        "new.target is not allowed here"
+      ],
+      [
+        "NonDecimalIntegerLiteral",
+        "radix prefixes",
+        "binary octal and hex",
+        "same number different bases",
+        "python bin oct hex prefixes"
+      ],
+      [
+        "NonEscapeCharacter",
+        "non escape character",
+        "missing backslash in regex constructor",
+        "why does backslash d match d",
+        "escape regex in a JS string literal",
+        "regex escape sequence",
+        "python raw regex to javascript"
+      ],
+      [
+        "NonOctalDecimalEscapeSequence",
+        "non octal decimal escape sequence",
+        "backslash 8 in strict mode",
+        "backslash 9 in strict mode",
+        "escaped decimal digits in modules"
+      ],
+      [
+        "NonOctalDecimalIntegerLiteral",
+        "legacy decimal",
+        "leading zeros in strict mode",
+        "why is 08 invalid",
+        "padded keys collide"
+      ],
+      [
+        "NonOctalDigit",
+        "non octal digit",
+        "invalid octal digit",
+        "reject eight and nine in octal",
+        "validate octal permission input"
+      ],
+      [
+        "NonZeroDigit",
+        "nonzero digit",
+        "reject padded ids",
+        "validate integer without leading zeros",
+        "canonical unsigned decimal"
+      ],
+      [
+        "NonZeroOctalDigit",
+        "nonzero octal digit",
+        "non zero octal digit",
+        "one digit octal escape",
+        "where does an octal escape stop"
+      ],
+      [
+        "NoSubstitutionTemplate",
+        "no substitution template",
+        "literal placeholder",
+        "escape backticks",
+        "print dollar brace without interpolation",
+        "python f string literal braces"
+      ],
+      [
+        "NotCodePoint",
+        "not code point",
+        "unicode escape out of range",
+        "above 10ffff",
+        "debug an invalid unicode code point"
+      ],
+      [
+        "NotEscapeSequence",
+        "not escape sequence",
+        "malformed template escape",
+        "find the invalid cooked segment",
+        "incomplete hex escape in backticks"
+      ],
+      [
+        "NullLiteral",
+        "null literal",
+        "null vs string null",
+        "is null quoted",
+        "NULL is not defined",
+        "write SQL null in javascript"
+      ],
+      [
+        "NumericLiteral",
+        "number literal",
+        "numeric literal",
+        "negative number literal",
+        "negative base vs negative power",
+        "is minus part of a number"
+      ],
+      [
+        "NumericLiteralSeparator",
+        "numeric separator",
+        "underscore in numbers",
+        "double underscore in number",
+        "group thousands in source",
+        "python digit separators"
+      ],
+      [
+        "ObjectLiteral",
+        "object literal",
+        "create object",
+        "create an empty object",
+        "trailing comma in object",
+        "object literal vs json",
+        "python dict literal in javascript"
+      ],
+      [
+        "OctalDigit",
+        "octal digit",
+        "decode rwx bits",
+        "read write execute weights",
+        "why is seven the highest octal digit"
+      ],
+      [
+        "OctalDigits",
+        "octal groups",
+        "octal separators",
+        "extract permission bits",
+        "split special mode bits"
+      ],
+      [
+        "OctalIntegerLiteral",
+        "octal literal",
+        "0o prefix",
+        "write file permissions",
+        "chmod mode in javascript",
+        "python octal notation"
+      ],
+      [
+        "OptionalChain",
+        "optional chain grammar",
+        "optional method receiver",
+        "optional call vs optional access",
+        "keep this in optional method call",
+        "skip arguments in optional call",
+        "optional chaining is not a function",
+        "optional chaining tagged template",
+        "optional chaining private field",
+        "c# null conditional method call in javascript"
+      ],
+      [
+        "OptionalExpression",
+        "optional expression grammar",
+        "optional chaining assignment",
+        "invalid left hand side in optional chaining",
+        "grouped optional chain",
+        "why parentheses break optional chaining",
+        "optional chaining after function call",
+        "guard a nested property write",
+        "swift optional chaining assignment in javascript"
+      ],
+      [
+        "ParenthesizedExpression",
+        "grouped expression",
+        "parenthesized expression",
+        "override operator precedence",
+        "binary search midpoint parentheses",
+        "group subtraction before division"
+      ],
+      [
+        "PrimaryExpression",
+        "expression base",
+        "trace a property chain",
+        "arrow block vs object",
+        "return object literal from arrow",
+        "parentheses around object literal"
+      ],
+      [
+        "PrivateIdentifier",
+        "private field",
+        "private identifier",
+        "hash field",
+        "public vs private fields",
+        "java private field equivalent",
+        "access private field outside class"
+      ],
+      [
+        "PropertyDefinition",
+        "property definition",
+        "object shorthand",
+        "shorthand property names",
+        "method shorthand",
+        "use a variable as a property value",
+        "shorthand vs key value pair"
+      ],
+      [
+        "PropertyDefinitionList",
+        "property definition list",
+        "duplicate object keys",
+        "last property wins",
+        "object evaluation order",
+        "override defaults with spread",
+        "why does spread overwrite my value"
+      ],
+      [
+        "PropertyName",
+        "property name",
+        "object key",
+        "symbol as object key",
+        "symbol vs string key",
+        "same symbol description different keys"
+      ],
+      [
+        "PropertySetParameterList",
+        "setter",
+        "setter syntax",
+        "property setter",
+        "setter must have exactly one formal parameter",
+        "setter function argument must not be a rest parameter",
+        "destructure setter argument",
+        "pass two values to a setter",
+        "recursive setter"
+      ],
+      [
+        "RegularExpressionBackslashSequence",
+        "regex backslash",
+        "escape slash in regex",
+        "escape forward slash in regex",
+        "match a slash in a regex literal",
+        "regex literal escape sequence",
+        "regex path separator"
+      ],
+      [
+        "RegularExpressionBody",
+        "regex body",
+        "empty regex",
+        "empty regex vs empty string",
+        "double slash comment",
+        "why is an empty regex a comment",
+        "match only an empty string"
+      ],
+      [
+        "RegularExpressionChar",
+        "regex char",
+        "regex star",
+        "what does star repeat in regex",
+        "repeat a group in regex",
+        "regex star vs plus",
+        "nothing to repeat in regex"
+      ],
+      [
+        "RegularExpressionChars",
+        "regex chars",
+        "regex character sequence",
+        "one dot matches half an emoji",
+        "advance past emoji in regex",
+        "regex code point vs code unit"
+      ],
+      [
+        "RegularExpressionClass",
+        "regex class",
+        "regex character class",
+        "regex character set",
+        "slash inside regex brackets",
+        "split on slash or dash",
+        "python re.split multiple delimiters"
+      ],
+      [
+        "RegularExpressionClassChar",
+        "regex class char",
+        "escape closing bracket in regex",
+        "match square brackets",
+        "literal right bracket in character class",
+        "balance square brackets with a stack"
+      ],
+      [
+        "RegularExpressionClassChars",
+        "empty regex class",
+        "empty character class",
+        "negated empty character class",
+        "dotall vs multiline",
+        "regex dot does not match newline",
+        "python re.dotall in js"
+      ],
+      [
+        "RegularExpressionFirstChar",
+        "regex first character",
+        "regex first char",
+        "regex starts with star",
+        "match a literal asterisk",
+        "regex vs block comment",
+        "escape star in regex"
+      ],
+      [
+        "RegularExpressionFlags",
+        "regex flags",
+        "regexp flags",
+        "invalid regular expression flags",
+        "duplicate regex flags",
+        "regex u vs v",
+        "why does regex test alternate",
+        "regex lastindex resets",
+        "global regex test fails second time"
+      ],
+      [
+        "RegularExpressionLiteral",
+        "regex literal",
+        "regular expression literal",
+        "regex literal syntax",
+        "regex vs division",
+        "is slash division or regex",
+        "compare regex objects",
+        "python re.compile vs js literal"
+      ],
+      [
+        "RegularExpressionNonTerminator",
+        "regex newline",
+        "regex non terminator",
+        "line break in regex literal",
+        "unterminated regular expression literal",
+        "split crlf and unicode line separators",
+        "match a newline in regex"
+      ],
+      [
+        "ReturnStatement",
+        "multiline return",
+        "return an object on the next line",
+        "return followed by newline",
+        "automatic semicolon insertion after return"
+      ],
+      [
+        "SignedInteger",
+        "exponent sign",
+        "negative exponent notation",
+        "plus sign after e",
+        "negative exponent vs negative number"
+      ],
+      [
+        "SingleEscapeCharacter",
+        "single escape character",
+        "newline escape",
+        "add a newline to a string",
+        "what does backslash n mean",
+        "tab escape",
+        "backspace vs backslash",
+        "carriage return vs line feed",
+        "literal backslash n vs newline"
+      ],
+      [
+        "SingleStringCharacter",
+        "single string character",
+        "escape single quotes",
+        "escape an apostrophe",
+        "put an apostrophe in a string",
+        "apostrophe in a single quoted string"
+      ],
+      [
+        "SingleStringCharacters",
+        "single string characters",
+        "single quoted text",
+        "single quoted string",
+        "cancel adjacent equal code points",
+        "remove adjacent duplicates with a stack",
+        "stack pair cancellation"
+      ],
+      [
+        "SpreadElement",
+        "array spread",
+        "spread element",
+        "spread operator",
+        "spread sparse array",
+        "spread an iterable into an array",
+        "object is not iterable in javascript",
+        "array spread not iterable",
+        "copy array with spread",
+        "spread turns holes into undefined",
+        "python starred list unpacking"
+      ],
+      [
+        "StringLiteral",
+        "string literal",
+        "single vs double quotes",
+        "empty string literal",
+        "why is my variable printed literally",
+        "python quotes vs f strings"
+      ],
+      [
+        "StringNumericLiteral",
+        "numeric string",
+        "convert string to number",
+        "parse number from text",
+        "number vs parseInt",
+        "why does Number reject underscores",
+        "python float string equivalent"
+      ],
+      [
+        "SubstitutionTemplate",
+        "template coercion",
+        "substitution template",
+        "interpolation vs concatenation",
+        "symbol in template string",
+        "string conversion hint"
+      ],
+      [
+        "SuperCall",
+        "super call",
+        "super()",
+        "super(...args)",
+        "call super constructor",
+        "this before super",
+        "must call super constructor before accessing this",
+        "super called twice",
+        "forward arguments to base constructor",
+        "derived class field initialization order"
+      ],
+      [
+        "SuperProperty",
+        "super property",
+        "super.method()",
+        "super[key]",
+        "js access super property",
+        "call a parent method",
+        "read a parent getter",
+        "borrow a method that uses super",
+        "super inside an arrow function",
+        "python super().method() equivalent"
+      ],
+      [
+        "Template",
+        "template token",
+        "backtick lexer",
+        "where does the first template token end",
+        "tokenize a template string"
+      ],
+      [
+        "TemplateCharacter",
+        "template character",
+        "template line continuation",
+        "crlf in backticks",
+        "why did my template newline disappear",
+        "dollar sign without braces"
+      ],
+      [
+        "TemplateCharacters",
+        "template characters",
+        "template character frequency",
+        "count cooked letters",
+        "frequency map for template text"
+      ],
+      [
+        "TemplateEscapeSequence",
+        "template escape sequence",
+        "nul before a digit",
+        "hex escapes in backticks",
+        "insert a null byte in a template"
+      ],
+      [
+        "TemplateHead",
+        "template head",
+        "first template chunk",
+        "text before the first placeholder",
+        "empty interpolation prefix"
+      ],
+      [
+        "TemplateLiteral",
+        "template literal",
+        "invalid escape in template literal",
+        "undefined cooked string",
+        "raw vs cooked",
+        "backtick syntax"
+      ],
+      [
+        "TemplateMiddle",
+        "template middle",
+        "placeholder separator",
+        "text between two substitutions",
+        "preserve an empty template separator"
+      ],
+      [
+        "TemplateMiddleList",
+        "placeholder order",
+        "template middle list",
+        "trace template evaluation",
+        "substitution evaluation order",
+        "multiple interpolations"
+      ],
+      [
+        "TemplateSpans",
+        "template segments",
+        "template spans",
+        "empty template tail",
+        "adjacent placeholders",
+        "count tagged template strings"
+      ],
+      [
+        "TemplateSubstitutionTail",
+        "template substitution tail",
+        "nested braces in interpolation",
+        "find the closing brace of a placeholder",
+        "object literal inside template string"
+      ],
+      [
+        "TemplateTail",
+        "template tail",
+        "template suffix",
+        "extra closing brace in template string",
+        "text after the last substitution",
+        "unterminated template literal"
+      ],
+      [
+        "UnicodeEscapeSequence",
+        "unicode escape sequence",
+        "unicode escape",
+        "invalid unicode escape sequence",
+        "write emoji with unicode escapes",
+        "python uppercase u escape",
+        "surrogate pair vs braced escape"
+      ],
+      [
+        "UniqueFormalParameters",
+        "unique parameters",
+        "duplicate parameter name not allowed in this context",
+        "duplicate arrow parameters",
+        "destructure same key twice",
+        "rename conflicting parameter bindings"
+      ],
+      [
+        "WithStatement",
+        "with statement syntax",
+        "with grammar",
+        "strict mode code may not include a with statement",
+        "with statement syntaxerror",
+        "replace with statement using destructuring"
+      ],
+      [
+        "YieldExpression",
+        "yield*",
+        "yield *",
+        "yield star",
+        "yield expression",
+        "yield from",
+        "python yield from",
+        "yield vs yield*",
+        "delegate to another generator",
+        "get return value of yield*"
+      ],
+      [
+        "ZeroToThree",
+        "zero to three",
+        "three digit octal escape",
+        "maximum octal string escape",
+        "octal 377 in a string"
+      ],
+      [
+        "??=",
+        "nullish assignment",
+        "nullish coalescing assignment",
+        "assign only if nullish",
+        "keep zero when setting a default",
+        "initialize missing array bucket",
+        "c# ??= in javascript",
+        "what does ??= mean",
+        "javascript nullish assignment",
+        "js nullish coalescing assignment"
+      ],
+      [
+        "-=",
+        "minus equals",
+        "subtraction assignment",
+        "subtract and assign",
+        "decrease balance by amount",
+        "decrement by a variable step",
+        "what does -= mean",
+        "javascript subtract assignment",
+        "js subtract assignment operator"
+      ],
+      [
+        "^",
+        "bitwise xor",
+        "xor operator",
+        "exclusive or",
+        "caret operator",
+        "find changed bits",
+        "toggle bits without assignment",
+        "which flags changed",
+        "what does ^ mean",
+        "python xor in javascript",
+        "javascript bitwise xor",
+        "js xor operator"
+      ],
+      [
+        "%=",
+        "mod equals",
+        "remainder assignment",
+        "modulo assignment",
+        "keep the remainder",
+        "wrap a negative circular index",
+        "python modulo negative numbers",
+        "what does %= mean",
+        "javascript modulo assignment",
+        "js modulo assignment operator"
+      ],
+      [
+        "&&=",
+        "and assignment",
+        "logical and assignment",
+        "assign only if truthy",
+        "update only when truthy",
+        "why did my setter not run",
+        "what does &&= mean",
+        "javascript logical and assignment",
+        "js logical and assignment"
+      ],
+      [
+        "/",
+        "divide",
+        "divide two numbers",
+        "division by zero",
+        "why is my quotient infinity",
+        "bigint integer division",
+        "python floor division vs bigint",
+        "calculate page count",
+        "what does / mean",
+        "javascript division",
+        "js division operator"
+      ],
+      [
+        "+=",
+        "plus equals",
+        "addition assignment",
+        "add to a running total",
+        "why is += joining strings",
+        "append text with +=",
+        "what does += mean",
+        "javascript addition assignment",
+        "add and assign"
+      ],
+      [
+        "<=",
+        "at most",
+        "less than or equal to",
+        "include the upper bound",
+        "inclusive upper limit",
+        "python chained comparisons",
+        "check a closed interval",
+        "javascript less than equal",
+        "less than or equal"
+      ],
+      [
+        "?.",
+        "optional chaining",
+        "optional chaining operator",
+        "question mark dot",
+        "read a nested property safely",
+        "optional function call",
+        "optional array access",
+        "skip missing callback",
+        "kotlin safe call in javascript",
+        "javascript optional chaining",
+        "null safe access"
+      ],
+      [
+        "...",
+        "three dots",
+        "ellipsis",
+        "what do three dots mean",
+        "spread vs rest",
+        "rest vs spread",
+        "three dots in javascript"
+      ],
+      [
+        ">>=",
+        "sign extension",
+        "signed right shift assignment",
+        "arithmetic right shift assignment",
+        "why does right shift stay negative",
+        "python signed right shift assignment",
+        "what does >>= mean",
+        "javascript bitwise shift assignment",
+        "right shift assignment"
+      ],
+      [
+        "&=",
+        "clear flag",
+        "bitwise and assignment",
+        "clear a permission bit",
+        "remove a flag with a mask",
+        "keep only selected bits",
+        "what does &= mean",
+        "javascript bitwise and assignment",
+        "and assignment operator"
+      ],
+      [
+        "--",
+        "decrement",
+        "decrement a counter",
+        "postfix decrement",
+        "prefix decrement",
+        "i-- vs --i",
+        "count down to zero",
+        "why does my countdown end at minus one",
+        "javascript decrement operator",
+        "decrement variable"
+      ],
+      [
+        "||=",
+        "or assignment",
+        "logical or assignment",
+        "assign only if falsy",
+        "replace empty string with default",
+        "replace zero with default",
+        "ruby ||= in javascript",
+        "what does ||= mean",
+        "javascript logical or assignment",
+        "or assignment operator"
+      ],
+      [
+        "(",
+        "open paren",
+        "opening parenthesis",
+        "semicolon before iife",
+        "why does a line starting with parentheses call the previous line"
+      ],
+      [
+        "&",
+        "bitwise and",
+        "bitwise and operator",
+        "test all permission bits",
+        "check if any bit is set",
+        "mask intersection",
+        "single ampersand",
+        "what does & mean",
+        "python bitwise and in javascript",
+        "javascript bitwise and"
+      ],
+      [
+        "||",
+        "logical or",
+        "logical or operator",
+        "replace an empty string",
+        "first truthy value",
+        "short circuit or",
+        "double pipe",
+        "python or in javascript",
+        "what does || mean",
+        "javascript logical or"
+      ],
+      [
+        "<",
+        "less than",
+        "strictly less than",
+        "exclude the upper bound",
+        "why is 10 less than 2 as strings",
+        "compare numeric strings",
+        "exclusive upper limit",
+        "javascript less than",
+        "less than operator"
+      ],
+      [
+        "%",
+        "modulo",
+        "mod",
+        "remainder vs modulo",
+        "wrap negative indices",
+        "circular buffer index",
+        "negative remainder",
+        "python positive modulo",
+        "what does % mean",
+        "javascript modulo",
+        "remainder operator"
+      ],
+      [
+        "^=",
+        "toggle flag",
+        "toggle a flag",
+        "bitwise xor assignment",
+        "flip a bit",
+        "find the unpaired number with xor",
+        "python xor assignment",
+        "what does ^= mean",
+        "javascript xor assignment",
+        "xor assignment operator"
+      ],
+      [
+        "??",
+        "nullish coalescing",
+        "nullish coalescing operator",
+        "keep zero as a default",
+        "preserve false and zero",
+        "fallback only for null or undefined",
+        "double question mark",
+        "mix ?? with ||",
+        "what does ?? mean",
+        "csharp null coalescing in javascript",
+        "javascript nullish coalescing"
+      ],
+      [
+        "*=",
+        "times equals",
+        "multiplication assignment",
+        "double a retry delay",
+        "exponential backoff with a cap",
+        "scale a number in place",
+        "what does *= mean",
+        "javascript multiplication assignment",
+        "multiply and assign"
+      ],
+      [
+        ">=",
+        "at least",
+        "greater than or equal to",
+        "inclusive lower bound",
+        "find the first value at least the target",
+        "binary search first duplicate",
+        "bisect_left",
+        "std::lower_bound",
+        "javascript greater than equal",
+        "greater than or equal"
+      ],
+      [
+        "|",
+        "bitwise or",
+        "bitwise or operator",
+        "combine two masks",
+        "merge visited sets",
+        "set bits without assignment",
+        "single pipe",
+        "what does | mean",
+        "python bitwise or in javascript",
+        "javascript bitwise or"
+      ],
+      [
+        "===",
+        "strict equality",
+        "triple equals",
+        "what does === mean",
+        "compare without type conversion",
+        "why is NaN not equal to itself",
+        "python is for object identity",
+        "javascript strict equality",
+        "strict equality check"
+      ],
+      [
+        "==",
+        "loose equality",
+        "double equals",
+        "what does == mean",
+        "check for null or undefined",
+        "why does a string equal a number",
+        "compare with type coercion",
+        "javascript equality",
+        "loose equality check"
+      ],
+      [
+        "++",
+        "increment",
+        "increment a counter",
+        "postfix increment",
+        "prefix increment",
+        "i++ vs ++i",
+        "why does i = i++ not work",
+        "python i += 1 in javascript",
+        "javascript increment operator"
+      ],
+      [
+        "<<=",
+        "shift left",
+        "left shift assignment",
+        "pack two bytes",
+        "why does shifting by 32 do nothing",
+        "bigint left shift assignment",
+        "what does <<= mean",
+        "javascript left shift assignment"
+      ],
+      [
+        "!",
+        "logical not",
+        "negate a boolean",
+        "double bang",
+        "!!",
+        "why is index zero falsy",
+        "python not in javascript",
+        "logical not operator",
+        "javascript logical not operator"
+      ],
+      [
+        ",",
+        "comma separator",
+        "argument separator vs comma operator",
+        "why is only the last argument passed",
+        "python tuple parentheses in javascript"
+      ],
+      [
+        ">>",
+        "signed right shift",
+        "right shift",
+        "arithmetic right shift",
+        "preserve the sign bit",
+        "python right shift",
+        "right shift negative numbers",
+        "what does >> mean",
+        "javascript right shift operator"
+      ],
+      [
+        "<<",
+        "left shift",
+        "build a bit mask",
+        "left shift operator",
+        "visited bitset",
+        "why is 1 << 31 negative",
+        "python left shift with bigint",
+        "what does << mean",
+        "javascript left shift operator"
+      ],
+      [
+        "!=",
+        "loose inequality",
+        "not equal with coercion",
+        "what does != mean",
+        "skip null and undefined",
+        "count non null readings",
+        "keep zero when filtering missing values",
+        "javascript inequality operator"
+      ],
+      [
+        ")",
+        "close paren",
+        "closing parenthesis",
+        "missing ) after argument list",
+        "match nested call parentheses"
+      ],
+      [
+        "**=",
+        "power assignment",
+        "exponentiation assignment",
+        "double star equals",
+        "square a variable in place",
+        "raise and assign",
+        "what does **= mean",
+        "javascript exponentiation assignment"
+      ],
+      [
+        "?",
+        "ternary",
+        "?:",
+        "? :",
+        "ternary operator",
+        "conditional operator",
+        "question mark colon",
+        "choose between two values",
+        "nested ternary",
+        "inline if else",
+        "python x if condition else y in javascript",
+        "what does ? mean",
+        "javascript ternary operator"
+      ],
+      [
+        ":",
+        "colon",
+        "ternary colon",
+        "colon in object literal",
+        "label a loop",
+        "break out of nested loops",
+        "arrow returns undefined instead of object",
+        "java labeled break in javascript",
+        "javascript colon"
+      ],
+      [
+        ">",
+        "greater than",
+        "strictly greater than",
+        "check if a value exceeds a limit",
+        "exclusive lower bound",
+        "why does NaN fail a greater than check",
+        "javascript greater than operator"
+      ],
+      [
+        ">>>",
+        "unsigned right shift",
+        "logical right shift",
+        "zero fill right shift",
+        "extract the high byte",
+        "java unsigned right shift",
+        "what does >>> mean",
+        "why does >>> fail on bigint",
+        "convert to uint32",
+        "javascript unsigned right shift"
+      ],
+      [
+        "!==",
+        "strict inequality",
+        "strict not equal",
+        "what does !== mean",
+        "detect a changed object reference",
+        "why mutation misses a reference change",
+        "python is not for object identity",
+        "javascript strict inequality"
+      ],
+      [
+        "-",
+        "binary minus",
+        "subtract two numbers",
+        "compute a range sum",
+        "prefix sum range query",
+        "subtract numeric strings",
+        "subtract bigint values",
+        "what does - mean",
+        "javascript subtraction operator"
+      ],
+      [
+        "=",
+        "single equals",
+        "plain assignment",
+        "chain assignments",
+        "assign the same value to two variables",
+        "what does = mean",
+        "what does assignment return",
+        "assignment instead of comparison in if",
+        "reassign a const variable",
+        "javascript assignment operator"
+      ],
+      [
+        "/=",
+        "divide equals",
+        "division assignment",
+        "divide and assign",
+        "halve a number in place",
+        "bigint division by zero",
+        "what does /= mean",
+        "javascript division assignment"
+      ],
+      [
+        ">>>=",
+        "zero fill",
+        "unsigned right shift assignment",
+        "zero fill right shift assignment",
+        "convert signed to unsigned 32 bit",
+        "java unsigned shift assignment",
+        "bigint unsigned right shift error",
+        "what does >>>= mean",
+        "javascript unsigned right shift assignment"
+      ],
+      [
+        "&&",
+        "logical and",
+        "logical and operator",
+        "guard a function call",
+        "short circuit and",
+        "double ampersand",
+        "why does && return zero",
+        "python and in javascript",
+        "what does && mean",
+        "javascript logical and operator"
+      ],
+      [
+        "~",
+        "bitwise not",
+        "clear a bit",
+        "clear bit",
+        "invert bits",
+        "tilde operator",
+        "bigint complement",
+        "clear visited flag",
+        "bitwise negation",
+        "javascript bitwise not operator"
+      ],
+      [
+        "*",
+        "multiply",
+        "multiply two numbers",
+        "flat array grid offset",
+        "row major indexing",
+        "multiply bigint values",
+        "what does * mean",
+        "javascript multiplication operator"
+      ],
+      [
+        "=>",
+        "fat arrow",
+        "arrow function syntax",
+        "unexpected token '=>'",
+        "newline before arrow",
+        "=> vs >=",
+        "what does => mean"
+      ],
+      [
+        "+",
+        "binary plus",
+        "add two numbers",
+        "why is plus joining strings",
+        "concatenate strings with plus",
+        "add bigint values",
+        "java string concatenation in javascript",
+        "what does + mean",
+        "javascript addition operator",
+        "plus operator"
+      ],
+      [
+        "|=",
+        "set flag",
+        "bitwise or assignment",
+        "set a permission bit",
+        "enable a flag with a mask",
+        "combine permission bits",
+        "what does |= mean",
+        "javascript bitwise or assignment",
+        "bitwise or equals"
+      ],
+      [
+        "**",
+        "exponentiation",
+        "raise a number to a power",
+        "raise number to power",
+        "double asterisk",
+        "count subsets",
+        "negative base syntax error",
+        "caret vs power",
+        "what does ** mean",
+        "javascript exponentiation operator",
+        "power operator"
+      ],
+      [
+        "await",
+        "async await",
+        "await keyword",
+        "top level await",
+        "return await vs return",
+        "catch a rejected promise with try catch",
+        "wait for a promise",
+        "await is only valid in async functions",
+        "trace async execution order",
+        "await sequentially",
+        "python await in javascript",
+        "javascript await",
+        "async await syntax"
+      ],
+      [
+        "class",
+        "class keyword",
+        "class syntax",
+        "create a class",
+        "constructor parameters",
+        "python __init__ equivalent"
+      ],
+      [
+        "delete",
+        "remove key",
+        "remove an object property",
+        "delete vs undefined",
+        "delete array hole",
+        "why does delete not change array length",
+        "python del dictionary key",
+        "javascript delete",
+        "delete object property"
+      ],
+      [
+        "extends",
+        "extends keyword",
+        "class inheritance",
+        "inherit static methods",
+        "create a subclass",
+        "java extends equivalent"
+      ],
+      [
+        "false",
+        "strict false",
+        "check for false",
+        "false vs falsy",
+        "false vs missing",
+        "is false nullish",
+        "is false falsy",
+        "default overwrites false",
+        "keep a disabled setting",
+        "javascript false",
+        "boolean false"
+      ],
+      [
+        "function",
+        "function keyword",
+        "define function",
+        "write a function",
+        "python def in javascript",
+        "pass a function without calling it"
+      ],
+      [
+        "in",
+        "in operator",
+        "key in object",
+        "check for an inherited property",
+        "private brand check",
+        "test private field presence",
+        "array index exists",
+        "property exists but is undefined",
+        "javascript in operator",
+        "check property existence"
+      ],
+      [
+        "instanceof",
+        "instance of",
+        "instanceof operator",
+        "test class membership",
+        "check prototype chain",
+        "python isinstance",
+        "check if object is instance of class",
+        "subclass instance check",
+        "javascript instanceof operator",
+        "check object type"
+      ],
+      [
+        "new",
+        "instantiate class",
+        "new operator",
+        "create a class instance",
+        "class constructor cannot be invoked without new",
+        "arrow function is not a constructor",
+        "java new keyword in javascript",
+        "javascript new operator"
+      ],
+      [
+        "null",
+        "explicit null",
+        "null vs undefined",
+        "check for null only",
+        "check if null",
+        "test for null",
+        "check if a value is null",
+        "strict null check",
+        "python None in javascript",
+        "clear a field with null"
+      ],
+      [
+        "return",
+        "early return",
+        "exit a function early",
+        "return newline",
+        "bare return",
+        "first negative number",
+        "return vs void",
+        "javascript return statement",
+        "function return value"
+      ],
+      [
+        "super",
+        "parent class",
+        "super keyword",
+        "javascript super keyword",
+        "call parent constructor",
+        "extend a parent method without recursion",
+        "super vs this",
+        "override a method and call the original"
+      ],
+      [
+        "this",
+        "this keyword",
+        "this context",
+        "method receiver",
+        "detached class method",
+        "this is undefined in callback",
+        "lost this",
+        "python self in javascript"
+      ],
+      [
+        "true",
+        "strict true",
+        "check for true",
+        "true vs truthy",
+        "require explicit opt in",
+        "only accept boolean true",
+        "javascript true",
+        "boolean true"
+      ],
+      [
+        "typeof",
+        "type check",
+        "check an undeclared variable",
+        "typeof undeclared",
+        "typeof tdz",
+        "typeof before initialization",
+        "why is typeof null object",
+        "temporal dead zone",
+        "javascript typeof operator",
+        "check variable type"
+      ],
+      [
+        "void",
+        "discard result",
+        "discard a return value",
+        "void 0",
+        "ignore callback result",
+        "void vs return",
+        "void operator",
+        "javascript void operator",
+        "void expression"
+      ],
+      [
+        "with",
+        "with keyword",
+        "with reserved word",
+        "can I name a variable with",
+        "with as a property name",
+        "with keyword vs array.with"
+      ],
+      [
+        "yield",
+        "yield keyword",
+        "yield pause",
+        "generator yield",
+        "yield vs return",
+        "newline after yield",
+        "yield returns undefined",
+        "pause a generator"
+      ],
+      [
+        "Abstract Operations for RegExp Creation",
+        "regexp creation steps",
+        "regex abstract operations"
+      ],
+      [
+        "Abstract Operations for RegExp Matching",
+        "regex matching internals",
+        "trace test calling exec",
+        "debug regex execution path"
+      ],
+      [
+        "Additional Properties of the RegExp.prototype Object",
+        "legacy regex prototype extensions",
+        "alternative to regexp compile"
+      ],
+      [
+        "AdvanceStringIndex ( S, index, unicode )",
+        "AdvanceStringIndex",
+        "zero length match unicode",
+        "empty regex matches emoji offsets"
+      ],
+      [
+        "Arguments Exotic Objects",
+        "arguments object",
+        "arguments.map is not a function",
+        "convert arguments to array",
+        "arguments vs rest parameters",
+        "is arguments an array"
+      ],
+      [
+        "Array Exotic Objects",
+        "array index property",
+        "why negative array keys do not change length",
+        "array key with leading zero",
+        "maximum array index",
+        "array exotic object"
+      ],
+      [
+        "Array.from ( items [ , mapper [ , thisArg ] ] )",
+        "Array.from",
+        "Array.from()",
+        "array from",
+        "create array from iterable",
+        "convert array like object to array",
+        "array from length",
+        "initialize array with index",
+        "set to array"
+      ],
+      [
+        "Array.fromAsync ( items [ , mapper [ , thisArg ] ] )",
+        "Array.fromAsync",
+        "fromAsync",
+        "collect async iterable into array",
+        "async generator to array"
+      ],
+      [
+        "Array Initializer",
+        "array initializer",
+        "build an adjacency list",
+        "initialize independent rows",
+        "create nested arrays without shared references",
+        "graph adjacency list",
+        "python list of lists in javascript"
+      ],
+      [
+        "Array.isArray ( arg )",
+        "Array.isArray",
+        "Array.isArray()",
+        "check if array",
+        "is array",
+        "check if value is an array",
+        "array type guard",
+        "Array.isArray vs instanceof",
+        "validate array before map",
+        "python isinstance list in javascript"
+      ],
+      [
+        "Array Iterator Objects",
+        "array iterator object",
+        "restart an array iterator",
+        "spread remaining iterator values",
+        "array iterable vs iterator",
+        "python iter list in javascript"
+      ],
+      [
+        "Array Objects",
+        "array basics",
+        "array stack example",
+        "undo stack using an array",
+        "python list as stack in javascript"
+      ],
+      [
+        "Array.of ( ...items )",
+        "Array.of",
+        "Array.of()",
+        "create array from arguments",
+        "array with one number",
+        "Array.of vs Array.from",
+        "wrap a number in an array"
+      ],
+      [
+        "Array.prototype.at()",
+        "array.at",
+        "Array.prototype.at",
+        "array.at()",
+        "array at",
+        "js at",
+        "array at() method",
+        "does Array.prototype.at(0) throw on non-array iterable arguments",
+        "get array element",
+        "read the last stack value without popping",
+        "peek stack",
+        "last array element without removing it",
+        "python negative indexing for arrays",
+        "array negative index"
+      ],
+      [
+        "Array.prototype.concat()",
+        "array.concat",
+        "Array.prototype.concat",
+        "concatenate arrays",
+        "merge arrays without mutation",
+        "concat vs spread",
+        "join arrays preserving holes"
+      ],
+      [
+        "Array.prototype.constructor",
+        "Array.prototype.constructor",
+        "array prototype constructor",
+        "array constructor property",
+        "why constructor equality fails for array subclasses",
+        "shadow array constructor"
+      ],
+      [
+        "Array.prototype.copyWithin()",
+        "copyWithin",
+        "array.copyWithin",
+        "Array.prototype.copyWithin",
+        "copy overlapping array range",
+        "copy array elements in place",
+        "memmove in javascript"
+      ],
+      [
+        "Array.prototype",
+        "array prototype",
+        "array prototype chain",
+        "get the prototype of an array",
+        "array constructor prototype vs instance prototype"
+      ],
+      [
+        "Array.prototype.entries()",
+        "array.entries",
+        "Array.prototype.entries",
+        "array entries",
+        "get array iterator entries",
+        "loop over array with index and value",
+        "python enumerate in javascript"
+      ],
+      [
+        "Array.prototype.every()",
+        "array.every",
+        "Array.prototype.every",
+        "every",
+        "array every",
+        "check all weights are positive",
+        "every on empty array",
+        "all array elements pass",
+        "python all in javascript"
+      ],
+      [
+        "Array.prototype.fill()",
+        "array.fill",
+        "Array.prototype.fill",
+        "fill array with value",
+        "fill array with zeros",
+        "why do all matrix rows change",
+        "fill shared reference",
+        "initialize 2d array"
+      ],
+      [
+        "Array.prototype.filter()",
+        "array.filter",
+        "Array.prototype.filter",
+        "array.filter()",
+        "array filter",
+        "filter array elements",
+        "keep matching values",
+        "filter null and undefined but keep zero",
+        "filter Boolean removes zero",
+        "why does async filter keep everything",
+        "python filter for arrays"
+      ],
+      [
+        "Array.prototype.find()",
+        "array.find",
+        "Array.prototype.find",
+        "array find",
+        "find first matching value",
+        "first matching array object",
+        "find returns undefined",
+        "js find"
+      ],
+      [
+        "Array.prototype.findIndex()",
+        "array.findIndex",
+        "Array.prototype.findIndex",
+        "findIndex",
+        "array find index",
+        "first matching array index",
+        "findIndex returns -1",
+        "why does findIndex skip the first match in an if statement",
+        "find vs findIndex"
+      ],
+      [
+        "Array.prototype.findLast()",
+        "array.findLast",
+        "Array.prototype.findLast",
+        "findLast",
+        "array find last",
+        "last even value",
+        "find last matching value",
+        "search backwards without reversing array"
+      ],
+      [
+        "Array.prototype.findLastIndex()",
+        "array.findLastIndex",
+        "Array.prototype.findLastIndex",
+        "findLastIndex",
+        "array find last index",
+        "last index below a threshold",
+        "last matching array index",
+        "findLast vs findLastIndex"
+      ],
+      [
+        "Array.prototype.flat()",
+        "array.flat",
+        "Array.prototype.flat",
+        "array.flat()",
+        "flat()",
+        "array flat",
+        "array flatten",
+        "flatten nested array",
+        "flatten one nesting level",
+        "flatten an array",
+        "flatten all levels",
+        "flat(Infinity)",
+        "flat(0)",
+        "flat vs spread",
+        "Does Array flat method on sparse arrays treat empty slots the same as spread",
+        "python chain.from_iterable for arrays"
+      ],
+      [
+        "Array.prototype.flatMap()",
+        "array.flatMap",
+        "Array.prototype.flatMap",
+        "array.flatMap()",
+        "flatMap",
+        "flatMap()",
+        "array flat map",
+        "map and flatten array",
+        "expand each value into a pair",
+        "flatMap vs map",
+        "flatMap thisArg",
+        "drop items with flatMap",
+        "why does flatMap return undefined",
+        "java stream flatMap for arrays"
+      ],
+      [
+        "Array.prototype.forEach()",
+        "array.forEach",
+        "Array.prototype.forEach",
+        "array.forEach()",
+        "array for each",
+        "iterate array elements",
+        "forEach returns undefined",
+        "break out of forEach",
+        "why does forEach ignore return false",
+        "await inside forEach",
+        "trace array mutations during forEach"
+      ],
+      [
+        "Array.prototype.includes()",
+        "array.includes",
+        "Array.prototype.includes",
+        "array.includes()",
+        "array includes",
+        "includes",
+        "check array contains element",
+        "array contains NaN",
+        "holes vs undefined in arrays",
+        "python in for list membership",
+        "SameValueZero array search"
+      ],
+      [
+        "Array.prototype.indexOf()",
+        "array.indexOf",
+        "Array.prototype.indexOf",
+        "array.indexOf()",
+        "array index of",
+        "indexOf",
+        "find index of item",
+        "first array value position",
+        "array indexOf returns -1",
+        "guard indexOf before splice",
+        "python list.index equivalent"
+      ],
+      [
+        "Array.prototype.join()",
+        "array.join",
+        "Array.prototype.join",
+        "array.join()",
+        "array join",
+        "join array to string",
+        "combine path segments",
+        "join without commas",
+        "join with separator",
+        "why does join add extra separators",
+        "python str.join in javascript"
+      ],
+      [
+        "Array.prototype.keys()",
+        "array.keys",
+        "Array.prototype.keys",
+        "array keys",
+        "iterate array indices",
+        "get array keys iterator",
+        "array keys vs object keys",
+        "python range len in javascript"
+      ],
+      [
+        "Array.prototype.lastIndexOf()",
+        "array.lastIndexOf",
+        "Array.prototype.lastIndexOf",
+        "array.lastIndexOf()",
+        "array last index of",
+        "lastIndexOf",
+        "locate final occurrence",
+        "last array value position",
+        "previous occurrence in array",
+        "array lastIndexOf undefined start",
+        "does lastIndexOf locate the rightmost match while indexOf finds the leftmost"
+      ],
+      [
+        "Array.prototype.map()",
+        "array.map",
+        "Array.prototype.map",
+        "map array elements",
+        "map skips holes",
+        "why is map not running",
+        "array map callback arguments",
+        "map sparse array",
+        "python list comprehension in javascript"
+      ],
+      [
+        "Array.prototype.pop()",
+        "array.pop",
+        "Array.prototype.pop",
+        "array.pop()",
+        "array pop",
+        "remove last array element",
+        "pop stack",
+        "undo latest action",
+        "lifo remove",
+        "python list.pop last"
+      ],
+      [
+        "Array.prototype.push()",
+        "array.push",
+        "Array.prototype.push",
+        "array.push()",
+        "array push",
+        "add element to array",
+        "append to array",
+        "push returns number",
+        "python list.append equivalent",
+        "vector push_back"
+      ],
+      [
+        "Array.prototype.reduce()",
+        "array.reduce",
+        "Array.prototype.reduce",
+        "array.reduce()",
+        "array reduce",
+        "fold left",
+        "reduce array to value",
+        "count frequencies with reduce",
+        "reduce of empty array with no initial value",
+        "reduce accumulator undefined",
+        "python functools.reduce in javascript"
+      ],
+      [
+        "Array.prototype.reduceRight()",
+        "array.reduceRight",
+        "Array.prototype.reduceRight",
+        "array.reduceRight()",
+        "reduceRight",
+        "fold right",
+        "reduce array from right",
+        "compose functions right to left",
+        "reduceRight vs reduce",
+        "last stage first"
+      ],
+      [
+        "Array.prototype.reverse()",
+        "array.reverse",
+        "Array.prototype.reverse",
+        "reverse array in place",
+        "reverse array order",
+        "python list.reverse in javascript",
+        "reverse array preserving holes"
+      ],
+      [
+        "Array.prototype.shift()",
+        "array.shift",
+        "Array.prototype.shift",
+        "array.shift()",
+        "array shift",
+        "js shift",
+        "remove first array element",
+        "fifo dequeue",
+        "BFS queue head index",
+        "python deque popleft"
+      ],
+      [
+        "Array.prototype.slice()",
+        "array.slice",
+        "Array.prototype.slice",
+        "get array slice",
+        "copy array without filling holes",
+        "preserve holes when copying an array",
+        "slice vs spread",
+        "python list slicing in javascript"
+      ],
+      [
+        "Array.prototype.some()",
+        "array.some",
+        "Array.prototype.some",
+        "some",
+        "array some",
+        "detect any negative weight",
+        "any array element passes",
+        "some vs every",
+        "some async callback always true",
+        "python any in javascript"
+      ],
+      [
+        "Array.prototype.sort()",
+        "array.sort",
+        "Array.prototype.sort",
+        "array.sort()",
+        "array sort",
+        "sort array elements",
+        "numeric sort in place",
+        "sort objects by numeric property",
+        "stable array sort",
+        "why does 10 sort before 2",
+        "python list.sort in javascript"
+      ],
+      [
+        "Array.prototype.splice()",
+        "array.splice",
+        "Array.prototype.splice",
+        "array.splice()",
+        "splice",
+        "array splice",
+        "insert into array in place",
+        "remove array range in place",
+        "splice returns removed elements",
+        "splice vs slice",
+        "splice omitted deleteCount"
+      ],
+      [
+        "Array.prototype [ %Symbol.iterator% ] ( )",
+        "Array.prototype[Symbol.iterator]",
+        "array[Symbol.iterator]()",
+        "array iterator symbol",
+        "default array iterator",
+        "override array iteration",
+        "why does spread skip elements"
+      ],
+      [
+        "Array.prototype [ %Symbol.unscopables% ]",
+        "array unscopables",
+        "Array.prototype[Symbol.unscopables]",
+        "array unscopables symbol",
+        "why is values hidden in with",
+        "which array methods are unscopable"
+      ],
+      [
+        "Array.prototype.toLocaleString()",
+        "array.toLocaleString",
+        "Array.prototype.toLocaleString",
+        "array.toLocaleString()",
+        "array to locale string",
+        "format array for display",
+        "locale dependent array separator",
+        "array toLocaleString vs join"
+      ],
+      [
+        "Array.prototype.toReversed()",
+        "toReversed",
+        "array.toReversed",
+        "Array.prototype.toReversed",
+        "reverse array copy",
+        "reverse array without mutation",
+        "reverse a frozen array",
+        "python reversed list in javascript"
+      ],
+      [
+        "Array.prototype.toSorted()",
+        "array.toSorted",
+        "Array.prototype.toSorted",
+        "array.toSorted()",
+        "toSorted",
+        "numeric sort without mutation",
+        "sort array without modifying original",
+        "sort frozen array",
+        "descending sorted copy",
+        "python sorted in javascript"
+      ],
+      [
+        "Array.prototype.toSpliced()",
+        "array.toSpliced",
+        "Array.prototype.toSpliced",
+        "array.toSpliced()",
+        "toSpliced",
+        "insert into array without mutation",
+        "remove array range without mutation",
+        "splice array copy",
+        "toSpliced vs splice",
+        "immutable array insertion"
+      ],
+      [
+        "Array.prototype.toString()",
+        "array.toString",
+        "Array.prototype.toString",
+        "array.toString()",
+        "array to string conversion",
+        "array toString vs join",
+        "array toString fallback",
+        "why do nested arrays print without brackets"
+      ],
+      [
+        "Array.prototype.unshift()",
+        "array.unshift",
+        "Array.prototype.unshift",
+        "array.unshift()",
+        "array unshift",
+        "add element to array start",
+        "prepend to array",
+        "unshift multiple items in order",
+        "python insert at zero"
+      ],
+      [
+        "Array.prototype.values()",
+        "array.values",
+        "Array.prototype.values",
+        "array values",
+        "get array values iterator",
+        "live array iterator",
+        "push during array iteration",
+        "array iterator exhausted"
+      ],
+      [
+        "Array.prototype.with()",
+        "array.with",
+        "Array.prototype.with",
+        "array.with()",
+        "array with method",
+        "replace last value immutably",
+        "replace array element without mutation",
+        "array.with RangeError",
+        "immutable array update by index",
+        "array.with vs at"
+      ],
+      [
+        "Array ( ...values )",
+        "Array()",
+        "new Array()",
+        "array constructor",
+        "new Array",
+        "Array(n)",
+        "create array of length n",
+        "array length vs elements",
+        "RangeError invalid array length"
+      ],
+      [
+        "ArrayCreate ( length [ , proto ] )",
+        "ArrayCreate",
+        "array allocation algorithm",
+        "array initial length descriptor",
+        "array allocation with custom prototype"
+      ],
+      [
+        "%ArrayIteratorPrototype%.next ( )",
+        "array iterator next",
+        "array.values().next()",
+        "iterator done vs undefined",
+        "python next on array iterator",
+        "javascript array iterator",
+        "js array next"
+      ],
+      [
+        "%ArrayIteratorPrototype% [ %Symbol.toStringTag% ]",
+        "array iterator tag",
+        "array iterator toStringTag",
+        "[object Array Iterator]",
+        "debug array iterator vs array"
+      ],
+      [
+        "ArraySetLength ( A, Desc )",
+        "ArraySetLength",
+        "truncate array in place",
+        "array length shrink failed",
+        "non configurable element blocks truncation",
+        "why is array length read only"
+      ],
+      [
+        "ArraySpeciesCreate ( originalArray, length )",
+        "ArraySpeciesCreate",
+        "trace array allocation",
+        "array species is not a constructor",
+        "filter constructor length zero",
+        "map vs filter allocation"
+      ],
+      [
+        "Arrow Function Definitions",
+        "lexical this",
+        "preserve this in a callback",
+        "arrow vs regular function",
+        "arrow function as object method",
+        "why is this undefined inside map"
+      ],
+      [
+        "Assignment Operators",
+        "logical assignment",
+        "assign default only if null or undefined",
+        "preserve zero with nullish assignment",
+        "or assignment vs nullish assignment",
+        "javascript assignment operators",
+        "js assignment syntax"
+      ],
+      [
+        "Async-from-Sync Iterator Objects",
+        "async from sync iterator",
+        "async-from-sync",
+        "for await of sync generator",
+        "for await array of promises",
+        "consume a sync iterable asynchronously",
+        "stop a running total when negative",
+        "does for await start all promises"
+      ],
+      [
+        "Async Function Definitions",
+        "async function syntax",
+        "async",
+        "async method definition",
+        "async method vs async function expression",
+        "is async method syntax identical to async function expression inside objects",
+        "how does this binding differ between async function expression and async method"
+      ],
+      [
+        "Async Functions Abstract Operations",
+        "async function promise identity",
+        "does async return the same promise",
+        "async wrapper vs direct return",
+        "trace async function internals"
+      ],
+      [
+        "Async Generator Function Definitions",
+        "async generator",
+        "async generator function",
+        "async yield*",
+        "delegate to an async generator",
+        "yield star sync and async iterables",
+        "python async generator in javascript"
+      ],
+      [
+        "AsyncBlockStart ( promiseCapability, asyncBody, asyncContext )",
+        "AsyncBlockStart",
+        "async missing return",
+        "async function without return",
+        "async throw vs return"
+      ],
+      [
+        "AsyncFromSyncIteratorContinuation ( result, promiseCapability, syncIteratorRecord, closeOnRejection )",
+        "AsyncFromSyncIteratorContinuation",
+        "closeOnRejection",
+        "for await rejected promise cleanup",
+        "sync generator finally on rejected yield",
+        "catch rejected value before loop body",
+        "unwrap sync iterator promises"
+      ],
+      [
+        "%AsyncFromSyncIteratorPrototype%.next ( [ value ] )",
+        "async adapter next",
+        "async yield* forward next input",
+        "for await next arguments",
+        "next omitted vs undefined",
+        "sync iterator next returns a number"
+      ],
+      [
+        "%AsyncFromSyncIteratorPrototype%.return ( [ value ] )",
+        "async adapter return",
+        "for await break sync iterator",
+        "async yield* forward return",
+        "missing return on sync delegate",
+        "async cleanup from sync iterator"
+      ],
+      [
+        "%AsyncFromSyncIteratorPrototype%.throw ( [ value ] )",
+        "async adapter throw",
+        "async yield* forward throw",
+        "sync delegate missing throw",
+        "the iterator does not provide a 'throw' method",
+        "why does async yield* throw TypeError"
+      ],
+      [
+        "AsyncFunction Instances",
+        "async function instance",
+        "async function is not a constructor",
+        "new on async function",
+        "async factory instead of constructor",
+        "async callback name and length",
+        "async function name",
+        "async function length"
+      ],
+      [
+        "AsyncFunction Objects",
+        "async function object",
+        "async vs promise returning function",
+        "async function returns a promise",
+        "does omitting async from a function declaration change its return value type"
+      ],
+      [
+        "AsyncFunction ( ...parameterArgs, bodyArg )",
+        "AsyncFunction",
+        "AsyncFunction()",
+        "dynamic async function",
+        "AsyncFunction parameters",
+        "async function from string"
+      ],
+      [
+        "AsyncFunction.prototype",
+        "async function prototype",
+        "shared async function prototype",
+        "AsyncFunction prototype descriptor"
+      ],
+      [
+        "AsyncFunction.prototype.constructor",
+        "inherited async constructor",
+        "async callback constructor lookup",
+        "async prototype constructor descriptor"
+      ],
+      [
+        "AsyncFunction.prototype [ %Symbol.toStringTag% ]",
+        "AsyncFunction.prototype[Symbol.toStringTag]",
+        "async function string tag",
+        "[object AsyncFunction]",
+        "spoof async function label"
+      ],
+      [
+        "AsyncFunctionStart ( promiseCapability, asyncFunctionBody )",
+        "AsyncFunctionStart",
+        "async synchronous prefix",
+        "does async run immediately",
+        "trace await job order"
+      ],
+      [
+        "AsyncGenerator Abstract Operations",
+        "async generator lifecycle",
+        "trace async generator execution",
+        "async generator operation order"
+      ],
+      [
+        "AsyncGenerator Objects",
+        "async generator object",
+        "spread async generator TypeError",
+        "async generator is not iterable",
+        "mix next and for await"
+      ],
+      [
+        "AsyncGeneratorAwaitReturn ( generator )",
+        "AsyncGeneratorAwaitReturn",
+        "async generator return after done",
+        "exhausted async generator rejected return"
+      ],
+      [
+        "AsyncGeneratorCompleteStep ( generator, completion, done [ , realm ] )",
+        "AsyncGeneratorCompleteStep",
+        "async generator yields undefined",
+        "async generator done vs undefined"
+      ],
+      [
+        "AsyncGeneratorDrainQueue ( generator )",
+        "AsyncGeneratorDrainQueue",
+        "async generator queued throw after completion",
+        "drain pending async generator requests"
+      ],
+      [
+        "AsyncGeneratorEnqueue ( generator, completion, promiseCapability )",
+        "AsyncGeneratorEnqueue",
+        "queue async generator requests",
+        "concurrent async generator next calls",
+        "async generator return while awaiting"
+      ],
+      [
+        "AsyncGeneratorFunction Instances",
+        "async generator function instance",
+        "async generator function length",
+        "async generator function name",
+        "async generator function parameter count",
+        "async generator factory own prototype",
+        "first matching async stream item"
+      ],
+      [
+        "AsyncGeneratorFunction Objects",
+        "async generator function guide",
+        "async generator factory vs cursor",
+        "does async generator return a promise",
+        "when does async generator start",
+        "async generator function vs async function",
+        "python async generator factory"
+      ],
+      [
+        "AsyncGeneratorFunction ( ...parameterArgs, bodyArg )",
+        "AsyncGeneratorFunction",
+        "AsyncGeneratorFunction()",
+        "async generator function from string",
+        "AsyncGeneratorFunction parameters",
+        "dynamic async generator function"
+      ],
+      [
+        "AsyncGeneratorFunction.prototype",
+        "async generator function prototype",
+        "async generator factory prototype chain",
+        "parent of async function star"
+      ],
+      [
+        "AsyncGeneratorFunction.prototype.constructor",
+        "async generator factory constructor descriptor",
+        "async generator function constructor writable",
+        "is AsyncGeneratorFunction.prototype.constructor configurable or writable"
+      ],
+      [
+        "AsyncGeneratorFunction.prototype.prototype",
+        "async generator double prototype",
+        "why two prototypes on AsyncGeneratorFunction",
+        "shared parent of async generator cursors"
+      ],
+      [
+        "AsyncGeneratorFunction.prototype [ %Symbol.toStringTag% ]",
+        "AsyncGeneratorFunction.prototype[Symbol.toStringTag]",
+        "[object AsyncGeneratorFunction]",
+        "async generator function string tag",
+        "does Object.prototype.toString differ AsyncGeneratorFunction vs Function"
+      ],
+      [
+        "%AsyncGeneratorPrototype%.constructor",
+        "asyncGenerator.constructor",
+        "async generator instance constructor",
+        "recreate async generator cursor"
+      ],
+      [
+        "%AsyncGeneratorPrototype%.next ( value )",
+        "asyncGenerator.next",
+        "asyncGenerator.next()",
+        "asyncGenerator.next(value)",
+        "async generator next",
+        "send a value into an async generator",
+        "python asend",
+        "is return in an async generator sent to the consumer as the final yield value"
+      ],
+      [
+        "%AsyncGeneratorPrototype%.return ( value )",
+        "asyncGenerator.return",
+        "asyncGenerator.return()",
+        "asyncGenerator.return(value)",
+        "async generator return",
+        "close an async generator early",
+        "async generator finally yields",
+        "python aclose in javascript"
+      ],
+      [
+        "%AsyncGeneratorPrototype% [ %Symbol.toStringTag% ]",
+        "asyncGenerator[Symbol.toStringTag]",
+        "object AsyncGenerator",
+        "async generator type tag"
+      ],
+      [
+        "%AsyncGeneratorPrototype%.throw ( exception )",
+        "asyncGenerator.throw",
+        "asyncGenerator.throw()",
+        "asyncGenerator.throw(error)",
+        "async generator throw",
+        "throw an error into an async generator",
+        "python athrow"
+      ],
+      [
+        "AsyncGeneratorRequest Records",
+        "AsyncGeneratorRequest",
+        "async generator request record",
+        "which queued next rejects"
+      ],
+      [
+        "AsyncGeneratorResume ( generator, completion )",
+        "AsyncGeneratorResume",
+        "resume async generator with input",
+        "async generator running total"
+      ],
+      [
+        "AsyncGeneratorStart ( generator, generatorBody )",
+        "AsyncGeneratorStart",
+        "async generator return before first next",
+        "async generator finally not called"
+      ],
+      [
+        "AsyncGeneratorUnwrapYieldResumption ( resumptionValue )",
+        "AsyncGeneratorUnwrapYieldResumption",
+        "catch rejected return inside async generator",
+        "async generator next promise input"
+      ],
+      [
+        "AsyncGeneratorValidate ( generator, generatorBrand )",
+        "AsyncGeneratorValidate",
+        "async generator incompatible receiver",
+        "detached async generator next TypeError"
+      ],
+      [
+        "AsyncGeneratorYield ( value )",
+        "AsyncGeneratorYield",
+        "async generator backpressure",
+        "async generator resumes before then callback"
+      ],
+      [
+        "AsyncIteratorClose ( iteratorRecord, completion )",
+        "AsyncIteratorClose",
+        "for await break cleanup",
+        "await iterator return on break",
+        "async iterator cleanup error precedence"
+      ],
+      [
+        "%AsyncIteratorPrototype% [ %Symbol.asyncIterator% ] ( )",
+        "asyncGenerator[Symbol.asyncIterator]()",
+        "async iterator returns itself",
+        "second pass async generator empty",
+        "reuse exhausted async iterator"
+      ],
+      [
+        "Await ( value )",
+        "Await(value)",
+        "await thenable",
+        "await abstract operation",
+        "await object with then",
+        "thenable never settles"
+      ],
+      [
+        "Block-Level Function Declarations Web Legacy Compatibility Semantics",
+        "block level function",
+        "block scoped function declaration",
+        "function inside if block",
+        "annex b function hoisting",
+        "conditional function declaration"
+      ],
+      [
+        "Boolean ( . . . )",
+        "global boolean",
+        "globalThis.Boolean",
+        "Boolean is not a function",
+        "shadowed Boolean binding"
+      ],
+      [
+        "Boolean Literals",
+        "parse boolean",
+        "parse boolean string",
+        "convert string to boolean",
+        "convert string into boolean",
+        "string to boolean",
+        "parse true or false",
+        "read a boolean environment variable",
+        "string false to boolean"
+      ],
+      [
+        "Boolean object",
+        "boxed boolean",
+        "boolean wrapper type",
+        "compare boolean objects",
+        "deduplicate boxed booleans"
+      ],
+      [
+        "Boolean Objects",
+        "boolean wrappers",
+        "serialize a boolean object",
+        "boxed boolean json round trip",
+        "boolean wrapper objects"
+      ],
+      [
+        "Boolean.prototype.constructor",
+        "boolean prototype constructor",
+        "false.constructor",
+        "spoofed constructor property",
+        "check boolean by constructor"
+      ],
+      [
+        "Boolean.prototype",
+        "boolean prototype",
+        "boolean prototype descriptor",
+        "is Boolean.prototype writable",
+        "prototype of a boolean wrapper"
+      ],
+      [
+        "Boolean.prototype.toString()",
+        "format boolean",
+        "Boolean.prototype.toString",
+        "flag.toString()",
+        "convert boolean to string",
+        "convert boolean into string",
+        "boolean to string",
+        "boolean to lowercase text",
+        "false.toString()",
+        "javascript boolean tostring",
+        "boolean tostring method"
+      ],
+      [
+        "Boolean.prototype.valueOf()",
+        "unbox boolean",
+        "Boolean.prototype.valueOf",
+        "flag.valueOf()",
+        "extract boolean from wrapper",
+        "read boxed false",
+        "boolean valueOf incompatible receiver",
+        "javascript boolean valueof",
+        "boolean valueof method"
+      ],
+      [
+        "Boolean type",
+        "boolean primitive type",
+        "is false a boolean",
+        "count boolean values",
+        "boolean vs number"
+      ],
+      [
+        "Boolean ( value )",
+        "truthiness",
+        "Boolean",
+        "Boolean()",
+        "Boolean(value)",
+        "Boolean('false')",
+        "Boolean(\"false\")",
+        "new Boolean",
+        "new Boolean()",
+        "new Boolean(false)",
+        "convert value to boolean",
+        "boolean conversion",
+        "boolean function",
+        "why is string false truthy",
+        "why is Boolean(\"false\") true",
+        "is null falsy",
+        "python bool in javascript",
+        "boolean wrapper vs primitive"
+      ],
+      [
+        "Boolean value",
+        "boolean predicate",
+        "return a boolean from a function",
+        "why does and return a string",
+        "force predicate to return false"
+      ],
+      [
+        "Class Definitions",
+        "bounded stack",
+        "fixed capacity stack",
+        "implement a stack with a class",
+        "lifo undo history",
+        "java stack equivalent"
+      ],
+      [
+        "Comma Operator ( , )",
+        "comma operator",
+        "ecmascript comma operator",
+        "why does comma lose this",
+        "getter before comma",
+        "why write (0, fn)()",
+        "discard left value"
+      ],
+      [
+        "CompareArrayElements ( x, y, comparator )",
+        "CompareArrayElements",
+        "BigInt sort comparator TypeError",
+        "sort comparator returns NaN",
+        "does sort pass undefined to comparator",
+        "sort BigInts numerically"
+      ],
+      [
+        "CopyDataProperties ( target, source, excludedItems )",
+        "object spread",
+        "CopyDataProperties",
+        "spread object",
+        "object rest",
+        "spread object vs array",
+        "copy object with spread",
+        "omit a key with object rest",
+        "spread null into object",
+        "python dictionary unpacking in javascript",
+        "merge objects without mutation"
+      ],
+      [
+        "CreateArrayIterator ( array, kind )",
+        "CreateArrayIterator",
+        "array iterator kinds",
+        "array keys vs values vs entries",
+        "iterate indices without reading getters"
+      ],
+      [
+        "CreateAsyncFromSyncIterator ( syncIteratorRecord )",
+        "CreateAsyncFromSyncIterator",
+        "async iterator adapter creation",
+        "does for await change the source",
+        "cached next method",
+        "next getter called once"
+      ],
+      [
+        "CreateDynamicFunction ( constructor, newTarget, kind, parameterArgs, bodyArg )",
+        "CreateDynamicFunction",
+        "dynamic function global scope",
+        "function constructor cannot access local variables",
+        "can Function constructor body contain yield without async wrapper",
+        "yield in Function constructor"
+      ],
+      [
+        "CreateIteratorResultObject ( value, done )",
+        "CreateIteratorResultObject",
+        "iterator result identity",
+        "reusing iterator result object",
+        "previous iterator result changed"
+      ],
+      [
+        "CreateMappedArgumentsObject ( func, formals, argumentsList, env )",
+        "CreateMappedArgumentsObject",
+        "mapped arguments",
+        "arguments alias parameters",
+        "why changing arguments changes a parameter",
+        "sloppy arguments mapping"
+      ],
+      [
+        "CreateRegExpStringIterator ( R, S, global, fullUnicode )",
+        "CreateRegExpStringIterator",
+        "is matchAll lazy",
+        "trace first matchAll execution"
+      ],
+      [
+        "CreateUnmappedArgumentsObject ( argumentsList )",
+        "CreateUnmappedArgumentsObject",
+        "unmapped arguments",
+        "arguments not updated by parameter",
+        "default parameter vs arguments object",
+        "strict arguments mapping"
+      ],
+      [
+        "DefineField ( receiver, fieldRecord )",
+        "DefineField",
+        "field vs assignment",
+        "class field bypasses inherited setter",
+        "why is my setter not called"
+      ],
+      [
+        "DefineMethodProperty ( homeObject, key, closure, enumerable )",
+        "DefineMethodProperty",
+        "method enumerability",
+        "why object keys skips class methods",
+        "class prototype method flags"
+      ],
+      [
+        "Destructuring Assignment",
+        "unpack values",
+        "swap two variables",
+        "python tuple unpacking in javascript",
+        "destructure into existing variables",
+        "rename a property while destructuring",
+        "object assignment needs parentheses",
+        "destructuring default vs null",
+        "javascript destructuring assignment",
+        "js destructuring"
+      ],
+      [
+        "Directive Prologues and the Use Strict Directive",
+        "use strict",
+        "directive prologue",
+        "where to put use strict",
+        "strict mode directive",
+        "use strict ignored after a statement"
+      ],
+      [
+        "EncodeForRegExpEscape ( cp )",
+        "EncodeForRegExpEscape",
+        "regex escape hyphen hex",
+        "why does RegExp.escape use hex for dash"
+      ],
+      [
+        "Error.isError ( arg )",
+        "isError",
+        "Error.isError",
+        "check if caught value is an error",
+        "cross realm error check",
+        "instanceof Error alternative"
+      ],
+      [
+        "EscapeRegExpPattern ( P, F )",
+        "EscapeRegExpPattern",
+        "regex source serialization",
+        "why is slash escaped in regex source"
+      ],
+      [
+        "Expression Statement",
+        "discarded expression result",
+        "unused return value",
+        "why concat does not change my array",
+        "standalone call statement"
+      ],
+      [
+        "FindViaPredicate ( O, len, direction, predicate, thisArg )",
+        "FindViaPredicate",
+        "trace array predicate order",
+        "array find visits holes",
+        "mutate array during findIndex",
+        "does find visit appended elements"
+      ],
+      [
+        "FlattenIntoArray ( target, source, sourceLen, start, depth [ , mapperFunction [ , thisArg ] ] )",
+        "FlattenIntoArray",
+        "trace FlattenIntoArray",
+        "flatMap vs map then flat",
+        "flatMap shared buffer",
+        "when does flatMap read returned arrays"
+      ],
+      [
+        "Function ( . . . )",
+        "globalThis.Function",
+        "global Function binding",
+        "shadowed Function constructor"
+      ],
+      [
+        "Function Definitions",
+        "higher order function",
+        "binary search predicate",
+        "first true index",
+        "lower bound vs upper bound",
+        "python bisect_left equivalent",
+        "c++ lower_bound in javascript"
+      ],
+      [
+        "Function Instances",
+        "function instance properties",
+        "constructor prototype vs function prototype",
+        "fn.prototype",
+        "where are shared instance methods"
+      ],
+      [
+        "Function Name Inference",
+        "function name",
+        "function.name",
+        "fn.name",
+        "inferred function name",
+        "anonymous function name",
+        "why is function name empty"
+      ],
+      [
+        "Function Objects",
+        "function object basics",
+        "store properties on a function",
+        "count predicate calls",
+        "trace linear search comparisons",
+        "python function attributes in javascript"
+      ],
+      [
+        "Function ( ...parameterArgs, bodyArg )",
+        "Function()",
+        "function from string",
+        "Function constructor parameters",
+        "new Function returns undefined",
+        "compile a function from text"
+      ],
+      [
+        "Function.prototype",
+        "function prototype guide",
+        "where do functions get bind",
+        "Function.prototype vs fn.prototype",
+        "where are call apply and bind defined"
+      ],
+      [
+        "Function.prototype.apply()",
+        "Function.prototype.apply",
+        "fn.apply",
+        "function apply",
+        "apply vs spread",
+        "call with array like arguments",
+        "call vs apply",
+        "pass arguments from a set"
+      ],
+      [
+        "Function.prototype.bind()",
+        "Function.prototype.bind",
+        "fn.bind",
+        "bind this",
+        "bind a method to an object",
+        "save callback receiver",
+        "partial application",
+        "python functools.partial equivalent",
+        "bind vs call"
+      ],
+      [
+        "Function.prototype.call()",
+        "Function.prototype.call",
+        "fn.call",
+        "function call method",
+        "borrow a method",
+        "call with explicit this",
+        "invoke now with positional arguments",
+        "call vs bind"
+      ],
+      [
+        "Function.prototype.constructor",
+        "fn.constructor",
+        "function constructor property",
+        "why is fn.constructor Function",
+        "shadowed constructor property"
+      ],
+      [
+        "Function.prototype [ %Symbol.hasInstance% ] ( V )",
+        "Function.prototype[Symbol.hasInstance]",
+        "default instanceof method",
+        "compare custom instanceof with prototype inheritance"
+      ],
+      [
+        "Function.prototype.toString()",
+        "Function.prototype.toString",
+        "function to string",
+        "inspect function source",
+        "print code without calling a function",
+        "python inspect.getsource in javascript",
+        "why does tostring show native code"
+      ],
+      [
+        "FunctionDeclarationInstantiation ( func, argumentsList )",
+        "FunctionDeclarationInstantiation",
+        "default parameter scope",
+        "default parameter cannot see body variable",
+        "trace parameter defaults before function body"
+      ],
+      [
+        "Generator Function Definitions",
+        "generator function",
+        "define generator function",
+        "generator method vs expression",
+        "does generator method yield differ from generator expression yield",
+        "deduplicate sorted stream",
+        "remove adjacent duplicate keys"
+      ],
+      [
+        "Generator Objects",
+        "generator",
+        "generator object",
+        "generator exhausted",
+        "iterate a generator twice",
+        "restart generator",
+        "one shot iterator"
+      ],
+      [
+        "GeneratorFunction Instances",
+        "generator function instance",
+        "generator function length",
+        "generator function name",
+        "generator function parameter count",
+        "generator factory own prototype"
+      ],
+      [
+        "GeneratorFunction Objects",
+        "generator factory vs cursor",
+        "pass generator function or iterator",
+        "restartable generator factory"
+      ],
+      [
+        "GeneratorFunction ( ...parameterArgs, bodyArg )",
+        "GeneratorFunction",
+        "GeneratorFunction()",
+        "generator function from string",
+        "GeneratorFunction parameters",
+        "dynamic generator function"
+      ],
+      [
+        "GeneratorFunction.prototype",
+        "generator function prototype",
+        "generator factory prototype chain",
+        "parent of function star"
+      ],
+      [
+        "GeneratorFunction.prototype.constructor",
+        "generator factory constructor descriptor",
+        "where does function star inherit constructor",
+        "generator function constructor writable"
+      ],
+      [
+        "GeneratorFunction.prototype.prototype",
+        "generator double prototype",
+        "why two prototypes on GeneratorFunction",
+        "shared parent of generator cursors"
+      ],
+      [
+        "GeneratorFunction.prototype [ %Symbol.toStringTag% ]",
+        "GeneratorFunction.prototype[Symbol.toStringTag]",
+        "[object GeneratorFunction]",
+        "generator function string tag"
+      ],
+      [
+        "%GeneratorPrototype%.constructor",
+        "generator.constructor",
+        "generator instance constructor",
+        "recreate generator cursor",
+        "generator cursor constructor not callable"
+      ],
+      [
+        "%GeneratorPrototype%.next ( value )",
+        "generator.next",
+        "generator.next()",
+        "generator.next(value)",
+        "Generator.prototype.next",
+        "Generator.prototype.next()",
+        "generator next",
+        "it.next()",
+        "send value into generator",
+        "first next argument ignored",
+        "python generator send"
+      ],
+      [
+        "%GeneratorPrototype%.return ( value )",
+        "generator.return",
+        "generator.return()",
+        "generator.return(value)",
+        "Generator.prototype.return",
+        "Generator.prototype.return()",
+        "generator return",
+        "close generator early",
+        "yield* return delegation",
+        "generator return done false",
+        "does finally block always run after generator return"
+      ],
+      [
+        "%GeneratorPrototype%.throw ( exception )",
+        "generator.throw",
+        "generator.throw()",
+        "generator.throw(error)",
+        "generator.throw(exception)",
+        "Generator.prototype.throw",
+        "Generator.prototype.throw()",
+        "generator throw",
+        "throw error into generator",
+        "yield* throw delegation",
+        "iterator does not provide a throw method"
+      ],
+      [
+        "GeneratorResume ( generator, value, generatorBrand )",
+        "GeneratorResume",
+        "generator resume operation",
+        "next after generator done",
+        "lost generator return value"
+      ],
+      [
+        "GeneratorResumeAbrupt ( generator, abruptCompletion, generatorBrand )",
+        "GeneratorResumeAbrupt",
+        "return before first next",
+        "throw after generator completed",
+        "generator finally not called"
+      ],
+      [
+        "GeneratorStart ( generator, generatorBody )",
+        "GeneratorStart",
+        "suspended-start",
+        "when does generator body run",
+        "generator without yield"
+      ],
+      [
+        "GeneratorValidate ( generator, generatorBrand )",
+        "GeneratorValidate",
+        "generator is already running",
+        "generator next incompatible receiver",
+        "detached generator next",
+        "bind generator next"
+      ],
+      [
+        "GeneratorYield ( iteratorResult )",
+        "GeneratorYield",
+        "suspended-yield",
+        "generator yield operation",
+        "trace code after yield"
+      ],
+      [
+        "get Array [ %Symbol.species% ]",
+        "Array[Symbol.species]",
+        "default array species getter",
+        "why does filter return my subclass",
+        "inherited array species",
+        "array subclass loses methods after toReversed"
+      ],
+      [
+        "get RegExp.prototype.dotAll",
+        "regexp.dotAll",
+        "RegExp.prototype.dotAll",
+        "regex s flag",
+        "match newline with dot",
+        "read dotAll property"
+      ],
+      [
+        "get RegExp.prototype.flags",
+        "regexp.flags",
+        "RegExp.prototype.flags",
+        "read regex flags",
+        "regex flag order",
+        "add g without duplicate flags"
+      ],
+      [
+        "get RegExp.prototype.global",
+        "regexp.global",
+        "RegExp.prototype.global",
+        "regex g flag",
+        "check if regex is global"
+      ],
+      [
+        "get RegExp.prototype.hasIndices",
+        "regexp.hasIndices",
+        "RegExp.prototype.hasIndices",
+        "regex d flag",
+        "highlight named capture",
+        "get regex group offsets"
+      ],
+      [
+        "get RegExp.prototype.ignoreCase",
+        "regexp.ignoreCase",
+        "RegExp.prototype.ignoreCase",
+        "regex i flag",
+        "case insensitive regex"
+      ],
+      [
+        "get RegExp.prototype.multiline",
+        "regexp.multiline",
+        "RegExp.prototype.multiline",
+        "regex m flag",
+        "match start of each line"
+      ],
+      [
+        "get RegExp.prototype.source",
+        "RegExp.prototype.source",
+        "regexp.source",
+        "regex source",
+        "get regex source",
+        "regex without slashes",
+        "get pattern without flags",
+        "rebuild regex from source and flags"
+      ],
+      [
+        "get RegExp.prototype.sticky",
+        "regexp.sticky",
+        "RegExp.prototype.sticky",
+        "regex y flag",
+        "sticky vs global",
+        "reject gaps in tokenizer"
+      ],
+      [
+        "get RegExp.prototype.unicode",
+        "regexp.unicode",
+        "RegExp.prototype.unicode",
+        "regex u flag",
+        "match emoji code point"
+      ],
+      [
+        "get RegExp.prototype.unicodeSets",
+        "regexp.unicodeSets",
+        "RegExp.prototype.unicodeSets",
+        "regex v flag",
+        "regex character class intersection"
+      ],
+      [
+        "get RegExp [ %Symbol.species% ]",
+        "RegExp Symbol.species",
+        "regex species constructor"
+      ],
+      [
+        "GetGeneratorKind ( )",
+        "GetGeneratorKind",
+        "sync vs async generator next",
+        "generator next returns promise",
+        "await iterator step"
+      ],
+      [
+        "GetIterator ( obj, kind )",
+        "GetIterator",
+        "async iterator fallback",
+        "is not async iterable",
+        "Symbol.asyncIterator is not a function",
+        "null async iterator hook",
+        "why does for await throw before the loop starts"
+      ],
+      [
+        "GetMatchIndexPair ( S, match )",
+        "GetMatchIndexPair",
+        "regex span to length",
+        "capture end exclusive"
+      ],
+      [
+        "GetMatchString ( S, match )",
+        "GetMatchString",
+        "slice captured substring",
+        "lookahead capture vs whole match"
+      ],
+      [
+        "GetStringIndex ( S, codePointIndex )",
+        "GetStringIndex",
+        "code point to UTF16 offset",
+        "regex index after emoji"
+      ],
+      [
+        "GetSubstitution ( matched, str, position, captures, namedCaptures, replacementTemplate )",
+        "GetSubstitution",
+        "replacement tokens",
+        "regex replacement template",
+        "dollar capture references",
+        "swap capture groups in replacement",
+        "why is $1 literal"
+      ],
+      [
+        "HostEnsureCanCompileStrings ( calleeRealm, parameterStrings, bodyString, direct )",
+        "HostEnsureCanCompileStrings",
+        "string compilation blocked",
+        "alternative to new Function",
+        "dispatch by name without eval"
+      ],
+      [
+        "HostHasSourceTextAvailable ( func )",
+        "HostHasSourceTextAvailable",
+        "host hides function source",
+        "trace callback without parsing source"
+      ],
+      [
+        "InitializeInstanceElements ( O, constructor )",
+        "InitializeInstanceElements",
+        "base vs derived field order",
+        "when do fields run around super",
+        "trace child constructor"
+      ],
+      [
+        "InstanceofOperator ( V, target )",
+        "InstanceofOperator",
+        "right hand side of instanceof is not callable",
+        "instanceof with plain object on right",
+        "instanceof hook boolean conversion"
+      ],
+      [
+        "IsArray ( argument )",
+        "IsArray abstract operation",
+        "trace IsArray",
+        "revoked proxy Array.isArray TypeError",
+        "nested proxy array check"
+      ],
+      [
+        "IsConcatSpreadable ( O )",
+        "IsConcatSpreadable",
+        "trace concat getter order",
+        "concat spreadable string false",
+        "concat spreadability algorithm"
+      ],
+      [
+        "IsRegExp ( argument )",
+        "IsRegExp",
+        "Symbol.match false",
+        "regex detection vs instanceof",
+        "why includes rejects regex"
+      ],
+      [
+        "Iterator ( )",
+        "Iterator",
+        "Iterator()",
+        "new Iterator()",
+        "iterator constructor",
+        "extend Iterator",
+        "subclass iterator",
+        "iterator object"
+      ],
+      [
+        "Iterator.concat ( ...items )",
+        "Iterator.concat",
+        "itertools.chain",
+        "chain iterables lazily",
+        "join iterators without copying"
+      ],
+      [
+        "Iterator.prototype [ %Symbol.iterator% ] ( )",
+        "Iterator.prototype[Symbol.iterator]",
+        "Iterator.prototype[Symbol.iterator]()",
+        "iterator returns itself",
+        "it[Symbol.iterator]()",
+        "self iterable iterator"
+      ],
+      [
+        "IteratorClose ( iteratorRecord, completion )",
+        "IteratorClose",
+        "iterator close",
+        "break closes generator",
+        "for of early exit cleanup",
+        "generator finally on throw",
+        "does finally execute after throw in generator body, skipping yield"
+      ],
+      [
+        "IteratorComplete ( iteratorResult )",
+        "IteratorComplete",
+        "iterator done truthiness",
+        "string false ends iteration",
+        "missing done property"
+      ],
+      [
+        "IteratorNext ( iteratorRecord [ , value ] )",
+        "IteratorNext",
+        "iterator result is not an object",
+        "next returns primitive",
+        "invalid iterator next result"
+      ],
+      [
+        "IteratorStep ( iteratorRecord )",
+        "IteratorStep",
+        "iterator lookahead",
+        "next skips every other item",
+        "peek token without advancing twice"
+      ],
+      [
+        "IteratorStepValue ( iteratorRecord )",
+        "IteratorStepValue",
+        "iterator done before value getter",
+        "spread skips final value",
+        "trace iterator property reads"
+      ],
+      [
+        "IteratorValue ( iteratorResult )",
+        "IteratorValue",
+        "iterator value getter",
+        "read iterator payload once"
+      ],
+      [
+        "JSON.isRawJSON ( O )",
+        "isRawJSON",
+        "JSON.isRawJSON",
+        "detect raw json wrapper",
+        "is this a raw json value",
+        "why did spreading raw json change the output"
+      ],
+      [
+        "JSON.parse ( text [ , reviver ] )",
+        "reviver",
+        "JSON.parse",
+        "context.source",
+        "json reviver source",
+        "parse large json integers without losing precision",
+        "turn a json string into an object",
+        "json.loads in javascript",
+        "javascript json parse",
+        "parse json string"
+      ],
+      [
+        "JSON.rawJSON ( text )",
+        "rawJSON",
+        "JSON.rawJSON",
+        "create raw json wrapper",
+        "serialize bigint as unquoted json number",
+        "write exact integer digits to json"
+      ],
+      [
+        "JSON.stringify ( value [ , replacer [ , space ] ] )",
+        "replacer",
+        "JSON.stringify",
+        "pretty print json in javascript",
+        "serialize bigint as json string",
+        "turn an object into a json string",
+        "json.dumps in javascript",
+        "javascript json stringify",
+        "convert object to json string"
+      ],
+      [
+        "lastIndex",
+        "regex cursor",
+        "regexp.lastIndex",
+        "regex lastIndex",
+        "reset regex cursor",
+        "trace regex lastIndex",
+        "save token offset before failure"
+      ],
+      [
+        "length",
+        "array.length",
+        "items.length",
+        "array length",
+        "array size",
+        "array length property",
+        "array length is not a function",
+        "python len of a list in javascript"
+      ],
+      [
+        "MakeConstructor ( F [ , writablePrototype [ , prototype ] ] )",
+        "MakeConstructor",
+        "construct internal method",
+        "adding prototype to arrow function",
+        "callable vs constructible",
+        "why new fails on an arrow"
+      ],
+      [
+        "MakeMatchIndicesIndexPairArray ( S, indices, groupNames, hasGroups )",
+        "MakeMatchIndicesIndexPairArray",
+        "indices.groups",
+        "named vs numbered capture pairs"
+      ],
+      [
+        "MakeMethod ( F, homeObject )",
+        "MakeMethod",
+        "home object",
+        "copied method uses old prototype",
+        "super lookup vs this receiver"
+      ],
+      [
+        "Map.prototype.getOrInsert()",
+        "map.getOrInsert",
+        "getOrInsert",
+        "insert default into map",
+        "dict.setdefault",
+        "map get or insert"
+      ],
+      [
+        "Map.prototype.getOrInsertComputed()",
+        "map.getOrInsertComputed",
+        "getOrInsertComputed",
+        "computeIfAbsent",
+        "create map bucket only when missing",
+        "map lazy default"
+      ],
+      [
+        "Match Records",
+        "regex match record",
+        "empty vs unmatched capture",
+        "regex capture width"
+      ],
+      [
+        "Math.sumPrecise ( items )",
+        "Math.sumPrecise",
+        "sumPrecise",
+        "sum numbers accurately",
+        "math.fsum",
+        "floating point cancellation"
+      ],
+      [
+        "Method Definitions",
+        "method definitions",
+        "object method vs class method",
+        "where are class methods stored",
+        "static vs instance method",
+        "class methods shared between instances"
+      ],
+      [
+        "Null Literals",
+        "null sentinel",
+        "linked list length",
+        "traverse linked list until null",
+        "count nodes including zero",
+        "nullptr equivalent for list end"
+      ],
+      [
+        "Null type",
+        "filter null",
+        "remove null but keep zero",
+        "null vs false",
+        "filter out only null",
+        "null type definition"
+      ],
+      [
+        "null value",
+        "intentional absence",
+        "keep null in json",
+        "null vs undefined in json",
+        "serialize a cleared field"
+      ],
+      [
+        "Numeric Literals",
+        "number tokens",
+        "identifier directly after number",
+        "call a method on an integer literal",
+        "missing multiplication sign after number",
+        "javascript numeric literals",
+        "js numeric literals"
+      ],
+      [
+        "Object.assign ( target, ...sources )",
+        "Object.assign",
+        "object assign",
+        "merge objects in place",
+        "mutate target object",
+        "object assign vs spread",
+        "why does assign call a setter",
+        "python dict update in javascript"
+      ],
+      [
+        "Object.create ( O, Properties )",
+        "Object.create",
+        "Object.create(null)",
+        "null prototype dictionary",
+        "create object with prototype",
+        "frequency table without inherited keys",
+        "count words including constructor",
+        "python counter in javascript"
+      ],
+      [
+        "Object.defineProperties ( O, Properties )",
+        "Object.defineProperties",
+        "define multiple properties",
+        "define several object properties",
+        "install multiple descriptors",
+        "define a computed getter with a backing field"
+      ],
+      [
+        "Object.defineProperty ( O, P, Attributes )",
+        "Object.defineProperty",
+        "define property",
+        "define one own property",
+        "nonenumerable property",
+        "create a read only property",
+        "defineproperty default flags",
+        "cannot redefine property"
+      ],
+      [
+        "Object.entries ( O )",
+        "Object.entries",
+        "object entries",
+        "get object key value pairs",
+        "loop over object keys and values",
+        "convert object to pairs",
+        "python dict.items in javascript"
+      ],
+      [
+        "Object.fromEntries ( iterable )",
+        "Object.fromEntries",
+        "object from entries",
+        "create object from entries",
+        "convert pairs to object",
+        "convert map to object",
+        "array of key value pairs to object",
+        "python dict from pairs in javascript"
+      ],
+      [
+        "Object.getOwnPropertyDescriptor ( O, P )",
+        "Object.getOwnPropertyDescriptor",
+        "get property descriptor",
+        "inspect one property",
+        "check if a property is writable",
+        "inspect a getter without calling it",
+        "read own property flags"
+      ],
+      [
+        "Object.getOwnPropertyDescriptors ( O )",
+        "Object.getOwnPropertyDescriptors",
+        "get all object descriptors",
+        "copy object preserving getters",
+        "clone object with prototype and descriptors",
+        "inspect properties without invoking getters",
+        "preserve nonenumerable properties when copying"
+      ],
+      [
+        "Object.getOwnPropertyNames ( O )",
+        "Object.getOwnPropertyNames",
+        "get own property names",
+        "list nonenumerable string keys",
+        "include hidden string properties",
+        "why is length missing from object keys"
+      ],
+      [
+        "Object.getOwnPropertySymbols ( O )",
+        "Object.getOwnPropertySymbols",
+        "get own property symbols",
+        "list object symbols",
+        "find hidden symbol keys",
+        "inspect symbol metadata"
+      ],
+      [
+        "Object.getPrototypeOf ( O )",
+        "Object.getPrototypeOf",
+        "get object prototype",
+        "inspect prototype chain",
+        "trace inherited property",
+        "find which prototype defines a property",
+        "read prototype without __proto__"
+      ],
+      [
+        "Object.groupBy ( items, callback )",
+        "Object.groupBy",
+        "object group by",
+        "group array by property",
+        "group objects by key",
+        "bucket items by index",
+        "group records by status",
+        "python defaultdict list in javascript"
+      ],
+      [
+        "Object.hasOwn ( O, P )",
+        "own key",
+        "Object.hasOwn",
+        "Object.hasOwn()",
+        "Object.hasOwn(obj, key)",
+        "check for an own property",
+        "falsy vs absent",
+        "ignore inherited keys",
+        "hasOwnProperty is not a function",
+        "check key even if value is false",
+        "test if a key exists even if its value is false",
+        "check object property existence"
+      ],
+      [
+        "Object Initializer",
+        "object initializer",
+        "object literal syntax",
+        "shared nested array",
+        "why do two objects share changes",
+        "create independent objects in a factory",
+        "python mutable default pitfall in javascript"
+      ],
+      [
+        "Object.keys ( O )",
+        "Object.keys",
+        "object keys",
+        "get object keys",
+        "count object keys",
+        "list enumerable string keys",
+        "why are numeric keys sorted",
+        "python dict.keys in javascript"
+      ],
+      [
+        "Object.values ( O )",
+        "Object.values",
+        "object values",
+        "get object values",
+        "sum object values",
+        "object to array of values",
+        "python dict.values in javascript"
+      ],
+      [
+        "ObjectDefineProperties ( O, Properties )",
+        "ObjectDefineProperties algorithm",
+        "defineproperties partial failure",
+        "are property definitions atomic",
+        "trace descriptor conversion order"
+      ],
+      [
+        "OrdinaryCallBindThis ( F, calleeContext, thisArgument )",
+        "OrdinaryCallBindThis",
+        "strict vs sloppy this",
+        "strict mode this binding",
+        "primitive this boxing",
+        "call with null this"
+      ],
+      [
+        "OrdinaryFunctionCreate ( functionPrototype, sourceText, ParameterList, Body, thisMode, env, privateEnv )",
+        "OrdinaryFunctionCreate",
+        "closure captures a binding",
+        "closure vs snapshot",
+        "callback sees updated variable",
+        "lexical environment of a closure"
+      ],
+      [
+        "OrdinaryHasInstance ( C, O )",
+        "OrdinaryHasInstance",
+        "instanceof bound function",
+        "instanceof arrow function TypeError",
+        "non-object prototype in instanceof check"
+      ],
+      [
+        "own property",
+        "own vs inherited",
+        "check if a property is inherited",
+        "shadow a prototype property",
+        "inherited vs absent"
+      ],
+      [
+        "Parameter Lists",
+        "parameter lists",
+        "parameters vs arguments",
+        "formal vs actual arguments",
+        "trace function inputs",
+        "function parameters"
+      ],
+      [
+        "Primary Expression",
+        "expression grouping",
+        "primary expression syntax",
+        "method on a grouped expression",
+        "trim a concatenated string"
+      ],
+      [
+        "PrivateElementFind ( O, P )",
+        "PrivateElementFind",
+        "private brand vs instanceof",
+        "prototype missing private field",
+        "private field lookup"
+      ],
+      [
+        "PrivateFieldAdd ( O, P, value )",
+        "PrivateFieldAdd",
+        "private field stamping",
+        "initialize private field twice",
+        "constructor returns another object"
+      ],
+      [
+        "PrivateGet ( O, P )",
+        "PrivateGet",
+        "read private field",
+        "cannot read private member",
+        "private static field inheritance"
+      ],
+      [
+        "PrivateMethodOrAccessorAdd ( O, method )",
+        "PrivateMethodOrAccessorAdd",
+        "private method before field",
+        "shared private methods",
+        "call private method from field initializer"
+      ],
+      [
+        "PrivateSet ( O, P, value )",
+        "PrivateSet",
+        "write private field",
+        "freeze private fields",
+        "assign to private getter"
+      ],
+      [
+        "Promise.all ( iterable )",
+        "Promise.all",
+        "promise all",
+        "await independent promises",
+        "wait for all promises to fulfill",
+        "run async functions concurrently",
+        "await multiple promises in parallel",
+        "fail fast on first rejection",
+        "asyncio.gather in javascript",
+        "javascript promise all",
+        "promise all method"
+      ],
+      [
+        "Promise.allSettled ( iterable )",
+        "Promise.allSettled",
+        "promise all settled",
+        "wait for all promises even if some reject",
+        "collect successes and failures",
+        "retry failed uploads",
+        "keep partial results from promises",
+        "javascript promise allsettled",
+        "promise allsettled method"
+      ],
+      [
+        "Promise.any ( iterable )",
+        "Promise.any",
+        "promise any",
+        "first fulfilled promise",
+        "first successful response",
+        "ignore earlier rejections",
+        "all promises were rejected",
+        "aggregateerror errors",
+        "javascript promise any",
+        "promise any method"
+      ],
+      [
+        "Promise.race ( iterable )",
+        "Promise.race",
+        "promise race",
+        "first settled promise",
+        "first promise to resolve or reject",
+        "race a promise against a timeout",
+        "empty promise race hangs",
+        "javascript promise race",
+        "promise race method"
+      ],
+      [
+        "Properties of Array Instances",
+        "array instance properties",
+        "count populated array slots",
+        "does increasing length fill the array",
+        "array own keys vs length"
+      ],
+      [
+        "Properties of Array Iterator Instances",
+        "array iterator internal slots",
+        "ArrayLikeNextIndex",
+        "IteratedArrayLike",
+        "ArrayLikeIterationKind",
+        "shift skips next element during iteration",
+        "trace array cursor position"
+      ],
+      [
+        "Properties of Async-from-Sync Iterator Instances",
+        "SyncIteratorRecord",
+        "async-from-sync iterator instance",
+        "reuse sync cursor after for await",
+        "why does my second loop start halfway",
+        "restart a sync iterable"
+      ],
+      [
+        "Properties of AsyncGenerator Instances",
+        "AsyncGeneratorState",
+        "async generator internal slots",
+        "independent async generator cursors"
+      ],
+      [
+        "Properties of Boolean Instances",
+        "boolean instance properties",
+        "spread a boolean wrapper",
+        "copy a boxed boolean",
+        "where is the boolean stored"
+      ],
+      [
+        "Properties of Generator Instances",
+        "GeneratorState",
+        "GeneratorContext",
+        "GeneratorBrand",
+        "generator instance properties",
+        "trace generator state",
+        "independent generator cursors"
+      ],
+      [
+        "Properties of RegExp Instances",
+        "regex instance properties",
+        "clone regex cursor",
+        "copy regex without lastIndex"
+      ],
+      [
+        "Properties of RegExp String Iterator Instances",
+        "regex iterator slots",
+        "matchAll shared cursor",
+        "independent matchAll iterators"
+      ],
+      [
+        "Properties of the Array Constructor",
+        "array constructor properties",
+        "array static methods",
+        "why is Array.length always 1",
+        "array constructor arity",
+        "array constructor length",
+        "array static vs instance methods"
+      ],
+      [
+        "Properties of the Array Prototype Object",
+        "array methods",
+        "array prototype properties",
+        "list array prototype methods",
+        "is Array.prototype an array",
+        "why Object.keys misses array methods"
+      ],
+      [
+        "Properties of the AsyncFunction Constructor",
+        "AsyncFunction.length",
+        "AsyncFunction.name",
+        "async constructor arity",
+        "async function parameter count"
+      ],
+      [
+        "Properties of the AsyncFunction Prototype Object",
+        "async prototype chain",
+        "is AsyncFunction.prototype callable",
+        "async prototype inherits call"
+      ],
+      [
+        "Properties of the AsyncGeneratorFunction Constructor",
+        "AsyncGeneratorFunction.name",
+        "AsyncGeneratorFunction.length",
+        "async generator constructor arity",
+        "is AsyncGeneratorFunction constructor distinct from Function constructor"
+      ],
+      [
+        "Properties of the AsyncGeneratorFunction Prototype Object",
+        "AsyncGeneratorFunction prototype properties",
+        "is AsyncGeneratorFunction.prototype callable",
+        "bind async generator method receiver"
+      ],
+      [
+        "Properties of the Boolean Constructor",
+        "boolean constructor properties",
+        "prototype of the Boolean function",
+        "Boolean.valueOf() vs Boolean.prototype.valueOf()"
+      ],
+      [
+        "Properties of the Boolean Prototype Object",
+        "boolean prototype properties",
+        "Object.create(Boolean.prototype)",
+        "fake boolean receiver",
+        "why does Boolean.prototype store false"
+      ],
+      [
+        "Properties of the Function Constructor",
+        "Function constructor arity",
+        "why is Function.length one",
+        "parent of the Function constructor"
+      ],
+      [
+        "Properties of the Function Prototype Object",
+        "is Function.prototype callable",
+        "new Function.prototype",
+        "Function.prototype empty name",
+        "Function.prototype returns undefined"
+      ],
+      [
+        "Properties of the GeneratorFunction Constructor",
+        "GeneratorFunction.name",
+        "GeneratorFunction.length",
+        "generator constructor arity"
+      ],
+      [
+        "Properties of the GeneratorFunction Prototype Object",
+        "GeneratorFunction prototype properties",
+        "is GeneratorFunction.prototype callable",
+        "generator inherited call method"
+      ],
+      [
+        "Properties of the RegExp Constructor",
+        "regexp static methods",
+        "regexp constructor methods",
+        "rule.escape is not a function"
+      ],
+      [
+        "Properties of the RegExp Prototype Object",
+        "regexp prototype methods",
+        "regex prototype accessors"
+      ],
+      [
+        "Property Accessors",
+        "bracket notation",
+        "dot vs bracket notation",
+        "update property on returned object",
+        "read object property by variable name",
+        "javascript property accessors",
+        "get set property accessors"
+      ],
+      [
+        "Reflect.apply ( target, thisArgument, argumentsList )",
+        "Reflect.apply",
+        "reflect apply",
+        "forward arguments and this",
+        "trace a function call without losing this",
+        "shadowed apply method",
+        "reflect apply vs function apply"
+      ],
+      [
+        "Reflect.defineProperty ( target, propertyKey, attributes )",
+        "Reflect.defineProperty",
+        "reflect define property",
+        "define property with boolean result",
+        "object defineproperty vs reflect defineproperty",
+        "detect rejected property definition"
+      ],
+      [
+        "Reflect.get ( target, propertyKey [ , receiver ] )",
+        "Reflect.get",
+        "reflect get",
+        "getter receiver",
+        "read property with a different receiver",
+        "invoke getter with custom this",
+        "trace getter lookup"
+      ],
+      [
+        "Reflect.getOwnPropertyDescriptor ( target, propertyKey )",
+        "Reflect.getOwnPropertyDescriptor",
+        "reflect get descriptor",
+        "reflect descriptor primitive target",
+        "inspect boxed string index",
+        "object vs reflect getownpropertydescriptor"
+      ],
+      [
+        "Reflect.ownKeys ( target )",
+        "Reflect.ownKeys",
+        "reflect own keys",
+        "list all own keys",
+        "include symbols and nonenumerable properties",
+        "object keys including symbols",
+        "object keys vs reflect ownkeys"
+      ],
+      [
+        "Reflect.set ( target, propertyKey, V [ , receiver ] )",
+        "Reflect.set",
+        "reflect set",
+        "setter receiver",
+        "write property with a different receiver",
+        "invoke setter with custom this",
+        "assignment to getter only property",
+        "reflect set returns false"
+      ],
+      [
+        "RegExp ( . . . )",
+        "globalThis.RegExp",
+        "shadowed regexp binding",
+        "global regex constructor binding"
+      ],
+      [
+        "RegExp.escape ( S )",
+        "RegExp.escape",
+        "regex escape",
+        "escape regex string",
+        "escape string for regex",
+        "escape regex",
+        "escape user input for regex",
+        "match literal special characters",
+        "re.escape",
+        "escape regex vs source",
+        "escape regex metacharacters"
+      ],
+      [
+        "RegExp ( pattern, flags )",
+        "RegExp",
+        "RegExp()",
+        "new RegExp",
+        "new RegExp()",
+        "regexp constructor",
+        "regex constructor",
+        "clone regex",
+        "replace regex flags",
+        "clear regex flags",
+        "RegExp vs new RegExp",
+        "create regex object"
+      ],
+      [
+        "RegExp.prototype.compile()",
+        "RegExp.prototype.compile",
+        "regexp.compile",
+        "recompile regex in place"
+      ],
+      [
+        "RegExp.prototype.constructor",
+        "RegExp.prototype.constructor",
+        "shadow regex constructor"
+      ],
+      [
+        "RegExp.prototype",
+        "RegExp.prototype",
+        "regex shared prototype"
+      ],
+      [
+        "RegExp.prototype.exec()",
+        "regexp.exec",
+        "RegExp.prototype.exec",
+        "regex exec",
+        "exec()",
+        "exec vs test",
+        "loop over regex captures",
+        "regex exec infinite loop",
+        "java matcher find loop"
+      ],
+      [
+        "RegExp.prototype [ %Symbol.match% ] ( string )",
+        "regexp symbol match",
+        "RegExp.prototype[Symbol.match]",
+        "trace global match reset",
+        "regex match hook empty strings"
+      ],
+      [
+        "RegExp.prototype [ %Symbol.matchAll% ] ( string )",
+        "regexp symbol matchAll",
+        "RegExp.prototype[Symbol.matchAll]",
+        "matchAll copies lastIndex",
+        "direct non global matchAll hook"
+      ],
+      [
+        "RegExp.prototype [ %Symbol.replace% ] ( string, replaceValue )",
+        "RegExp.prototype[Symbol.replace]",
+        "regex replace callback",
+        "regex replacer arguments",
+        "named groups in replacement callback",
+        "trace global regex replacement",
+        "python re.sub in javascript"
+      ],
+      [
+        "RegExp.prototype [ %Symbol.search% ] ( string )",
+        "regexp symbol search",
+        "RegExp.prototype[Symbol.search]",
+        "search restores lastIndex",
+        "sticky search starts at zero"
+      ],
+      [
+        "RegExp.prototype [ %Symbol.split% ] ( string, limit )",
+        "RegExp.prototype[Symbol.split]",
+        "regex split",
+        "split and keep delimiters",
+        "why split includes separators",
+        "noncapturing split group",
+        "python re.split capture groups"
+      ],
+      [
+        "RegExp.prototype.test()",
+        "regexp.test",
+        "RegExp.prototype.test",
+        "regex test",
+        "test",
+        "check if regex matches",
+        "regex boolean result",
+        "validate entire string with regex",
+        "Does lastIndex reset after global regex test on different string"
+      ],
+      [
+        "RegExp.prototype.toString()",
+        "RegExp.prototype.toString",
+        "regexp.toString",
+        "regex to string",
+        "regex with slashes and flags",
+        "log regex and lastIndex",
+        "regex source vs toString"
+      ],
+      [
+        "RegExp Records",
+        "regex record fields",
+        "regexp internal settings"
+      ],
+      [
+        "RegExp (Regular Expression) Objects",
+        "regex object",
+        "regular expression objects",
+        "count duplicate regex patterns",
+        "regex equality by value"
+      ],
+      [
+        "RegExp String Iterator Objects",
+        "regex match iterator",
+        "matchAll iterator exhausted",
+        "reuse matchAll results"
+      ],
+      [
+        "RegExpAlloc ( newTarget )",
+        "RegExpAlloc",
+        "regex lastIndex property descriptor"
+      ],
+      [
+        "RegExpBuiltinExec ( R, S )",
+        "RegExpBuiltinExec",
+        "native regex execution",
+        "fractional lastIndex"
+      ],
+      [
+        "RegExpCreate ( P, F )",
+        "RegExpCreate",
+        "string match converts string to pattern"
+      ],
+      [
+        "RegExpExec ( R, S )",
+        "RegExpExec",
+        "custom exec must return object or null",
+        "regex exec returned boolean"
+      ],
+      [
+        "RegExpHasFlag ( R, codeUnit )",
+        "RegExpHasFlag",
+        "regex flag getter receiver",
+        "incompatible regex flag getter"
+      ],
+      [
+        "RegExpInitialize ( obj, pattern, flags )",
+        "RegExpInitialize",
+        "duplicate regex flags error"
+      ],
+      [
+        "%RegExpStringIteratorPrototype%.next ( )",
+        "matchAll next",
+        "matchAll().next()",
+        "advance regex matches one at a time",
+        "re.finditer next",
+        "javascript regex iterator next",
+        "regex iterator next"
+      ],
+      [
+        "%RegExpStringIteratorPrototype% [ %Symbol.toStringTag% ]",
+        "regex iterator tag",
+        "matchAll toStringTag",
+        "inspect iterator without consuming it"
+      ],
+      [
+        "Runtime Errors for Function Call Assignment Targets",
+        "invalid assignment target",
+        "invalid left-hand side in assignment",
+        "assign to a function call",
+        "cannot assign to function call",
+        "function call referenceerror"
+      ],
+      [
+        "Runtime Semantics: ArrayAccumulation",
+        "array accumulation",
+        "ArrayAccumulation",
+        "trace next index in array literal",
+        "empty spread length",
+        "count holes and spread values"
+      ],
+      [
+        "Runtime Semantics: BindingClassDeclarationEvaluation",
+        "BindingClassDeclarationEvaluation",
+        "reassign class name",
+        "class inner binding",
+        "class refers to itself"
+      ],
+      [
+        "Runtime Semantics: ClassDefinitionEvaluation",
+        "ClassDefinitionEvaluation",
+        "class evaluation order",
+        "computed keys before static blocks",
+        "call later method from static block"
+      ],
+      [
+        "Runtime Semantics: ClassElementEvaluation",
+        "ClassElementEvaluation",
+        "duplicate public method",
+        "field shadows method",
+        "class method is not a function"
+      ],
+      [
+        "Runtime Semantics: ClassFieldDefinitionEvaluation",
+        "ClassFieldDefinitionEvaluation",
+        "computed field name",
+        "when are computed class keys evaluated",
+        "field key vs initializer"
+      ],
+      [
+        "Runtime Semantics: ClassStaticBlockDefinitionEvaluation",
+        "ClassStaticBlockDefinitionEvaluation",
+        "super in static block",
+        "private names in static block"
+      ],
+      [
+        "Runtime Semantics: DefineMethod",
+        "DefineMethod",
+        "method closure",
+        "computed method captures variable",
+        "trace method creation vs invocation"
+      ],
+      [
+        "Runtime Semantics: EvaluateAsyncFunctionBody",
+        "EvaluateAsyncFunctionBody",
+        "async parameter rejection",
+        "async function destructuring error",
+        "async generator vs async function parameter errors"
+      ],
+      [
+        "Runtime Semantics: EvaluateAsyncGeneratorBody",
+        "EvaluateAsyncGeneratorBody",
+        "async generator parameter timing",
+        "async generator throws before next"
+      ],
+      [
+        "Runtime Semantics: EvaluateClassStaticBlockBody",
+        "EvaluateClassStaticBlockBody",
+        "throw in static block",
+        "catch class initialization error"
+      ],
+      [
+        "Runtime Semantics: EvaluateConciseBody",
+        "EvaluateConciseBody",
+        "when do arrow defaults run",
+        "trace arrow default before body",
+        "runtime semantics concise body"
+      ],
+      [
+        "Runtime Semantics: EvaluateFunctionBody",
+        "EvaluateFunctionBody",
+        "missing return",
+        "function returns undefined",
+        "implicit undefined return",
+        "last expression not returned"
+      ],
+      [
+        "Runtime Semantics: EvaluateGeneratorBody",
+        "EvaluateGeneratorBody",
+        "generator default argument timing",
+        "when do generator parameters run",
+        "generator error before first next"
+      ],
+      [
+        "Runtime Semantics: InstantiateArrowFunctionExpression",
+        "InstantiateArrowFunctionExpression",
+        "arguments inside arrow function",
+        "arrow captures outer arguments",
+        "why does arguments reference the parent function"
+      ],
+      [
+        "Runtime Semantics: InstantiateAsyncFunctionExpression",
+        "InstantiateAsyncFunctionExpression",
+        "anonymous async function",
+        "async function inferred name",
+        "async named expression scope"
+      ],
+      [
+        "Runtime Semantics: InstantiateAsyncFunctionObject",
+        "InstantiateAsyncFunctionObject",
+        "async function temporal dead zone",
+        "call an async declaration before initialization",
+        "can async function declaration be hoisted before variable initialization"
+      ],
+      [
+        "Runtime Semantics: InstantiateAsyncGeneratorFunctionExpression",
+        "InstantiateAsyncGeneratorFunctionExpression",
+        "async generator stack trace name",
+        "async generator name inference"
+      ],
+      [
+        "Runtime Semantics: InstantiateAsyncGeneratorFunctionObject",
+        "InstantiateAsyncGeneratorFunctionObject",
+        "async generator hoisting",
+        "async generator is not a constructor",
+        "default export async generator name"
+      ],
+      [
+        "Runtime Semantics: InstantiateGeneratorFunctionExpression",
+        "InstantiateGeneratorFunctionExpression",
+        "generator expression name inference",
+        "generator closure scope",
+        "generator stack trace name"
+      ],
+      [
+        "Runtime Semantics: InstantiateGeneratorFunctionObject",
+        "InstantiateGeneratorFunctionObject",
+        "generator declaration prototype",
+        "generator is not a constructor",
+        "anonymous default export generator name"
+      ],
+      [
+        "Runtime Semantics: InstantiateOrdinaryFunctionExpression",
+        "InstantiateOrdinaryFunctionExpression",
+        "private function self binding",
+        "inferred name vs recursive binding",
+        "rename recursive callback"
+      ],
+      [
+        "Runtime Semantics: InstantiateOrdinaryFunctionObject",
+        "InstantiateOrdinaryFunctionObject",
+        "closure counter",
+        "fresh function per call",
+        "same function name different identity"
+      ],
+      [
+        "Runtime Semantics: MethodDefinitionEvaluation",
+        "MethodDefinitionEvaluation",
+        "getter and setter pair",
+        "setter return value ignored",
+        "trace accessor names",
+        "assignment result vs stored value"
+      ],
+      [
+        "Runtime Semantics: PropertyDefinitionEvaluation",
+        "PropertyDefinitionEvaluation",
+        "property definition evaluation",
+        "computed key before value",
+        "trace exceptions in object literal",
+        "object initializer side effects"
+      ],
+      [
+        "SetFunctionLength ( F, length )",
+        "SetFunctionLength",
+        "function length descriptor",
+        "fn.length",
+        "function length vs arguments.length",
+        "is function length writable"
+      ],
+      [
+        "SetFunctionName ( F, name [ , prefix ] )",
+        "SetFunctionName",
+        "getter function name",
+        "symbol method name",
+        "accessor name prefix"
+      ],
+      [
+        "SortIndexedProperties ( obj, len, SortCompare, holes )",
+        "SortIndexedProperties",
+        "sort skip holes",
+        "toSorted read through holes",
+        "sort vs toSorted sparse array",
+        "sort comparator call count"
+      ],
+      [
+        "Static Semantics: AllPrivateIdentifiersValid",
+        "AllPrivateIdentifiersValid",
+        "undeclared private field",
+        "private field must be declared in an enclosing class",
+        "access parent private field in subclass"
+      ],
+      [
+        "Static Semantics: ClassElementKind",
+        "ClassElementKind",
+        "static constructor method",
+        "static constructor vs constructor"
+      ],
+      [
+        "Static Semantics: ConciseBodyContainsUseStrict",
+        "ConciseBodyContainsUseStrict",
+        "illegal use strict directive in function with non-simple parameter list",
+        "use strict with default parameters",
+        "strict directive in arrow block"
+      ],
+      [
+        "Static Semantics: ConstructorMethod",
+        "ConstructorMethod",
+        "constructor overloads",
+        "multiple constructors",
+        "java constructor overloading in javascript"
+      ],
+      [
+        "Static Semantics: ContainsArguments",
+        "ContainsArguments",
+        "arguments in field initializer",
+        "arguments in static block",
+        "arguments in class field arrow"
+      ],
+      [
+        "Static Semantics: ExpectedArgumentCount",
+        "ExpectedArgumentCount",
+        "function arity",
+        "why is function length zero",
+        "does rest count toward function length",
+        "ecmascript expected argument count"
+      ],
+      [
+        "Static Semantics: FunctionBodyContainsUseStrict",
+        "FunctionBodyContainsUseStrict",
+        "strict directive in ordinary function",
+        "use strict with destructured parameter",
+        "rest parameter strict mode syntax error"
+      ],
+      [
+        "Static Semantics: HasDirectSuper",
+        "HasDirectSuper",
+        "direct super call vs property",
+        "super in method parameter default",
+        "why is super() invalid in an object method"
+      ],
+      [
+        "Static Semantics: IsComputedPropertyKey",
+        "IsComputedPropertyKey",
+        "computed __proto__",
+        "store __proto__ as data",
+        "prototype setter vs computed key",
+        "bracketed proto key"
+      ],
+      [
+        "Static Semantics: IsSimpleParameterList",
+        "IsSimpleParameterList",
+        "simple vs non-simple parameters",
+        "check if simple parameter list",
+        "does trailing comma make parameters non-simple"
+      ],
+      [
+        "Static Semantics: IsStatic",
+        "IsStatic",
+        "static field",
+        "static method",
+        "method named static",
+        "static keyword in class"
+      ],
+      [
+        "Static Semantics: NonConstructorElements",
+        "NonConstructorElements",
+        "trace class members",
+        "fields after constructor declaration"
+      ],
+      [
+        "Static Semantics: ParsePattern ( patternText, u, v )",
+        "regex ParsePattern",
+        "regex set intersection v flag"
+      ],
+      [
+        "Static Semantics: PrivateBoundIdentifiers",
+        "PrivateBoundIdentifiers",
+        "duplicate private name",
+        "private getter and setter",
+        "static and instance private field same name"
+      ],
+      [
+        "Static Semantics: PropertyDefinitionNodes",
+        "PropertyDefinitionNodes",
+        "property definition nodes",
+        "object ast vs runtime keys",
+        "count source properties vs object keys"
+      ],
+      [
+        "Static Semantics: PropertyNameList",
+        "PropertyNameList",
+        "property name list",
+        "duplicate __proto__",
+        "duplicate __proto__ fields are not allowed in object literals",
+        "duplicate prototype setters",
+        "json parse vs object literal proto"
+      ],
+      [
+        "Static Semantics: PrototypePropertyNameList",
+        "PrototypePropertyNameList",
+        "duplicate constructor",
+        "a class may only have one constructor",
+        "computed constructor name"
+      ],
+      [
+        "Static Semantics: SpecialMethod",
+        "SpecialMethod",
+        "async constructor error",
+        "class constructor may not be an async method",
+        "static async factory instead of constructor",
+        "can a constructor be a generator"
+      ],
+      [
+        "Strict Mode Code",
+        "strict mode",
+        "are modules strict",
+        "class strict mode",
+        "inherited strictness",
+        "nested function strict mode"
+      ],
+      [
+        "String Literals",
+        "quoted strings",
+        "json vs javascript strings",
+        "newline inside json string",
+        "double escaping json",
+        "single quotes in json",
+        "javascript string literals",
+        "string literal syntax"
+      ],
+      [
+        "String.prototype.at()",
+        "string.at",
+        "String.prototype.at",
+        "string.at()",
+        "string at",
+        "last UTF-16 code unit",
+        "negative string index",
+        "last character of string",
+        "why does at split emoji"
+      ],
+      [
+        "String.prototype.charAt()",
+        "string.charAt",
+        "String.prototype.charAt",
+        "string.charAt()",
+        "charAt",
+        "charAt returns empty string",
+        "read first character of string",
+        "charAt vs at"
+      ],
+      [
+        "String.prototype.charCodeAt()",
+        "string.charCodeAt",
+        "String.prototype.charCodeAt",
+        "string.charCodeAt()",
+        "charCodeAt",
+        "numeric UTF-16 code unit",
+        "ASCII digit code",
+        "charCodeAt returns NaN"
+      ],
+      [
+        "String.prototype.codePointAt()",
+        "string.codePointAt",
+        "String.prototype.codePointAt",
+        "string.codePointAt()",
+        "codePointAt",
+        "read Unicode code point",
+        "emoji to number",
+        "charCodeAt vs codePointAt",
+        "python ord equivalent",
+        "iterate code points without double counting"
+      ],
+      [
+        "String.prototype.concat()",
+        "string.concat",
+        "String.prototype.concat",
+        "string.concat()",
+        "string concat",
+        "concatenate strings",
+        "append text without separator",
+        "string concat vs array concat",
+        "concat symbol to string"
+      ],
+      [
+        "String.prototype.endsWith()",
+        "string.endsWith",
+        "String.prototype.endsWith",
+        "string.endsWith()",
+        "endsWith",
+        "check file extension",
+        "check string suffix",
+        "string ends with",
+        "python str.endswith"
+      ],
+      [
+        "String.prototype.includes()",
+        "string.includes",
+        "String.prototype.includes",
+        "string.includes()",
+        "string includes",
+        "test for a literal substring",
+        "string contains text",
+        "includes regex TypeError",
+        "python in for substring"
+      ],
+      [
+        "String.prototype.indexOf()",
+        "string.indexOf",
+        "String.prototype.indexOf",
+        "string.indexOf()",
+        "string index of",
+        "find first separator offset",
+        "first substring position",
+        "find next delimiter",
+        "python str.find"
+      ],
+      [
+        "String.prototype.lastIndexOf()",
+        "string.lastIndexOf",
+        "String.prototype.lastIndexOf",
+        "string.lastIndexOf()",
+        "string last index of",
+        "find final slash offset",
+        "last substring position",
+        "extract filename after last slash",
+        "python str.rfind"
+      ],
+      [
+        "String.prototype.match()",
+        "string.match",
+        "String.prototype.match",
+        "string match method",
+        "match",
+        "string match",
+        "regex match",
+        "extract first regex capture",
+        "why does global match lose groups",
+        "Does String.prototype.match return array or null on no match",
+        "Does String.prototype.match with sticky flag affect lastIndex"
+      ],
+      [
+        "String.prototype.matchAll()",
+        "matchAll",
+        "string.matchAll",
+        "String.prototype.matchAll",
+        "string match all",
+        "regex matchAll",
+        "regex match all",
+        "re.finditer",
+        "extract all regex captures",
+        "count repeated ids with matchAll",
+        "matchAll non global RegExp TypeError",
+        "match vs matchAll",
+        "iterate regex matches"
+      ],
+      [
+        "String.prototype.padEnd()",
+        "padEnd",
+        "string.padEnd",
+        "String.prototype.padEnd",
+        "right pad a label",
+        "append spaces to a string",
+        "pad a string on the right",
+        "python ljust in javascript"
+      ],
+      [
+        "String.prototype.padStart()",
+        "padStart",
+        "padStart method",
+        "string.padStart",
+        "String.prototype.padStart",
+        "zero pad an identifier",
+        "left pad a string",
+        "python zfill in javascript",
+        "String.padStart when target length is shorter than the current string",
+        "padStart negative number"
+      ],
+      [
+        "String.prototype.repeat()",
+        "string repeat",
+        "string.repeat",
+        "String.prototype.repeat",
+        "repeat a token",
+        "repeat a string n times",
+        "repeat invalid count value",
+        "indent by tree depth",
+        "python string multiplication in javascript"
+      ],
+      [
+        "String.prototype.replace()",
+        "string.replace",
+        "replace",
+        "String.prototype.replace",
+        "string replace",
+        "replace first occurrence",
+        "replace only the first match",
+        "insert literal dollar signs in replacement",
+        "python replace count one in javascript"
+      ],
+      [
+        "String.prototype.replaceAll()",
+        "replaceAll",
+        "string.replaceAll",
+        "String.prototype.replaceAll",
+        "string replace all",
+        "replace all literal separators",
+        "replace every occurrence",
+        "replaceAll non global regex error",
+        "replace vs replaceAll",
+        "python str.replace in javascript"
+      ],
+      [
+        "String.prototype.search()",
+        "string.search",
+        "String.prototype.search",
+        "search",
+        "string search",
+        "regex search",
+        "find first regex position",
+        "regex search returns minus one",
+        "search vs indexOf",
+        "get index of first regex match"
+      ],
+      [
+        "String.prototype.slice()",
+        "string.slice",
+        "String.prototype.slice",
+        "string slice",
+        "strip a known suffix",
+        "negative string slice",
+        "remove file extension if present",
+        "python removesuffix in javascript"
+      ],
+      [
+        "String.prototype.split()",
+        "string.split",
+        "split",
+        "String.prototype.split",
+        "split string by separator",
+        "limit the number of split fields",
+        "split once and keep the rest",
+        "split string into array",
+        "python maxsplit in javascript"
+      ],
+      [
+        "String.prototype.startsWith()",
+        "string.startsWith",
+        "String.prototype.startsWith",
+        "string.startsWith()",
+        "startsWith",
+        "check path prefix",
+        "check string prefix",
+        "string begins with",
+        "python str.startswith"
+      ],
+      [
+        "String.prototype.substr()",
+        "substr",
+        "string.substr",
+        "String.prototype.substr",
+        "migrate legacy substr",
+        "substr vs substring",
+        "extract substring by length"
+      ],
+      [
+        "String.prototype.substring()",
+        "substring",
+        "string.substring",
+        "String.prototype.substring",
+        "substring swaps arguments",
+        "slice vs substring",
+        "extract backwards selection"
+      ],
+      [
+        "String.prototype.trim()",
+        "trim",
+        "string.trim",
+        "String.prototype.trim",
+        "strip surrounding whitespace",
+        "trim both ends",
+        "remove leading and trailing spaces",
+        "python str.strip in javascript"
+      ],
+      [
+        "String.prototype.trimEnd()",
+        "trimEnd",
+        "string.trimEnd",
+        "String.prototype.trimEnd",
+        "remove trailing whitespace",
+        "keep leading spaces",
+        "python rstrip in javascript"
+      ],
+      [
+        "String.prototype.trimLeft()",
+        "trimLeft",
+        "string.trimLeft",
+        "String.prototype.trimLeft",
+        "trimLeft vs trimStart",
+        "trimLeft function name"
+      ],
+      [
+        "String.prototype.trimRight()",
+        "trimRight",
+        "string.trimRight",
+        "String.prototype.trimRight",
+        "trimRight vs trimEnd",
+        "trimRight is not a function"
+      ],
+      [
+        "String.prototype.trimStart()",
+        "trimStart",
+        "string.trimStart",
+        "String.prototype.trimStart",
+        "remove leading whitespace",
+        "keep trailing spaces",
+        "python lstrip in javascript"
+      ],
+      [
+        "String.raw ( template, ...substitutions )",
+        "String.raw",
+        "raw string",
+        "keep backslashes",
+        "preserve escape sequences",
+        "python raw string equivalent",
+        "javascript string raw",
+        "template literal raw string"
+      ],
+      [
+        "StringPad ( S, maxLength, fillString, placement )",
+        "StringPad",
+        "padding splits emoji",
+        "truncated string filler",
+        "padStart vs padEnd algorithm",
+        "padding lone surrogate"
+      ],
+      [
+        "StringPaddingBuiltinsImpl ( O, maxLength, fillString, placement )",
+        "StringPaddingBuiltinsImpl",
+        "padding conversion order",
+        "why padStart skips filler conversion",
+        "trace padEnd toString"
+      ],
+      [
+        "Symbol.asyncIterator",
+        "Symbol.asyncIterator",
+        "async iterator symbol",
+        "Symbol.asyncIterator vs Symbol.iterator",
+        "for await protocol priority"
+      ],
+      [
+        "Symbol.hasInstance",
+        "custom instanceof",
+        "override instanceof",
+        "static [Symbol.hasInstance]",
+        "customize class membership",
+        "python __instancecheck__ in javascript"
+      ],
+      [
+        "Symbol.isConcatSpreadable",
+        "Symbol.isConcatSpreadable",
+        "concat spread flag",
+        "stop concat spreading arrays",
+        "make concat spread an array like object",
+        "concat vs flat",
+        "does flat use Symbol.isConcatSpreadable"
+      ],
+      [
+        "Symbol.iterator",
+        "iterator symbol",
+        "symbol iterator",
+        "[Symbol.iterator]",
+        "well known iteration symbol",
+        "symbol vs string iterator key"
+      ],
+      [
+        "Symbol.match",
+        "match hook",
+        "custom string matcher",
+        "symbol match",
+        "override string match"
+      ],
+      [
+        "Symbol.matchAll",
+        "matchAll hook",
+        "symbol matchAll",
+        "custom matchAll generator",
+        "yield run boundaries"
+      ],
+      [
+        "Symbol.replace",
+        "Symbol.replace",
+        "@@replace",
+        "custom replacement hook",
+        "override string replacement",
+        "object as replace pattern"
+      ],
+      [
+        "Symbol.search",
+        "search hook",
+        "symbol search",
+        "custom search provider",
+        "override string search"
+      ],
+      [
+        "Symbol.species",
+        "Symbol.species",
+        "override array species",
+        "return plain array from subclass map",
+        "species static getter",
+        "change result constructor with Symbol.species"
+      ],
+      [
+        "Symbol.split",
+        "Symbol.split",
+        "@@split",
+        "custom split hook",
+        "object as split separator",
+        "custom string tokenizer"
+      ],
+      [
+        "Symbol.unscopables",
+        "unscopables",
+        "hide a name from with scope",
+        "unscopables symbol",
+        "why use a null prototype for unscopables"
+      ],
+      [
+        "Tagged Templates",
+        "tagged template",
+        "template tag",
+        "tag function",
+        "template site identity",
+        "cache a tagged template",
+        "tagged template receiver",
+        "invalid tagged template on optional chain",
+        "javascript tagged templates",
+        "tagged template literals"
+      ],
+      [
+        "Template Literals",
+        "string interpolation",
+        "backticks",
+        "template strings",
+        "put a variable in a string",
+        "multiline string",
+        "escape a placeholder",
+        "escape placeholder",
+        "python f string equivalent",
+        "javascript template literals"
+      ],
+      [
+        "The Array Constructor",
+        "extend Array",
+        "subclass an array",
+        "array subclass super",
+        "Array vs new Array",
+        "initialize array subclass with one number"
+      ],
+      [
+        "The %ArrayIteratorPrototype% Object",
+        "ArrayIteratorPrototype",
+        "%ArrayIteratorPrototype%",
+        "array iterator prototype",
+        "bind array iterator next",
+        "detached array iterator next TypeError"
+      ],
+      [
+        "The Async Iterable Interface",
+        "async iterable",
+        "async iteration",
+        "make an object async iterable",
+        "repeatable async iterable",
+        "python __aiter__"
+      ],
+      [
+        "The Async Iterator Interface",
+        "async iterator",
+        "async iterator protocol",
+        "implement async next",
+        "async iterable vs async iterator",
+        "python __anext__"
+      ],
+      [
+        "The %AsyncFromSyncIteratorPrototype% Object",
+        "AsyncFromSyncIteratorPrototype",
+        "async adapter prototype",
+        "for await still gives me a promise",
+        "nested promise in async iterator value",
+        "sync vs async iterator unwrapping"
+      ],
+      [
+        "The AsyncFunction Constructor",
+        "async function constructor",
+        "AsyncFunction constructor",
+        "get AsyncFunction constructor",
+        "AsyncFunction is not defined",
+        "new AsyncFunction"
+      ],
+      [
+        "The AsyncGeneratorFunction Constructor",
+        "async generator constructor",
+        "async generator function constructor",
+        "AsyncGeneratorFunction constructor",
+        "new AsyncGeneratorFunction",
+        "AsyncGeneratorFunction is not defined",
+        "get async generator constructor",
+        "get AsyncGeneratorFunction constructor",
+        "new async generator function",
+        "extend AsyncGeneratorFunction"
+      ],
+      [
+        "The %AsyncGeneratorPrototype% Object",
+        "AsyncGeneratorPrototype",
+        "async generator prototype",
+        "async generator shared methods",
+        "where is async generator next defined"
+      ],
+      [
+        "The %AsyncIteratorPrototype% Object",
+        "AsyncIteratorPrototype",
+        "async iterator prototype chain",
+        "where is async iterator symbol inherited"
+      ],
+      [
+        "The Boolean Constructor",
+        "extend Boolean",
+        "boolean constructor",
+        "subclass Boolean",
+        "super in a boolean subclass"
+      ],
+      [
+        "The Boolean Type",
+        "boolean check",
+        "check if a value is a boolean",
+        "check if boolean",
+        "validate boolean type",
+        "typeof boolean",
+        "typeof false",
+        "typeof true",
+        "instanceof Boolean vs typeof"
+      ],
+      [
+        "The Function Constructor",
+        "function constructor",
+        "new Function",
+        "new Function vs Function",
+        "extend Function",
+        "callable class instance"
+      ],
+      [
+        "The GeneratorFunction Constructor",
+        "generator constructor",
+        "generator function constructor",
+        "GeneratorFunction constructor",
+        "new GeneratorFunction",
+        "GeneratorFunction is not defined",
+        "get generator constructor",
+        "get GeneratorFunction constructor",
+        "new generator function",
+        "extend GeneratorFunction"
+      ],
+      [
+        "The %GeneratorPrototype% Object",
+        "GeneratorPrototype",
+        "generator prototype",
+        "where is generator next defined",
+        "shared generator methods"
+      ],
+      [
+        "The Grouping Operator",
+        "grouping operator",
+        "parentheses expression",
+        "do parentheses preserve this",
+        "grouped method call",
+        "keep method receiver with parentheses"
+      ],
+      [
+        "The Iterable Interface",
+        "iterable",
+        "iterable interface",
+        "make object iterable",
+        "custom iterable",
+        "repeatable range iterable",
+        "python __iter__"
+      ],
+      [
+        "The Iterator Interface",
+        "iterator interface",
+        "iterator protocol",
+        "custom iterator",
+        "iterator vs iterable",
+        "implement next method",
+        "iterator without Symbol.iterator",
+        "python __next__"
+      ],
+      [
+        "The IteratorResult Interface",
+        "IteratorResult",
+        "iterator result",
+        "iterator result interface",
+        "done and value",
+        "yield undefined vs done",
+        "read generator final return",
+        "for of skips return value"
+      ],
+      [
+        "The Null Type",
+        "null primitive",
+        "is null an object",
+        "guard against null before reading properties",
+        "non null object check"
+      ],
+      [
+        "The RegExp Constructor",
+        "dynamic regex",
+        "build regex from string",
+        "regex variable quantifier",
+        "double backslash in RegExp constructor",
+        "regex literal vs constructor"
+      ],
+      [
+        "The %RegExpStringIteratorPrototype% Object",
+        "RegExpStringIteratorPrototype",
+        "detached matchAll next",
+        "bind regex iterator next"
+      ],
+      [
+        "The super Keyword",
+        "static super",
+        "call a parent static method",
+        "super in static vs instance methods",
+        "why is super field undefined",
+        "read inherited instance field"
+      ],
+      [
+        "The this Keyword",
+        "arrow function this",
+        "this in arrow vs regular function",
+        "capture outer this",
+        "arrow as object method"
+      ],
+      [
+        "The Undefined Type",
+        "undefined primitive",
+        "uninitialized variable value",
+        "missing return path",
+        "function returns undefined sometimes"
+      ],
+      [
+        "The with Statement",
+        "legacy with scope",
+        "with statement",
+        "how does with resolve names",
+        "rewrite a with block",
+        "with statement vs array.with"
+      ],
+      [
+        "ToPropertyDescriptor ( Obj )",
+        "ToPropertyDescriptor",
+        "invalid property descriptor",
+        "cannot both specify accessors and a value or writable attribute",
+        "mixed data and accessor descriptor",
+        "inherited descriptor fields"
+      ],
+      [
+        "TrimString ( string, where )",
+        "TrimString",
+        "trim zero width space",
+        "why trim leaves invisible characters",
+        "trim byte order mark",
+        "trace whitespace trimming"
+      ],
+      [
+        "Uint8Array ( . . . )",
+        "Uint8Array",
+        "new Uint8Array",
+        "create a byte array",
+        "view an ArrayBuffer without copying",
+        "copy a Uint8Array"
+      ],
+      [
+        "Uint8Array.fromBase64 ( string [ , options ] )",
+        "Uint8Array.fromBase64",
+        "fromBase64",
+        "decode base64 to bytes",
+        "base64url to Uint8Array",
+        "base64.b64decode"
+      ],
+      [
+        "Uint8Array.fromHex ( string )",
+        "Uint8Array.fromHex",
+        "fromHex",
+        "decode hex to bytes",
+        "hex string to Uint8Array",
+        "bytes.fromhex"
+      ],
+      [
+        "Uint8Array.prototype.setFromBase64()",
+        "setFromBase64",
+        "Uint8Array.prototype.setFromBase64",
+        "decode base64 into existing buffer",
+        "resume partial base64 chunks"
+      ],
+      [
+        "Uint8Array.prototype.setFromHex()",
+        "setFromHex",
+        "Uint8Array.prototype.setFromHex",
+        "decode hex into existing buffer",
+        "write hex into a byte array"
+      ],
+      [
+        "Uint8Array.prototype.toBase64()",
+        "toBase64",
+        "Uint8Array.prototype.toBase64",
+        "encode bytes to base64",
+        "base64url without padding",
+        "base64.b64encode"
+      ],
+      [
+        "Uint8Array.prototype.toHex()",
+        "toHex",
+        "Uint8Array.prototype.toHex",
+        "encode bytes to hex",
+        "Uint8Array to hex string",
+        "bytes.hex"
+      ],
+      [
+        "Unary - Operator",
+        "unary minus",
+        "negate a number",
+        "flip the sign",
+        "negate a bigint",
+        "detect negative zero",
+        "minus before a variable"
+      ],
+      [
+        "Unary + Operator",
+        "unary plus",
+        "convert a string with unary plus",
+        "plus before a variable",
+        "why does unary plus reject bigint",
+        "blank string becomes zero"
+      ],
+      [
+        "undefined",
+        "missing value",
+        "keep a key with undefined",
+        "undefined vs null",
+        "missing key vs undefined",
+        "destructuring default null"
+      ],
+      [
+        "Undefined type",
+        "undefined comparison",
+        "typeof returns a string",
+        "undefined vs string undefined",
+        "quote undefined after typeof",
+        "typeof undefined",
+        "check if undefined",
+        "check if a value is undefined"
+      ],
+      [
+        "undefined value",
+        "omitted argument",
+        "missing argument vs undefined",
+        "explicit undefined argument",
+        "trace argument count"
+      ],
+      [
+        "WeakMap.prototype.getOrInsert()",
+        "weakmap.getOrInsert",
+        "weakmap get or insert",
+        "attach default to object key"
+      ],
+      [
+        "WeakMap.prototype.getOrInsertComputed()",
+        "weakmap.getOrInsertComputed",
+        "weakmap lazy default",
+        "cache derived value by object identity"
+      ],
+      [
+        "Yield ( value )",
+        "yield abstract operation",
+        "yield a promise",
+        "does async yield await promises",
+        "promise inside iterator value"
+      ],
       [
         "localStorage",
         "save theme after refresh",

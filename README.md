@@ -12,7 +12,7 @@ Choose a topic, paste code or select local files. **Fix my error** combines erro
 
 The deep parser supports JS, JSX, TS, TSX and Python. Other topics retain text-based checks. Click a source location to highlight the definition or add a missing relative import to update the map. Only selected files are available. Dynamic calls, imports and aliases may not resolve; static analysis does not run code or measure performance. Pasted snippets are limited to 12,000 characters. Select up to 40 files (96 KiB each, 512 KiB total). Remove secrets before selecting files. Files stay in memory and are not uploaded to the app server.
 
-In **Transform**, choose a function and switch between **Calls** and **Called by**. Expand branches and select a source link to highlight a line. This is a static map, not execution order. Cycles stop at the repeated function; large trees are limited to six levels of calls and 80 links.
+**Auto** guesses the syntax of pasted JS, JSX, TS, TSX and Python. Use the parser override for ambiguous code. Each supported file in a mixed project uses its own extension. **Graph** shows callers → selected function → calls. **Files** filters modules and links imports. **Tree** expands nested calls in either direction. This is static analysis, not execution order. Cycles stop at repeated functions; trees are bounded to six levels of calls and 80 links.
 
 **Settings → Browser model → Local guidance** adds a rule-based walkthrough even without browser AI. It defaults to off and does not start a download. On compatible devices, use **Generate locally** for optional AI guidance from a source excerpt and diagnostics. Model downloads require a separate action. No cloud fallback.
 

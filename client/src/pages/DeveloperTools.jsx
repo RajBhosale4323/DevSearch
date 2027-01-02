@@ -37,8 +37,8 @@ function ReferenceNotes({ topic, initialQuery }) {
 
 function Findings({ result, title }) {
     return (
-        <section className="card p-3 mt-4 text-break">
-            <h2 className="h4">{title}</h2>
+        <details className="trace-section" open={title==='Review notes'}>
+            <summary className="fw-bold">{title} · {result.notes.length}</summary>
             {result.notes.map(({ line, title, body, before, example }) => (
                 <div key={`${line}-${title}`} className="border-top pt-3">
                     <h3 className="h5">{line && `Line ${line} · `}{title}</h3>
@@ -49,7 +49,7 @@ function Findings({ result, title }) {
                 </div>
             ))}
             {result.check && <p className="mb-0"><strong>Next step: </strong>{result.check}</p>}
-        </section>
+        </details>
     );
 }
 
@@ -58,7 +58,9 @@ export default function DeveloperTools() {
     const [input, setInput] = useState('');
     const [result, setResult] = useState(null);
     const [languages, setLanguages] = useState([]);
-    const [id, setId] = useState('python');
+    const [choice,setId] = useState('auto');
+    const [detected,setDetected] = useState('');
+    const id = choice==='auto' ? detected || 'python' : choice;
     const [topic, setTopic] = useState(null);
     const [failure, setFailure] = useState('');
     const [attempt, setAttempt] = useState(0);
@@ -86,8 +88,8 @@ export default function DeveloperTools() {
     }, [id, attempt]);
 
     function selectTopic(next) {
-        if (next === id) return;
-        setId(next);
+        if (next === choice) return;
+        setId(next);setDetected('');
         setTopic(null);
         setFailure('');
         setResult(null);
@@ -113,16 +115,16 @@ export default function DeveloperTools() {
             <div className="card p-3">
                 <div className="d-flex align-items-center gap-2 flex-wrap mb-3">
                     <label htmlFor="tool-topic" className="fw-bold">Topic</label>
-                    <select className="form-select w-auto mw-100" id="tool-topic" value={id} disabled={!languages.length}
+                    <select className="form-select w-auto mw-100" id="tool-topic" value={choice} disabled={!languages.length}
                         onChange={event => selectTopic(event.target.value)}>
-                        {!languages.length && <option value="python">Python</option>}
+                        <option value="auto">Auto · detect language</option>
                         {languages.map(item => <option key={item.id} value={item.id}>{item.id === 'web-scraping' ? 'Web Scraping · Beautiful Soup' : item.name}</option>)}
                     </select>
                     {!topic && !failure && <small role="status">Loading references…</small>}
                 </div>
                 {failure && <p role="alert">References unavailable. {failure} Local checks still work.{' '}
                     <button className="btn btn-outline-dark btn-sm" onClick={() => { setFailure(''); setAttempt(n => n + 1); }}>Retry</button></p>}
-                <ProjectInspector key={id} mode={mode} topicId={id} input={input} onEdit={update} result={result}
+                <ProjectInspector key={choice} auto={choice==='auto'} onLanguage={setDetected} mode={mode} topicId={id} input={input} onEdit={update} result={result}
                     onClear={() => setResult(null)} onReview={review}>
                     {(notes, performance) => <>
                         {notes && <Findings result={notes} title={mode === 'fix' ? 'Review notes' : 'How it works'} />}
@@ -130,7 +132,7 @@ export default function DeveloperTools() {
                     </>}
                 </ProjectInspector>
             </div>
-            {result && topic && <ReferenceNotes key={`${id}-${result.summary?.query}`} topic={topic} initialQuery={result.summary?.query} />}
+            {result && topic?.meta.id===id && <details className="trace-section"><summary>Related {topic.meta.name} references</summary><ReferenceNotes key={`${id}-${result.summary?.query}`} topic={topic} initialQuery={result.typed===id ? result.summary?.query : ''} /></details>}
         </div>
     );
 }

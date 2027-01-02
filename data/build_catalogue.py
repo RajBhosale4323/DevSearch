@@ -144,8 +144,10 @@ def catalogue():
         tags = check_records(slug, rows)
         check_guide(slug, guides[slug], meta, rows)
         # A compact task finder: no snippets, examples or vendor inventories on the grid.
-        tasks[slug] = [[row["title"], *row.get("search_phrases", [])] for row in rows
-                       if row["id"].startswith(f"{slug}:recipe:")]
+        tasks[slug] = [[row["title"], *row.get('task_phrases', row.get("search_phrases", []))] for row in rows
+                       if row["id"].startswith(f"{slug}:recipe:") or
+                       (slug == 'javascript' and row.get('record_type') in ('specification_clause', 'punctuator', 'reserved_word', 'grammar_production')
+                        and row.get('example') and row.get('output') and row.get('search_phrases'))]
         version = (
             meta.get("version_label")
             or meta.get("version")

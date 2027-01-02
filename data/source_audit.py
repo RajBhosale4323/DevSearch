@@ -22,7 +22,7 @@ PUBLIC = HERE.parent / "client/public/data/languages"
 CACHE = Path(tempfile.gettempdir())
 GRAMMARS = ["c", "cpp", "csharp", "java", "go", "rust", "kotlin", "swift", "php", "ruby"]
 ROOTS = {
-    "javascript": "https://tc39.es/ecma262/2025/",
+    "javascript": "https://tc39.es/ecma262/2026/",
     "typescript": "https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz",
     "html": "https://html.spec.whatwg.org/multipage/indices.html",
     "css": "https://registry.npmjs.org/@webref/css/-/css-8.8.4.tgz",

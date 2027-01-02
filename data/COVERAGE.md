@@ -20,7 +20,7 @@ A symbol inventory is not proof of full syntax coverage. A checked release needs
 | swift | 6.4 beta | 442 | 610 | Needs source-to-syntax review |
 | php | 8.5.0 | 2317 | 292 | Needs source-to-syntax review |
 | ruby | 3.4.0 | 13021 | 368 | Needs source-to-syntax review |
-| javascript | ECMAScript 2025 + WHATWG snapshot 2026-12-18 | 2788 | 2456 | Needs source-to-syntax review |
+| javascript | ECMAScript 2026 + WHATWG snapshot 2026-12-29 | 2833 | 3023 | Needs source-to-syntax review |
 | typescript | 6.0.3 | 1002 | 654 | Needs source-to-syntax review |
 | html | Living Standard 18 December 2026 | 557 | 370 | Needs source-to-syntax review |
 | css | @webref/css 8.8.4 | 1878 | 241 | Needs source-to-syntax review |

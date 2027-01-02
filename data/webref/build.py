@@ -10,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[1] / 'client/public/data/languages'
 CACHE = Path(tempfile.gettempdir()) / 'devsearch-webref'
 CACHE.mkdir(exist_ok=True)
-JS = 'https://tc39.es/ecma262/2025/'
+JS = 'https://tc39.es/ecma262/2026/'
 HTML = 'https://html.spec.whatwg.org/multipage/indices.html'
 REACT = 'https://react.dev/reference/react'
 EXP = 'https://expressjs.com/en/5x/api/'
@@ -89,7 +89,9 @@ class Index:
     def put(self, kind, title, syntax, desc, url, example='', tags=(), identity=''):
         title, desc = clean(title), clean(desc)
         assert title and syntax.strip() and desc and url.startswith('https://'), (title,syntax,desc,url)
-        ident = digest((kind + '|' + url + '|' + identity).encode())[:12]
+        # Keep the original bookmark namespace across ECMAScript editions.
+        stable = url.replace(JS, 'https://tc39.es/ecma262/2025/', 1) if self.key == 'javascript' else url
+        ident = digest((kind + '|' + stable + '|' + identity).encode())[:12]
         rid = f'{self.key}-{slug(kind)}-{slug(title)[:55]}-{ident}'
         assert rid not in self.results, rid
         tags = list(dict.fromkeys(filter(None, map(slug, [self.key,kind,*tags]))))
@@ -185,21 +187,14 @@ def html():
     return idx
 
 def javascript():
-    idx = Index('javascript','JavaScript',['js','ecmascript','es2025'],'ECMAScript 2025 + WHATWG snapshot 2026-12-18',JS,
-        'Ecma International ECMA-262 16th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators.',
+    idx = Index('javascript','JavaScript',['js','ecmascript','es2026','es2025'],'ECMAScript 2026 + WHATWG snapshot 2026-12-29',JS,
+        'Ecma International ECMA-262 17th edition: numbered clause and annex headings, addressable grammar productions, reserved words and punctuators.',
         'Includes specification internals and legacy annexes. Not a separate entry for every algorithm step or table row; Intl and host APIs excluded except three supplementary WHATWG browser APIs.')
     doc = dom.fromstring(fetch(JS).decode())
-    examples = {'Array.prototype.map':'[1, 2].map(n => n * 2)', 'Array.prototype.filter':'[0, 1].filter(Boolean)',
-        'Array.prototype.reduce':'[1, 2].reduce((a, b) => a + b, 0)', 'Object.keys':'Object.keys({ x: 1 })',
-        'JSON.parse':'JSON.parse(\'{"ok":true}\')', 'Promise.all':'await Promise.all([Promise.resolve(1), 2])',
-        'ArrowFunction':'x => x * 2', 'IfStatement':'if (ready) start();','ForOfStatement':'for (const item of items) visit(item);',
-        'FunctionDeclaration':'function twice(x) { return 2 * x; }', 'ClassDeclaration':'class Box { value = 0; }',
-        'VariableStatement':'var total = 0;', 'LexicalDeclaration':'const count = 3;', 'AwaitExpression':'await Promise.resolve(1)',
+    examples = {'ArrowFunction':'x => x * 2', 'IfStatement':'if (ready) start();','ForOfStatement':'for (const item of items) visit(item);',
+        'VariableStatement':'var total = 0;', 'LexicalDeclaration':'const count = 3;',
         'TryStatement':'try { parse(); } catch (err) { report(err); }',
-        'SpreadElement':'const all = [...left, ...right];','Optional Chains':'user?.address?.city',
-        'Async Function Definitions':'async function read(promise) { return await promise; }',
-        'Array.prototype.find':'[1, 2].find(n => n > 1)', 'Object.entries':'Object.entries({ x: 1 })',
-        'JSON.stringify':'JSON.stringify({ x: 1 })', 'TemplateLiteral':'`Hello, ${name}!`'}
+        'Optional Chains':'user?.address?.city'}
     for h in doc.xpath('//emu-clause[@id]/h1 | //emu-annex[@id]/h1'):
         parent = h.getparent()
         number = h.findtext('span') or ''
@@ -216,6 +211,13 @@ def javascript():
     for prod in doc.xpath('//emu-production[@id]'):
         name = prod.get('name')
         rules = [clean(' '.join(rhs.itertext())) for rhs in prod.findall('emu-rhs')]
+        if 'oneof' in prod.attrib and prod.get('id') == f'prod-{name}' and name in (
+            'AssignmentOperator', 'MultiplicativeOperator', 'SingleEscapeCharacter',
+            'ZeroToThree', 'FourToSeven', 'NonOctalDecimalEscapeSequence',
+            'DecimalDigit', 'NonZeroDigit', 'ExponentIndicator', 'BinaryDigit',
+            'OctalDigit', 'NonOctalDigit', 'HexDigit',
+        ):
+            rules = ['one of ' + ' '.join(rules)]
         syntax = clean(prod.text_content()) if not rules else clean(prod.find('emu-nt').text_content())+' '+prod.findtext('emu-geq')+' '+' | '.join(rules)
         section = prod.xpath('ancestor::*[h1][1]/h1')[0]
         idx.put('Grammar production',name,syntax,f'Grammar alternatives for {name} in {clean(section.text_content())}.',JS+'#'+prod.get('id'),examples.get(name,''),[prod.get('type','syntax')])
@@ -224,6 +226,54 @@ def javascript():
                 token = term.text_content()
                 kind = 'Reserved word' if name=='ReservedWord' else 'Punctuator'
                 idx.put(kind,token,token,f'{kind} in ECMAScript lexical grammar ({name}).',JS+'#'+prod.get('id'),tags=[name],identity=token)
+    # Match the full published signature before substituting a receiver call.
+    calls = json.loads((HERE / 'js_calls.json').read_text())
+    titles = {row['title'] for row in idx.results.values()}
+    for row in idx.results.values():
+        # Grammar lessons use the production anchor, never replace the published alternatives.
+        grammar = row['record_type'] == 'grammar_production'
+        key = row['source_url'].partition('#')[2] if grammar else row['syntax']
+        # Identical titles (e.g. the function keyword and glossary entry)
+        # need a single, explicit target independent of source order.
+        if row['id'] in calls:
+            key = row['id']
+        if not grammar and row['record_type'] not in ('specification_clause', 'punctuator', 'reserved_word'):
+            continue
+        if key not in calls:
+            continue
+        call = calls.pop(key)
+        # A glossary term may also be an old alias for another clause. Keep
+        # those aliases searchable without routing grid tasks to both cards.
+        if grammar and 'syntax' in call:
+            raise ValueError(f'Cannot replace grammar for {key}')
+        if 'task_phrases' in call:
+            call['search_phrases'] = list(dict.fromkeys([*call['task_phrases'], *call.get('search_phrases', [])]))
+        elif grammar:
+            row['task_phrases'] = call['search_phrases']
+        missing = set(call['related_syntax']) - titles
+        if missing:
+            raise ValueError(f'Unknown related JavaScript titles: {missing}')
+        row.update(call)
+        alias = slug(call['search_phrases'][0])
+        if alias not in row['tags']:
+            row['tags'].append(alias)
+        row['search_text'] = clean(' '.join([row['title'], row['syntax'], row['description'],
+                                            *row['tags'], *row['search_phrases']])).lower()
+    if calls:
+        raise ValueError(f'Unmatched JavaScript signatures: {list(calls)}')
+    # Retain bookmarks even when an edition renames or reorganizes clauses.
+    compat = json.loads((HERE / 'js_compat.json').read_text())
+    for key, row in list(idx.results.items()):
+        previous = compat['same_anchor'].get(row['source_url'].partition('#')[2])
+        if previous and previous != key:
+            assert previous not in idx.results
+            row['id'] = previous
+            idx.results[previous] = idx.results.pop(key)
+    for row in compat['historical']:
+        assert row['id'] not in idx.results
+        idx.results[row['id']] = row
+    idx.urls.add('https://tc39.es/ecma262/2025/')
+    idx.gaps += ' Historical cards are labelled ES2025 archive and are not current clauses.'
     # Keep the previously searchable browser helpers separate from ECMA-262.
     for name,syntax,desc,url,example in [
         ('console.log()', 'console.log(...data)', 'Log values to the console.', 'https://console.spec.whatwg.org/#dom-console-log', 'console.log("Ready");'),
@@ -233,6 +283,11 @@ def javascript():
         idx.urls.add(page)
         assert dom.fromstring(fetch(page).decode()).get_element_by_id(anchor) is not None
         idx.put('Browser API',name,syntax,desc,url,example,['whatwg','browser'])
+    # Reviewed searches from the previous edition follow bookmarks, not renamed headings.
+    phrases = json.loads((HERE / 'js_phrases.json').read_text())
+    for key, terms in phrases.items():
+        row = idx.results[key]
+        row['search_phrases'] = list(dict.fromkeys([*row.get('search_phrases', []), *terms]))
     return idx
 
 def nodejs():

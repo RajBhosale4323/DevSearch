@@ -111,7 +111,23 @@ export function prepare(entries, topicId) {
         const text = [title, ...tags, ...aliases, item.syntax, item.description, item.example,
             item.output, item.search_text, item.practice_prompt, item.dialect,
             item.record_type, item.source_version].join(' ').toLowerCase();
-        const intent = intentTags(item, topic);
+        // A curated public call should beat a generated abstract-operation tag.
+        const curatedCall = topic === 'javascript' && item.example && item.output && (
+            item.record_type === 'grammar_production' ? item.task_phrases
+                : ['specification_clause', 'punctuator', 'reserved_word'].includes(item.record_type)
+                    && (item.task_phrases ?? item.search_phrases));
+        const intent = curatedCall
+            ? [...intentTags(item, topic), ...curatedCall.map(term => term.toLowerCase())]
+            : intentTags(item, topic);
+        // Match article-stripped questions without turning a read into a write
+        // (e.g. 'replace an empty string' vs 'replace empty string with default').
+        if (curatedCall && (item.task_phrases || ['punctuator', 'reserved_word'].includes(item.record_type))) {
+            // A scoped title may lose an article too (Properties of the Function Constructor).
+            for (const term of [title, ...curatedCall]) {
+                const normalized = term.toLowerCase().replace(/ (?:a|an|the) (?=[a-z])/g, ' ');
+                if (!intent.includes(normalized)) intent.push(normalized);
+            }
+        }
         // Fields are ordered by relevance. Newlines prevent matches spanning two tags.
         const fields = ['', item.description?.toLowerCase(), item.syntax?.toLowerCase(),
             tags.join('\n'), title, intent.join('\n')];
@@ -136,7 +152,8 @@ function phrase(query, topic) {
         if (q.endsWith(` in ${name}`)) q = q.slice(0, -name.length - 4);
     }
     if (topic === 'python') q = errorIntent(q);
-    q = q.replace(/([\w.!])\(\)$/, '$1');
+    // Keep calls distinct from bare keywords and global-object directory entries.
+    if (topic !== 'javascript' || !['super()', 'import()', 'function()', 'array()'].includes(q)) q = q.replace(/([\w.!])\(\)$/, '$1');
     q = q.replace(/ (?:a|an|the) (?=[a-z])/g, ' ')
         .replace(/^how many (rows|columns) (?:are in|does) (?:my |the )?(?:dataframe|data frame|df)(?: have)?$/, 'count $1 dataframe')
         .replace(/^convert (.+) into /, 'convert $1 to ')
@@ -152,8 +169,20 @@ function rank(row, query, q, tokens) {
     const { title, tags, aliases, intent, text } = row;
     // Documentation pointers must not displace a worked answer to a curated task.
     if (row.item.record_type === 'documentation' && (title === query || title === q)) return 95;
-    if (title === query) return 120;
-    if (title === q) return 110;
+    // ECMA-262 illustrates its notation with simplified versions of real rules.
+    // Keep those examples searchable behind the actual lexical production.
+    if ((title === query || title === q) && row.topic === 'javascript'
+        && row.item.source_url?.includes('#prod-grammar-notation-')) return 109;
+    // A grid task opens by title. Prefer the worked JS clause when multiple
+    // sections have the same heading (e.g. array, string and function length).
+    const workedTitle = row.topic === 'javascript' && row.item.record_type === 'specification_clause'
+        && row.item.output && row.item.task_phrases ? 1 : 0;
+    if (title === query) return 120 + workedTitle;
+    // A scoped operator alias can name a clause after stripping the topic.
+    // Keep the literal clause title above it when requested directly.
+    if (row.topic === 'javascript' && row.item.record_type === 'punctuator'
+        && row.item.example && (row.item.task_phrases ?? row.item.search_phrases)?.includes(query)) return 115;
+    if (title === q) return 110 + workedTitle;
     if (row.item.source_kind === 'editorial-recipe' && title === `${q}()`) return 105;
     // Keep the original words too: removing a topic prefix or article can turn
     // a command like 'docker images' into an ambiguous directory lookup.
@@ -184,6 +213,8 @@ function compileQuery(raw, topic) {
 
 function matchRow(row, { raw, q, tokens, plan, alternatives, action, dockerAction }) {
     const { item, text } = row;
+    if (row.topic === 'javascript' && item.record_type === 'punctuator'
+        && row.title.startsWith('/') && q.includes('/') && q !== row.title && !row.intent.includes(q)) return null;
     if (row.topic === 'docker' && /\bprune\b/.test(row.title) && !/\bprune\b/.test(q)) return null;
     const full = row.title === raw || row.routes?.includes(raw) || row.routes?.includes(q)
         || tokens.every(token => text.includes(token))
